@@ -1,0 +1,3 @@
+# Approved roadmap direction
+Phase 2: main menu, loading, settings and reusable combat framework (#13).
+Phase 3: character creation and progression (#14). Six starting classes: Swordsman, Guardian, Assassin, Mage, Ranger, Cleric. Character preview, appearance, filtered naming, starting equipment, class abilities, attributes, skill points, slots and persistence, opening cinematic and Lumen's Rest tutorial. Hunter rank independent of class. Phase 7 advanced specializations and awakenings; Phase 8 specialized abilities; Phase 10 hidden class discovery. Exact stats, class evolution names, slot count and balance remain undecided. No implementation before phase approval.
