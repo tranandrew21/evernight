@@ -1,0 +1,36 @@
+# Phase 2.4.1 — Core Gameplay Systems
+Approved roadmap milestone, not implementation authorization. After 2.4 and before 2.5. Basic functional interfaces for testing; final UI in 2.5. Advanced crafting, enhancement, set bonuses and mastery in Phase 4; trading and auction house deferred to Phase 11.
+
+## Batch 1: Item framework (#50)
+Stable item IDs, categories, rarity, stack limits, descriptions, stats, icons and trade restrictions.
+Acceptance: Validate definitions, reject unknown IDs and invalid quantities; shared server-owned catalog.
+
+## Batch 2: Inventory (#51)
+Slots, stacking, sorting, consumption, deletion, capacity and persistence.
+Acceptance: Atomic grants/removals; full inventory handling; reconnect and duplicate-request tests.
+
+## Batch 3: Equipment (#52)
+Weapon, helmet, chest, gloves, legs, boots and accessories; appearance and stat integration.
+Acceptance: Validate class/slot requirements; atomic equip/unequip; no duplicated items or client-controlled stats.
+
+## Batch 4: Loot and rewards (#53)
+Enemy drop tables, rarity probabilities, personal ownership, chests and pickups.
+Acceptance: Server rolls and eligibility; one claim per reward; full inventory handling; probability tests.
+
+## Batch 5: Currency and economy (#54)
+Gold, quest and enemy rewards, validated transactions.
+Acceptance: Integer balances, no negative/overflow or duplicate rewards; persistence and audit tests.
+
+## Batch 6: Merchants (#55)
+Buy/sell, stock, prices and consumables.
+Acceptance: Server price/stock/range checks; atomic exchange; replay and insufficient funds tests.
+
+## Batch 7: Gathering and interactables (#56)
+Herbs, ores, resource nodes, chests, interaction requirements and respawn.
+Acceptance: Server proximity/eligibility/cooldowns; concurrent claims and respawn tests.
+
+## Batch 8: Quest framework (#57)
+Multi-stage and branching objectives, collection, dialogue, exploration, hidden quests and rewards.
+Acceptance: Server objective validation, persistent state, idempotent rewards and resume tests; narrative content separate.
+
+All mutations server-authoritative, atomic and replay-safe; persistence migration and independent verification required. Exact capacities, rarities, rates, prices and equipment rules pending design approval. Chapter 1 quest content remains provisional.
