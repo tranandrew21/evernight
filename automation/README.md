@@ -1,0 +1,2 @@
+# Assignment queue protocol
+Use GitHub issues labeled agent-job with agent:claude or agent:codex and job:draft, job:approved, job:running, job:reported, job:blocked or job:verified. Only explicit creative director approval authorizes dispatch. Reports are issue comments with evidence and test results. A local bridge must enforce exclusive Studio access, explicit approval, no paid fallback, and fail closed. No automatic runner is installed yet. Existing development is external to the queue and must be manually released before any Studio job.
