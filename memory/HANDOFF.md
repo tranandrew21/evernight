@@ -1,0 +1,2 @@
+# Current handoff
+Phase 1.1 development is in progress according to the creative director. Codex MCP connection, Workspace and Luau reading were reported verified; live playtest, console and screenshot capabilities remain unverified. Wait for explicit developer completion and Studio release before audit. Next: independent QA audit 001, review findings, draft patches, approval, implementation, retest.
