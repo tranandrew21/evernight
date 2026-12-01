@@ -1,5 +1,7 @@
 # Evernight project context
-Original Roblox action MMORPG inspired by SAO and Solo Leveling. Safe towns, fantasy floors, skill-based combat, hunter ranks, dynamic gates and hidden awakenings are design directions, not all approved implementations.
-Creative director: user. Project manager: ChatGPT. Developer: Claude. Independent auditor: Codex.
-Active milestone: Phase 1.1 prototype refinement. Claude is currently working; do not audit concurrently. Existing town Lumen's Rest and forest Whisperwood. Priorities: player and enemy animations, slash VFX, terrain, NPCs, art direction, HUD, persistence and performance. GitHub issues #4–9 track refinements.
-No additional paid services, API spending, publishing or phase advancement without explicit approval. Future phases are proposals. Use GitHub issues as authoritative task records; runtime claims require independent evidence.
+Original Roblox action MMORPG inspired by SAO and Solo Leveling. Creative director: user; project manager: ChatGPT; Development Claude: Studio; Design Claude: Blender; Codex: independent auditor.
+Active milestone: Phase 2.2.1 planning. Phase 2.1 director accepted EVN-2.1.0-rc2, fingerprint 394f33c0, reported v68; Audit 005 rejection retained, #43 deferred to 2.2. ARC-001 conditional approval. Verify any subsequent asset integration.
+## Approved tutorial design
+Lumen's Rest and Whisperwood are a private solo, semi-open tutorial region, target 20–30 minutes. Compact settlement, only story-required interiors and services. Catastrophic narrative climax and mysterious hidden System manifestation, then one-way departure to Nexus, permanent multiplayer hub. No normal return. Persist completion per character. Permanent housing, marketplace, major guild services and developed districts belong to Nexus, not tutorial.
+Public progression recognized in-world; hidden player-exclusive System layer in personal narrative. Specific powers, dialogue, event, mechanics and balance pending story/design review. No automatic advanced class awakening approved.
+Phase 2.2.1 is reversible layout planning only; preserve production world. No permanent construction, publication, spending, live data or further phase advancement without approval. GitHub issues are authoritative task records; runtime claims require evidence.
