@@ -5,3 +5,10 @@ Active milestone: Phase 2.2.1 planning. Phase 2.1 director accepted EVN-2.1.0-rc
 Lumen's Rest and Whisperwood are a private solo, semi-open tutorial region, target 20–30 minutes. Compact settlement, only story-required interiors and services. Catastrophic narrative climax and mysterious hidden System manifestation, then one-way departure to Nexus, permanent multiplayer hub. No normal return. Persist completion per character. Permanent housing, marketplace, major guild services and developed districts belong to Nexus, not tutorial.
 Public progression recognized in-world; hidden player-exclusive System layer in personal narrative. Specific powers, dialogue, event, mechanics and balance pending story/design review. No automatic advanced class awakening approved.
 Phase 2.2.1 is reversible layout planning only; preserve production world. No permanent construction, publication, spending, live data or further phase advancement without approval. GitHub issues are authoritative task records; runtime claims require evidence.
+
+
+### Architecture asset production — 2026-12-01
+- ARC-001 Rev 2.1: implemented, conditional approval; reported 16 × 24 × 3 studs, 1,540 triangles, bottom-center pivot.
+- ARC-002: director accepted integration; Blender Rev 1.1 reported 1,214 vertices / 2,424 triangles, 16 × 24 × 3 studs, 11-stud clear opening, one atlas/UV, 2048 master and 1024 optimized PBR. Integrated asset IDs and checkpoint remain unverified.
+- Batch 001: ARC-003–005 production briefs ready; Blender stages A–D authorized as a batch, consolidated review required before Roblox integration. Completion not yet reported. Targets/max triangles: 800/1000, 1800/2200, 2800/3500 respectively.
+- ARC-001B pillarless wall and ARC-002B independent arch span deferred; preserve existing approved assets.
