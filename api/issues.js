@@ -1,7 +1,7 @@
 const crypto = require('node:crypto');
 module.exports = async (req,res) => {
 res.setHeader('Cache-Control','no-store');
-if(req.method!=='GET') return res.status(405).json({error:'Method not allowed'});
+if(!['GET','POST','PATCH'].includes(req.method)) return res.status(405).json({error:'Method not allowed'});
 const password=process.env.DASHBOARD_PASSWORD, token=process.env.GITHUB_TOKEN;
 if(!password||!token) return res.status(503).json({error:'Configure DASHBOARD_PASSWORD and GITHUB_TOKEN in Vercel.'});
 const supplied=req.headers['x-dashboard-password']||'';
@@ -10,6 +10,18 @@ if(!crypto.timingSafeEqual(hash(supplied),hash(password))) return res.status(401
 try {
 const headers={Authorization:'Bearer '+token,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
 const base='https://api.github.com/repos/tranandrew21/evernight';
+if(req.method!=='GET'){
+if(!String(req.headers['content-type']||'').startsWith('application/json')) return res.status(415).json({error:'JSON required'});
+const input=typeof req.body==='string'?JSON.parse(req.body):req.body;
+if(!input||typeof input.title!=='string'||!input.title.trim()||input.title.length>200||typeof input.body!=='string'||input.body.length>30000||!['bug','task'].includes(input.kind)||!['critical','high','medium','low'].includes(input.priority)||!['1','1.1',...Array.from({length:11},(_,i)=>String(i+2))].includes(input.phase)||!['open','closed'].includes(input.state))return res.status(400).json({error:'Invalid issue fields'});
+let labels=[];let endpoint=base+'/issues';
+if(req.method==='PATCH'){if(!Number.isSafeInteger(input.number)||input.number<1)return res.status(400).json({error:'Invalid issue number'});endpoint+='/'+input.number;const old=await fetch(endpoint,{headers});if(!old.ok)return res.status(old.status).json({error:'Issue lookup failed'});const issue=await old.json();if(issue.pull_request)return res.status(400).json({error:'Cannot edit pull requests'});labels=issue.labels.map(l=>l.name).filter(l=>!['bug','task'].includes(l)&&!l.startsWith('priority:')&&!l.startsWith('phase:'));}
+labels.push(input.kind,'priority:'+input.priority,'phase:'+input.phase);
+const payload={title:input.title.trim(),body:input.body,labels};if(req.method==='PATCH')payload.state=input.state;
+const result=await fetch(endpoint,{method:req.method,headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify(payload)});
+if(!result.ok)return res.status(result.status).json({error:result.status===403?'GitHub token needs Issues read and write permission.':'GitHub write failed ('+result.status+')'});
+const saved=await result.json();return res.status(200).json({number:saved.number});
+}
 const issues=[];
 for(let page=1;page<=20;page++){const r=await fetch(base+'/issues?state=all&per_page=100&page='+page,{headers});if(!r.ok)throw Error('GitHub access failed ('+r.status+')');const batch=await r.json();issues.push(...batch.filter(i=>!i.pull_request).map(i=>({number:i.number,title:i.title,body:i.body,state:i.state,url:i.html_url,updated:i.updated_at,labels:i.labels.map(l=>l.name)})));if(batch.length<100)break;}
 const r=await fetch(base+'/readme',{headers:{...headers,Accept:'application/vnd.github.raw+json'}});const readme=r.ok?await r.text():'Documentation unavailable.';
