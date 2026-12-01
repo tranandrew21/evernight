@@ -18,3 +18,7 @@ Creative Director design approval for EVN-2.2.1-PLAN-rc1 v75: compact 12-structu
 
 ## Approved R2 superseding scope
 See design/PHASE_2_2_1_R2.md and issue #49. Expanded experience and layout revision authorized, 220×180 village and 600×800 forest trial targets, 2–3 minute direct traversal, 35–45 minute main chapter. Preserve 12 structures, three main and one optional fight, direct catastrophe departure. Correct #43/#48; independent audit and director approval before 2.2.2. Exact catastrophe lore pending.
+
+
+## Director-approved narrative amendment
+Chapter 1 quests and pacing are incomplete and provisional. Continue reversible R2 planning; permanent 2.2.2 construction requires finalized Chapter 1 narrative requirements and revised layout approval. Reconcile before independent audit. Core gameplay systems now planned in 2.4.1, after combat and before UI; see design/CORE_GAMEPLAY_SYSTEMS.md, issues #50–57. No implementation authorization yet.
