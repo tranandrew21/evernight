@@ -20,7 +20,19 @@ labels.push(input.kind,'priority:'+input.priority,'phase:'+input.phase);
 const payload={title:input.title.trim(),body:input.body,labels};if(req.method==='PATCH')payload.state=input.state;
 const result=await fetch(endpoint,{method:req.method,headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify(payload)});
 if(!result.ok)return res.status(result.status).json({error:result.status===403?'GitHub token needs Issues read and write permission.':'GitHub write failed ('+result.status+')'});
-const saved=await result.json();return res.status(200).json({number:saved.number});
+const saved=await result.json();
+let feedbackSync=null;
+if(req.method==='PATCH'&&input.state==='closed'){
+try{
+const ft=process.env.GITHUB_FEEDBACK_TOKEN;if(!ft)throw Error('Feedback token missing');
+const fb=(path,opts={})=>fetch('https://api.github.com/repos/tranandrew21/evernight-feedback'+path,{...opts,headers:{Authorization:'Bearer '+ft,Accept:'application/vnd.github+json','Content-Type':'application/json'},signal:AbortSignal.timeout(8000)});
+const repo=await fb('');if(!repo.ok||!(await repo.json()).private)throw Error('Private repository not verified');
+const marker='development:'+saved.number;let resolved=0;
+for(let page=1;page<=10;page++){const rr=await fb('/issues?state=all&labels='+encodeURIComponent(marker)+'&per_page=100&page='+page);if(!rr.ok)throw Error('Feedback lookup failed');const batch=await rr.json();for(const i of batch){const labels=i.labels.map(l=>l.name);if(i.pull_request||!labels.includes(marker)||!labels.includes('review:approved'))continue;const update=await fb('/issues/'+i.number,{method:'PATCH',body:JSON.stringify({state:'closed',labels:[...labels.filter(l=>!l.startsWith('review:')),'review:resolved']})});if(!update.ok)throw Error('Feedback resolution failed');resolved++;}if(batch.length<100)break;if(page===10)throw Error('Feedback lookup capacity exceeded');}
+feedbackSync={ok:true,resolved};
+}catch(e){feedbackSync={ok:false,error:'Development task saved; feedback synchronization failed. Save the completed task again to retry.'};}
+}
+return res.status(200).json({number:saved.number,feedbackSync});
 }
 const issues=[];
 for(let page=1;page<=20;page++){const r=await fetch(base+'/issues?state=all&per_page=100&page='+page,{headers});if(!r.ok)throw Error('GitHub access failed ('+r.status+')');const batch=await r.json();issues.push(...batch.filter(i=>!i.pull_request).map(i=>({number:i.number,title:i.title,body:i.body,state:i.state,url:i.html_url,updated:i.updated_at,labels:i.labels.map(l=>l.name)})));if(batch.length<100)break;}
