@@ -101,3 +101,6 @@ VB001 integration stabilization reported complete: EVN-VB001-b01 r2, Studio v157
 
 ## Director decision — item rarity (2026-12-02)
 Transcendent replaces Mythic as highest rarity; approved Prismatic gradient #FF5470 → #B86BFF → #547DFF → #54DFFF → #FFE58A. CGA-02 uses existing UI-D item presentation; canonical standard in design/CORE_GAMEPLAY_SYSTEMS.md. Implementation pending; no Studio changes authorized by this decision.
+
+## WPN-001 Stage C director acceptance — 2026-12-02
+WPN-001 Ashbound Longsword Stage C director-approved: 1,334 triangles, 4.98 studs, one 1024 × 1024 PBR set, one material, unchanged geometry and four attachments as reported. No further visual revisions. Stage D export/reimport and packaging pending; Roblox fit, lighting and animation checks remain pending. No Studio integration or independent verification.
