@@ -83,3 +83,8 @@ EVN-2.2.2-b01 reported v109, scripts 33616d78 (37/39), terrain layout 812e28d0. 
 
 ## Combined construction authorization
 Director authorizes Batch 02A infrastructure and irregular peripheral terrain refinement plus Batch 05A ancient ruins (Watchpost, Collapsed Lookout, Sanctuary) using ARC-001–009. No DOM assets integrated; defer domestic assembly until integration. Preserve R3, D20 interior stair, D09 open-sky chamber, unique sealed doorway reservation, MQ12 gameplay deferred. L1 functional, accelerated production, no desktop control or publication/spending.
+
+
+## Director sequencing decision — 2026-12-02
+
+Director decision 2026-12-02: Finish Lumen’s Rest (DOM integration, approved village architecture, essential interiors and environmental detailing), then pause further map construction including Whisperwood and sanctuary expansion. Preserve existing terrain and ruins. Prioritize standardized R15 rig, six starter weapons and Tier 1 armor sets, shared equipment/combat framework, Swordsman reference class then remaining five starter classes, animations, VFX and initial balance. UI may continue in parallel. Resume map expansion only after class milestone review and director authorization. This changes sequencing, not phase completion or import authorization.
