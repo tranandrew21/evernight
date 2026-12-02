@@ -31,7 +31,7 @@ const kind={bugreport:'bug',suggest:'suggestion',reportstatus:'status'}[i.data.n
 const payload={kind,user:i.member.user.id,...(kind==='status'?{number:opts.number}:{title:opts.title,details:opts.details})};
 const rr=await fetch('https://evernight-zeta.vercel.app/api/feedback-bot',{method:'POST',redirect:'error',headers:{'Content-Type':'application/json','x-feedback-secret':process.env.FEEDBACK_BOT_SECRET||''},body:JSON.stringify(payload),signal:AbortSignal.timeout(25000)});const j=await rr.json();
 if(!rr.ok)return rr.status===404?'Report not found.':rr.status===429?'Wait one minute between submissions.':'Feedback request failed. Contact staff before retrying.';
-return 'Report #'+j.number+' — '+j.status+'.'+(kind==='status'?'':' Use /reportstatus to check your report.');
+return 'Report #'+j.number+' — '+j.status+'.'+(kind==='status'?'':' Use /reportstatus to check your report.'+(j.trackerSync===false?' Report saved; public tracker update failed. Contact staff.':''));
 };
 waitUntil((async()=>{let content;try{content=await work();}catch{content='Request could not be confirmed. Contact staff before retrying.';}const rr=await fetch('https://discord.com/api/v10/webhooks/'+i.application_id+'/'+i.token+'/messages/@original',{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({content,allowed_mentions:{parse:[]}}),signal:AbortSignal.timeout(8000)});if(!rr.ok)console.error('Interaction completion failed',rr.status);})().catch(()=>console.error('Interaction completion unavailable')));
 return res.status(200).json({type:5,data:{flags:64}});
