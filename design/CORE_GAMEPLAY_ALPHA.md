@@ -34,3 +34,6 @@ These are production batches within existing phases. Security, persistence and m
 Create/select character → receive sword → equip/unequip → attacks/combos → block/parry/dodge → defeat enemy → XP/currency/loot → improved equipment → save/restore progression.
 
 Swordsman is the reference class. Asset team produces swords in parallel, coordinating grip, dimensions, pivots and textures with Development Claude. CGA-01 is next; no implementation completion claimed.
+
+## CGA-02 rarity acceptance requirement
+Implement the approved six-tier rarity standard in design/CORE_GAMEPLAY_SYSTEMS.md. Transcendent replaces Mythic; Prismatic gradient required in existing UI-D item presentation. Implementation pending; loot rates and effects deferred. This decision does not authorize starting CGA-02 before CGA-01 approval.
