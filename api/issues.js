@@ -1,3 +1,4 @@
+const {syncTracker}=require('../lib/discord-tracker');
 const crypto = require('node:crypto');
 module.exports = async (req,res) => {
 res.setHeader('Cache-Control','no-store');
@@ -27,9 +28,9 @@ try{
 const ft=process.env.GITHUB_FEEDBACK_TOKEN;if(!ft)throw Error('Feedback token missing');
 const fb=(path,opts={})=>fetch('https://api.github.com/repos/tranandrew21/evernight-feedback'+path,{...opts,headers:{Authorization:'Bearer '+ft,Accept:'application/vnd.github+json','Content-Type':'application/json'},signal:AbortSignal.timeout(8000)});
 const repo=await fb('');if(!repo.ok||!(await repo.json()).private)throw Error('Private repository not verified');
-const marker='development:'+saved.number;let resolved=0;
-for(let page=1;page<=10;page++){const rr=await fb('/issues?state=all&labels='+encodeURIComponent(marker)+'&per_page=100&page='+page);if(!rr.ok)throw Error('Feedback lookup failed');const batch=await rr.json();for(const i of batch){const labels=i.labels.map(l=>l.name);if(i.pull_request||!labels.includes(marker)||!labels.includes('review:approved'))continue;const update=await fb('/issues/'+i.number,{method:'PATCH',body:JSON.stringify({state:'closed',labels:[...labels.filter(l=>!l.startsWith('review:')),'review:resolved']})});if(!update.ok)throw Error('Feedback resolution failed');resolved++;}if(batch.length<100)break;if(page===10)throw Error('Feedback lookup capacity exceeded');}
-feedbackSync={ok:true,resolved};
+const marker='development:'+saved.number;let resolved=0,trackerFailed=0;
+for(let page=1;page<=10;page++){const rr=await fb('/issues?state=all&labels='+encodeURIComponent(marker)+'&per_page=100&page='+page);if(!rr.ok)throw Error('Feedback lookup failed');const batch=await rr.json();for(const i of batch){const labels=i.labels.map(l=>l.name);if(i.pull_request||!labels.includes(marker)||!labels.some(l=>['review:approved','review:resolved'].includes(l)))continue;if(labels.includes('review:resolved')){if(!await syncTracker(i.number))trackerFailed++;continue;}const update=await fb('/issues/'+i.number,{method:'PATCH',body:JSON.stringify({state:'closed',labels:[...labels.filter(l=>!l.startsWith('review:')),'review:resolved']})});if(!update.ok)throw Error('Feedback resolution failed');resolved++;if(!await syncTracker(i.number))trackerFailed++;}if(batch.length<100)break;if(page===10)throw Error('Feedback lookup capacity exceeded');}
+feedbackSync=trackerFailed?{ok:false,resolved,error:'Feedback saved; Discord tracker synchronization failed. Save the completed task again to retry.'}:{ok:true,resolved};
 }catch(e){feedbackSync={ok:false,error:'Development task saved; feedback synchronization failed. Save the completed task again to retry.'};}
 }
 return res.status(200).json({number:saved.number,feedbackSync});
