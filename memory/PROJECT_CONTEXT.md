@@ -104,3 +104,6 @@ Transcendent replaces Mythic as highest rarity; approved Prismatic gradient #FF5
 
 ## WPN-001 Stage C director acceptance — 2026-12-02
 WPN-001 Ashbound Longsword Stage C director-approved: 1,334 triangles, 4.98 studs, one 1024 × 1024 PBR set, one material, unchanged geometry and four attachments as reported. No further visual revisions. Stage D export/reimport and packaging pending; Roblox fit, lighting and animation checks remain pending. No Studio integration or independent verification.
+
+## Class equipment export policy — 2026-12-02
+Director decision: export starter equipment in complete class packages (approved weapon(s) plus full starter armor set), not individual weapon releases. WPN-001 Stage C remains approved; Stage D final export held until Swordsman armor is approved. Preserve modular individual equipment meshes, textures, icons and attachment manifests; validate against standardized R15. No production animations or Studio integration authorized by this decision.
