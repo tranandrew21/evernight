@@ -71,3 +71,6 @@ All 22 director decisions approved. New decisions are not yet implemented or ind
 
 ## Audit 007 disposition
 rc5 v103 reported; independently matched 2801aa78, 36/38 scripts, world 83a05f90, lighting de4a5f38, schema2 34c84910. Cloud provenance 403. #43/#62/#63 closed independently verified scope. #59 open A007-01 protected ancestor bypass, A007-02 excessive fading, A007-03 no-clear-sample obstructed eye. #61 original regression corrected, D18 and exclusion tests remain. #49 conditional bedroom retained, D20 stair and D21 aisle, continuous route unverified. #60 ARC hold retained, DOM conditional. Planning lock and permanent construction rejected. Next targeted corrective batch D18–D22 and camera defects, then focused independent verification. No release authorization.
+
+## Functionality-first direction
+Director deferred remaining Audit 007 corrections to prioritize a functioning game. Keep #59/#61/#49/#60 open, D18–D22 approved, Audit 008 deferred. Preserve audit verdicts and ARC hold; protected camera boundaries required before restricted content goes live. Recommend core gameplay systems vertical slice next, subject to explicit phase authorization.
