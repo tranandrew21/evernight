@@ -18,8 +18,9 @@ Nothing below has been filled in. Each gap waits for a director or design decisi
 | Combat Design Bible (CGA-03A) | roadmap `api/issues.js` | **Scheduled, not written** | CGA-03 prototype |
 | Unawakened state and Awakening mechanics | everything | **Absent.** Only constraints (no automatic awakening; Phase 7) and narrative names | UI-I HUD-01 / HUD-08 presentation |
 | Status effects (types, durations, stacking) | everything | **Absent** | UI-I HUD-02 |
-| Level cap, XP curve, quest XP | Balance Studio | **Absent** ("Design pending — no numeric values approved") | CGA-07; UI-I HUD-10 uses current build values only |
-| Consumable effects and cooldowns | everything | **Absent**; only scope (inventory consumption, merchants) | UI-I HUD-09 |
+| Approved level cap, XP curve, quest XP | Balance Studio | **No approved values.** The build's implemented development curve is recorded in the balance dataset under `implementedDevelopmentValues` (not approved) | CGA-07. UI-I HUD-10 uses the implemented values (director decision 2026-12-02) |
+| Consumable effects and cooldowns | everything | **Absent**; only scope (inventory consumption, merchants). The build has a heal effect and no cooldowns | UI-I HUD-09 (cooldown overlay is a contract only) |
+| Consumable hotbar persistence | — | **Deferred by decision:** session-only for now (2026-12-02) | Later per-character persistence |
 | Armor, attribute, skill, enemy, loot, economy numbers | Balance Studio | **Absent** (pending tabs) | CGA-03 onward |
 | Region list and minimap data rules | everything | **Absent** as a document (the Chapter 1 layout exists in design decisions) | UI-I HUD-04 / 05 |
 | Chat channels (guild, party) | everything | Guilds and parties are a "proposed future system" | UI-I HUD-07 (General only) |

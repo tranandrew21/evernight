@@ -9,7 +9,7 @@
 | Latest approved baseline | EVN-CGA01-b01 r2 / v170 / `548938b0` |
 | Pending checkpoint | EVN-CGA02-b01 r2 / v187 / `c95115d0` |
 | Handoff status | **Not released.** No other session may modify Studio. The next owner is decided by the director (candidates: CGA-03 by Main Development, or the UI-I HUD) |
-| Queued workstreams | UI-I Gameplay HUD (registered, awaiting handoff) |
+| Queued workstreams | UI development: (1) System Menu QoL and responsive pass, (2) UI-I Gameplay HUD. Approved; waiting for CGA-02 r2 approval and a recorded ownership transfer |
 | Blender | Asset production session owns the Blender files. Development sessions only read them |
 | Last recorded update | 2026-12-02 (shared knowledge infrastructure setup) |
 

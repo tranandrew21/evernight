@@ -31,7 +31,9 @@ Core Gameplay Alpha (gameplay-first pivot, approved 2026-12-02). Sequence (`api/
 
 ## Registered, not started
 
-- **UI-I Gameplay HUD** (Visual Revision 1.0, director-approved design): registered 2026-12-02, awaiting development handoff. Spec: [`../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md`](../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md).
+UI queue, director-approved 2026-12-02. These are two separately reviewable checkpoints, each with a recovery save, regression tests and screenshots. Both start only after CGA-02 r2 approval and a recorded Studio ownership transfer:
+1. **System Menu QoL and responsive layout pass** (issue #36: QOL-UI-001–005, BUG-UI-001).
+2. **UI-I Gameplay HUD** (Visual Revision 1.0 with the director implementation decisions). Spec: [`../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md`](../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md).
 
 ## Outstanding dependencies
 

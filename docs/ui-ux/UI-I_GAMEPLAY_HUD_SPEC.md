@@ -828,3 +828,28 @@ Report:
 Submit the completed implementation for director review.
 
 Await final approval before proceeding to another development checkpoint.
+
+---
+
+## Amendment: placeholders (director, 2026-12-02)
+
+> FOR ANY ITEM NOT CURRENTLY IMPLEMENTED IMPLEMENT PLACEHOLDERS
+
+## Director implementation decisions (2026-12-02)
+
+These were approved with the readiness assessment and apply without further approval once implementation is authorized.
+
+1. Implement the System Menu QoL and responsive layout pass (issue #36) first, then UI-I. They are **two separately reviewable checkpoints**, each with a recovery save, regression tests and screenshot evidence.
+2. **Six configurable ability slots** initially. Unavailable abilities appear as intentional empty or inactive slots.
+3. **Three independent consumable slots** on Z, X and C.
+4. Consumable assignments are **session-only** for now. The assignment architecture must allow character-specific persistence to be added later without rebuilding the interface.
+5. A **neutral crest** stands in until the Awakening system exists.
+6. **Hide** unsupported class resource bars and inactive status-effect containers.
+7. Guild and Party chat tabs stay **visible but disabled**.
+8. Use the **existing implemented XP progression** (`Shared.Config.XPToNext`, max level 30). Document it as implemented development values, not approved balance: see `docs/game-balance-studio/evernight-balance.json` → `implementedDevelopmentValues`.
+9. Suppress conflicting hotbar input during dialogue (keys 1–4 select dialogue options) and other appropriate UI states.
+10. Placeholders must **match the approved visual design**. No intrusive "Coming Soon", "Not Implemented" or developer debug labels during normal gameplay.
+11. All components are **modular and data-driven**, so future gameplay systems connect without substantial visual redesign.
+12. GitHub documentation keeps implemented functionality, approved design and unresolved gameplay decisions distinct.
+
+**Start condition (unchanged):** no Studio modification until CGA-02 r2 approval and a formal Studio ownership transfer are recorded in `docs/shared-context/`.
