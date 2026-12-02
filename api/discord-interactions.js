@@ -36,6 +36,43 @@ return 'Report #'+j.number+' — '+j.status+'.'+(kind==='status'?'':' Use /repor
 waitUntil((async()=>{let content;try{content=await work();}catch{content='Request could not be confirmed. Contact staff before retrying.';}const rr=await fetch('https://discord.com/api/v10/webhooks/'+i.application_id+'/'+i.token+'/messages/@original',{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({content,allowed_mentions:{parse:[]}}),signal:AbortSignal.timeout(8000)});if(!rr.ok)console.error('Interaction completion failed',rr.status);})().catch(()=>console.error('Interaction completion unavailable')));
 return res.status(200).json({type:5,data:{flags:64}});
 }
+if((i.type===3&&['awaken','notify'].includes(i.data?.custom_id))||(i.type===2&&i.data?.name==='setup')){
+if(!process.env.DISCORD_TOKEN)return reply('Serverless configuration incomplete.');
+const setup=i.type===2;
+if(setup&&!(BigInt(i.member?.permissions||'0')&40n))return reply('Not authorized.');
+if(!i.member?.user?.id||i.member.pending)return reply('Complete server membership screening first.');
+const work=async()=>{
+const d=async(path,method='GET',body)=>{const rr=await fetch('https://discord.com/api/v10'+path,{method,headers:{Authorization:'Bot '+process.env.DISCORD_TOKEN,'Content-Type':'application/json'},...(body?{body:JSON.stringify(body)}:{}),signal:AbortSignal.timeout(6000)});if(!rr.ok)throw Error('Discord request failed '+rr.status);return rr.status===204?null:rr.json();};
+const g='/guilds/'+i.guild_id;
+const [roles,me,channels]=await Promise.all([d(g+'/roles'),d('/users/@me'),d(g+'/channels')]);
+const bot=await d(g+'/members/'+me.id),top=Math.max(0,...roles.filter(r=>bot.roles.includes(r.id)).map(r=>r.position));
+const safe=name=>{const matches=roles.filter(r=>r.name===name);const r=matches[0];if(matches.length!==1||r.managed||BigInt(r.permissions)!==0n||r.position>=top||r.id===i.guild_id)throw Error('Role unavailable or unsafe');return r;};
+const adventurer=safe('Adventurer'),announcements=safe('Announcements');
+if(setup){
+const button=(custom_id,label,style=1)=>({type:2,custom_id,label,style});
+for(const [name,title,description,buttons] of [
+['welcome','System Notification','An unawakened adventurer has been detected. Read #rules, then awaken to unlock Evernight.',[button('awaken','✦ Awaken')]],
+['choose-your-role','Your Awakening','Read #rules first. By awakening you agree to the rules. Announcement notifications are optional.',[button('awaken','Awaken'),button('notify','Toggle announcements',2)]]]){
+const matches=channels.filter(c=>c.type===0&&c.name===name);if(matches.length!==1)throw Error('Panel channel unavailable');
+const path='/channels/'+matches[0].id+'/messages';let before,old,complete=false;
+for(let page=0;page<20;page++){const batch=await d(path+'?limit=100'+(before?'&before='+before:''));old=batch.find(m=>m.author.id===me.id&&m.embeds?.[0]?.title===title&&m.components?.some(row=>row.components?.some(b=>b.custom_id==='awaken')));if(old||batch.length<100){complete=true;break;}before=batch.at(-1).id;}
+if(!complete)throw Error('Panel history limit reached');
+const payload={embeds:[{title,description,color:0x9561e2,footer:{text:'EVERNIGHT | Official Community'}}],components:[{type:1,components:buttons}],allowed_mentions:{parse:[]}};
+if(!old)await d(path,'POST',payload);
+}
+return 'Awakening panels verified or restored. Existing channel permissions and other panels were left unchanged.';
+}
+const allowed=channels.some(c=>c.id===i.channel_id&&['welcome','choose-your-role'].includes(c.name));
+if(!allowed||i.message?.author?.id!==me.id)return 'Invalid Awakening panel.';
+const member=await d(g+'/members/'+i.member.user.id),notify=i.data.custom_id==='notify',r=notify?announcements:adventurer;
+if(!notify&&member.roles.includes(r.id))return 'You have already awakened, Adventurer.';
+const remove=notify&&member.roles.includes(r.id);
+await d(g+'/members/'+member.user.id+'/roles/'+r.id,remove?'DELETE':'PUT');
+return notify?(remove?'Notifications disabled.':'Notifications enabled.'):'Welcome, Adventurer!';
+};
+waitUntil((async()=>{let content;try{content=await work();}catch(e){console.error('Awakening operation failed',e.message);content='Unable to complete the request. Contact staff to check role permissions or panel configuration.';}await fetch('https://discord.com/api/v10/webhooks/'+i.application_id+'/'+i.token+'/messages/@original',{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({content,allowed_mentions:{parse:[]}}),signal:AbortSignal.timeout(8000)});})().catch(()=>console.error('Awakening response failed')));
+return res.status(200).json({type:5,data:{flags:64}});
+}
 return reply('This feature is not migrated yet. Contact staff.');
 }catch{return res.status(400).end();}
 };
