@@ -1,0 +1,19 @@
+# EVN-EQP-STD-001 — Equipment production standard
+Revision 1.1 — CGA-01 coordination, 2026-12-02. Rig stabilization and proposed armor architecture pending director approval.
+## Reference
+EVN-CGA01-b01 / Studio v165 / fingerprint 98b55758 (reported by Development). Standardized blocky R15, height 5.64 studs; armored clearance reference 6.20 studs. Supersedes 5.18–5.20-stud proxy. Do not scale weapons automatically. Await validated Blender rig with exact dimensions, skeleton/rest transforms, grip, armor, hip/back stow, helmet/hair attachments, clearance envelopes and scale/axes. Do not invent coordinates or finalize fit.
+## Weapons
+Preserve concepts, IDs, palettes, tier distinctions. Existing weapon budgets: 400–3000 tris per asset subject to stricter individual limits; 512–1024 textures, one SurfaceAppearance, 1–3 meshes, massless/no collision. Required Grip, TrailBase, TrailTip metadata for sword; other weapon-specific points subject to validation. WPN-001 4.98 studs, 1334 tris, Stage A/B approved, Stage C authorized, opposite-side two-hand grip candidate only. Prior attachment and pose measurements provisional; no geometry change unless justified. Swordsman dedicated two-handed longsword. Revalidate proportions, handle, grip, pivot, stow, body/armor clipping and hand compatibility.
+| Asset | Target | Status |
+|---|---|---|
+| WPN-001 | 4.5–5 studs; 2000 tris max | Model approved; textures pending verification; rig fit pending |
+| WPN-002 | sword 3–3.5 studs; 2400 tris combined | Concept; offhand fit pending |
+| WPN-003 | 1.8–2.3 studs each; 2000 tris combined | Concept; dual grip pending |
+| WPN-004 | 3.8–4.2 studs; 1400 tris | Concept; hand fit pending |
+| WPN-005 | 3.8–4.2 studs; 1800 tris | Concept; bow hand fit pending |
+| WPN-006 | 3.6–4 studs; 1400 tris | Concept; grip fit pending |
+## Armor
+ARM-001–006 concept stage; final fit blocked. Proposed rigid modular 3D geometry on individual R15 segments, shared skeleton A/B, future deformable fabric, hair/helmet compatibility and joint clearance. Distinct silhouettes, not reskins. Five logical armor slots head/chest/hands/legs/feet proposed; 6000 tris per set, 1200 per mesh, up to 2048 atlas subject to existing asset standards reconciliation. Removable helmets; cosmetic visibility rules pending. Use asset palettes, clean UVs, documented color spaces and no unnecessary emission.
+## Production roadmap
+A concept approval; B modeling/texturing; C standardized rig compatibility; D final weapon approval; E combat design approval (CGA-03A); F combat prototype validation; G animation specifications; H production animations; I armor compatibility; J Roblox combat integration; K gameplay approval. Existing WPN-001 internal Stage C means materials, not roadmap gate C. Continue approved sword work only; no environment restart, production combat animations, import or publication without approval. Swordsman first reference implementation.
+Track separately concept approved, model completed, texture completed, rig compatibility verified, final asset approved, animation completed, Roblox integrated, gameplay validated. Preserve source checkpoints; deliver blend, FBX after authorized export, textures, manifest, previews and QA report. Asset team owns models/appearance and future approved animations; Development owns rig, equipment system, animation playback, combat, hit/damage validation and integration. Both use same approved rig. Master gameplay roadmap remains authoritative.
