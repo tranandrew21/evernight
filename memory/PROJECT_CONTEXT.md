@@ -142,3 +142,6 @@ Director approved CGA-02 r2 (Checkpoint 1): EVN-CGA02-b01 r2, Studio v187, finge
 - Main Development released Studio.
 - Ownership transferred to UI Development: System Menu QoL & responsive pass (issue #36, also covering the CGA-02 inventory responsive gaps), then the UI-I Gameplay HUD.
 - CGA-03 not started; it needs a director instruction and a recorded transfer back.
+
+## Director priority correction — UI-I first (2026-12-02)
+UI-I Gameplay HUD is the immediate development priority. The System Menu QoL & responsive layout pass (issue #36: QOL-UI-001–005, BUG-UI-001) is deferred to the backlog: it was not started and no Studio changes were made for it (UI Development had only done read-only audits). UI-I proceeds with the approved concept artwork, the master specification, placeholders for unavailable systems and all twelve implementation decisions; no scope beyond UI-I. Studio owner: UI Development. Baseline: CGA-02 r2 v187 / c95115d0 (verified).
