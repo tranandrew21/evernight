@@ -1,0 +1,52 @@
+# Missing documentation register
+
+Audit of 2026-12-02 at commit `c3e8d1e`, covering:
+- all 42 tracked files on `main` (the only branch);
+- the Command Center tabs in `index.html`;
+- `api/` and `memory/`;
+- all 63 GitHub issues.
+
+Nothing below has been filled in. Each gap waits for a director or design decision.
+
+## A. Design information missing from the repository
+
+| Topic | Searched | Finding | Blocks |
+|---|---|---|---|
+| Class ability specifications (per-class ability lists) | `design/`, `memory/`, app tabs (Classes, Weapons & Armor; Storyline; Balance), issues #14 / #29 | **Absent.** Classes exist only as name, weapon, role and armor weight | CGA-04 / CGA-05; UI-I HUD-08 |
+| Total learnable / maximum equipped / passive / ultimate abilities | as above | **Absent.** "Slot count … remain[s] undecided" (`memory/CHARACTER_DESIGN.md`) | UI-I HUD-08 capacity |
+| Class-specific resources (mana and so on) | as above | **Absent** | UI-I HUD-01 |
+| Combat Design Bible (CGA-03A) | roadmap `api/issues.js` | **Scheduled, not written** | CGA-03 prototype |
+| Unawakened state and Awakening mechanics | everything | **Absent.** Only constraints (no automatic awakening; Phase 7) and narrative names | UI-I HUD-01 / HUD-08 presentation |
+| Status effects (types, durations, stacking) | everything | **Absent** | UI-I HUD-02 |
+| Level cap, XP curve, quest XP | Balance Studio | **Absent** ("Design pending — no numeric values approved") | CGA-07; UI-I HUD-10 uses current build values only |
+| Consumable effects and cooldowns | everything | **Absent**; only scope (inventory consumption, merchants) | UI-I HUD-09 |
+| Armor, attribute, skill, enemy, loot, economy numbers | Balance Studio | **Absent** (pending tabs) | CGA-03 onward |
+| Region list and minimap data rules | everything | **Absent** as a document (the Chapter 1 layout exists in design decisions) | UI-I HUD-04 / 05 |
+| Chat channels (guild, party) | everything | Guilds and parties are a "proposed future system" | UI-I HUD-07 (General only) |
+
+## B. Data outside the repository
+
+| Item | Where it is | Action needed |
+|---|---|---|
+| Game Balance Studio browser edits | `localStorage` key `evernight-balance-draft-v1` in whichever browser edited it | Director: export JSON and commit it to `docs/game-balance-studio/` if any edits exist |
+| Monetization Studio edits | `localStorage` key `evernight-monetization-v1` | Same; prices are draft, no live products |
+
+## C. Local-only documents (the Development team's project folder, not in GitHub)
+
+The Studio Development sessions keep detailed records in the local project folder (`EvernightGame/`), which is **not a Git working copy**:
+
+| Local path | Content |
+|---|---|
+| `Shared Context/CURRENT_BUILD_STATE.md` | Full build log (summarized here in `CURRENT_BUILD_STATE.md`) |
+| `Development/Phase Reports/*` | Checkpoint reports: UI-A, UI-B/C, UI-D, Phase 3A, VB001, CGA-01, CGA-02; UI-I registration |
+| `Development/Documentation/` | Local roadmap, `EVERNIGHT_UI_FRAMEWORK.md`, `GAMEPLAY_BACKLOG.md`, asset standards and pipeline |
+| `Development/Coordination/` | Asset Team handoffs |
+| `Assets/VILLAGE_BATCH_001/` | `MODULAR_CONTRACT.md`, backlog, release registry, Roblox asset IDs |
+
+**Migration needs a director decision.** This repository is **public**. Copying these reports would publish internal build details: place and asset IDs, test evidence, screenshots. Options: make the repository private, then migrate; migrate a curated subset; or keep them local and index them here.
+
+## D. Inconsistencies found
+
+- The Balance Studio Overview card says "Rarity tiers (proposed): 7"; the data and the 2026-12-02 decision have 6.
+- `README.md` "Current milestone: Phase 1" is out of date (the project is in Core Gameplay Alpha).
+- `memory/HANDOFF.md` describes Phase 1.1 and is out of date.
