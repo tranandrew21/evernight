@@ -1,3 +1,4 @@
+const {syncTracker}=require('../lib/discord-tracker');
 const crypto=require('node:crypto');
 const hash=x=>crypto.createHash('sha256').update(String(x)).digest();
 module.exports=async(req,res)=>{
@@ -27,6 +28,6 @@ const recent=await call('/issues?state=all&labels='+encodeURIComponent(marker)+'
 const items=await recent.json();if(items.some(i=>Date.now()-Date.parse(i.created_at)<60000))return res.status(429).json({error:'Wait one minute between submissions'});
 const saved=await call('/issues',{method:'POST',body:JSON.stringify({title:b.title.trim(),body:b.details.trim(),labels:[marker,'review:pending','feedback:'+b.kind]})});
 if(!saved.ok)return res.status(502).json({error:'Submission not confirmed; contact staff before retrying'});
-const i=await saved.json();return res.status(200).json({number:i.number,status:'pending'});
+const i=await saved.json();const trackerSync=await syncTracker(i.number);return res.status(200).json({number:i.number,status:'pending',trackerSync});
 }catch{return res.status(502).json({error:'Feedback service unavailable'})}
 };
