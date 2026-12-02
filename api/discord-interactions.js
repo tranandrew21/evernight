@@ -46,8 +46,8 @@ const d=async(path,method='GET',body)=>{const rr=await fetch('https://discord.co
 const g='/guilds/'+i.guild_id;
 const [roles,me,channels]=await Promise.all([d(g+'/roles'),d('/users/@me'),d(g+'/channels')]);
 const bot=await d(g+'/members/'+me.id),top=Math.max(0,...roles.filter(r=>bot.roles.includes(r.id)).map(r=>r.position));
-const safe=name=>{const matches=roles.filter(r=>r.name===name);const r=matches[0];if(matches.length!==1||r.managed||BigInt(r.permissions)!==0n||r.position>=top||r.id===i.guild_id)throw Error('Role unavailable or unsafe');return r;};
-const adventurer=safe('Adventurer'),announcements=safe('Announcements');
+const safe=name=>{const matches=roles.filter(r=>r.name===name);const r=matches[0];if(matches.length!==1||r.managed||BigInt(r.permissions)!==0n||r.position>=top||r.id===i.guild_id)throw Error('Role unavailable or unsafe: '+name);return r;};
+
 if(setup){
 const button=(custom_id,label,style=1)=>({type:2,custom_id,label,style});
 for(const [name,title,description,buttons] of [
@@ -64,7 +64,7 @@ return 'Awakening panels verified or restored. Existing channel permissions and 
 }
 const allowed=channels.some(c=>c.id===i.channel_id&&['welcome','choose-your-role'].includes(c.name));
 if(!allowed||i.message?.author?.id!==me.id)return 'Invalid Awakening panel.';
-const member=await d(g+'/members/'+i.member.user.id),notify=i.data.custom_id==='notify',r=notify?announcements:adventurer;
+const member=await d(g+'/members/'+i.member.user.id),notify=i.data.custom_id==='notify',r=safe(notify?'Announcements':'Adventurer');
 if(!notify&&member.roles.includes(r.id))return 'You have already awakened, Adventurer.';
 const remove=notify&&member.roles.includes(r.id);
 await d(g+'/members/'+member.user.id+'/roles/'+r.id,remove?'DELETE':'PUT');
