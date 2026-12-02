@@ -33,3 +33,6 @@ No technical acceptance, issue closure, publication, spending, live data, perman
 - D22: Conditional ARC and DOM visual fade eligibility; protected geometry exclusions and integration verification mandatory. ARC-001/002/003/004/005/008 proposed policy is conditional, not blanket permission; DOM-001–005 require integration tests.
 
 All 22 director decisions approved. New decisions are not yet implemented or independently verified. Audit 007 first examines unchanged v103 / EVN-2.1.0-rc5, recovery v97, script 2801aa78 (36 fingerprinted/38 authored), world 83a05f90, lighting de4a5f38, manifest v2 34c84910 (historical v1 34838fa0). Implementer reports 3 PARTIAL, 6 UNVERIFIED, 0 FAIL. Follow-up implementation after audit; ARC hold, DOM isolated integration gate and permanent construction lock remain. Bedroom 18×22 / 20×24 / 14 retained. No issue closure or publication authorized.
+
+## Director construction authorization
+R3 accepted as working layout; ARC-001–009 hold released for ordinary construction; Phase 2.2.2 authorized. Audit 007 technical findings retained, outstanding bugs deferred. Start native terrain and Lumen's Rest landscape while domestic assets are produced. D20/D21 remain construction requirements; protected camera boundaries must be corrected before restricted content goes live. No publishing or spending authorized.
