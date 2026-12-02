@@ -31,11 +31,14 @@ None.
 
 Core Gameplay Alpha (gameplay-first pivot, approved 2026-12-02). Sequence (`api/issues.js`): CGA-03 shared combat (CGA-03A Combat Design Bible first), CGA-04 Swordsman, CGA-05 remaining classes, CGA-06 loot / economy, CGA-07 progression, CGA-08 enemies / bosses, CGA-09 quests / dungeons, CGA-10 multiplayer / persistence, CGA-11 Alpha QA, CGA-12 resume world production after approval. Permanent map production is paused.
 
-## Registered, not started
+## Active UI development
 
-UI queue, director-approved 2026-12-02. These are two separately reviewable checkpoints, each with a recovery save, regression tests and screenshots. CGA-02 r2 is approved and Studio ownership has been transferred to UI Development (see `ACTIVE_DEVELOPMENT_LOCK.md`); baseline v187 / `c95115d0`:
-1. **System Menu QoL and responsive layout pass** (issue #36: QOL-UI-001–005, BUG-UI-001). **Next; Studio owner UI Development.** It also takes over the CGA-02 inventory responsive gaps: the untested desktop sizes and live resizing, and label truncation at ≤ 800 px.
-2. **UI-I Gameplay HUD** (Visual Revision 1.0 with the director implementation decisions). Spec: [`../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md`](../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md).
+**Director priority correction (2026-12-02):** UI-I Gameplay HUD is the immediate priority. Studio owner: UI Development. Baseline: CGA-02 r2, v187 / `c95115d0`.
+- **UI-I Gameplay HUD** (Visual Revision 1.0 with the twelve director implementation decisions). Checkpoint 1 **in progress**. Spec: [`../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md`](../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md).
+
+## Backlog (deferred)
+
+- **System Menu QoL and responsive layout pass** (issue #36: QOL-UI-001–005, BUG-UI-001). Deferred by the director's priority correction; not started, and no Studio changes were made for it. It still covers the CGA-02 inventory responsive gaps (untested desktop sizes, live resizing, label truncation at ≤ 800 px). It needs a new director instruction to schedule.
 
 ## Outstanding dependencies
 
