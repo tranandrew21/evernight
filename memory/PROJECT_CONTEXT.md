@@ -143,6 +143,9 @@ Director approved CGA-02 r2 (Checkpoint 1): EVN-CGA02-b01 r2, Studio v187, finge
 - Ownership transferred to UI Development: System Menu QoL & responsive pass (issue #36, also covering the CGA-02 inventory responsive gaps), then the UI-I Gameplay HUD.
 - CGA-03 not started; it needs a director instruction and a recorded transfer back.
 
+## Director priority correction — UI-I first (2026-12-02)
+UI-I Gameplay HUD is the immediate development priority. The System Menu QoL & responsive layout pass (issue #36: QOL-UI-001–005, BUG-UI-001) is deferred to the backlog: it was not started and no Studio changes were made for it (UI Development had only done read-only audits). UI-I proceeds with the approved concept artwork, the master specification, placeholders for unavailable systems and all twelve implementation decisions; no scope beyond UI-I. Studio owner: UI Development. Baseline: CGA-02 r2 v187 / c95115d0 (verified).
+
 ## ARM-001 Rev 1.4 geometry and Stage C director approval — 2026-12-02
 Director approved ARM-001 Swordsman Recruit Set **Rev 1.4 geometry** and **Stage C materials and textures**. The visual direction is accepted as the Tier 1 Swordsman Recruit Set.
 
@@ -163,3 +166,18 @@ Director approved ARM-001 Swordsman Recruit Set **Rev 1.4 geometry** and **Stage
 **Still pending:** Roblox integration, production animation, runtime compatibility validation, export, uploads. None of these is authorized by this decision. Independent verification not established.
 
 **Repository policy:** local source assets and internal reports are not uploaded to this public repository without explicit authorization.
+
+## ARM-001 final inventory icons director approval — 2026-12-02
+Director approved all five ARM-001 inventory icons as delivered: Helmet, Chest, Hands-slot bracers, Legs, Boots.
+- Format: EVN-ICON-r1, 512 × 512 transparent PNG, mannequin-supported presentation.
+- The existing lighting, highlights and bracer framing are accepted. This **supersedes the earlier icon revision request on PR #68**: no relighting or re-arrangement.
+- Approved geometry, materials, textures and icons are preserved (locked). The icon masters stay local; they are not uploaded or registered.
+
+**Glove-slot reconciliation** (the Gloves slot vs the texture-based glove look; the Hands-piece item id and the icon file name, provisionally `ARM-001_HANDS_ICON.png`):
+- recorded as a **pending Development task** (issue #52 scope);
+- **not an asset-production blocker**;
+- it must be resolved before that item is registered.
+
+**Defects:** all deferred animation, clipping, stowing and runtime-compatibility defects remain open in the ARM-001 defect register.
+
+**Swordsman collection:** prepared for the next authorized gate, collection export (Stage D). Export, Studio import, uploads, production animation and environment production are not authorized by this decision.

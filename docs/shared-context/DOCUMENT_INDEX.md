@@ -48,8 +48,8 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 
 | Document | Path | Status |
 |---|---|---|
-| UI-I Gameplay HUD specification | `docs/ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md` | **Director-approved design**, Visual Revision 1.0, with the placeholder amendment and director implementation decisions (2026-12-02); implementation queued after the System Menu pass |
-| System Menu QoL and responsive layout pass (QOL-UI-001–005, BUG-UI-001) | GitHub issue #36 → "Approved System Menu QoL & Responsive Layout Pass" | **Approved** backlog; first in the UI queue |
+| UI-I Gameplay HUD specification | `docs/ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md` | **Director-approved design**, Visual Revision 1.0, with the placeholder amendment and director implementation decisions (2026-12-02); implementation **in progress** (immediate priority) |
+| System Menu QoL and responsive layout pass (QOL-UI-001–005, BUG-UI-001) | GitHub issue #36 → "Approved System Menu QoL & Responsive Layout Pass" | **Approved** backlog; **deferred** (director priority correction 2026-12-02) |
 | Unified UI overhaul | GitHub issue #36 | Task; palette provisional |
 | System Menu | GitHub issue #33 | Implemented (UI-D, approved L1) |
 | Custom interaction UI | GitHub issue #35 | Task |
@@ -70,7 +70,7 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Document | Path | Status |
 |---|---|---|
 | Equipment production standard EVN-EQP-STD-001 | `design/EVN-EQP-STD-001.md` | Rev 1.1; rig sections pending approval. Armour production rules and ARM-001 status added from director decisions (2026-12-02) |
-| ARM-001 Swordsman Recruit Set | `memory/PROJECT_CONTEXT.md` → ARM-001 Rev 1.4 approval | Rev 1.4 geometry and Stage C materials **director-approved** 2026-12-02; final icons in review; export, integration and animation pending. Detailed reports local only (§C of the missing-documentation register) |
+| ARM-001 Swordsman Recruit Set | `memory/PROJECT_CONTEXT.md` → ARM-001 Rev 1.4 approval | Rev 1.4 geometry, Stage C materials and five final inventory icons **director-approved** 2026-12-02; collection export (Stage D) awaits authorization; integration and animation pending. Detailed reports local only (§C of the missing-documentation register) |
 | Weapon catalog and armor catalog | `index.html` → `section#classesWeapons` | Concepts; WPN-001 Stage C approved |
 | Weapon concepts WPN-001–006 | `assets/weapons/` | Concept art |
 | Armor concepts ARM-001–006 | `assets/armor/` | Concept art |

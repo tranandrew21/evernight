@@ -839,7 +839,7 @@ Await final approval before proceeding to another development checkpoint.
 
 These were approved with the readiness assessment and apply without further approval once implementation is authorized.
 
-1. Implement the System Menu QoL and responsive layout pass (issue #36) first, then UI-I. They are **two separately reviewable checkpoints**, each with a recovery save, regression tests and screenshot evidence.
+1. ~~Implement the System Menu QoL and responsive layout pass (issue #36) first, then UI-I.~~ **Superseded by the director priority correction (2026-12-02): UI-I is the immediate priority; the System Menu pass is deferred to the backlog.** Each checkpoint still has its own recovery save, regression tests and screenshot evidence.
 2. **Six configurable ability slots** initially. Unavailable abilities appear as intentional empty or inactive slots.
 3. **Three independent consumable slots** on Z, X and C.
 4. Consumable assignments are **session-only** for now. The assignment architecture must allow character-specific persistence to be added later without rebuilding the interface.

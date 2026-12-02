@@ -20,7 +20,7 @@ ARM-001–006 concept stage; final fit blocked. Proposed rigid modular 3D geomet
 **ARM-001 Swordsman Recruit Set:**
 - Rev 1.4 geometry and Stage C materials / textures: **director-approved**.
 - Movement envelope accepted for Blender asset completion only. The set is **not clipping-free**; its remaining movement defects are preserved for production animation and Roblox integration validation.
-- Final inventory icons: submitted for review.
+- Final inventory icons: five icons (Helmet, Chest, Hands-slot bracers, Legs, Boots) **director-approved** 2026-12-02 as delivered, including the existing lighting, highlights and bracer framing. Masters are kept locally; not uploaded or registered.
 - Export, import, upload, production animation, Roblox integration and runtime validation: pending.
 
 **Rules for all armour sets, established from ARM-001:**
@@ -33,7 +33,7 @@ ARM-001–006 concept stage; final fit blocked. Proposed rigid modular 3D geomet
   - Directional fabric patterns projected per face plane.
   - Bake margin below half the minimum UV island gap.
   - Palette and PBR ranges validated from the baked maps.
-- **Gloves.** No independent glove slot. The glove look is a body-texture appearance, subject to reconciliation of the equipment schema (`design/CORE_GAMEPLAY_SYSTEMS.md` still lists gloves).
+- **Gloves.** No independent glove slot. The glove look is a body-texture appearance. Reconciling the equipment schema (`design/CORE_GAMEPLAY_SYSTEMS.md` still lists gloves) is a **pending Development task**, not an asset-production blocker.
 - **Inventory icons.**
   - Follow Development's EVN-ICON-r1 master standard: 512 × 512 transparent PNG; fixed orthographic three-quarter framing and three-point lighting; nothing baked in.
   - Render from the approved models only.

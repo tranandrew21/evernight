@@ -58,4 +58,4 @@ The Studio Development sessions keep detailed records in the local project folde
   - the CGA-02 build has a `Gloves` slot mapped to the ARM-001 Hands piece (bracers);
   - Development's icon naming check accepts `GLOVES`.
   
-  **Needs:** a Development / director reconciliation of the slot list, the Hands-piece item id and its icon file name. The ARM-001 icon is provisionally `ARM-001_HANDS_ICON.png`. This blocks registering that item. Issue #52 covers equipment.
+  **Pending Development task** (director, 2026-12-02; not an asset-production blocker): reconcile the slot list, the Hands-piece item id and its icon file name. The approved ARM-001 icon is provisionally `ARM-001_HANDS_ICON.png`. This must be resolved before that item is registered. Issue #52 covers equipment.
