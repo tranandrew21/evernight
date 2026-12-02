@@ -77,3 +77,6 @@ Director deferred remaining Audit 007 corrections to prioritize a functioning ga
 
 ## Director construction authorization
 R3 accepted as working layout; ARC-001–009 hold released for ordinary construction; Phase 2.2.2 authorized. Audit 007 technical findings retained, outstanding bugs deferred. Start native terrain and Lumen's Rest landscape while domestic assets are produced. D20/D21 remain construction requirements; protected camera boundaries must be corrected before restricted content goes live. No publishing or spending authorized.
+
+## Batch 01 director acceptance
+EVN-2.2.2-b01 reported v109, scripts 33616d78 (37/39), terrain layout 812e28d0. L1 functional accepted on screenshots and implementer report; no independent audit. Chapter 1 terrain at (24000,0,0), fallback/default spawn unchanged. Batch 02 infrastructure and domestic assembly authorized, Bellwyn Inn first. Defer visual boundaries/cliffs/water/grass/waterfall/sightlines, bridge replacement, real-input/dodge and performance checks. Follow design/ACCELERATED_PRODUCTION_STANDARD.md; no desktop control, publication or spending.
