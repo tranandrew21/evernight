@@ -33,4 +33,15 @@ Acceptance: Server proximity/eligibility/cooldowns; concurrent claims and respaw
 Multi-stage and branching objectives, collection, dialogue, exploration, hidden quests and rewards.
 Acceptance: Server objective validation, persistent state, idempotent rewards and resume tests; narrative content separate.
 
-All mutations server-authoritative, atomic and replay-safe; persistence migration and independent verification required. Exact capacities, rarities, rates, prices and equipment rules pending design approval. Chapter 1 quest content remains provisional.
+All mutations server-authoritative, atomic and replay-safe; persistence migration and independent verification required. Exact capacities, rates, prices and equipment rules pending design approval. Chapter 1 quest content remains provisional.
+## Approved item rarity standard — 2026-12-02
+Director-approved: Transcendent replaces Mythic as tier VI, the highest item rarity. Prismatic is the approved gradient.
+| Tier | Name | Color |
+|---|---|---|
+| I | Common | #9CA3AF |
+| II | Uncommon | #4ADE80 |
+| III | Rare | #60A5FA |
+| IV | Epic | #A855F7 |
+| V | Legendary | #F59E0B |
+| VI | Transcendent | Prismatic gradient |
+Prismatic stops in order: 0% #FF5470, 25% #B86BFF, 50% #547DFF, 75% #54DFFF, 100% #FFE58A. Use shared rarity tokens in existing UI-D Character and Inventory tabs, item names, borders and tooltips. Preserve existing layouts. Proposed subtle animation and glow must have a static reduced-effects alternative; loot VFX and acquisition audio are later work. Keep rarity server-authoritative; migrate legacy Mythic identifiers if present without losing items. Drop rates, stat scaling and acquisition rules remain unapproved. Implementation and validation pending.
