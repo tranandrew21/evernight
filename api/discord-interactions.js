@@ -45,8 +45,8 @@ const work=async()=>{
 const d=async(path,method='GET',body)=>{const rr=await fetch('https://discord.com/api/v10'+path,{method,headers:{Authorization:'Bot '+process.env.DISCORD_TOKEN,'Content-Type':'application/json'},...(body?{body:JSON.stringify(body)}:{}),signal:AbortSignal.timeout(6000)});if(!rr.ok)throw Error('Discord request failed '+rr.status);return rr.status===204?null:rr.json();};
 const g='/guilds/'+i.guild_id;
 const [roles,me,channels]=await Promise.all([d(g+'/roles'),d('/users/@me'),d(g+'/channels')]);
-const bot=await d(g+'/members/'+me.id),top=Math.max(0,...roles.filter(r=>bot.roles.includes(r.id)).map(r=>r.position));
-const safe=name=>{const matches=roles.filter(r=>r.name===name);const r=matches[0];if(matches.length!==1)throw Error('Role configuration: expected exactly one '+name+' role.');if(r.managed||r.id===i.guild_id)throw Error('Role configuration: '+name+' is managed or reserved.');if(BigInt(r.permissions)!==0n)throw Error('Role configuration: '+name+' must have no server-level permissions.');if(r.position>=top)throw Error('Role configuration: move Evernight System above '+name+'.');return r;};
+const bot=await d(g+'/members/'+me.id),compare=(a,b)=>a.position-b.position||(BigInt(a.id)<BigInt(b.id)?1:BigInt(a.id)>BigInt(b.id)?-1:0),top=roles.filter(r=>bot.roles.includes(r.id)).sort((a,b)=>compare(b,a))[0];
+const safe=name=>{const matches=roles.filter(r=>r.name===name);const r=matches[0];if(matches.length!==1)throw Error('Role configuration: expected exactly one '+name+' role.');if(r.managed||r.id===i.guild_id)throw Error('Role configuration: '+name+' is managed or reserved.');if(BigInt(r.permissions)!==0n)throw Error('Role configuration: '+name+' must have no server-level permissions.');if(!top||compare(r,top)>=0)throw Error('Role configuration: move Evernight System above '+name+'.');return r;};
 
 if(setup){
 const button=(custom_id,label,style=1)=>({type:2,custom_id,label,style});
