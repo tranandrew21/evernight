@@ -46,7 +46,7 @@ const d=async(path,method='GET',body)=>{const rr=await fetch('https://discord.co
 const g='/guilds/'+i.guild_id;
 const [roles,me,channels]=await Promise.all([d(g+'/roles'),d('/users/@me'),d(g+'/channels')]);
 const bot=await d(g+'/members/'+me.id),top=Math.max(0,...roles.filter(r=>bot.roles.includes(r.id)).map(r=>r.position));
-const safe=name=>{const matches=roles.filter(r=>r.name===name);const r=matches[0];if(matches.length!==1||r.managed||BigInt(r.permissions)!==0n||r.position>=top||r.id===i.guild_id)throw Error('Role unavailable or unsafe: '+name);return r;};
+const safe=name=>{const matches=roles.filter(r=>r.name===name);const r=matches[0];if(matches.length!==1)throw Error('Role configuration: expected exactly one '+name+' role.');if(r.managed||r.id===i.guild_id)throw Error('Role configuration: '+name+' is managed or reserved.');if(BigInt(r.permissions)!==0n)throw Error('Role configuration: '+name+' must have no server-level permissions.');if(r.position>=top)throw Error('Role configuration: move Evernight System above '+name+'.');return r;};
 
 if(setup){
 const button=(custom_id,label,style=1)=>({type:2,custom_id,label,style});
@@ -70,7 +70,7 @@ const remove=notify&&member.roles.includes(r.id);
 await d(g+'/members/'+member.user.id+'/roles/'+r.id,remove?'DELETE':'PUT');
 return notify?(remove?'Notifications disabled.':'Notifications enabled.'):'Welcome, Adventurer!';
 };
-waitUntil((async()=>{let content;try{content=await work();}catch(e){console.error('Awakening operation failed',e.message);content='Unable to complete the request. Contact staff to check role permissions or panel configuration.';}await fetch('https://discord.com/api/v10/webhooks/'+i.application_id+'/'+i.token+'/messages/@original',{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({content,allowed_mentions:{parse:[]}}),signal:AbortSignal.timeout(8000)});})().catch(()=>console.error('Awakening response failed')));
+waitUntil((async()=>{let content;try{content=await work();}catch(e){console.error('Awakening operation failed',e.message);content=e.message.startsWith('Role configuration:')?e.message:e.message==='Discord request failed 403'?'Discord denied the request. Staff should check Manage Roles and role hierarchy.':'Unable to complete the request. Contact staff to check role permissions or panel configuration.';}await fetch('https://discord.com/api/v10/webhooks/'+i.application_id+'/'+i.token+'/messages/@original',{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({content,allowed_mentions:{parse:[]}}),signal:AbortSignal.timeout(8000)});})().catch(()=>console.error('Awakening response failed')));
 return res.status(200).json({type:5,data:{flags:64}});
 }
 return reply('This feature is not migrated yet. Contact staff.');
