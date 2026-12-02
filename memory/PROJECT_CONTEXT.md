@@ -74,3 +74,6 @@ rc5 v103 reported; independently matched 2801aa78, 36/38 scripts, world 83a05f90
 
 ## Functionality-first direction
 Director deferred remaining Audit 007 corrections to prioritize a functioning game. Keep #59/#61/#49/#60 open, D18–D22 approved, Audit 008 deferred. Preserve audit verdicts and ARC hold; protected camera boundaries required before restricted content goes live. Recommend core gameplay systems vertical slice next, subject to explicit phase authorization.
+
+## Director construction authorization
+R3 accepted as working layout; ARC-001–009 hold released for ordinary construction; Phase 2.2.2 authorized. Audit 007 technical findings retained, outstanding bugs deferred. Start native terrain and Lumen's Rest landscape while domestic assets are produced. D20/D21 remain construction requirements; protected camera boundaries must be corrected before restricted content goes live. No publishing or spending authorized.
