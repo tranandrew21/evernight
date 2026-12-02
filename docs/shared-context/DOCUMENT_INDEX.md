@@ -13,12 +13,12 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 
 | Document | Path | Purpose | Status | Revision | Depends on |
 |---|---|---|---|---|---|
-| Agent instructions | `CLAUDE.md` | Mandatory session rules | Canonical (pending director approval) | 2026-12-02 | this index |
-| Document index | `docs/shared-context/DOCUMENT_INDEX.md` | This file | Canonical (pending) | 2026-12-02 | — |
-| Current build state | `docs/shared-context/CURRENT_BUILD_STATE.md` | Approved and pending builds, phase, dependencies | Canonical (pending) | 2026-12-02 | phase reports |
-| Active development lock | `docs/shared-context/ACTIVE_DEVELOPMENT_LOCK.md` | Studio ownership and handoff | Canonical (pending) | 2026-12-02 | build state |
-| Development standards | `docs/shared-context/DEVELOPMENT_STANDARDS.md` | Checkpoints, responsive UI, testing, security, documentation | Canonical (pending) | 2026-12-02 | APS v1.0, agent rules |
-| Missing documentation register | `docs/shared-context/MISSING_DOCUMENTATION.md` | Gaps and local-only records | Canonical (pending) | 2026-12-02 | — |
+| Agent instructions | `CLAUDE.md` | Mandatory session rules | Canonical (director-approved 2026-12-02) | 2026-12-02 | this index |
+| Document index | `docs/shared-context/DOCUMENT_INDEX.md` | This file | Canonical (director-approved 2026-12-02) | 2026-12-02 | — |
+| Current build state | `docs/shared-context/CURRENT_BUILD_STATE.md` | Approved and pending builds, phase, dependencies | Canonical (director-approved 2026-12-02) | 2026-12-02 | phase reports |
+| Active development lock | `docs/shared-context/ACTIVE_DEVELOPMENT_LOCK.md` | Studio ownership and handoff | Canonical (director-approved 2026-12-02) | 2026-12-02 | build state |
+| Development standards | `docs/shared-context/DEVELOPMENT_STANDARDS.md` | Checkpoints, responsive UI, testing, security, documentation | Canonical (director-approved 2026-12-02) | 2026-12-02 | APS v1.0, agent rules |
+| Missing documentation register | `docs/shared-context/MISSING_DOCUMENTATION.md` | Gaps and local-only records | Canonical (director-approved 2026-12-02) | 2026-12-02 | — |
 | Project context and decision register | `memory/PROJECT_CONTEXT.md` | Director decisions, newest at the end | **Approved record** | continuous | — |
 | Agent rules | `memory/AGENT_RULES.md` | Roles, completion tracking, roadmap synchronization | **Approved** | — | — |
 | Development roadmap and task status | `api/issues.js` (Command Center roadmap) + GitHub issues | Authoritative development status (per `memory/AGENT_RULES.md`) | **Approved record** | continuous | — |
@@ -29,7 +29,7 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 
 | Document | Path | Purpose | Status |
 |---|---|---|---|
-| Game Design Bible (consolidated register) | `docs/game-design-bible/GAME_DESIGN_BIBLE.md` | Entry point to every recorded design decision, with approved / proposed / unresolved status | Canonical index (pending); content status per item |
+| Game Design Bible (consolidated register) | `docs/game-design-bible/GAME_DESIGN_BIBLE.md` | Entry point to every recorded design decision, with approved / proposed / unresolved status | Canonical index (director-approved 2026-12-02); content status per item |
 | Command Center Design Bible tab | `index.html` → `section#docs` | R15 character standard article | Approved standard (mirrored in the Bible §2) |
 | Core Gameplay Alpha roadmap | `design/CORE_GAMEPLAY_ALPHA.md` | CGA batch plan | **Approved** |
 | Core Gameplay Systems (2.4.1) | `design/CORE_GAMEPLAY_SYSTEMS.md` | Items, inventory, equipment, loot, economy, merchants, quests | **Approved** milestone (not implementation authority) |
@@ -40,7 +40,7 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Document | Path | Purpose | Status |
 |---|---|---|---|
 | Balance dataset | `docs/game-balance-studio/evernight-balance.json` | **Single source for balance numbers** | DRAFT v0.1.0: no value approved for implementation |
-| Balance README | `docs/game-balance-studio/README.md` | Schema, rules, provenance | Canonical (pending) |
+| Balance README | `docs/game-balance-studio/README.md` | Schema, rules, provenance | Canonical (director-approved 2026-12-02) |
 | Parity check | `automation/check-balance-parity.js` | Verifies the app's embedded defaults match the dataset | Tool |
 | Command Center Balance tab | `index.html` → `section#balance` | Interactive editor and simulator (browser drafts in localStorage) | Mirror of the dataset |
 
