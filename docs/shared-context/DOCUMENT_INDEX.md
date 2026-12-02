@@ -48,7 +48,8 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 
 | Document | Path | Status |
 |---|---|---|
-| UI-I Gameplay HUD specification | `docs/ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md` | **Director-approved design**, Visual Revision 1.0; implementation awaiting handoff |
+| UI-I Gameplay HUD specification | `docs/ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md` | **Director-approved design**, Visual Revision 1.0, with the placeholder amendment and director implementation decisions (2026-12-02); implementation queued after the System Menu pass |
+| System Menu QoL and responsive layout pass (QOL-UI-001–005, BUG-UI-001) | GitHub issue #36 → "Approved System Menu QoL & Responsive Layout Pass" | **Approved** backlog; first in the UI queue |
 | Unified UI overhaul | GitHub issue #36 | Task; palette provisional |
 | System Menu | GitHub issue #33 | Implemented (UI-D, approved L1) |
 | Custom interaction UI | GitHub issue #35 | Task |

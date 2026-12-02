@@ -15,6 +15,7 @@ The Game Balance Studio is a tab of the Command Center app (`index.html`, the "G
 | Damage model: attribute coefficient 0.5, defense constant K 100, formula expressions | `formula` | Proposed |
 | Armor, class attributes, skills, enemies and bosses, level progression, loot, economy | `pendingDatasets` | **No numeric values exist** ("Design pending") |
 | Revision history | `history` (empty in the repository) | — |
+| Implemented development values read from the Roblox build (XP curve, max level) | `implementedDevelopmentValues` | **Implemented, not approved.** Used by the build today; replace when a Level Progression dataset is approved |
 
 ## Rules for development sessions
 

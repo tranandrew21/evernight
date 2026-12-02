@@ -137,5 +137,56 @@
     "Loot Tables": "Design pending - no numeric values approved",
     "Economy": "Design pending - no numeric values approved"
   },
-  "history": []
+  "history": [],
+  "implementedDevelopmentValues": {
+    "status": "IMPLEMENTED DEVELOPMENT VALUES - in the Roblox build, NOT finalized or approved balance (director decision 2026-12-02)",
+    "source": {
+      "file": "ReplicatedStorage.Evernight.Shared.Config",
+      "build": "EVN-CGA02-b01 r2 (Studio v187, fingerprint c95115d0)",
+      "readAt": "2026-12-02"
+    },
+    "progression": {
+      "maxLevel": 30,
+      "xpToNext": "floor(80 * level ^ 1.55)",
+      "xpToNextSamples": {
+        "1->2": {
+          "xpToNext": 80,
+          "cumulative": 80
+        },
+        "2->3": {
+          "xpToNext": 234,
+          "cumulative": 314
+        },
+        "3->4": {
+          "xpToNext": 439,
+          "cumulative": 753
+        },
+        "5->6": {
+          "xpToNext": 969,
+          "cumulative": 2407
+        },
+        "10->11": {
+          "xpToNext": 2838,
+          "cumulative": 12581
+        },
+        "15->16": {
+          "xpToNext": 5321,
+          "cumulative": 34000
+        },
+        "20->21": {
+          "xpToNext": 8311,
+          "cumulative": 69387
+        },
+        "25->26": {
+          "xpToNext": 11746,
+          "cumulative": 121078
+        },
+        "29->30": {
+          "xpToNext": 14784,
+          "cumulative": 175579
+        }
+      },
+      "note": "Used by the UI-I experience bar (HUD-10). Replace with an approved curve via the Level Progression dataset when one is approved."
+    }
+  }
 }

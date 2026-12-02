@@ -40,6 +40,7 @@
 | Advanced specializations and awakenings in Phase 7; hidden class discovery in Phase 10 | **APPROVED** roadmap direction | `memory/CHARACTER_DESIGN.md` |
 | Hidden awakening paths (Echo Sovereign, Dawnbringer, Riftwalker, Chronoblade, Abyssal Knight, Dragonbound, Worldshaper, Unwritten) | PROPOSED narrative ("narrative planning only") | Command Center Storyline & Lore → Classes & Awakenings |
 | What "Unawakened" means mechanically, which actions exist before Awakening, and when Awakening happens | **UNRESOLVED** | — |
+| HUD presentation before Awakening | **APPROVED UI decision** (2026-12-02): neutral crest until the Awakening system exists | UI-I spec, Director implementation decisions |
 
 ## 4. Starting classes and identities
 
@@ -59,7 +60,8 @@ Sources: `memory/CHARACTER_DESIGN.md` (the six classes); Command Center → Clas
 | Item | Status | Source |
 |---|---|---|
 | Total learnable abilities per class | **UNRESOLVED** | — |
-| Maximum equipped abilities (hotbar capacity) | **UNRESOLVED**: "slot count … remain[s] undecided". UI-I concept shows 6 slots, provisional | `memory/CHARACTER_DESIGN.md`; `docs/ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md` §12 |
+| Maximum equipped abilities (class design) | **UNRESOLVED**: "slot count … remain[s] undecided" | `memory/CHARACTER_DESIGN.md` |
+| HUD ability slots | **APPROVED UI decision** (2026-12-02): six configurable slots initially, keys 1–6; unavailable abilities appear as intentional empty or inactive slots. A UI capacity, not a class-design decision | UI-I spec, Director implementation decisions |
 | Passive and ultimate abilities | **UNRESOLVED** | — |
 | Skill trees: three branches per class, active / passive nodes, level gates, skill points, respec | PROPOSED ("provisional") | Issue #29 |
 | Specialized abilities in Phase 8 | **APPROVED** roadmap direction | `memory/CHARACTER_DESIGN.md` |
@@ -83,7 +85,8 @@ Sources: `memory/CHARACTER_DESIGN.md` (the six classes); Command Center → Clas
 
 | Item | Status | Source |
 |---|---|---|
-| Level cap, XP curve, quest XP, pacing | **UNRESOLVED** ("Design pending — no numeric values approved") | Balance dataset `pendingDatasets` |
+| Level cap and XP curve | **IMPLEMENTED development values, not approved** (director decision 2026-12-02). The build uses them; they are not final balance | Balance dataset `implementedDevelopmentValues.progression` |
+| Approved XP curve, quest XP, pacing | **UNRESOLVED** ("Design pending — no numeric values approved") | Balance dataset `pendingDatasets` |
 | Attributes STR, DEX, INT, VIT, AGI, WIS | PROPOSED | Balance Studio → Class Attributes |
 | Level-up feedback (Arcane Ascension) | PROPOSED, visual direction only | Issue #30 |
 | Progression systems (CGA-07) | Scheduled | `api/issues.js` |
@@ -108,7 +111,8 @@ Sources: `memory/CHARACTER_DESIGN.md` (the six classes); Command Center → Clas
 | Item | Status | Source |
 |---|---|---|
 | Consumption through the inventory (Batch 2); merchants sell consumables (Batch 6) | **APPROVED** milestone scope | `design/CORE_GAMEPLAY_SYSTEMS.md` |
-| Consumable effects, magnitudes, cooldowns | **UNRESOLVED** | — |
+| Consumable hotbar | **APPROVED UI decision** (2026-12-02): three independent slots, Z / X / C; assignments session-only for now, built so per-character persistence can be added later | UI-I spec, Director implementation decisions |
+| Consumable effects, magnitudes, cooldowns | **UNRESOLVED** (the build has a heal effect; no cooldowns) | — |
 
 ## 12. World structure
 
@@ -123,8 +127,9 @@ Sources: `memory/CHARACTER_DESIGN.md` (the six classes); Command Center → Clas
 
 | Item | Status | Source |
 |---|---|---|
-| UI-I Gameplay HUD, Visual Revision 1.0 | **APPROVED** design (implementation not started) | [`../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md`](../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md); concept art [`../concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp`](../concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp) |
+| UI-I Gameplay HUD, Visual Revision 1.0, plus director implementation decisions of 2026-12-02 | **APPROVED** design (implementation not started; queued after the System Menu pass) | [`../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md`](../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md); concept art [`../concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp`](../concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp) |
 | Unified UI overhaul and design system | Task, palette provisional | Issue #36 |
 | System Menu (Tab) | Implemented (UI-D, approved L1); spec in issue #33 | Issue #33 |
+| System Menu QoL and responsive layout pass (QOL-UI-001–005, BUG-UI-001) | **APPROVED** backlog, not implemented; first in the UI queue | Issue #36 |
 
 **HUD layout (UI-I):** portrait and resources top-left, status effects beneath; compass top-center; minimap top-right (no zoom buttons) with the region plaque beneath; quest tracker right; chat bottom-left; class ability hotbar bottom-center; separate consumable hotbar bottom-right; one experience bar across the bottom edge. No shortcut strip, no logo, no duplicate XP bar. The HUD shows only values from approved systems: hotbar capacity, resources, status effects and consumable cooldowns follow §5, §6, §9 and §11 above, and stay hidden or empty while those are unresolved.
