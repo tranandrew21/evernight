@@ -88,3 +88,8 @@ Director authorizes Batch 02A infrastructure and irregular peripheral terrain re
 ## Director sequencing decision — 2026-12-02
 
 Director decision 2026-12-02: Finish Lumen’s Rest (DOM integration, approved village architecture, essential interiors and environmental detailing), then pause further map construction including Whisperwood and sanctuary expansion. Preserve existing terrain and ruins. Prioritize standardized R15 rig, six starter weapons and Tier 1 armor sets, shared equipment/combat framework, Swordsman reference class then remaining five starter classes, animations, VFX and initial balance. UI may continue in parallel. Resume map expansion only after class milestone review and director authorization. This changes sequencing, not phase completion or import authorization.
+
+
+## Gameplay-first pivot — director approved
+
+Director-approved gameplay-first pivot (2026-12-02): finish and validate the currently active DOM integration, save a safe checkpoint, then pause permanent map construction (including unfinished Lumen’s Rest), environmental asset production and visual world refinement. Preserve existing assets, terrain and ruins. Supersedes the earlier finish-Lumen’s-Rest-first sequencing. Core Gameplay Alpha priorities: standardized R15 and character persistence; shared combat; six starter classes with weapons and Tier 1 armor; inventory/equipment/loot/economy; progression; enemies and bosses; quests and multiplayer; functional UI, security and QA throughout. Use isolated internal greybox Development Grounds. Resume permanent world production only after Alpha acceptance and director authorization. No new Studio assignment, publication or spending authorized by this roadmap change.
