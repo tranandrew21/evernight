@@ -5,11 +5,11 @@ Director-approved gameplay-first pivot. VB001 r2 v157 / 6a088f78 / manifest 5751
 | Batch | Assignment |
 |---|---|
 | CGA-01 | Development Grounds and standardized R15 framework |
-| CGA-02 | Item and equipment framework |
+| CGA-02 | Item registry, inventory, equipment, gold and existing UI integration |
 | CGA-03 | Shared combat engine |
 | CGA-04 | Swordsman reference class |
 | CGA-05 | Remaining five starter classes |
-| CGA-06 | Inventory, loot and economy |
+| CGA-06 | Loot, economy expansion and crafting |
 | CGA-07 | Attributes, leveling and skill trees |
 | CGA-08 | Enemy AI and boss encounters |
 | CGA-09 | Quests and dungeon foundations |
@@ -33,10 +33,15 @@ These are production batches within existing phases. Security, persistence and m
 
 Create/select character → receive sword → equip/unequip → attacks/combos → block/parry/dodge → defeat enemy → XP/currency/loot → improved equipment → save/restore progression.
 
-Swordsman is the reference class. Asset team produces swords in parallel, coordinating grip, dimensions, pivots and textures with Development Claude. CGA-01 is next; no implementation completion claimed.
+Swordsman is the reference class. Asset team produces swords in parallel, coordinating grip, dimensions, pivots and textures with Development Claude. CGA-01 r2 is director-approved; CGA-02 authorized.
 
 ## CGA-02 rarity acceptance requirement
-Implement the approved six-tier rarity standard in design/CORE_GAMEPLAY_SYSTEMS.md. Transcendent replaces Mythic; Prismatic gradient required in existing UI-D item presentation. Implementation pending; loot rates and effects deferred. This decision does not authorize starting CGA-02 before CGA-01 approval.
+Implement the approved six-tier rarity standard in design/CORE_GAMEPLAY_SYSTEMS.md. Transcendent replaces Mythic; Prismatic gradient required in existing UI-D item presentation. Implementation pending; loot rates and effects deferred. CGA-01 approval has now been granted.
 
 ## Class equipment export policy — 2026-12-02
 Director decision: export starter equipment in complete class packages (approved weapon(s) plus full starter armor set), not individual weapon releases. WPN-001 Stage C remains approved; Stage D final export held until Swordsman armor is approved. Preserve modular individual equipment meshes, textures, icons and attachment manifests; validate against standardized R15. No production animations or Studio integration authorized by this decision.
+
+## Director acceptance and CGA-02 authorization — 2026-12-02
+CGA-01 r2 director-approved: EVN-CGA01-b01 v170, fingerprint 548938b0, 97 scripts; recovery v165 preserved. Standard R15 5.64 studs, armored envelope 6.20, shared A/B skeleton, rigid modular armor, EVN-RIG-R15-r1. Reported 71/71 character, 64/64 Phase 3A, 34/34 village, 21/21 rig checks and local two-client test. Independent audit, live persistence/filtering and real devices remain unverified. Deferred CGA-03-D01 elevated hits, weapon poses, steep slopes, existing village doors, fabric and old preview cleanup. WPN-001 OffhandGrip discrepancy requires reconciliation; no geometry change authorized.
+
+CGA-02 authorized: shared item registry, per-character inventory, equipment, gold, existing UI-D Character and Inventory integration, six-tier rarity, isolated persistence mocks and security regression. CGA-06 retains loot, economy expansion and crafting. Model-derived icons mandatory for each finished modeled item and each class export; proposed 512x512 transparent PNG master, consistent framing/lighting, production materials, item-ID naming; rarity and equipped badges separate UI overlays. Reuse icons across item surfaces; placeholders explicitly temporary. No production animations, map changes, publishing, spending or live persistence activation.
