@@ -8,22 +8,24 @@ Every implementer report below is *implementer-reported*. Director acceptance is
 
 | Item | Value |
 |---|---|
-| Build | **EVN-CGA01-b01 r2** (CGA-01 Development Grounds and standardized R15) |
-| Studio version | **v170** |
-| Script fingerprint | **`548938b0`** (97 scripts) |
-| Asset manifest | v2 `57516d18` |
-| Recovery checkpoint | CGA-01 r1 / v165 / `98b55758` |
-| Approval | Director-approved 2026-12-02 (`memory/PROJECT_CONTEXT.md` → CGA-01 acceptance). Independent audit, live persistence and filtering, real devices: unverified |
-
-## Pending approval
-
-| Item | Value |
-|---|---|
 | Build | **EVN-CGA02-b01 r2** (CGA-02 item, inventory and equipment systems, r2 refinement) |
 | Studio version | **v187** |
 | Script fingerprint | **`c95115d0`** (110 scripts) |
-| Recovery checkpoint | CGA-02 r1 / v182 / `751cb088` |
-| Status | **Submitted for final director approval.** Not a baseline yet. CGA-03 not started |
+| Asset manifest | v2 `57516d18` |
+| Recovery checkpoint | CGA-02 r1 / v182 / `751cb088`. Previous approved baseline: CGA-01 r2 / v170 / `548938b0` |
+| Approval | Director-approved 2026-12-02 (Checkpoint 1, Development Complete). **UI development baseline.** Unverified: live persistence, live migration of player records, live text filtering, the full desktop resolution set (2560 × 1600, 3440 × 1440, 3840 × 2160, continuous resizing), real devices, independent audit |
+
+Implementer-reported CGA-02 r2 summary:
+- **Item systems:** server-authoritative item registry, six-tier rarity, per-character inventory (40 slots, development configuration), equipment (7 slots + 2 accessories), per-character Gold with transaction ledger.
+- **UI:** Character and Inventory tabs (8-column responsive grid, fixed action footer); gameplay HUD hidden while the System Menu is open.
+- **Icons:** production icons uploaded for WPN-000 and WPN-001 (WPN-001 not registered or grantable until the Swordsman package is approved); the 24 temporary test icons were not uploaded.
+- **Not yet approved values:** equipment stats are displayed but not applied to combat (deferred to CGA-03); the Studio-only test items carry placeholder values that are not approved.
+- **Regression:** 95/95, 47/47, 71/71, 38/38, 26/26, 34/34.
+- **Validation:** two-player Studio validation reported; persistence evidence is simulated (in-memory).
+
+## Pending approval
+
+None.
 
 ## Current development phase
 
@@ -31,8 +33,8 @@ Core Gameplay Alpha (gameplay-first pivot, approved 2026-12-02). Sequence (`api/
 
 ## Registered, not started
 
-UI queue, director-approved 2026-12-02. These are two separately reviewable checkpoints, each with a recovery save, regression tests and screenshots. Both start only after CGA-02 r2 approval and a recorded Studio ownership transfer:
-1. **System Menu QoL and responsive layout pass** (issue #36: QOL-UI-001–005, BUG-UI-001).
+UI queue, director-approved 2026-12-02. These are two separately reviewable checkpoints, each with a recovery save, regression tests and screenshots. CGA-02 r2 is approved and Studio ownership has been transferred to UI Development (see `ACTIVE_DEVELOPMENT_LOCK.md`); baseline v187 / `c95115d0`:
+1. **System Menu QoL and responsive layout pass** (issue #36: QOL-UI-001–005, BUG-UI-001). **Next; Studio owner UI Development.** It also takes over the CGA-02 inventory responsive gaps: the untested desktop sizes and live resizing, and label truncation at ≤ 800 px.
 2. **UI-I Gameplay HUD** (Visual Revision 1.0 with the director implementation decisions). Spec: [`../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md`](../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md).
 
 ## Outstanding dependencies
@@ -54,5 +56,6 @@ See [`MISSING_DOCUMENTATION.md`](MISSING_DOCUMENTATION.md). The ones blocking ac
 | EVN-3A-b01 r2 (name format) | v148 | `364359c8` | 2026-12-02, L1 Functional |
 | EVN-VB001-b01 r2 (Village Batch 001) | v157 | `6a088f78` | 2026-12-02 |
 | EVN-CGA01-b01 r2 | v170 | `548938b0` | 2026-12-02 |
+| EVN-CGA02-b01 r2 | v187 | `c95115d0` | 2026-12-02, Checkpoint 1 |
 
 **Detailed local record:** the Development team's full build log (`Shared Context/CURRENT_BUILD_STATE.md` in the local project folder) and the phase reports are **not yet in this repository** (see `MISSING_DOCUMENTATION.md` → Local-only documents). This file is the canonical summary.
