@@ -80,3 +80,6 @@ R3 accepted as working layout; ARC-001–009 hold released for ordinary construc
 
 ## Batch 01 director acceptance
 EVN-2.2.2-b01 reported v109, scripts 33616d78 (37/39), terrain layout 812e28d0. L1 functional accepted on screenshots and implementer report; no independent audit. Chapter 1 terrain at (24000,0,0), fallback/default spawn unchanged. Batch 02 infrastructure and domestic assembly authorized, Bellwyn Inn first. Defer visual boundaries/cliffs/water/grass/waterfall/sightlines, bridge replacement, real-input/dodge and performance checks. Follow design/ACCELERATED_PRODUCTION_STANDARD.md; no desktop control, publication or spending.
+
+## Combined construction authorization
+Director authorizes Batch 02A infrastructure and irregular peripheral terrain refinement plus Batch 05A ancient ruins (Watchpost, Collapsed Lookout, Sanctuary) using ARC-001–009. No DOM assets integrated; defer domestic assembly until integration. Preserve R3, D20 interior stair, D09 open-sky chamber, unique sealed doorway reservation, MQ12 gameplay deferred. L1 functional, accelerated production, no desktop control or publication/spending.
