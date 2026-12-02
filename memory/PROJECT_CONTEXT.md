@@ -145,3 +145,39 @@ Director approved CGA-02 r2 (Checkpoint 1): EVN-CGA02-b01 r2, Studio v187, finge
 
 ## Director priority correction — UI-I first (2026-12-02)
 UI-I Gameplay HUD is the immediate development priority. The System Menu QoL & responsive layout pass (issue #36: QOL-UI-001–005, BUG-UI-001) is deferred to the backlog: it was not started and no Studio changes were made for it (UI Development had only done read-only audits). UI-I proceeds with the approved concept artwork, the master specification, placeholders for unavailable systems and all twelve implementation decisions; no scope beyond UI-I. Studio owner: UI Development. Baseline: CGA-02 r2 v187 / c95115d0 (verified).
+
+## ARM-001 Rev 1.4 geometry and Stage C director approval — 2026-12-02
+Director approved ARM-001 Swordsman Recruit Set **Rev 1.4 geometry** and **Stage C materials and textures**. The visual direction is accepted as the Tier 1 Swordsman Recruit Set.
+
+**Asset content (Asset Team, implementer-reported):**
+- 33 rigid modular meshes, 5,500 tris.
+- One shared 2048 PBR set: BaseColor sRGB; Normal, Roughness and Metalness Non-Color.
+- Corner-wrap geometry with textured underarmour at the zero-clearance contact faces.
+- Armour ↔ armour elbow flexion clean to 100°.
+
+**Director decisions:**
+- The corner-wrap geometry and the textured underarmour approach are accepted.
+- The current movement envelope is accepted **for Blender asset completion only**. Remaining movement defects stay in the ARM-001 defect register for production animation and Roblox integration validation. **The armour is not to be described as clipping-free.**
+- **Gloves are removed as an independent equipment slot**, subject to reconciliation with the approved equipment schema. The CGA-02 schema still lists Gloves, mapped to the ARM-001 Hands piece (bracers). The glove appearance is kept through the body texture system.
+- Cloaks stay excluded from this set.
+- Weapon stowing and body-appearance integration are deferred to their gameplay workstreams.
+- Final inventory icon pass authorized: rendered from the approved models, mannequin-supported where open inner geometry would show, consistent framing, lighting, orientation, transparent background and size, one per actual approved item, no AI-generated artwork.
+
+**Still pending:** Roblox integration, production animation, runtime compatibility validation, export, uploads. None of these is authorized by this decision. Independent verification not established.
+
+**Repository policy:** local source assets and internal reports are not uploaded to this public repository without explicit authorization.
+
+## ARM-001 final inventory icons director approval — 2026-12-02
+Director approved all five ARM-001 inventory icons as delivered: Helmet, Chest, Hands-slot bracers, Legs, Boots.
+- Format: EVN-ICON-r1, 512 × 512 transparent PNG, mannequin-supported presentation.
+- The existing lighting, highlights and bracer framing are accepted. This **supersedes the earlier icon revision request on PR #68**: no relighting or re-arrangement.
+- Approved geometry, materials, textures and icons are preserved (locked). The icon masters stay local; they are not uploaded or registered.
+
+**Glove-slot reconciliation** (the Gloves slot vs the texture-based glove look; the Hands-piece item id and the icon file name, provisionally `ARM-001_HANDS_ICON.png`):
+- recorded as a **pending Development task** (issue #52 scope);
+- **not an asset-production blocker**;
+- it must be resolved before that item is registered.
+
+**Defects:** all deferred animation, clipping, stowing and runtime-compatibility defects remain open in the ARM-001 defect register.
+
+**Swordsman collection:** prepared for the next authorized gate, collection export (Stage D). Export, Studio import, uploads, production animation and environment production are not authorized by this decision.

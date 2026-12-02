@@ -14,6 +14,32 @@ Preserve concepts, IDs, palettes, tier distinctions. Existing weapon budgets: 40
 | WPN-006 | 3.6–4 studs; 1400 tris | Concept; grip fit pending |
 ## Armor
 ARM-001–006 concept stage; final fit blocked. Proposed rigid modular 3D geometry on individual R15 segments, shared skeleton A/B, future deformable fabric, hair/helmet compatibility and joint clearance. Distinct silhouettes, not reskins. Five logical armor slots head/chest/hands/legs/feet proposed; 6000 tris per set, 1200 per mesh, up to 2048 atlas subject to existing asset standards reconciliation. Removable helmets; cosmetic visibility rules pending. Use asset palettes, clean UVs, documented color spaces and no unnecessary emission.
+
+### ARM-001 status and armour production rules (director decisions, 2026-12-02)
+
+**ARM-001 Swordsman Recruit Set:**
+- Rev 1.4 geometry and Stage C materials / textures: **director-approved**.
+- Movement envelope accepted for Blender asset completion only. The set is **not clipping-free**; its remaining movement defects are preserved for production animation and Roblox integration validation.
+- Final inventory icons: five icons (Helmet, Chest, Hands-slot bracers, Legs, Boots) **director-approved** 2026-12-02 as delivered, including the existing lighting, highlights and bracer framing. Masters are kept locally; not uploaded or registered.
+- Export, import, upload, production animation, Roblox integration and runtime validation: pending.
+
+**Rules for all armour sets, established from ARM-001:**
+- **Coverage hierarchy.** Use steel on suitable segment surfaces, leather where plates would restrict movement, and quilted underarmour at articulation zones.
+- **No rigid geometry bridges a joint.**
+- **Zero-clearance contact faces** on the standardized R15 (inner arms ↔ torso sides, inner legs) are completed through the equipment-controlled body appearance, never by armour interpenetrating at rest.
+- **Texturing.**
+  - Uniform texel density.
+  - Checker-grid QA from six or more views.
+  - Directional fabric patterns projected per face plane.
+  - Bake margin below half the minimum UV island gap.
+  - Palette and PBR ranges validated from the baked maps.
+- **Gloves.** No independent glove slot. The glove look is a body-texture appearance. Reconciling the equipment schema (`design/CORE_GAMEPLAY_SYSTEMS.md` still lists gloves) is a **pending Development task**, not an asset-production blocker.
+- **Inventory icons.**
+  - Follow Development's EVN-ICON-r1 master standard: 512 × 512 transparent PNG; fixed orthographic three-quarter framing and three-point lighting; nothing baked in.
+  - Render from the approved models only.
+  - Use mannequin-supported presentation where armour would show open inner geometry.
+  - No AI-generated replacement artwork.
+  - One icon per actual approved inventory item.
 ## Production roadmap
 A concept approval; B modeling/texturing; C standardized rig compatibility; D final weapon approval; E combat design approval (CGA-03A); F combat prototype validation; G animation specifications; H production animations; I armor compatibility; J Roblox combat integration; K gameplay approval. Existing WPN-001 internal Stage C means materials, not roadmap gate C. Continue approved sword work only; no environment restart, production combat animations, import or publication without approval. Swordsman first reference implementation.
 Track separately concept approved, model completed, texture completed, rig compatibility verified, final asset approved, animation completed, Roblox integrated, gameplay validated. Preserve source checkpoints; deliver blend, FBX after authorized export, textures, manifest, previews and QA report. Asset team owns models/appearance and future approved animations; Development owns rig, equipment system, animation playback, combat, hit/damage validation and integration. Both use same approved rig. Master gameplay roadmap remains authoritative.

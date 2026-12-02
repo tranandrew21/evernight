@@ -43,6 +43,8 @@ The Studio Development sessions keep detailed records in the local project folde
 | `Development/Documentation/` | Local roadmap, `EVERNIGHT_UI_FRAMEWORK.md`, `GAMEPLAY_BACKLOG.md`, asset standards and pipeline |
 | `Development/Coordination/` | Asset Team handoffs |
 | `Assets/VILLAGE_BATCH_001/` | `MODULAR_CONTRACT.md`, backlog, release registry, Roblox asset IDs |
+| `Assets/ARM-001_SwordsmanRecruitSet/Rev_1.0/` | ARM-001 source .blend files, textures, review renders, final icon masters, and internal reports: geometry and movement validation, texture and material, defect register, Development appearance handoff, final icon report, deliverable manifest, review packages |
+| `Assets/EVN_EQUIPMENT_PRODUCTION_STANDARD.md` | Full Asset Team equipment production standard. Its director-approved rules are summarized in `design/EVN-EQP-STD-001.md` |
 
 **Migration needs a director decision.** This repository is **public**. Copying these reports would publish internal build details: place and asset IDs, test evidence, screenshots. Options: make the repository private, then migrate; migrate a curated subset; or keep them local and index them here.
 
@@ -51,3 +53,9 @@ The Studio Development sessions keep detailed records in the local project folde
 - The Balance Studio Overview card says "Rarity tiers (proposed): 7"; the data and the 2026-12-02 decision have 6.
 - `README.md` "Current milestone: Phase 1" is out of date (the project is in Core Gameplay Alpha).
 - `memory/HANDOFF.md` describes Phase 1.1 and is out of date.
+- **Equipment slots.** The 2026-12-02 director decision removes gloves as an independent equipment slot, subject to reconciliation. Three places still use the old slot set:
+  - `design/CORE_GAMEPLAY_SYSTEMS.md` (Batch 3) lists "gloves";
+  - the CGA-02 build has a `Gloves` slot mapped to the ARM-001 Hands piece (bracers);
+  - Development's icon naming check accepts `GLOVES`.
+  
+  **Pending Development task** (director, 2026-12-02; not an asset-production blocker): reconcile the slot list, the Hands-piece item id and its icon file name. The approved ARM-001 icon is provisionally `ARM-001_HANDS_ICON.png`. This must be resolved before that item is registered. Issue #52 covers equipment.
