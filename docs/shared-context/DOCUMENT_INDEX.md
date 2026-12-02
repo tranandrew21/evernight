@@ -1,0 +1,103 @@
+# Document index
+
+The canonical list of Evernight documents. Paths are repository-relative on branch `main`. A document not listed here is not authoritative. Gaps are listed in [`MISSING_DOCUMENTATION.md`](MISSING_DOCUMENTATION.md).
+
+**Source-of-truth order** (higher wins on conflict):
+1. Recorded director decisions (`memory/PROJECT_CONTEXT.md`, approval notes in GitHub issues).
+2. The documents marked Canonical below.
+3. The Command Center app content (`index.html` tabs), where not superseded.
+4. Proposals in issue text.
+5. Local or Obsidian mirrors (never authoritative).
+
+## Shared context
+
+| Document | Path | Purpose | Status | Revision | Depends on |
+|---|---|---|---|---|---|
+| Agent instructions | `CLAUDE.md` | Mandatory session rules | Canonical (pending director approval) | 2026-12-02 | this index |
+| Document index | `docs/shared-context/DOCUMENT_INDEX.md` | This file | Canonical (pending) | 2026-12-02 | — |
+| Current build state | `docs/shared-context/CURRENT_BUILD_STATE.md` | Approved and pending builds, phase, dependencies | Canonical (pending) | 2026-12-02 | phase reports |
+| Active development lock | `docs/shared-context/ACTIVE_DEVELOPMENT_LOCK.md` | Studio ownership and handoff | Canonical (pending) | 2026-12-02 | build state |
+| Development standards | `docs/shared-context/DEVELOPMENT_STANDARDS.md` | Checkpoints, responsive UI, testing, security, documentation | Canonical (pending) | 2026-12-02 | APS v1.0, agent rules |
+| Missing documentation register | `docs/shared-context/MISSING_DOCUMENTATION.md` | Gaps and local-only records | Canonical (pending) | 2026-12-02 | — |
+| Project context and decision register | `memory/PROJECT_CONTEXT.md` | Director decisions, newest at the end | **Approved record** | continuous | — |
+| Agent rules | `memory/AGENT_RULES.md` | Roles, completion tracking, roadmap synchronization | **Approved** | — | — |
+| Development roadmap and task status | `api/issues.js` (Command Center roadmap) + GitHub issues | Authoritative development status (per `memory/AGENT_RULES.md`) | **Approved record** | continuous | — |
+| Accelerated Production Standard | `design/ACCELERATED_PRODUCTION_STANDARD.md` | Workflow and cadence | **Approved** v1.0 | v1.0 | — |
+| Handoff (legacy) | `memory/HANDOFF.md` | Phase 1.1 handoff | Out of date | — | — |
+
+## Game Design Bible
+
+| Document | Path | Purpose | Status |
+|---|---|---|---|
+| Game Design Bible (consolidated register) | `docs/game-design-bible/GAME_DESIGN_BIBLE.md` | Entry point to every recorded design decision, with approved / proposed / unresolved status | Canonical index (pending); content status per item |
+| Command Center Design Bible tab | `index.html` → `section#docs` | R15 character standard article | Approved standard (mirrored in the Bible §2) |
+| Core Gameplay Alpha roadmap | `design/CORE_GAMEPLAY_ALPHA.md` | CGA batch plan | **Approved** |
+| Core Gameplay Systems (2.4.1) | `design/CORE_GAMEPLAY_SYSTEMS.md` | Items, inventory, equipment, loot, economy, merchants, quests | **Approved** milestone (not implementation authority) |
+| Character design direction | `memory/CHARACTER_DESIGN.md` | Six classes; phase plan for awakenings | **Approved** direction |
+
+## Game Balance Studio
+
+| Document | Path | Purpose | Status |
+|---|---|---|---|
+| Balance dataset | `docs/game-balance-studio/evernight-balance.json` | **Single source for balance numbers** | DRAFT v0.1.0: no value approved for implementation |
+| Balance README | `docs/game-balance-studio/README.md` | Schema, rules, provenance | Canonical (pending) |
+| Parity check | `automation/check-balance-parity.js` | Verifies the app's embedded defaults match the dataset | Tool |
+| Command Center Balance tab | `index.html` → `section#balance` | Interactive editor and simulator (browser drafts in localStorage) | Mirror of the dataset |
+
+## UI and UX
+
+| Document | Path | Status |
+|---|---|---|
+| UI-I Gameplay HUD specification | `docs/ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md` | **Director-approved design**, Visual Revision 1.0; implementation awaiting handoff |
+| Unified UI overhaul | GitHub issue #36 | Task; palette provisional |
+| System Menu | GitHub issue #33 | Implemented (UI-D, approved L1) |
+| Custom interaction UI | GitHub issue #35 | Task |
+
+## Classes and combat
+
+| Document | Path | Status |
+|---|---|---|
+| Class roster, roles, starter armor | `index.html` → `section#classesWeapons` (Starting Classes) | Class list approved; roles and armor proposed |
+| Skill trees | GitHub issue #29 | Proposed |
+| Character creation and six classes | GitHub issue #14 | Task |
+| Combat stamina rebalance | GitHub issue #19 | Proposed values |
+| Combat Design Bible (CGA-03A) | — | **Missing (scheduled)** |
+| Class ability specifications | — | **Missing** |
+
+## Weapons and armor
+
+| Document | Path | Status |
+|---|---|---|
+| Equipment production standard EVN-EQP-STD-001 | `design/EVN-EQP-STD-001.md` | Rev 1.1; rig sections pending approval |
+| Weapon catalog and armor catalog | `index.html` → `section#classesWeapons` | Concepts; WPN-001 Stage C approved |
+| Weapon concepts WPN-001–006 | `assets/weapons/` | Concept art |
+| Armor concepts ARM-001–006 | `assets/armor/` | Concept art |
+
+## World and assets
+
+| Document | Path | Status |
+|---|---|---|
+| Tutorial and System direction | `design/TUTORIAL_AND_SYSTEM.md` | **Approved** |
+| Phase 2.2.1-R2 world and experience | `design/PHASE_2_2_1_R2.md` | **Approved** |
+| R3 decision register | `design/PHASE_2_2_1_R3_DECISIONS.md` | **Approved** (D-01–D-17) |
+| Asset Design Studio and asset bible | `index.html` → `section#gallery` | Draft specifications |
+| Animation Design Studio | `index.html` → `section#animations` | Draft |
+| Village Batch 001 modular contract and asset IDs | Local only (`MISSING_DOCUMENTATION.md` §C) | Released and approved; not in GitHub |
+
+## Lore and storyline
+
+| Document | Path | Status |
+|---|---|---|
+| Shattered Heavens Saga, Chapter 1 narrative baseline, codex | `index.html` → `section#story`, `section#character-codex` | Chapter 1 working baseline v1.0 director-authorized; sagas proposed |
+
+## Approved concept artwork
+
+| Artwork | Path | Status |
+|---|---|---|
+| UI-I Gameplay HUD | `docs/concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp` | **Director-approved** (Visual Revision 1.0) |
+| Weapons WPN-001–006, armor ARM-001–006 | `assets/weapons/`, `assets/armor/` | Concepts (approval per item in the Command Center) |
+| Official logo | `assets/branding/Evernight_Logo_Official_v1.png` | **Approved** canonical branding asset |
+
+## Development reports
+
+Checkpoint reports, test results and screenshots are currently **local only** (see `MISSING_DOCUMENTATION.md` §C). GitHub issues hold the reported outcomes, and `docs/shared-context/CURRENT_BUILD_STATE.md` holds the build summary.

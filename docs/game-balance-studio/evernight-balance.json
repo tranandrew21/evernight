@@ -1,0 +1,141 @@
+{
+  "$schema_note": "Canonical machine-readable Game Balance Studio dataset. Values extracted verbatim from the Command Center (index.html, const defaults) at commit c3e8d1e. Do not edit values without director approval; record every change in history.",
+  "dataset": "evernight-balance",
+  "version": "0.1.0",
+  "status": "draft",
+  "approval": "DRAFT - not approved for implementation (Command Center: \"Design draft only; not approved for implementation\")",
+  "source": {
+    "file": "index.html",
+    "symbol": "Game Balance Studio IIFE, const defaults",
+    "commit": "c3e8d1e82d1a84ac5778abfbf416dd09345f7860",
+    "browserDraftKey": "evernight-balance-draft-v1 (localStorage; edits made in a browser are NOT in this repository until exported)"
+  },
+  "formula": {
+    "attributeCoefficient": 0.5,
+    "defenseConstant": 100,
+    "expressions": {
+      "raw": "(weaponDamage * rarityMultiplier + attribute * attributeCoefficient) * skillMultiplier",
+      "normal": "raw * K / (K + defense)",
+      "critical": "normal * critMultiplier",
+      "expected": "normal * (1 + critChance * (critMultiplier - 1))",
+      "basicAttackDps": "baseDamage * attacksPerSecond * (1 + critChancePercent/100 * (critMultiplier - 1))"
+    },
+    "status": "Proposed formula",
+    "openDecisions": [
+      "rounding",
+      "damage types",
+      "caps",
+      "stacking order",
+      "hit validation",
+      "attack timing",
+      "PvP",
+      "resistance rules"
+    ]
+  },
+  "weaponColumns": [
+    "id",
+    "weapon",
+    "class",
+    "baseDamage",
+    "attacksPerSecond",
+    "critChancePercent",
+    "critMultiplier"
+  ],
+  "weapons": [
+    [
+      "WPN-001",
+      "Longsword",
+      "Swordsman",
+      20,
+      1.2,
+      5,
+      1.5
+    ],
+    [
+      "WPN-002",
+      "Sword & Shield",
+      "Guardian",
+      16,
+      1,
+      3,
+      1.5
+    ],
+    [
+      "WPN-003",
+      "Dual Daggers",
+      "Assassin",
+      12,
+      2,
+      10,
+      1.75
+    ],
+    [
+      "WPN-004",
+      "Staff",
+      "Mage",
+      32,
+      0.7,
+      5,
+      1.5
+    ],
+    [
+      "WPN-005",
+      "Bow",
+      "Ranger",
+      24,
+      1,
+      8,
+      1.5
+    ],
+    [
+      "WPN-006",
+      "Scepter",
+      "Cleric",
+      14,
+      1,
+      3,
+      1.5
+    ]
+  ],
+  "rarityColumns": [
+    "name",
+    "powerMultiplier"
+  ],
+  "rarities": [
+    [
+      "Common",
+      1
+    ],
+    [
+      "Uncommon",
+      1.15
+    ],
+    [
+      "Rare",
+      1.35
+    ],
+    [
+      "Epic",
+      1.65
+    ],
+    [
+      "Legendary",
+      2
+    ],
+    [
+      "Transcendent",
+      3
+    ]
+  ],
+  "rarityNote": "Illustrative same-level damage multipliers; not final item budgets. Six tiers (Transcendent replaces Mythic, director decision 2026-12-02).",
+  "pendingDatasets": {
+    "Armor Balancing": "Design pending - no numeric values approved",
+    "Class Attributes": "Design pending - no numeric values approved",
+    "Skill Balancing": "Design pending - no numeric values approved",
+    "Enemy & Boss Stats": "Design pending - no numeric values approved",
+    "Level Progression": "Design pending - no numeric values approved",
+    "Loot Tables": "Design pending - no numeric values approved",
+    "Economy": "Design pending - no numeric values approved"
+  },
+  "history": []
+}
