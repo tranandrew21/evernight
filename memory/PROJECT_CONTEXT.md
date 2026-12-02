@@ -59,3 +59,12 @@ No technical acceptance, issue closure, publication, spending, live data, perman
 
 ## Audit 006 — R3 conditional planning acceptance
 Reported v96, recovery v90; independently matched rc4 a7832588 (35 fingerprinted/37 authored), World 83a05f90, Lighting de4a5f38, manifest 34838fa0. Cloud history 403; no audit save. R3 55 inert reservations, 12 MQ/5 SQ/5 discoveries mapped; full route and MQ12 pending. #48 and #58 closed in tested scope; published cleanup deferred. #59 high, #61 sprint accounting (client exploitability unverified), #43 per-asset collision bounds, #62 manifest coverage, #63 documentation corrective batch. #49 open conditional; #60 ARC-003–009 hold remains. ARC-005 approved geometry, ARC-009 jumpable. DOM-001–005 isolated integration authorized after audit; recommend sequential after corrections and verification. No permanent construction until gate approval. Bedroom director-approved 18×22 interior, 20×24 footprint, 14 clear height; retest after camera correction. Audit screenshot capture white 3D layer, device rendering unverified.
+
+## D18–D22 — approved after rc5 implementer report
+- D18: Stop stamina consumption when sprint movement is blocked; preserve accepted movement accounting.
+- D19: Allow up to two eligible camera fade layers when necessary, subject to protected geometry checks.
+- D20: Forgotten Watchpost beacon access via interior staircase.
+- D21: Widen outpost side-door aisle locally and retest traversal.
+- D22: Conditional ARC and DOM visual fade eligibility; protected geometry exclusions and integration verification mandatory. ARC-001/002/003/004/005/008 proposed policy is conditional, not blanket permission; DOM-001–005 require integration tests.
+
+All 22 director decisions approved. New decisions are not yet implemented or independently verified. Audit 007 first examines unchanged v103 / EVN-2.1.0-rc5, recovery v97, script 2801aa78 (36 fingerprinted/38 authored), world 83a05f90, lighting de4a5f38, manifest v2 34c84910 (historical v1 34838fa0). Implementer reports 3 PARTIAL, 6 UNVERIFIED, 0 FAIL. Follow-up implementation after audit; ARC hold, DOM isolated integration gate and permanent construction lock remain. Bedroom 18×22 / 20×24 / 14 retained. No issue closure or publication authorized.
