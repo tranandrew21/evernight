@@ -1,3 +1,4 @@
+const {syncTracker}=require('../lib/discord-tracker');
 const crypto=require('node:crypto');
 const base='https://api.github.com/repos/tranandrew21/evernight-feedback';
 const hash=x=>crypto.createHash('sha256').update(String(x)).digest();
@@ -34,6 +35,6 @@ if(!b||!Number.isSafeInteger(b.number)||b.number<1||!['pending','approved','reje
 const path='/issues/'+b.number,old=await call(path);if(!old.ok)return res.status(404).json({error:'Report not found'});const issue=await old.json();if(issue.pull_request)return res.status(400).json({error:'Invalid report'});
 const labels=issue.labels.map(l=>l.name).filter(l=>!l.startsWith('review:'));labels.push('review:'+b.status);
 const saved=await call(path,{method:'PATCH',headers:{'Content-Type':'application/json'},body:JSON.stringify({labels,state:['rejected','resolved'].includes(b.status)?'closed':'open'})});
-if(!saved.ok)return res.status(502).json({error:'Review save failed'});return res.status(200).json({number:b.number,status:b.status});
+if(!saved.ok)return res.status(502).json({error:'Review save failed'});const trackerSync=await syncTracker(b.number);return res.status(200).json({number:b.number,status:b.status,trackerSync});
 }catch{return res.status(502).json({error:'Feedback service unavailable'})}
 };
