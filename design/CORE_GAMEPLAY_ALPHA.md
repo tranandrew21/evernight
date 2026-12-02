@@ -37,3 +37,6 @@ Swordsman is the reference class. Asset team produces swords in parallel, coordi
 
 ## CGA-02 rarity acceptance requirement
 Implement the approved six-tier rarity standard in design/CORE_GAMEPLAY_SYSTEMS.md. Transcendent replaces Mythic; Prismatic gradient required in existing UI-D item presentation. Implementation pending; loot rates and effects deferred. This decision does not authorize starting CGA-02 before CGA-01 approval.
+
+## Class equipment export policy — 2026-12-02
+Director decision: export starter equipment in complete class packages (approved weapon(s) plus full starter armor set), not individual weapon releases. WPN-001 Stage C remains approved; Stage D final export held until Swordsman armor is approved. Preserve modular individual equipment meshes, textures, icons and attachment manifests; validate against standardized R15. No production animations or Studio integration authorized by this decision.
