@@ -121,3 +121,24 @@ Director approved PR #64: GitHub `tranandrew21/evernight` (branch `main`) is the
 
 ## UI-I readiness accepted and implementation decisions — 2026-12-02
 Director accepted the UI readiness assessment. Order: System Menu QoL & responsive layout pass (issue #36), then UI-I Gameplay HUD, as two separately reviewable checkpoints, each with recovery saves, regression tests and screenshots. Decisions: six configurable ability slots (empty or inactive when unavailable); three independent consumable slots Z/X/C; session-only consumable assignments with an architecture ready for per-character persistence; neutral crest until Awakening exists; hide unsupported class resource bars and inactive status-effect containers; Guild/Party chat tabs visible but disabled; use the implemented XP progression (Shared.Config XPToNext floor(80*level^1.55), max level 30) as implemented development values, not approved balance; suppress conflicting hotbar input during dialogue and other UI states; placeholders match the approved visuals with no Coming Soon / Not Implemented / debug labels in normal gameplay; modular data-driven components. Placeholder amendment: implement placeholders for anything not yet implemented. Start condition: no Studio changes until CGA-02 r2 approval and a formal Studio ownership transfer are recorded. Once authorized, proceed under the approved specifications without further approval for these decisions.
+
+## CGA-02 r2 director approval and Studio handoff — 2026-12-02
+Director approved CGA-02 r2 (Checkpoint 1): EVN-CGA02-b01 r2, Studio v187, fingerprint c95115d0, 110 scripts, asset manifest 57516d18; recovery v182 / 751cb088. This is the UI development baseline.
+
+**Implementer-reported content:**
+- Item systems: server-authoritative item registry; six-tier rarity; per-character inventory (40 slots, development configuration); equipment (7 slots + 2 accessories); per-character Gold with transaction ledger.
+- UI: Character and Inventory tabs (8-column responsive grid, fixed action footer); gameplay HUD hidden while the System Menu is open.
+- Icons: production icons uploaded for WPN-000 and WPN-001 (WPN-001 not registered or grantable until the Swordsman package is approved); temporary test icons not uploaded.
+- Values not approved: equipment stats displayed only (combat integration in CGA-03); Studio-only test items carry placeholder values that are not approved gameplay values.
+
+**Reported tests:**
+- Regression: 95/95, 47/47, 71/71, 38/38, 26/26, 34/34.
+- Two-player Studio validation.
+- Persistence evidence is simulated.
+
+**Unverified:** live persistence, live migration of player records, live filtering, the full desktop resolution set (2560 × 1600, 3440 × 1440, 3840 × 2160, continuous resizing), devices, independent audit.
+
+**Handoff:**
+- Main Development released Studio.
+- Ownership transferred to UI Development: System Menu QoL & responsive pass (issue #36, also covering the CGA-02 inventory responsive gaps), then the UI-I Gameplay HUD.
+- CGA-03 not started; it needs a director instruction and a recorded transfer back.

@@ -4,14 +4,14 @@
 
 | Field | Value |
 |---|---|
-| Authorized Studio owner | **Main Development** (Claude session "Roblox Dev", Core Gameplay Alpha) |
-| Active development checkpoint | CGA-02 r2: implementation complete, **awaiting director approval** |
-| Latest approved baseline | EVN-CGA01-b01 r2 / v170 / `548938b0` |
-| Pending checkpoint | EVN-CGA02-b01 r2 / v187 / `c95115d0` |
-| Handoff status | **Not released.** No other session may modify Studio. The next owner is decided by the director (candidates: CGA-03 by Main Development, or the UI-I HUD) |
-| Queued workstreams | UI development: (1) System Menu QoL and responsive pass, (2) UI-I Gameplay HUD. Approved; waiting for CGA-02 r2 approval and a recorded ownership transfer |
+| Authorized Studio owner | **UI Development**: workstream 1, System Menu QoL and responsive layout pass (issue #36) |
+| Active development checkpoint | System Menu QoL and responsive pass: authorized, not started |
+| Latest approved baseline | **EVN-CGA02-b01 r2 / v187 / `c95115d0`** (UI development baseline; recovery v182 / `751cb088`) |
+| Pending checkpoint | None |
+| Handoff status | **Released** by Main Development on 2026-12-02 after director approval of CGA-02 r2. Final state: v187 / `c95115d0`, development switches saved off, asset manifest v2 `57516d18`. Ownership transferred to **UI Development** by director instruction (2026-12-02) |
+| Queued workstreams | (2) UI-I Gameplay HUD, after the System Menu QoL pass checkpoint. Main Development (CGA-03, CGA-03A Combat Design Bible first) waits for a director instruction and a recorded transfer back |
 | Blender | Asset production session owns the Blender files. Development sessions only read them |
-| Last recorded update | 2026-12-02 (shared knowledge infrastructure setup) |
+| Last recorded update | 2026-12-02 (CGA-02 r2 approval; Studio released to UI Development) |
 
 ## Rules
 
