@@ -142,3 +142,24 @@ Director approved CGA-02 r2 (Checkpoint 1): EVN-CGA02-b01 r2, Studio v187, finge
 - Main Development released Studio.
 - Ownership transferred to UI Development: System Menu QoL & responsive pass (issue #36, also covering the CGA-02 inventory responsive gaps), then the UI-I Gameplay HUD.
 - CGA-03 not started; it needs a director instruction and a recorded transfer back.
+
+## ARM-001 Rev 1.4 geometry and Stage C director approval — 2026-12-02
+Director approved ARM-001 Swordsman Recruit Set **Rev 1.4 geometry** and **Stage C materials and textures**. The visual direction is accepted as the Tier 1 Swordsman Recruit Set.
+
+**Asset content (Asset Team, implementer-reported):**
+- 33 rigid modular meshes, 5,500 tris.
+- One shared 2048 PBR set: BaseColor sRGB; Normal, Roughness and Metalness Non-Color.
+- Corner-wrap geometry with textured underarmour at the zero-clearance contact faces.
+- Armour ↔ armour elbow flexion clean to 100°.
+
+**Director decisions:**
+- The corner-wrap geometry and the textured underarmour approach are accepted.
+- The current movement envelope is accepted **for Blender asset completion only**. Remaining movement defects stay in the ARM-001 defect register for production animation and Roblox integration validation. **The armour is not to be described as clipping-free.**
+- **Gloves are removed as an independent equipment slot**, subject to reconciliation with the approved equipment schema. The CGA-02 schema still lists Gloves, mapped to the ARM-001 Hands piece (bracers). The glove appearance is kept through the body texture system.
+- Cloaks stay excluded from this set.
+- Weapon stowing and body-appearance integration are deferred to their gameplay workstreams.
+- Final inventory icon pass authorized: rendered from the approved models, mannequin-supported where open inner geometry would show, consistent framing, lighting, orientation, transparent background and size, one per actual approved item, no AI-generated artwork.
+
+**Still pending:** Roblox integration, production animation, runtime compatibility validation, export, uploads. None of these is authorized by this decision. Independent verification not established.
+
+**Repository policy:** local source assets and internal reports are not uploaded to this public repository without explicit authorization.

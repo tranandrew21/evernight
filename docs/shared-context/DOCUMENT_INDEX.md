@@ -69,7 +69,8 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 
 | Document | Path | Status |
 |---|---|---|
-| Equipment production standard EVN-EQP-STD-001 | `design/EVN-EQP-STD-001.md` | Rev 1.1; rig sections pending approval |
+| Equipment production standard EVN-EQP-STD-001 | `design/EVN-EQP-STD-001.md` | Rev 1.1; rig sections pending approval. Armour production rules and ARM-001 status added from director decisions (2026-12-02) |
+| ARM-001 Swordsman Recruit Set | `memory/PROJECT_CONTEXT.md` → ARM-001 Rev 1.4 approval | Rev 1.4 geometry and Stage C materials **director-approved** 2026-12-02; final icons in review; export, integration and animation pending. Detailed reports local only (§C of the missing-documentation register) |
 | Weapon catalog and armor catalog | `index.html` → `section#classesWeapons` | Concepts; WPN-001 Stage C approved |
 | Weapon concepts WPN-001–006 | `assets/weapons/` | Concept art |
 | Armor concepts ARM-001–006 | `assets/armor/` | Concept art |
