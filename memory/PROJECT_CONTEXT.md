@@ -229,6 +229,55 @@ Director statements to the Animation Design session: "The combat design bible ha
 ## Hands / Gloves retention — Director amendment 2026-12-02
 Supersedes earlier glove-slot removal and reconciliation instructions only. Retain existing Gloves schema slot as the single Hands equipment category for gloves, gauntlets and bracers. Preserve slot count, existing identifiers and persistence compatibility. ARM-001 locked bracers, approved icon and body-texture glove appearance remain unchanged. Development verifies mapping and equip/unequip under #52 before registration; no schema removal or extra slot. Future hand equipment may use rigid geometry or compatible appearance layers subject to normal fit and animation QA. No Studio handoff, asset unlock, export or publication authorized.
 
+## WPN-002 Guardian Recruit Sword & Shield — production authorized 2026-12-02 (Stage A pending approval)
+Director authorized WPN-002 production starting with Stage A (preflight and structural plan). Blender-only; the Swordsman collection stays locked; UI Development keeps Studio ownership. Stages are gated: A plan → B geometry → C materials, textures and icons → source lock. The collection export is held until ARM-002 (not yet authorized).
+
+**Stage A rev 1 (implementer-reported):** sword 3.50, shield 2.70 × 2.10. The Director found them too small and ordered a sizing study.
+
+**Stage A rev 2 sizing study (implementer-reported, 2026-12-02):** variants on EVN-RIG-R15-r1 with identical cameras.
+- **A1:** rev 1.
+- **A2:** sword 4.00 with the blade extended; shield 3.20 × 2.50 heater.
+- **A2R (recommended):** A2 with a structural correction.
+  - The rev 1 plan's convex face put the shield's rear edges inside the arm plane, so they cut the upper arm when the elbow flexed (A1 −0.041, A2 −0.025).
+  - A2R uses a shallower curve and riser straps: no contact (+0.031).
+- **Sword:** grip margins 0.04 per side in all variants.
+- **Diagnostic poses:** 19 poses with interpolation.
+  - Head and slash contacts are classified as choreography, with evidence: 51 of 54 searched guard poses are clean on A2R.
+  - Back stow of a 2.50-wide shield is not clean in run or sprint (Development dependency).
+  - Sword hip stow is a Development dependency.
+- **ARM-002 shield-side envelope recalculated:** about strap gap − 0.01 on the forearm and upper arm. It is an open decision, not imposed.
+- **Budgets:** about 850 + 1,200 triangles (≤ 2,400).
+- The previous 3.0–3.5 sword target is superseded as a proposal, pending approval.
+- The Swordsman Stage D lock discrepancy (a post-lock status-line edit) is documented as an auditable revision. The lock is unchanged and no hash was replaced.
+
+**Status: pending director approval.** No production geometry, export, import or upload.
+
+## WPN-002 combined Stage A finalization + Stage B geometry — 2026-12-02 (pending director checkpoint)
+**Director decisions (2026-12-02):**
+- A2R approved as the WPN-002 design direction (D-9).
+- D-10 to be resolved concurrently, without an unnecessarily restrictive armour envelope.
+- D-11 approved as animation-validation requirements, not resolved defects.
+- D-12: 1.00 guard. D-13: 2.50 width retained.
+- D-7: sword hip stow remains a Development dependency.
+- D-8: LOCK-REV-001 and the original lock manifest preserved.
+- **Stage A finalization and Stage B detailed geometry authorized to proceed concurrently**, stopping at a combined Stage A/B checkpoint before Stage C. This supersedes the earlier PR #75 comment that withheld Stage B.
+
+**Asset Team report (implementer-reported; measured in Blender):**
+- **Geometry:** detailed sword 4.00 (632 tris) and heater shield 3.20 × 2.50 (848 tris); combined 1,480 / 2,400. Closed meshes, outward normals, one material per item, logical palette regions prepared.
+- **Hand clearance:** 0.040 at guard and pommel.
+- **Heavy-armour study:** diagnostic (non-production) heavy ARM-002 proxies were used.
+  - Proposed shield rear mount **C6**: strap gap 0.13, 0.32 battens, forearm strap moved toward the wrist. No rig or attachment-system change.
+  - Fits a 0.12 vambrace and 0.06 gauntlet. Clears 0.30 upper-arm armour to 75° (lames) and 105° (cap).
+  - A visible gap on a bare arm is the trade-off; an armour-aware runtime offset is proposed as an optional Development dependency.
+- **Dynamic test:** 20 poses with interpolation, on the bare rig and with the proxies (types A/B share envelopes).
+  - No weapon-limited armour contact.
+  - Open animation-validation contacts are documented and handed to Animation Design (D-11; not passed).
+- **New ARM-002 input:** a clear zone in front of the right wrist for the 1.00 sword guard.
+- **Stowing:** no fully clean arrangement; candidates documented; remains a Development dependency.
+- **Locked sources:** unchanged.
+
+**Status: pending the combined Stage A/B director checkpoint.** No Stage C, export, upload, Studio or production ARM-002 work. Assets and internal reports remain local.
+
 ## UI-I Checkpoint 1 submitted (2026-12-02)
 UI Development reports UI-I Gameplay HUD Checkpoint 1 complete: EVN-UII-b01 r1, Studio v195, fingerprint 73266298 (125 scripts: 14 new HUD modules + Tests.HudLiveFixtures; HUDController modified; server code unchanged), recovery CGA-02 r2 v187 / c95115d0, manifest 57516d18 unchanged, no uploads, development switches off. Live data for vitals, identity, compass, minimap, region, quests, General chat, consumables (server Use, session assignments) and XP (implemented development values). Placeholders per the twelve decisions. Implementer-reported tests: functional 86/86 (simulated fixtures labelled), responsive 7/7 plus a 60-size sweep, regression 38/26/34/71/95/47 all passing. Not verified: physical keys, mobile/controller, live multiplayer chat, kill-driven quest progress. Pending director review; not approved.
 
@@ -268,8 +317,48 @@ The Character page level/XP discrepancy is logged as BUG-UI-002 in the deferred 
 
 UI Development released Studio; ownership awaits the next director-authorized handoff. No System Menu QoL, further UI development or combat implementation is authorized.
 
+## WPN-002 sword length correction + Stage C — 2026-12-02 (pending director checkpoint)
+**Director feedback and authorization:** the Guardian sword was still visually too short; the shield is approved and stays unchanged (3.20 × 2.50, C6 rear mount, emblem, rim, rivets, straps). Sword correction and Stage C were authorized to run without a stop between them. Not authorized: ARM-002 production, final FBX export, source lock, Roblox Studio changes, uploads.
+
+**Asset Team report (implementer-reported; measured in Blender):**
+- **Sword:** 4.00 → **4.60** (blade 2.46 → 3.06). Only the blade is lengthened, without uniform scaling: profile, ridge, edge bevels and tapered point keep their proportions; grip 1.149, pommel and 1.00 guard unchanged; 632 tris. Grip (0, 1.4855, 0), TrailBase (0, 0.661, 0), TrailTip (0, −2.25, 0). Hand clearance 0.040 / 0.041. Distinct from the Swordsman's 4.98 two-handed longsword. The 4.00 version is kept as history.
+- **Revalidation:** all sword contacts unchanged (they sit at the hilt or guard); only change: hand-set recovery sword ↔ shield −0.074 → −0.240 (animation-validation requirement; searched poses clear). Unresolved collision records preserved. Stowing re-tested; remains a Development dependency.
+- **Stage C:** UVs with uniform texel density and no overlap; baked PBR maps (BaseColor, Normal, Roughness, Metalness), runtime sword 512 and shield 1024, higher-resolution masters kept; palette and PBR ranges validated per texel (boundary band reported). Two EVN-ICON-r1 inventory icons from the textured models.
+- **Locked sources:** unchanged (rig, ARM-001, WPN-001, Swordsman Stage D with LOCK-REV-001).
+
+**Status: pending the Stage C director checkpoint.** No export, source lock, upload, Studio or ARM-002 work. Assets and internal reports remain local.
+
 ## CGA-03 — Director authorization and Studio handoff (2026-12-02)
 Director explicitly approved consolidated CGA-03 Shared Combat Engine including DEV-01 (#69) and CHAR-01 (#73), and requested Studio handoff and roadmap update. Main Development is assigned Studio from approved UI-I r3 v204 / fac50648 (128 scripts, manifest 57516d18). Verify baseline and exclusive access before edits. Internal order DEV-01, CHAR-01, shared combat per COMBAT-001 Rev 2.1, equipment/HUD integration, prototype validation. Checkpoint 1 L1 Functional then Checkpoint 2 L2 Visually Complete; no automatic acceptance. Rev 2.1 six classes and approved HUD 1–4/R, Z/C, X stance supersede PR #70 Rev 2.0 assumptions. Numerical baselines provisional; verify unresolved original-source details. CGA-04 production class animation and finished equipment integration, UI-I Checkpoint 2, System Menu QoL and permanent map remain deferred. No publication, spending, live persistence or concurrent Studio writers. Implementation not yet started.
+
+## WPN-002 Stage C final: shield orientation correction + final polish — 2026-12-02 (pending director checkpoint)
+**Director decisions (2026-12-02):**
+- D-19 **approved**: 4.60 sword, 3.06 blade.
+- D-20 **conditionally approved**: materials, textures and icons visually approved, subject to final technical validation.
+- D-21: subtle darker, weathered finishing pass for concept fidelity.
+- D-14: C6 rear mount reconfirmed, subject to correct equipped orientation and compatibility testing.
+- The shield appeared sideways or nearly upside down in block and bash renders: investigate and correct before final acceptance. Not authorized: ARM-002 production, source lock, final FBX export, Studio changes, uploads, merging PR #75.
+
+**Asset Team report (implementer-reported; measured in Blender):**
+- **Orientation root cause:** the item Grip (0, −90, 0) put the shield's height parallel to the forearm, so conventional guards (forearm across the body) laid it sideways or face-up, and run / sprint inverted it. The diagnostic poses (70–80° internal rotation) made it worse. The shared `EVN_ShieldAttachment` and the rig are correct and unchanged.
+- **Proposed correction:** shield Grip Orientation **(90, 0, 90)** (Roblox Y·X·Z), position unchanged; the C6 strap group is rotated so the straps still wrap the forearm (848 tris, UVs unchanged). The forearm now runs across the shield rear. Corrected stances (neutral, raised guard, block, low guard, bash, sprint, recovery) stay within 18° of upright with the face forward.
+- **Needs approval:** Director D-22 (the straps run vertically on the rear, unlike the concept's rear view); Development approval for the EVN-EQP-ATT-r2 shield Grip value; a shield-carry idle / locomotion layer, because a straight-hanging arm holds the corrected shield horizontal.
+- **Regression (diagnostic, none passed):** sword ↔ shield recovery −0.054 (was −0.240), horizontal slash −0.352; shield head, thigh and pauldron contacts not reproduced; two new contacts (slash: shield ↔ right hand −0.158; dodge: shield ↔ left shin −0.044). C6 heavy-armour envelope unchanged.
+- **Final polish:** darker leather (ΔE ≤ 4.2) and wood (≤ 2.7), plank differentiation, restrained grime, steel roughness variation and edge highlights; PBR in range. Runtime-resolution validation: the earlier "70% boundary band" was island edges filled by the bake margin, not material bleeding; no visible smear. Icons re-rendered, readable at 32 px.
+- **Locked sources:** unchanged (rig, ARM-001, WPN-001, Swordsman Stage D with LOCK-REV-001).
+
+**Status: pending the consolidated Stage C director checkpoint.** No export, source lock, upload, Studio or ARM-002 work. Assets and internal reports remain local.
+
+## WPN-002 Stage C director-approved; ARM-002 Stage A submitted — 2026-12-02 (pending director checkpoint)
+**Director decisions (2026-12-02):** WPN-002 D-19 (4.60 sword), D-20 (final materials, PBR textures, icons), D-21 (darker weathered finish), D-22 (corrected shield orientation, rotated rear straps) and D-14 (C6 rear mount) **approved**; Stage C approved. WPN-002 source lock once the attachment configuration is verified and the lock gate is authorized; Stage D collection export held until ARM-002 is approved. ARM-002 Guardian Recruit Set authorized from Stage A using Concept v1.1, with a **permanent no-cape decision** (no rear hanging cloth, cape slot or cloth simulation; the front tabard is kept). No new equipment slots, gameplay statistics changes, Studio work, uploads or merging PR #75.
+
+**Asset Team report (implementer-reported; measured in Blender):**
+- **WPN-002:** final Development / Animation handoff prepared (dimensions, attachments, C6, shield-carry poses, open contacts, stowing, armour requirements). Source-lock readiness checklist prepared; **lock held** at G-1 (Development verifies the shield Grip (90, 0, 90)), G-2 (lock authorization) and **G-3 (new Director decision S-1)**.
+- **Finding S-1 (Asset Team error, now corrected):** the D-22 reference shield-carry stances were searched for shield clearance only; with the arm included they put the bare left forearm 0.19–0.39 inside the chest on EVN-RIG-R15-r1. The corrected mount has no arm-clear upright guard; the original mount (0, −90, 0) has an arm-clear elbow-out guard family and stays upright with the default idle. Recommended S-1B (return to the original mount, keep the D-21 materials); S-1A (keep D-22) remains possible.
+- **ARM-002 Stage A:** concept breakdown with director deviations; cape-free steel backplate; slot mapping Helmet / Chest / Gloves / Legs / Boots (19 meshes, 6,000-tri plan, ≤ 1,200 per mesh); shared 2048 master atlas, runtime 1024; underarmour appearance plan; planning proxies on EVN-RIG-R15-r1 with WPN-002. A joint-sweep-derived envelope is clean to elbow 90°, knee 120°, hip 60°, abduction 60°, shoulder flexion 170°. 37-pose attributed suite; open contacts recorded. Decisions S-1 to S-7, including an asymmetric shield-side pauldron and a segmented tabard.
+- **Locked sources:** unchanged (rig, ARM-001, WPN-001, Swordsman Stage D with LOCK-REV-001).
+
+**Status: ARM-002 Stage A pending the director checkpoint; WPN-002 source lock held.** No production armour geometry, export, upload or Studio work. Assets and internal reports remain local.
 
 ## CGA-03 Checkpoint 1 submitted for director review (2026-12-02)
 Main Development submitted **EVN-CGA03-b01 r1 / Studio v216 / `ffc907c0` (138 scripts)**. Asset manifest v2 `57516d18` unchanged; switches saved off; not published. Recovery: v213 / `24a09be8` (internal) and approved baseline v204 / `fac50648`. **Pending, not approved.**
@@ -311,3 +400,81 @@ Director authorizes using curated free Roblox Marketplace hair and face assets i
 
 ## Binding director clarification — CHAR-01 clothing
 Director explicitly reconfirms CHAR-01 clothing policy: preserve player's original classic Roblox shirt/pants at character creation and whenever corresponding armor is absent; armor substitutes compatible underarmour and unequip restores original clothing. Default Evernight civilian clothing is fallback only. Remove interfering external accessories, layered clothing and incompatible body packages; curated approved Marketplace hair/faces allowed. This resolves all earlier pending clothing clarification statements and supersedes any default-outfit-only proposal.
+
+## ARM-002 amended Stage A + mandatory T-pose armour modelling standard — 2026-12-02 (pending director checkpoint)
+**Director decisions (2026-12-02):**
+- ARM-002 Stage A **not approved** (design preservation review): diagnostic fitting proxies must not become visual-design constraints. Preserve the Concept v1.1 heavy silhouette (rounded layered pauldrons, enclosed helmet, sculpted breast / backplate, substantial upper-arm protection, heavy vambraces and gauntlets, full-looking greaves and boots, pointed navy tabard with gold edging, complete dark underarmour, no cape).
+- The D-22 shield poses are not approved animation targets.
+- **Mandatory armour modelling standard (all current and future sets):** construct on a non-destructive T-posed working copy of EVN-RIG-R15-r1 (primary modelling pose), validate in neutral / A-pose / movement / combat, never modify the authoritative rig, keep complete underarmour coverage, and provide front / rear / side / three-quarter T-pose renders at every geometry approval checkpoint.
+- Not authorized: Stage B, WPN-002 changes or lock, export, Studio, uploads, merging PR #75.
+
+**Asset Team report (implementer-reported; measured on planning proxies):**
+- Concept-preserving alternatives: symmetric full-size pauldrons (front shell on the outer half), an upper-arm front lame under the pauldron, wrap-around greaves (calf back by appearance), a split riding tabard (pointed flaps meeting at the centre seam). Envelope clean to elbow 90°, knee 120°, hip 60°, abduction 60°, shoulder flexion 170°. A single rigid tabard panel, a torso-mounted shoulder cap and rigid calf back plates were measured and not recommended.
+- Shield mounts with full-body collision: original (0, −90, 0) has arm-clear upright guards for all five guard targets; D-22 (90, 0, 90) and a diagonal (45, −90, 0) have none (forearm through the chest). Recommendation S-1: original mount.
+- New dependency from CHAR-01: underarmour delivery format (classic shirt / pants vs equipment body texture) to be confirmed with Development.
+- Locked sources unchanged.
+
+**Status: amended Stage A pending the director checkpoint.** No production geometry, export, upload or Studio work.
+
+## ARM-002 Rev 2.0 redesign + permanent armour production standard — 2026-12-02 (Stage A pending)
+**Director decisions (2026-12-02):** ARM-002 Rev 1.0 **rejected** (excessively rectangular, insufficient detail and layering, silhouette not representative of the Guardian or the concept). Restart completely from the **ARM-002 Rev 2.0 concept** (supersedes v1.1); archive Rev 1.0 with its reports and findings; no reuse of Rev 1.0 geometry; Rev 1.0 placement restrictions not carried forward without re-validation.
+
+**Permanent armour production standard (all current and future armour):**
+1. Exact official R15 proportions (the armour fits the character; never the reverse).
+2. Strict T-pose modelling on a non-destructive working instance of EVN-RIG-R15-r1; diagnostic movement on a separate instance.
+3. No artificial limb separation.
+4. No inner-thigh geometry where clearance is unavailable; front and outer plates, inner surfaces by underarmour appearance.
+5. No capes or cloaks.
+6. No tabards or hanging fabric.
+7. No physics-dependent accessories.
+8. Separate visual and technical acceptance.
+9. Separate weapon-compatibility testing.
+10. No weapon-fit illustrations in primary armour concept sheets.
+
+**Asset Team report (implementer-reported; measured on the official rig):**
+- Rev 1.0 archived unchanged (`_Archive/Rev_1.0_Rejected_2026-12-02`).
+- Rev 2.0 working file from the verified rig, with a strict T-pose modelling instance and a separate diagnostic instance.
+- R15 fit constraints measured: legs 0.0049 apart, feet overlap 0.012, arms touch the torso sides at rest, head sits 0.015 into the torso; the strict T-pose sinks the upper-arm top 0.21 into the torso (bare-rig property).
+- Diagnostic fit map produced (armour-capable / zero-clearance / joint-overlap faces).
+- Concept analysed component by component with construction intent.
+- 16 meshes across Helmet / Chest / Gloves / Legs / Boots; 6,000 tris (≤ 1,200 per mesh); shared 2048 master / 1024 runtime atlas.
+- Open: gauntlet treatment (G-1), calf-back treatment (G-2); dependencies: CHAR-01 underarmour delivery format, WPN-002 shield mount S-1 (tested separately later).
+
+**Status: Rev 2.0 Stage A pending director approval. No armour geometry, export, upload or Studio work.** Assets and internal reports remain local.
+
+## ARM-002 Rev 2.0 Stage B — 2026-12-02 (pending director review)
+**Director decisions (2026-12-02):** Rev 2.0 Stage A **approved**: G-1 slim gauntlet cuff plus glove appearance; G-2 calf back by underarmour appearance first, re-tested in Stage B; G-3 mesh layout, slots and budget; G-4 2048 master / 1024 runtime atlas; G-5 Stage B authorized. Stop for director approval before Stage C.
+
+**Asset Team report (implementer-reported; measured on a diagnostic instance of EVN-RIG-R15-r1):**
+- Production geometry modelled from scratch in strict T-pose: 16 meshes (helmet, chestplate, backplate, belt, pauldrons, vambraces, gauntlets, hip plates, greaves, boots), 5,780 / 6,000 tris (largest 924), all closed and manifold; 5 material slots.
+- No limb separation and no inner-thigh geometry: 0 left/right leg contacts across 57 poses and joint sweeps.
+- Clean ranges: elbow 90°, knee 110° (G-2 re-test; Rev 1.0 proxy was 90°), hip flexion 90°, shoulder abduction 60°, shoulder flexion 170°, ankle ±30°.
+- Open: the pauldrons cross the helmet in the strict T-pose itself (90° abduction); visual gaps versus the concept (thinner gold trim, high arched pauldrons, front-only chest, visible helmet facets); sword crossguard grazes the right vambrace at the wrist; shield grazes the left pauldron in sprint and dodge in both mounts; body-limited contacts in deep crouch, attack recovery and horizontal slash. A geometry polish pass (B.1) is proposed.
+- WPN-002 compatibility tested separately for both shield mounts; S-1 remains open (no mount approved or reverted).
+- Protected assets verified unchanged (official rig, ARM-001, WPN-001, Swordsman Stage D baseline, Rev 1.0 archive, WPN-002 sources).
+
+**Status: Rev 2.0 Stage B pending director review; Stage C not started.** No export, upload, Studio or integration work. Assets and internal reports remain local.
+
+## ARM-002 Rev 2.0 Stage B deferral — 2026-12-02 (DIRECTOR HOLD)
+**Director decisions (2026-12-02; PR #75 comment 7368806689, superseding the Stage B.1 execution authorization in comment 7368792467):** no further modelling now; preserve the current Stage B geometry and evidence.
+
+- **Deferred — director hold (not rejected, completed or resolved):**
+  - pauldron corrections: lower toward the upper arms, eliminate the floating appearance and the empty space beneath, keep the curved layered steel design, make them look securely fitted, keep shoulder articulation without rig changes;
+  - helmet corrections: side pieces to wrap the shell curvature and connect naturally, with no floating side geometry.
+- Keep the existing helmet design and the raised gold support; its intentional gap is visually acceptable.
+- **Accepted visual compromise:** minor *concealed* pauldron-to-helmet clipping may be accepted when it does not noticeably compromise visuals or gameplay. Do not over-simplify the armour or compromise the silhouette only to remove every mathematical intersection. Existing clipping measurements (T-pose: helmet 0.237, head 0.077) stay documented and are not classified as fixed.
+- Permanent requirements reaffirmed: exact official R15 rig, strict T-pose modelling, no thigh separation or proportion changes, no inner-thigh geometry, no capes / tabards / hanging fabric / physics accessories, 6,000-tri budget, separate weapon testing, separate visual and technical acceptance.
+
+**Status: Stage B preserved, not finally approved; Stage B.1 and Stage C on hold pending explicit director authorization.** No export, source lock, upload, Studio or merge.
+
+## ARM-002 Rev 2.0 B-02 deferral clarification — 2026-12-02 (DIRECTOR HOLD)
+**Director decision (2026-12-02; PR #75 comment 7368974774):** documentation only; ARM-002 Rev 2.0 remains on hold.
+
+| Defect | Status |
+|---|---|
+| B-01: pauldron penetration into helmet (0.237) and head (0.077) | **OPEN — not resolved or waived.** Any future acceptance of concealed overlap must be an explicit director decision, with the head contact assessed independently. Measurements stay documented. |
+| B-02: thin, flat gold trim relative to the concept | **DEFERRED — DIRECTOR HOLD.** When Stage B.1 resumes: deeper, raised gold edges integrated into the steel plates, keeping the restrained gold detailing and the Common Tier 1 starter look; no excess ornament. |
+| B-03: floating pauldrons | **DEFERRED — DIRECTOR HOLD** |
+| B-11: helmet side geometry | **DEFERRED — DIRECTOR HOLD** |
+
+**Status: Stage B preserved (16 pieces, 5,780 tris), reviewed but not finally approved; Stage B.1 and Stage C on hold pending explicit director authorization.** No modelling, WPN-002 changes, source lock, export, Studio or merge.
