@@ -67,6 +67,25 @@ After every checkpoint:
 - the roadmap (`api/issues.js`) and the related GitHub issues, following `memory/AGENT_RULES.md`;
 - outstanding limitations.
 
+## Documentation records and Obsidian synchronization
+
+The director's Obsidian vault mirrors this repository automatically (one way, every five minutes; see `CLAUDE.md` → Documentation workflow). It can only show what is recorded here, in these forms:
+
+| Record | Where and how |
+|---|---|
+| Bug | GitHub issue labelled `bug`, plus `priority:critical\|high\|medium\|low` and `phase:<n>` (and `subphase:<n>` when known). Reproduction and acceptance criteria in the body. |
+| Task | GitHub issue labelled `task`, with the same priority and phase labels. |
+| Status change | Close or reopen the issue, update labels, or add a comment with the evidence. Don't keep status only in local notes. |
+| Checkpoint submission | Pull request whose title names the checkpoint and says "submitted for director review" or "pending". Update `CURRENT_BUILD_STATE.md` (pending), the lock and the roadmap in the same PR. |
+| Director decision or approval | A `## <Title> (YYYY-MM-DD)` entry appended to `memory/PROJECT_CONTEXT.md`, and the approved-build section of `CURRENT_BUILD_STATE.md` where relevant. Each entry becomes its own vault note, so keep one decision per heading and don't rename old headings. |
+| Development lock | `ACTIVE_DEVELOPMENT_LOCK.md` only. |
+| Roadmap | `api/issues.js` (the `roadmap` array) and the linked issues. |
+| Specifications, bibles, lore, balance | Markdown under `docs/` or `design/`, indexed in `DOCUMENT_INDEX.md`. Balance values stay in `evernight-balance.json`. A new top-level documentation folder needs a mapping rule added to the synchronizer on the director's PC. Say so in the PR. |
+| Asset specifications | `assets/<category>/README.md`; approved concept art under `docs/concept-art/`. |
+| Validation records | Results summarized in the checkpoint PR and build state (passed / total). Full local reports stay local and are indexed in the vault by link only. |
+
+Never put credentials, local reports, evidence, Studio or asset IDs, or other confidential material in this public repository to make them appear in the vault.
+
 ## Director approval
 
 - No session approves its own work. A build is "approved" only after a recorded director decision; until then it is "pending".

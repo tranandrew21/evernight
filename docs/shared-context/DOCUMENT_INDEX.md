@@ -7,7 +7,7 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 2. The documents marked Canonical below.
 3. The Command Center app content (`index.html` tabs), where not superseded.
 4. Proposals in issue text.
-5. Local or Obsidian mirrors (never authoritative).
+5. Local files and hand-written Obsidian content (never authoritative). The vault's synchronized notes are automatic copies of this repository (`CLAUDE.md` → Documentation workflow).
 
 ## Shared context
 
