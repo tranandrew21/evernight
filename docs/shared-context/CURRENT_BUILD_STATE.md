@@ -48,15 +48,21 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 ## Pending approval
 
-None.
+No Studio build is pending.
+
+**Asset checkpoint (Blender only; no build, Studio or manifest change):** WPN-002 Guardian Recruit Sword & Shield, Stage C final (shield orientation correction + final polish), submitted 2026-12-02, **pending** the consolidated director checkpoint. The proposed shield Grip orientation (90, 0, 90) also needs Development approval (EVN-EQP-ATT-r2 value) and a shield-carry idle layer. See `memory/PROJECT_CONTEXT.md` → WPN-002 Stage C final.
 
 ## Current development phase
 
-Core Gameplay Alpha (gameplay-first pivot, approved 2026-12-02). Sequence (`api/issues.js`): CGA-03 shared combat (CGA-03A Combat Design Bible first), CGA-04 Swordsman, CGA-05 remaining classes, CGA-06 loot / economy, CGA-07 progression, CGA-08 enemies / bosses, CGA-09 quests / dungeons, CGA-10 multiplayer / persistence, CGA-11 Alpha QA, CGA-12 resume world production after approval. Permanent map production is paused.
+Core Gameplay Alpha (gameplay-first pivot, approved 2026-12-02). Sequence (`api/issues.js`): CGA-03 shared combat (CGA-03A Rev 2.1 approved; consolidated DEV-01 #69 and CHAR-01 #73 authorized), CGA-04 Swordsman, CGA-05 remaining classes, CGA-06 loot / economy, CGA-07 progression, CGA-08 enemies / bosses, CGA-09 quests / dungeons, CGA-10 multiplayer / persistence, CGA-11 Alpha QA, CGA-12 resume world production after approval. Permanent map production is paused.
+
+## Active development — CGA-03
+
+Director authorized 2026-12-02: Main Development owns Studio for the consolidated batch, starting from v204 / `fac50648`. Internal order: DEV-01 developer tools, CHAR-01 clothing compatibility, shared combat engine per COMBAT-001 Rev 2.1, equipment/HUD integration, prototype validation. Checkpoint 1 L1 Functional then Checkpoint 2 L2 Visually Complete; preserve separate approval and independent verification requirements. No production class animation, finished equipment import, publication or live persistence. No implementation evidence yet.
 
 ## Active UI development
 
-None. **UI-I Gameplay HUD Checkpoint 1 was director-approved on 2026-12-02** (EVN-UII-b01 r3 / v204 / `fac50648`). UI Development has **released Studio**. Ownership is awaiting the next director-authorized handoff (`ACTIVE_DEVELOPMENT_LOCK.md`). No System Menu QoL, further UI development or combat implementation has started.
+None. **UI-I Gameplay HUD Checkpoint 1 was director-approved on 2026-12-02** (EVN-UII-b01 r3 / v204 / `fac50648`). UI Development has **released Studio**. Ownership is assigned to Main Development for CGA-03 (`ACTIVE_DEVELOPMENT_LOCK.md`). No System Menu QoL or further UI development is authorized. Combat implementation has not yet started.
 
 ## UI-I Checkpoint 2 (outstanding)
 

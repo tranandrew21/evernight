@@ -4,14 +4,14 @@
 
 | Field | Value |
 |---|---|
-| Authorized Studio owner | **None: awaiting the next director-authorized handoff.** UI Development released Studio on 2026-12-02 after director approval of UI-I Checkpoint 1 |
-| Active development checkpoint | **None.** UI-I Gameplay HUD Checkpoint 1 is **director-approved** (2026-12-02). No development is authorized until a new director instruction records a handoff here |
+| Authorized Studio owner | **Main Development — CGA-03** (director-authorized 2026-12-02) |
+| Active development checkpoint | CGA-03 Checkpoint 1 (L1 Functional), including DEV-01 #69 and CHAR-01 #73; implementation authorized, not yet started |
 | Latest approved baseline | **EVN-UII-b01 r3 / v204 / `fac50648`** (UI-I Gameplay HUD Checkpoint 1; approved development baseline). Recovery: r2 / v200 / `1ff29908`; previous approved baseline CGA-02 r2 / v187 / `c95115d0` |
 | Pending checkpoint | None |
-| Handoff status | **Released** by UI Development on 2026-12-02 after director approval of UI-I Checkpoint 1. Final state: Studio v204 / `fac50648` (128 scripts), development switches (`EVN_DevGrounds`, `EVN_DevMemoryPersistence`) saved off, asset manifest v2 `57516d18`, no uploads, not published. **Awaiting the next director-authorized handoff** |
-| Queued workstreams | None authorized. Backlog (needs a director instruction): System Menu QoL and responsive pass with BUG-UI-001 / BUG-UI-002 (issue #36); UI-I Checkpoint 2 (see `CURRENT_BUILD_STATE.md`); Main Development CGA-03 combat (Combat Design Bible Rev 2.1 approved; implementation on hold) |
+| Handoff status | **Assigned** to Main Development from released UI-I baseline v204 / `fac50648`; verify actual Studio baseline and exclusive access before edits |
+| Queued workstreams | CGA-03 Checkpoint 2 after Checkpoint 1 acceptance; System Menu QoL, UI-I Checkpoint 2, CGA-04 and permanent world production remain deferred |
 | Blender | Asset production session owns the Blender files. Development sessions only read them |
-| Last recorded update | 2026-12-02 (UI-I Checkpoint 1 director-approved; Studio released by UI Development, awaiting handoff) |
+| Last recorded update | 2026-12-02 — director authorized consolidated CGA-03 and Studio handoff |
 
 ## Rules
 

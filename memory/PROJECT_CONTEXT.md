@@ -327,3 +327,24 @@ UI Development released Studio; ownership awaits the next director-authorized ha
 - **Locked sources:** unchanged (rig, ARM-001, WPN-001, Swordsman Stage D with LOCK-REV-001).
 
 **Status: pending the Stage C director checkpoint.** No export, source lock, upload, Studio or ARM-002 work. Assets and internal reports remain local.
+
+## CGA-03 — Director authorization and Studio handoff (2026-12-02)
+Director explicitly approved consolidated CGA-03 Shared Combat Engine including DEV-01 (#69) and CHAR-01 (#73), and requested Studio handoff and roadmap update. Main Development is assigned Studio from approved UI-I r3 v204 / fac50648 (128 scripts, manifest 57516d18). Verify baseline and exclusive access before edits. Internal order DEV-01, CHAR-01, shared combat per COMBAT-001 Rev 2.1, equipment/HUD integration, prototype validation. Checkpoint 1 L1 Functional then Checkpoint 2 L2 Visually Complete; no automatic acceptance. Rev 2.1 six classes and approved HUD 1–4/R, Z/C, X stance supersede PR #70 Rev 2.0 assumptions. Numerical baselines provisional; verify unresolved original-source details. CGA-04 production class animation and finished equipment integration, UI-I Checkpoint 2, System Menu QoL and permanent map remain deferred. No publication, spending, live persistence or concurrent Studio writers. Implementation not yet started.
+
+## WPN-002 Stage C final: shield orientation correction + final polish — 2026-12-02 (pending director checkpoint)
+**Director decisions (2026-12-02):**
+- D-19 **approved**: 4.60 sword, 3.06 blade.
+- D-20 **conditionally approved**: materials, textures and icons visually approved, subject to final technical validation.
+- D-21: subtle darker, weathered finishing pass for concept fidelity.
+- D-14: C6 rear mount reconfirmed, subject to correct equipped orientation and compatibility testing.
+- The shield appeared sideways or nearly upside down in block and bash renders: investigate and correct before final acceptance. Not authorized: ARM-002 production, source lock, final FBX export, Studio changes, uploads, merging PR #75.
+
+**Asset Team report (implementer-reported; measured in Blender):**
+- **Orientation root cause:** the item Grip (0, −90, 0) put the shield's height parallel to the forearm, so conventional guards (forearm across the body) laid it sideways or face-up, and run / sprint inverted it. The diagnostic poses (70–80° internal rotation) made it worse. The shared `EVN_ShieldAttachment` and the rig are correct and unchanged.
+- **Proposed correction:** shield Grip Orientation **(90, 0, 90)** (Roblox Y·X·Z), position unchanged; the C6 strap group is rotated so the straps still wrap the forearm (848 tris, UVs unchanged). The forearm now runs across the shield rear. Corrected stances (neutral, raised guard, block, low guard, bash, sprint, recovery) stay within 18° of upright with the face forward.
+- **Needs approval:** Director D-22 (the straps run vertically on the rear, unlike the concept's rear view); Development approval for the EVN-EQP-ATT-r2 shield Grip value; a shield-carry idle / locomotion layer, because a straight-hanging arm holds the corrected shield horizontal.
+- **Regression (diagnostic, none passed):** sword ↔ shield recovery −0.054 (was −0.240), horizontal slash −0.352; shield head, thigh and pauldron contacts not reproduced; two new contacts (slash: shield ↔ right hand −0.158; dodge: shield ↔ left shin −0.044). C6 heavy-armour envelope unchanged.
+- **Final polish:** darker leather (ΔE ≤ 4.2) and wood (≤ 2.7), plank differentiation, restrained grime, steel roughness variation and edge highlights; PBR in range. Runtime-resolution validation: the earlier "70% boundary band" was island edges filled by the bake margin, not material bleeding; no visible smear. Icons re-rendered, readable at 32 px.
+- **Locked sources:** unchanged (rig, ARM-001, WPN-001, Swordsman Stage D with LOCK-REV-001).
+
+**Status: pending the consolidated Stage C director checkpoint.** No export, source lock, upload, Studio or ARM-002 work. Assets and internal reports remain local.
