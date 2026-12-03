@@ -54,3 +54,18 @@ Director approves three initial starter classes: Swordsman, Ranger and Mage. Gua
 
 ## Christmas Alpha platform and release scope — 2026-12-03
 Director authorizes PC-first three-class Alpha planning, targeting December 23–24, 2026 conditionally. Mobile and controller support and physical validation are deferred until their supported-platform release; desktop responsiveness, live multiplayer/persistence, security, performance, regression and final director approval remain mandatory. Swordsman, Ranger and Mage only at initial release; quest-based class acquisition unchanged. No publication, spending, live persistence activation or Studio ownership transfer authorized. Main Development waits for UI handoff. Dates are targets, not commitments.
+
+## Christmas Alpha target deadlines — director approved 2026-12-03
+Canonical schedule: `docs/shared-context/ROADMAP_STATUS.json` → `releaseSchedule`.
+
+| Target date (2026) | Milestone |
+|---|---|
+| Dec 6 | UI completion and Studio handoff |
+| Dec 10 | Swordsman integration |
+| Dec 14 | Ranger and Mage integration |
+| Dec 18 | Playable world and Chapter 1 |
+| Dec 21 | Production readiness |
+| Dec 23 | Final independent QA |
+| Dec 23–24 | Conditional public Alpha release |
+
+Dates are planning targets; no release gate waived. Update schedule and linked milestone deadlines together on director-approved changes. No new Studio assignment or publication authorized.
