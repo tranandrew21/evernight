@@ -415,3 +415,6 @@ Main Development submitted **EVN-CGA03B-b01 r3 / v267 / `43aead40`** (144 script
 - **Preserved:** classic head, layered hair, UI, clothing and classless creation.
 - **Tests:** Char03BTests 30 / 30; regression 480 / 481 (only the intermittent #86 C2-07b). #86 stays open in the combat backlog.
 - **Deferred:** production helmet fit to CGA-04.
+
+## Director final acceptance — CGA-03B r3 (2026-12-03)
+Director accepted CGA-03B r3 / Studio v267 / fingerprint 43aead40 with engine default face only, functional layered hair, engine classic R15 head, original Roblox shirt/pants, existing title/menu/creator UI, and no class selection (class acquired by quest). PR #96 documentation merged as squash 1e0176815c7ec70db27debce5a6f67990ee746cd. Additional face art deferred to #99, no new uploads authorized. #86 C2-07b remains open/intermittent (480/481 regression), independent audit not yet established; live persistence/multiplayer deferred to CGA-10, production helmet/head fit to CGA-04; class quest specification still missing. No CGA-04 Studio work automatically authorized.
