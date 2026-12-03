@@ -270,3 +270,26 @@ UI Development released Studio; ownership awaits the next director-authorized ha
 
 ## CGA-03 — Director authorization and Studio handoff (2026-12-02)
 Director explicitly approved consolidated CGA-03 Shared Combat Engine including DEV-01 (#69) and CHAR-01 (#73), and requested Studio handoff and roadmap update. Main Development is assigned Studio from approved UI-I r3 v204 / fac50648 (128 scripts, manifest 57516d18). Verify baseline and exclusive access before edits. Internal order DEV-01, CHAR-01, shared combat per COMBAT-001 Rev 2.1, equipment/HUD integration, prototype validation. Checkpoint 1 L1 Functional then Checkpoint 2 L2 Visually Complete; no automatic acceptance. Rev 2.1 six classes and approved HUD 1–4/R, Z/C, X stance supersede PR #70 Rev 2.0 assumptions. Numerical baselines provisional; verify unresolved original-source details. CGA-04 production class animation and finished equipment integration, UI-I Checkpoint 2, System Menu QoL and permanent map remain deferred. No publication, spending, live persistence or concurrent Studio writers. Implementation not yet started.
+
+## AN-SWD-001 Swordsman basic attack — Stage A rig preflight submitted 2026-12-02 (pending director review)
+Director instruction: proceed with AN-SWD-001 Stage A only (read-only inspection of EVN-RIG-R15-r1, WPN-001, ARM-001 and the Blender-to-Roblox animation route), with COMBAT-001 Rev 2.1 as timing authority. Animation Design session, implementer-reported; the detailed report stays local.
+
+**Findings:**
+- **Rig:** structurally correct for R15 keyframe animation. 16 bones named after the R15 parts, hierarchy matches the Motor6D joints, pivots match C0 (FBX and `.blend` agree to 1e-6), no leaf bones, rigid skinning. It is a reference rig with no control layer (no IK or constraints).
+- **WPN-001:** grip coincides with RightGripAttachment; the off-hand target meets the right hand at the grip plane with no overlap. Grip clearance figures disagree across reports (B.2 0.024 / 0.021; Stage D E-2 0.0044 / 0.0003; this preflight about 0.0003 at the crossguard face). Needs reconciliation; no geometry change proposed. Attachment name differs: `GripOffhand` (Stage D, Development) vs `OffhandGrip` (WPN-001 manifest, D1).
+- **ARM-001:** all 33 meshes fit at their worn positions; not clipping-free. Constraints for the opening slash: elbow ≤ 100° (D-13), shoulder horizontal rotation ≤ 30° (D-36), blade on arcs (D-24), plus WPN D1–D6.
+- **Timing:** the Bible opening slash (windup 0–140 ms, active 140–240 ms, recovery 240–450 ms) overrides the draft brief's 1.0 s clip (0.25 / 0.45 / 1.0). The Bible's boundaries do not fall on whole 30 or 60 fps frames.
+- **Runtime:** no authored keyframe animation exists. The default Animate script plus the procedural `Controllers.Animator` write Motor6D `Transform`, and the armed stance is one-handed. Development must define how authored clips layer with them before Roblox validation. Joint type (Motor6D vs AnimationConstraint) and the current Studio rig are unverified.
+
+**Integrity:** 31/31 locked source files unchanged (hashes before and after). Inspection used copies in an unsaved scratch scene. Nothing created, exported, uploaded or saved; Studio not opened.
+
+**Decisions requested:**
+- A-1: confirm the 0.45 s Bible timing.
+- A-2: authoring frame rate (60 fps with exact-second markers recommended).
+- A-3: allow an animation working file that links the locked rig and adds a control rig.
+- A-4: off-hand attachment name.
+- A-5: grip clearance reconciliation.
+- A-6: Development layering and runtime left-hand IK.
+- A-7: opening slash shape.
+
+**Status: pending director review.** Stage B not started.
