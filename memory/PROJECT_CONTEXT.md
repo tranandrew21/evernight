@@ -158,7 +158,7 @@ Director approved ARM-001 Swordsman Recruit Set **Rev 1.4 geometry** and **Stage
 **Director decisions:**
 - The corner-wrap geometry and the textured underarmour approach are accepted.
 - The current movement envelope is accepted **for Blender asset completion only**. Remaining movement defects stay in the ARM-001 defect register for production animation and Roblox integration validation. **The armour is not to be described as clipping-free.**
-- **Gloves are removed as an independent equipment slot**, subject to reconciliation with the approved equipment schema. The CGA-02 schema still lists Gloves, mapped to the ARM-001 Hands piece (bracers). The glove appearance is kept through the body texture system.
+- **Gloves were previously proposed for removal as an independent equipment slot (superseded by the Hands/Gloves director amendment below)**, subject to reconciliation with the approved equipment schema. The CGA-02 schema still lists Gloves, mapped to the ARM-001 Hands piece (bracers). The glove appearance is kept through the body texture system.
 - Cloaks stay excluded from this set.
 - Weapon stowing and body-appearance integration are deferred to their gameplay workstreams.
 - Final inventory icon pass authorized: rendered from the approved models, mannequin-supported where open inner geometry would show, consistent framing, lighting, orientation, transparent background and size, one per actual approved item, no AI-generated artwork.
@@ -216,15 +216,38 @@ Amends prior CGA-01/CGA-02 clothing removal rule only. Retain classic Roblox shi
 ## CGA-03 consolidated batch scheduling amendment
 Director requested merging DEV-01 (#69) and CHAR-01 (#73) into the next development stage, CGA-03 Shared Combat Engine, after UI-I acceptance and Studio handoff. Supersedes separate pre-CGA-03 batch scheduling. Internal order developer tools, clothing compatibility, shared combat per completed Combat Design Bible, equipment/HUD integration, prototype validation. Two checkpoints L1 functional and L2 visually complete. Preserve security and appearance requirements, production class-specific animation and finished Swordsman integration remain CGA-04. Review actual Bible before drafting implementation instructions; no interruption of HUD or asset work, no concurrent Studio writers, publishing or live persistence.
 
+## Combat Design Bible (CGA-03A) — Director approved 2026-12-02
+Director statements to the Animation Design session: "The combat design bible has been approved." and "the new combat bible has been approved." Applies to COMBAT-001 Revision 2.1 in the Command Center (`index.html` → `section#combatBible`, 15 chapters, 13/13 decisions). The Command Center records the approval in `d337e37`: the six-class roster (COM-D05-B, Mage restored, from `8613b7d`) and the Mage combat design are director-approved design; their numbers remain provisional tuning baselines.
+- **Gate E (combat design approval) complete** under EVN-EQP-STD-001. Gates F (combat prototype), G (animation specifications), H (production animation) and later remain separately gated.
+- The Bible's own terms stand: approved directions are binding; numerical examples are provisional tuning baselines; details it marks for original-source verification still need it; Game Balance Studio stays DRAFT.
+- **Not changed by this decision:** Studio ownership (UI Development, UI-I HUD), CGA-03 start (still needs UI-I acceptance and a recorded handoff), Blender ownership, publishing, spending, live persistence. Production class-specific animation and Swordsman integration remain CGA-04.
+- **Animation Design:** authorized to begin AN-SWD-001 Stage A rig preflight only (read-only inspection of EVN-RIG-R15-r1, WPN-001 and ARM-001 and the Blender-to-Roblox import route; report and stop). No export, upload, Studio edits or production animation.
+- **Open conflict for director reconciliation:** the draft AN-SWD-001 brief proposes a 1.0 s attack (wind-up ends 0.25 s, strike ends 0.45 s); the Bible's opening slash is windup 0–140 ms, active 140–240 ms, recovery 240–450 ms. Animation work follows the Bible unless the director decides otherwise.
+- PR #70 (dependency-record registration) describes Rev 2.0 with five starter classes and is superseded on that point by Rev 2.1; reconcile it before merging.
+
+
+## Hands / Gloves retention — Director amendment 2026-12-02
+Supersedes earlier glove-slot removal and reconciliation instructions only. Retain existing Gloves schema slot as the single Hands equipment category for gloves, gauntlets and bracers. Preserve slot count, existing identifiers and persistence compatibility. ARM-001 locked bracers, approved icon and body-texture glove appearance remain unchanged. Development verifies mapping and equip/unequip under #52 before registration; no schema removal or extra slot. Future hand equipment may use rigid geometry or compatible appearance layers subject to normal fit and animation QA. No Studio handoff, asset unlock, export or publication authorized.
+
 ## WPN-002 Guardian Recruit Sword & Shield — production authorized 2026-12-02 (Stage A pending approval)
 Director authorized WPN-002 production starting with Stage A (preflight and structural plan). Blender-only; the Swordsman collection stays locked; UI Development keeps Studio ownership. Stages are gated: A plan → B geometry → C materials, textures and icons → source lock. The collection export is held until ARM-002 (not yet authorized).
 
-**Stage A submission (Asset Team, implementer-reported):**
-- **Sword:** OneHand, 3.50 studs, 1.149 free grip (0.04 hand margin each side, measured on EVN-RIG-R15-r1).
-- **Shield:** OffHandShield, 2.70 × 2.10 heater on `EVN_ShieldAttachment`; strap gap 0.03 to the bare forearm.
-- **Budgets:** about 850 + 1,150 triangles (≤ 2,400).
-- **Textures:** one material per asset; shield 1024 runtime, sword 512 runtime, matched density.
+**Stage A rev 1 (implementer-reported):** sword 3.50, shield 2.70 × 2.10. The Director found them too small and ordered a sizing study.
 
-**Decisions requested:** D-1 to D-8, including the ARM-002 left bracer and pauldron constraints from the shield placement, separate sword and shield item ids, and the stow study.
+**Stage A rev 2 sizing study (implementer-reported, 2026-12-02):** variants on EVN-RIG-R15-r1 with identical cameras.
+- **A1:** rev 1.
+- **A2:** sword 4.00 with the blade extended; shield 3.20 × 2.50 heater.
+- **A2R (recommended):** A2 with a structural correction.
+  - The rev 1 plan's convex face put the shield's rear edges inside the arm plane, so they cut the upper arm when the elbow flexed (A1 −0.041, A2 −0.025).
+  - A2R uses a shallower curve and riser straps: no contact (+0.031).
+- **Sword:** grip margins 0.04 per side in all variants.
+- **Diagnostic poses:** 19 poses with interpolation.
+  - Head and slash contacts are classified as choreography, with evidence: 51 of 54 searched guard poses are clean on A2R.
+  - Back stow of a 2.50-wide shield is not clean in run or sprint (Development dependency).
+  - Sword hip stow is a Development dependency.
+- **ARM-002 shield-side envelope recalculated:** about strap gap − 0.01 on the forearm and upper arm. It is an open decision, not imposed.
+- **Budgets:** about 850 + 1,200 triangles (≤ 2,400).
+- The previous 3.0–3.5 sword target is superseded as a proposal, pending approval.
+- The Swordsman Stage D lock discrepancy (a post-lock status-line edit) is documented as an auditable revision. The lock is unchanged and no hash was replaced.
 
 **Status: pending director approval.** No production geometry, export, import or upload.

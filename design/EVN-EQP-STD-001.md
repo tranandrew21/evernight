@@ -7,7 +7,7 @@ Preserve concepts, IDs, palettes, tier distinctions. Existing weapon budgets: 40
 | Asset | Target | Status |
 |---|---|---|
 | WPN-001 | 4.5–5 studs; 2000 tris max | Model approved; textures pending verification; rig fit pending |
-| WPN-002 | sword 3–3.5 studs; 2400 tris combined | Concept v1.0; Stage A plan submitted 2026-12-02 (sword 3.50, 0.04 hand margins; shield 2.70 × 2.10 on EVN_ShieldAttachment), pending director approval |
+| WPN-002 | sword 3–3.5 studs; 2400 tris combined (sword range superseded as a proposed target by the director size revision, pending approval) | Concept v1.0; Stage A rev 2 sizing study submitted 2026-12-02: recommended sword 4.00 (0.04 hand margins), shield 3.20 × 2.50 heater on EVN_ShieldAttachment; pending director approval |
 | WPN-003 | 1.8–2.3 studs each; 2000 tris combined | Concept; dual grip pending |
 | WPN-004 | 3.8–4.2 studs; 1400 tris | Concept; hand fit pending |
 | WPN-005 | 3.8–4.2 studs; 1800 tris | Concept; bow hand fit pending |
@@ -33,7 +33,7 @@ ARM-001–006 concept stage; final fit blocked. Proposed rigid modular 3D geomet
   - Directional fabric patterns projected per face plane.
   - Bake margin below half the minimum UV island gap.
   - Palette and PBR ranges validated from the baked maps.
-- **Gloves.** No independent glove slot. The glove look is a body-texture appearance. Reconciling the equipment schema (`design/CORE_GAMEPLAY_SYSTEMS.md` still lists gloves) is a **pending Development task**, not an asset-production blocker.
+- **Hands / Gloves (director amendment 2026-12-02).** Retain the existing Gloves equipment slot as the single Hands category for gloves, gauntlets and bracers. Preserve the existing schema key and slot count; ARM-001 bracers occupy this slot, with the approved glove body texture unchanged. Development must verify item/icon mapping before registration (#52). No additional slot or locked asset revision authorized.
 - **Inventory icons.**
   - Follow Development's EVN-ICON-r1 master standard: 512 × 512 transparent PNG; fixed orthographic three-quarter framing and three-point lighting; nothing baked in.
   - Render from the approved models only.
@@ -41,5 +41,5 @@ ARM-001–006 concept stage; final fit blocked. Proposed rigid modular 3D geomet
   - No AI-generated replacement artwork.
   - One icon per actual approved inventory item.
 ## Production roadmap
-A concept approval; B modeling/texturing; C standardized rig compatibility; D final weapon approval; E combat design approval (CGA-03A); F combat prototype validation; G animation specifications; H production animations; I armor compatibility; J Roblox combat integration; K gameplay approval. Existing WPN-001 internal Stage C means materials, not roadmap gate C. Continue approved sword work only; no environment restart, production combat animations, import or publication without approval. Swordsman first reference implementation.
+A concept approval; B modeling/texturing; C standardized rig compatibility; D final weapon approval; E combat design approval (CGA-03A; COMBAT-001 Rev 2.1 director-approved 2026-12-02); F combat prototype validation; G animation specifications; H production animations; I armor compatibility; J Roblox combat integration; K gameplay approval. Existing WPN-001 internal Stage C means materials, not roadmap gate C. Continue approved sword work only; no environment restart, production combat animations, import or publication without approval. Swordsman first reference implementation.
 Track separately concept approved, model completed, texture completed, rig compatibility verified, final asset approved, animation completed, Roblox integrated, gameplay validated. Preserve source checkpoints; deliver blend, FBX after authorized export, textures, manifest, previews and QA report. Asset team owns models/appearance and future approved animations; Development owns rig, equipment system, animation playback, combat, hit/damage validation and integration. Both use same approved rig. Master gameplay roadmap remains authoritative.
