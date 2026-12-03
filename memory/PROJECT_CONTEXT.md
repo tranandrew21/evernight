@@ -311,3 +311,20 @@ Director authorizes using curated free Roblox Marketplace hair and face assets i
 
 ## Binding director clarification — CHAR-01 clothing
 Director explicitly reconfirms CHAR-01 clothing policy: preserve player's original classic Roblox shirt/pants at character creation and whenever corresponding armor is absent; armor substitutes compatible underarmour and unequip restores original clothing. Default Evernight civilian clothing is fallback only. Remove interfering external accessories, layered clothing and incompatible body packages; curated approved Marketplace hair/faces allowed. This resolves all earlier pending clothing clarification statements and supersedes any default-outfit-only proposal.
+
+## CGA-03 Checkpoint 2 submitted for director review (2026-12-02)
+Main Development submitted **EVN-CGA03-b02 r1 / Studio v239 / `7d0a1c70` (141 scripts)**. Asset manifest v2 `57516d18` unchanged; switches saved off; not published. Recovery: v218 (identical scripts to CP1 v216). **Pending, not approved; implementer-reported, not independently verified.**
+
+Defect corrections (root causes):
+- **#86:** the dodge probe excluded enemies, and the roll pose swept the rig through the floor. Fixed with a body probe, a dead stop and a pose-only lift. Open residual: a charging Thornwolf can lift a stopped player after a shortened roll (failing test C2-07b; #86 stays open).
+- **#88:** client presentation only refused "Sheathed", and scheduled VFX survived rejection. The server already rejected these requests; a mid-swing unequip still damaged and is now cancelled.
+- **#89:** the riposte was not target-bound or single-use, and client chain prediction never reset after a pause. The overhead animation was not replaced.
+
+Other changes:
+- **CHAR-01:** a CP1 coverage defect is fixed (armour showed the original layer). The default fallback slot was added in line with the binding clothing clarification. Draft templates are with Asset Production; not approved, not uploaded, not visually complete.
+- **Ch12 presentation:** localized hitstop and confirmed-hit feedback, with reduced shake.
+- **Tests:** 450 / 451 (414 baseline intact).
+
+**Director instruction (2026-12-02):** multiplayer validation is pushed back until multiplayer functionality is implemented. All two-client CP2 checks are deferred, not performed: the riposte-disconnect retest, the defects with two clients, and replication.
+
+Work has stopped for review. Issues #69, #73, #86, #88 and #89 stay open.
