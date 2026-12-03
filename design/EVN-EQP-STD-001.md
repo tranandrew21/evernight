@@ -33,7 +33,7 @@ ARM-001–006 concept stage; final fit blocked. Proposed rigid modular 3D geomet
   - Directional fabric patterns projected per face plane.
   - Bake margin below half the minimum UV island gap.
   - Palette and PBR ranges validated from the baked maps.
-- **Gloves.** No independent glove slot. The glove look is a body-texture appearance. Reconciling the equipment schema (`design/CORE_GAMEPLAY_SYSTEMS.md` still lists gloves) is a **pending Development task**, not an asset-production blocker.
+- **Hands / Gloves (director amendment 2026-12-02).** Retain the existing Gloves equipment slot as the single Hands category for gloves, gauntlets and bracers. Preserve the existing schema key and slot count; ARM-001 bracers occupy this slot, with the approved glove body texture unchanged. Development must verify item/icon mapping before registration (#52). No additional slot or locked asset revision authorized.
 - **Inventory icons.**
   - Follow Development's EVN-ICON-r1 master standard: 512 × 512 transparent PNG; fixed orthographic three-quarter framing and three-point lighting; nothing baked in.
   - Render from the approved models only.
