@@ -369,3 +369,18 @@ Director supersedes cinematic CC-D01 Option B for current production: regular fu
 
 ## Binding CGA-03B correction — class acquisition
 Director explicitly confirms class selection occurs through an in-game quest, NOT character creation. New characters begin without an assigned class; no automatic Swordsman or other default class. Creator handles appearance and identity only; existing earned classes preserved. Supersedes all prior creator class-selection instructions and proposals. Retrieve approved Chapter 1 quest contract before implementing class acquisition; no new quest implementation authorized by this correction.
+
+## CGA-03B Character Creation & Selection submitted for director review (2026-12-03)
+Main Development submitted **EVN-CGA03B-b01 r1 / Studio v259 / `87738318` (144 scripts)** on the CP2 baseline v239 / `7d0a1c70`. Asset manifest v2 `57516d18` unchanged (curated hair library outside the manifest); no uploads; switches saved off; entry flow on; not published. Recovery: v243 (identical scripts to v239). **Pending, not approved; implementer-reported, not independently verified.**
+
+- **Flow:** the approved title and menu are reused. Title -> Main Menu -> Character Selection -> Character Creation (when the account has none) -> World Entry.
+- **Creator (simplified):** Name / Body / Hair / Face pages with an interactive 3D preview; no redesign.
+- **Class:** none at creation, per the binding correction. New characters are classless (`unassigned`); earned classes are kept. A server-only, one-time grant hook waits for the Chapter 1 quest; no approved quest contract exists, and the quest is not implemented.
+- **Assets:** 45 curated free Roblox-created hair variants, mounted rigidly (wrap layer removed). Seven Marketplace faces are escalated for licensing.
+- **Clothing (CHAR-01):** original clothing captured at creation.
+- **Saved-location restore:** last valid standing spot, otherwise default spawn. A clearance false positive (character standing against a rotated prop collider) was found and fixed during validation.
+- **Session-only profiles:** handled in the UI.
+- **Tests:** 478 / 478 (new suite of 27). The C2-07b #86 residual passed this run but is intermittent; #86 stays open. Two-client suites not run (deferred).
+- **Open:** a visual re-shoot with 3D rendering active (Studio window rendering was paused during the final captures); no in-game route back to character selection in the approved UI; classless combat values are prototype fixtures.
+
+Work has stopped for review. Main Development holds Studio.
