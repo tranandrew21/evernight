@@ -23,6 +23,11 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Agent rules | `memory/AGENT_RULES.md` | Roles, completion tracking, roadmap synchronization | **Approved** | — | — |
 | Development roadmap and task status | `api/issues.js` (Command Center roadmap) + GitHub issues | Authoritative development status (per `memory/AGENT_RULES.md`) | **Approved record** | continuous | — |
 | Accelerated Production Standard | `design/ACCELERATED_PRODUCTION_STANDARD.md` | Workflow and cadence | **Approved** v1.0 | v1.0 | — |
+| Standards registry | `docs/shared-context/STANDARDS_REGISTRY.md` | Index of every permanent standard: ID, status, one canonical location | Pending director review (EVN-STD-AI-001) | 1.0 | this index |
+| Agent protocol EVN-STD-AI-001 | `docs/shared-context/AGENT_PROTOCOL.md` | Responsibilities, delta-only assignments, retrieval, reports, handoff format | Director-mandated; documentation pending review | 1.0 | registry |
+| Agent roles | `docs/shared-context/AGENT_ROLES.md` | Canonical role instructions (8 roles), by reference | Pending director review | 1.0 | registry, protocol |
+| Assignment templates | `docs/shared-context/ASSIGNMENT_TEMPLATES.md` | Compact assignment formats | Pending director review | 1.0 | registry |
+| Standards reconciliation | `docs/shared-context/STANDARDS_RECONCILIATION.md` | Reconciliation matrix, director decision register, sync / token / validation / migration reports | Pending director review | 1.0 | registry |
 | Handoff (legacy) | `memory/HANDOFF.md` | Phase 1.1 handoff | Out of date | — | — |
 
 ## Game Design Bible
@@ -70,6 +75,7 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Document | Path | Status |
 |---|---|---|
 | Equipment production standard EVN-EQP-STD-001 | `design/EVN-EQP-STD-001.md` | Rev 1.1; rig sections pending approval. Armour production rules and ARM-001 status added from director decisions (2026-12-02) |
+| Seamless armour construction EVN-EQP-STD-002 | `design/EVN-EQP-STD-002.md` | Rev 1.0; director-mandated (EVN-STD-AI-001 §6.3); documentation pending review |
 | ARM-001 Swordsman Recruit Set | `memory/PROJECT_CONTEXT.md` → ARM-001 Rev 1.4 approval | Rev 1.4 geometry, Stage C materials and five final inventory icons **director-approved** 2026-12-02; Swordsman collection Stage D export (1024 textures) **director-approved** 2026-12-02; upload and integration need separate authorization; integration and animation pending. Detailed reports local only (§C of the missing-documentation register) |
 | Weapon catalog and armor catalog | `index.html` → `section#classesWeapons` | Concepts; WPN-001 Stage C approved |
 | Weapon concepts WPN-001–006 | `assets/weapons/` | Concept art |

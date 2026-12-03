@@ -4,6 +4,8 @@ These standards apply to every Evernight development session. They add to, and d
 - [`design/ACCELERATED_PRODUCTION_STANDARD.md`](../../design/ACCELERATED_PRODUCTION_STANDARD.md) (approved workflow and cadence);
 - [`memory/AGENT_RULES.md`](../../memory/AGENT_RULES.md) (agent roles, completion tracking, roadmap synchronization).
 
+**Standards registry:** every standard here has a registry ID in [`STANDARDS_REGISTRY.md`](STANDARDS_REGISTRY.md) (DEV-01, DEV-02, UI-01, QA-01, SEC-01 and others). This file remains their canonical definition.
+
 Historical approvals are listed in [`CURRENT_BUILD_STATE.md`](CURRENT_BUILD_STATE.md) and stay valid. "L1 Functional" approvals given before this document are equivalent to Checkpoint 1 acceptance.
 
 ## Checkpoint 1: Development Complete

@@ -53,6 +53,8 @@ The Studio Development sessions keep detailed records in the local project folde
 | `Assets/VILLAGE_BATCH_001/` | `MODULAR_CONTRACT.md`, backlog, release registry, Roblox asset IDs |
 | `Assets/ARM-001_SwordsmanRecruitSet/Rev_1.0/` | ARM-001 source .blend files, textures, review renders, final icon masters, and internal reports: geometry and movement validation, texture and material, defect register, Development appearance handoff, final icon report, deliverable manifest, review packages |
 | `Assets/EVN_EQUIPMENT_PRODUCTION_STANDARD.md` | Full Asset Team equipment production standard. Its director-approved rules are summarized in `design/EVN-EQP-STD-001.md` |
+| `Assets/Evernight_Library/EVN_*_STANDARD.md` | Four approved permanent asset standards: artistic texturing, bake isolation, isolated visual inspection, shared-atlas baking. Registry ENV-01 to ENV-04 indexes them; text not in GitHub (EVN-STD-AI-001, DEC-05) |
+| `EVERNIGHT_ASSET_STANDARDS.md` and `Development/Documentation/EVERNIGHT_ASSET_STANDARDS.md` | Technical asset standards (Phase 2.1.5), mixed approved / proposed. **Two divergent copies** (registry ENV-05, DEC-06) |
 
 **Migration needs a director decision.** This repository is **public**. Copying these reports would publish internal build details: place and asset IDs, test evidence, screenshots. Options: make the repository private, then migrate; migrate a curated subset; or keep them local and index them here.
 
