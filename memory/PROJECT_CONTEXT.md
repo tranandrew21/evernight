@@ -631,3 +631,45 @@ The director approved J-1 and J-2 on PR #95.
 **J-2:** LOC2-01 (bare thigh ↔ upper torso 0.14) and LOC2-02 (tunic skirt / belt ↔ thighs up to 0.32) join the **deferred equipment and locomotion polish backlog** as nonblocking defects. They are not resolved. ARM-001 is not modified.
 
 The same authorization started AN-LOC-003 (unarmed sprint at 24 studs/s), reusing the approved jog as its foundation.
+
+## AN-LOC-003 unarmed sprint submitted 2026-12-03 (pending director review, not approved)
+
+Director-authorized on 2026-12-03 (L-2: sprint at 24 studs/s as a separate animation). Adapted from the director-approved AN-LOC-002 jog, which was duplicated into a separate working action. The approved idle, walk and jog are untouched. The jog was **not** sped up: at 24/14 playback it would be a 0.41 s cycle at 293 steps/min.
+
+**Derived from EVN-RIG-R15-r1 at 24 studs/s.** The rig's short legs (hip at 0.41 of height) limit ground reach.
+- Stance travel 2.10 studs (jog 1.90), so **0.0875 s ground contact** (jog 0.136).
+- **0.60 s cycle (36 frames at 60 fps)**, cadence 200 steps/min (jog 171).
+- Stride 14.4 studs (step 7.2; jog 9.8 / 4.9).
+- Airborne 0.2125 s per step, the same as the jog: speed comes from stride (+47%) and cadence (+17%), not bigger hops.
+- Pelvis bob ±0.08.
+
+**Motion:**
+- forward lean 11.5° (jog 7°);
+- hip flexion 73° (inside the ARM-001 75° envelope), knee 27–117°, push-off heel-off 40°;
+- arm drive ±33° with elbows 70–94°, no arm crossing;
+- torso counter-rotation ±12°;
+- loop boundary in mid-flight.
+
+**Validation:**
+- **translated at exactly 24 studs/s:** footprints exactly 7.2 studs apart; contact slip median 0.002, maximum 0.016 studs (one 240 Hz sample at touchdown);
+- IK stance residual ≤ 0.0001; seamless loop; no envelope flags.
+
+**Transitions:**
+- jog ↔ sprint compatible: 8° best pair, ≤ 18° phase-matched, blend 0.15–0.25 s;
+- idle / walk ↔ sprint differ by 63–70° (elbows, legs): route through the jog or blend 0.3–0.4 s;
+- runtime blending stays with Development.
+
+**Defects proposed for the deferred polish backlog.** ARM-001 is not modified.
+- **LOC3-01:** tunic skirt / belt ↔ thighs up to 0.37 / 0.27 (LOC2-02 worsened from 0.32 / 0.21).
+- **LOC3-02:** boot sole 0.063 below ground during the heel-off roll (L-3 item, worsened from 0.045).
+- Minor: helmet ↔ scarf 0.057.
+- Thigh ↔ torso and forearm ↔ chest are not worsened.
+
+**Integrity:** 62/62 locked sources unchanged. Approved animation files and checkpoints unchanged. No export, upload, Studio or speed change.
+
+**Decisions requested:**
+- S-1: approve the sprint baseline or direct changes;
+- S-2: backlog LOC3-01 / LOC3-02;
+- S-3: transition routing note for Development.
+
+**Status: submitted for director review, not approved.**
