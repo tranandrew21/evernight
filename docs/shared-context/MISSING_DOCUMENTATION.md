@@ -12,14 +12,14 @@ Nothing below has been filled in. Each gap waits for a director or design decisi
 
 | Topic | Searched | Finding | Blocks |
 |---|---|---|---|
-| Class ability specifications (per-class ability lists) | `design/`, `memory/`, app tabs (Classes, Weapons & Armor; Storyline; Balance), issues #14 / #29 | **Absent.** Classes exist only as name, weapon, role and armor weight | CGA-04 / CGA-05; UI-I HUD-08 |
-| Total learnable / maximum equipped / passive / ultimate abilities | as above | **Absent.** "Slot count … remain[s] undecided" (`memory/CHARACTER_DESIGN.md`) | UI-I HUD-08 capacity |
-| Class-specific resources (mana and so on) | as above | **Absent** | UI-I HUD-01 |
-| Combat Design Bible (CGA-03A) | roadmap `api/issues.js` | **Scheduled, not written** | CGA-03 prototype |
+| Class ability specifications | Combat Bible chapters 7–8 | Five starter classes, branches and signature abilities recorded; full ability contracts pending | CGA-04 / CGA-05 |
+| Total learnable / maximum equipped / passive / ultimate abilities | Combat Bible chapter 8 | Four active, four selectable passive, one ultimate; total learnable count open | HUD-08 reconciliation |
+| Class-specific resources | Combat Bible chapters 6–7 | Universal health/stamina and class resource identities recorded; runtime implementation pending | HUD-01 |
+| Combat Design Bible (CGA-03A) | `index.html` → `section#combatBible` | **Design complete**, COMBAT-001 Rev 2.0; original-source verification for identified details remains | CGA-03 implementation review |
 | Unawakened state and Awakening mechanics | everything | **Absent.** Only constraints (no automatic awakening; Phase 7) and narrative names | UI-I HUD-01 / HUD-08 presentation |
-| Status effects (types, durations, stacking) | everything | **Absent** | UI-I HUD-02 |
+| Status effects (types, durations, stacking) | Combat Bible chapter 9 | Types and provisional CC rules recorded; exact durations/stacking and runtime implementation pending | HUD-02 |
 | Approved level cap, XP curve, quest XP | Balance Studio | **No approved values.** The build's implemented development curve is recorded in the balance dataset under `implementedDevelopmentValues` (not approved) | CGA-07. UI-I HUD-10 uses the implemented values (director decision 2026-12-02) |
-| Consumable effects and cooldowns | everything | **Absent**; only scope (inventory consumption, merchants). The build has a heal effect and no cooldowns | UI-I HUD-09 (cooldown overlay is a contract only) |
+| Consumable effects and cooldowns | Combat Bible chapters 2, 6 | Z/C reserved; potion magnitudes/cooldowns provisional; runtime implementation and HUD keybind conflict review pending | HUD-09 |
 | Consumable hotbar persistence | — | **Deferred by decision:** session-only for now (2026-12-02) | Later per-character persistence |
 | Armor, attribute, skill, enemy, loot, economy numbers | Balance Studio | **Absent** (pending tabs) | CGA-03 onward |
 | Region list and minimap data rules | everything | **Absent** as a document (the Chapter 1 layout exists in design decisions) | UI-I HUD-04 / 05 |
