@@ -295,4 +295,4 @@ During the two-client run a riposte-record cleanup gap on player departure was f
 - MMB lock-on not real-input tested.
 - Every value absent from the Bible is a labelled `PROTOTYPE_FIXTURE` awaiting director values.
 
-Work has stopped for director review. Checkpoint 2 does not start automatically. Issues #69 and #73 stay open.
+Work stopped for director review. Checkpoint 1 subsequently received **conditional L1 director acceptance** on 2026-12-02. CGA-03 Checkpoint 2 L2 is authorized; Main Development retains exclusive Studio ownership after the handoff. Before final CGA-03 signoff, test MMB lock-on with real input, verify classic clothing/partial armor textures and approved fallback/underarmour assets, rerun two-client riposte disconnect cleanup, and obtain independent QA. Neither a skipped test nor the implementer's tests count as independent validation. Issues #69 and #73 remain open; no publishing or live persistence.
