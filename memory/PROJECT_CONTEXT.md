@@ -369,3 +369,6 @@ Director supersedes cinematic CC-D01 Option B for current production: regular fu
 
 ## Binding CGA-03B correction — class acquisition
 Director explicitly confirms class selection occurs through an in-game quest, NOT character creation. New characters begin without an assigned class; no automatic Swordsman or other default class. Creator handles appearance and identity only; existing earned classes preserved. Supersedes all prior creator class-selection instructions and proposals. Retrieve approved Chapter 1 quest contract before implementing class acquisition; no new quest implementation authorized by this correction.
+
+## CGA-03B r2 conditional director acceptance
+Director accepts continued development on EVN-CGA03B-b01 r2 / v264 / 6d6f6ab0, implementer-reported 29/29 creator and 479/480 regression. Authorizes narrow cleanup replacing seven unverified Marketplace faces with verified compatible assets (default fallback if none). PR #96 stays pending until cleanup and final director approval; independent audit not waived. #98 appearance fix conditionally accepted, production helmet fit deferred to CGA-04; #86 remains open, live persistence/multiplayer CGA-10, cinematic polish deferred. Original clothing and quest-based class acquisition unchanged. No CGA-04 implementation authorized yet.
