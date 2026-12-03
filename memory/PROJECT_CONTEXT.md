@@ -370,5 +370,48 @@ Director supersedes cinematic CC-D01 Option B for current production: regular fu
 ## Binding CGA-03B correction — class acquisition
 Director explicitly confirms class selection occurs through an in-game quest, NOT character creation. New characters begin without an assigned class; no automatic Swordsman or other default class. Creator handles appearance and identity only; existing earned classes preserved. Supersedes all prior creator class-selection instructions and proposals. Retrieve approved Chapter 1 quest contract before implementing class acquisition; no new quest implementation authorized by this correction.
 
+## CGA-03B Character Creation & Selection submitted for director review (2026-12-03)
+Main Development submitted **EVN-CGA03B-b01 r1 / Studio v259 / `87738318` (144 scripts)** on the CP2 baseline v239 / `7d0a1c70`. Asset manifest v2 `57516d18` unchanged (curated hair library outside the manifest); no uploads; switches saved off; entry flow on; not published. Recovery: v243 (identical scripts to v239). **Pending, not approved; implementer-reported, not independently verified.**
+
+- **Flow:** the approved title and menu are reused. Title -> Main Menu -> Character Selection -> Character Creation (when the account has none) -> World Entry.
+- **Creator (simplified):** Name / Body / Hair / Face pages with an interactive 3D preview; no redesign.
+- **Class:** none at creation, per the binding correction. New characters are classless (`unassigned`); earned classes are kept. A server-only, one-time grant hook waits for the Chapter 1 quest; no approved quest contract exists, and the quest is not implemented.
+- **Assets:** 45 curated free Roblox-created hair variants, mounted rigidly (wrap layer removed). Seven Marketplace faces are escalated for licensing.
+- **Clothing (CHAR-01):** original clothing captured at creation.
+- **Saved-location restore:** last valid standing spot, otherwise default spawn. A clearance false positive (character standing against a rotated prop collider) was found and fixed during validation.
+- **Session-only profiles:** handled in the UI.
+- **Tests:** 478 / 478 (new suite of 27). The C2-07b #86 residual passed this run but is intermittent; #86 stays open. Two-client suites not run (deferred).
+- **Open:** a visual re-shoot with 3D rendering active (Studio window rendering was paused during the final captures); no in-game route back to character selection in the approved UI; classless combat values are prototype fixtures.
+
+Work has stopped for review. Main Development holds Studio.
+
+## CGA-03B r2 appearance correction (2026-12-03)
+The director asked whether preserving the player avatar caused the face and hair problems, and then approved F1. Main Development submitted **EVN-CGA03B-b01 r2 / v264 / `6d6f6ab0`**, superseding r1. **Pending; implementer-reported.**
+
+- **Avatar not the cause:** only the classic shirt and pants ids are read, and no HumanoidDescription is applied at runtime. The live character matches the standardized rig.
+- **Root causes:**
+  - the blank-description rig build received the engine's default dynamic head, whose painted face doubled every selected face;
+  - r1 mounted the layered hairs rigidly, which buried them in the torso.
+- **Fix:**
+  - the classic R15 head mesh (built-in content) replaces the dynamic head at the same size, with attachments, joint and wrap cage kept;
+  - the 45 hairs are layered again;
+  - the non-forkable head-asset warning is gone.
+- **Unchanged:** body, joints, armour and animation contracts.
+- **Tests:** 479 / 480 (only the intermittent #86 C2-07b fails). Visual evidence re-shot.
+
 ## CGA-03B r2 conditional director acceptance
 Director accepts continued development on EVN-CGA03B-b01 r2 / v264 / 6d6f6ab0, implementer-reported 29/29 creator and 479/480 regression. Authorizes narrow cleanup replacing seven unverified Marketplace faces with verified compatible assets (default fallback if none). PR #96 stays pending until cleanup and final director approval; independent audit not waived. #98 appearance fix conditionally accepted, production helmet fit deferred to CGA-04; #86 remains open, live persistence/multiplayer CGA-10, cinematic polish deferred. Original clothing and quest-based class acquisition unchanged. No CGA-04 implementation authorized yet.
+
+## CGA-03B r3 final face cleanup submitted (2026-12-03)
+Main Development submitted **EVN-CGA03B-b01 r3 / v267 / `43aead40`** (144 scripts; manifest unchanged; no uploads) for final director acceptance. **Pending; implementer-reported.**
+
+- **Face whitelist:** the engine-bundled default face only.
+- **Why no replacements:**
+  - the seven r1/r2 faces are Roblox classic faces, off-sale and not public domain (economy API, 2026-12-03);
+  - Roblox no longer sells classic faces (only dynamic-head bundles, incompatible with the standardized classic head);
+  - the engine ships only the default face;
+  - Creator Store face decals are third-party re-uploads with unverifiable licensing.
+- **Saved data:** retired face indices 2–8 are reserved; stored values are repaired to the default and rejected at creation.
+- **Preserved:** classic head, layered hair, UI, clothing and classless creation.
+- **Tests:** Char03BTests 30 / 30; regression 480 / 481 (only the intermittent #86 C2-07b). #86 stays open in the combat backlog.
+- **Deferred:** production helmet fit to CGA-04.
