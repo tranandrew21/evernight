@@ -471,3 +471,55 @@ Responds to director comments C-1…C-4 and the elbow-clipping comment on PR #82
 - C2-4: queue SC-03 / SC-05 / SC-08 / SC-09 for polish.
 
 **Status: pending director review.**
+
+## AN-SWD-001 Stage C r3 — corrective motion and biomechanics pass submitted 2026-12-02 (pending director review; not final acceptance)
+
+Responds to the PR #87 director review: C2-1 conditional motion-direction approval, and C2-2…C2-4. Stacked on #87; Stage C r2 is not accepted.
+
+**Method (arms first):** each key is a coupled body-and-weapon solve.
+- **Free parameters:** grip position, weapon orientation and elbow placement.
+- **Cost:** dominated by wrist alignment, elbow clearance and measured mesh contact. Blade direction is only a soft preference.
+- **Grip:** exact by construction (right-hand weld, left hand on the approved GripOffhand; error 0 on every sample).
+- **Spacing:** arc length, with the COMBAT-001 boundaries as fixed points.
+- **Lower body:** hip yaw −22°…+20° with a knee bend; feet planted.
+
+**Timing:** unchanged. Events at exactly 0.140 / 0.240 / 0.450 s; in place; no gameplay value touched.
+
+**Validation:** 94 samples (120 Hz, plus 240 Hz over 0.14–0.30 s), on the bare R15 and fully equipped. Contacts reported in six separate classes.
+
+**Improved:**
+- **SC-07:** forearm armour ↔ chest 0.378 / 0.393 → **0.286 / 0.221**.
+- **Bare R15 forearm ↔ torso:** 0.555 / 0.502 → 0.389 / 0.363.
+- **Guard:** forearm contact 0.21 / 0.27 → 0.13 / 0.15; blade now on an upward-forward diagonal.
+- **SC-09:** wrists 56° / 55° → 47° / 41°.
+- **SC-05:** resolved (minimum elbow 26° / 17°).
+- **SC-06:** resolution kept.
+- **Feet:** a previously unreported r2 right-foot slide (0.035) is fixed (0.0016).
+- **SC-08:** horizontal-blade samples 7 → 5, transitional only.
+
+**Not reduced:**
+- **E-1:** weapon ↔ plates 0.075; weapon ↔ bare torso 0.085.
+- **SC-04:** hands ↔ scarf 0.115.
+
+**New for judgement:**
+- peak tip speed 188 studs/s (r2 283), a smooth single peak at contact;
+- light helmet grazes (≤ 0.034, 0.29 s in total).
+
+**Integrity:** no wrist or ankle gaps. The white body surfaces in earlier previews came from the preview material; r3 previews apply the asset team's approved equipment-controlled body appearance to working copies only.
+
+**Body variants:** only EVN-RIG-R15-r1 is available; body types A and B share the skeleton per D-02. Recorded as a gap.
+
+**Contingency options (proposal only):**
+- **A:** this animation-only result;
+- **B:** lower-centre follow-through with an earlier turnover;
+- **C:** targeted ARM-001 revision, slimming the sleeve and bracer inner faces by 0.04–0.06 and flattening the chest plate and scarf front by 0.03–0.05. Needs a separate director and Asset Team gate.
+
+**Integrity:** 62/62 locked sources unchanged; Stage B, r1 and r2 files unchanged. No Stage D, export, Studio, upload, port 9876, global MCP or HUD work.
+
+**Decisions requested:**
+- C3-1: accept r3 as the baseline, including strike power;
+- C3-2: choose Option A, B or C;
+- C3-3: SC-08 / SC-12;
+- C3-4: body-variant coverage.
+
+**Status: pending director review.**
