@@ -1,6 +1,6 @@
 {
   "revision": "2026-12-03",
-  "note": "Director acceptance is scoped to the named milestone; authored assets are not runtime integration. Open PRs remain unmerged unless explicitly authorized. Current status is last recorded, not live telemetry.",
+  "note": "Scoped approvals, authored assets and runtime integration are distinct. Current status is last recorded, not live telemetry. Historical Phase 2 work is retained alongside the active Alpha plan.",
   "items": [
     {
       "team": "Main Development",
@@ -418,5 +418,13 @@
         ]
       }
     ]
+  },
+  "currentMilestone": {
+    "phase": "2",
+    "title": "Christmas Gameplay Alpha",
+    "assignmentId": "UI-D Rev 2.0",
+    "nextId": "CGA-04",
+    "summary": "UI Development owns Studio for Arcane Manifestation; Main Development waits for handoff before Swordsman integration.",
+    "target": "2026-12-24"
   }
 }
