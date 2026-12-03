@@ -62,8 +62,8 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Skill trees | GitHub issue #29 | Proposed |
 | Character creation and six classes | GitHub issue #14 | Task |
 | Combat stamina rebalance | GitHub issue #19 | Proposed values |
-| Combat Design Bible (CGA-03A) | — | **Missing (scheduled)** |
-| Class ability specifications | — | **Missing** |
+| Combat Design Bible (CGA-03A), COMBAT-001 Rev 2.0 | `index.html` → `section#combatBible` | **Design complete**; 13/13 decisions approved, 15 chapters; implementation on hold; numerical baselines provisional |
+| Class ability specifications | `index.html` → `section#combatBible`, chapters 7–8 | Class direction, signature abilities and loadout capacity recorded; full per-ability implementation contracts pending |
 
 ## Weapons and armor
 
