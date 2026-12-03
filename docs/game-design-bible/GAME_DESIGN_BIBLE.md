@@ -61,7 +61,7 @@ Sources: `memory/CHARACTER_DESIGN.md` (the six classes); Command Center → Clas
 |---|---|---|
 | Total learnable abilities per class | **UNRESOLVED** | — |
 | Maximum equipped abilities (class design) | **UNRESOLVED**: "slot count … remain[s] undecided" | `memory/CHARACTER_DESIGN.md` |
-| HUD ability slots | **APPROVED UI decision** (2026-12-02): six configurable slots initially, keys 1–6; unavailable abilities appear as intentional empty or inactive slots. A UI capacity, not a class-design decision | UI-I spec, Director implementation decisions |
+| HUD ability slots | **APPROVED UI decision** (Visual Revision 1.2, 2026-12-02; supersedes the earlier six-slot decision): 4 ability slots (keys 1–4) plus a gold Ultimate (R), matching Combat Design Bible Rev 2.1. Unavailable abilities appear as intentional empty or locked slots | UI-I spec (Revision 1.2 amendment); COMBAT-001 Rev 2.1 |
 | Passive and ultimate abilities | **UNRESOLVED** | — |
 | Skill trees: three branches per class, active / passive nodes, level gates, skill points, respec | PROPOSED ("provisional") | Issue #29 |
 | Specialized abilities in Phase 8 | **APPROVED** roadmap direction | `memory/CHARACTER_DESIGN.md` |
@@ -111,7 +111,7 @@ Sources: `memory/CHARACTER_DESIGN.md` (the six classes); Command Center → Clas
 | Item | Status | Source |
 |---|---|---|
 | Consumption through the inventory (Batch 2); merchants sell consumables (Batch 6) | **APPROVED** milestone scope | `design/CORE_GAMEPLAY_SYSTEMS.md` |
-| Consumable hotbar | **APPROVED UI decision** (2026-12-02): three independent slots, Z / X / C; assignments session-only for now, built so per-character persistence can be added later | UI-I spec, Director implementation decisions |
+| Consumable hotbar | **APPROVED UI decision** (Visual Revision 1.2, 2026-12-02; supersedes Z / X / C): two slots, Z and C; X is the weapon draw / stance key and never consumes. Assignments session-only for now, built so per-character persistence can be added later | UI-I spec (Revision 1.2 amendment); COMBAT-001 Rev 2.1 |
 | Consumable effects, magnitudes, cooldowns | **UNRESOLVED** (the build has a heal effect; no cooldowns) | — |
 
 ## 12. World structure
@@ -127,20 +127,22 @@ Sources: `memory/CHARACTER_DESIGN.md` (the six classes); Command Center → Clas
 
 | Item | Status | Source |
 |---|---|---|
-| UI-I Gameplay HUD, Visual Revision 1.0, plus director implementation decisions of 2026-12-02 | **APPROVED** design (Checkpoint 1 implemented and submitted for review, EVN-UII-b01 r1) | [`../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md`](../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md); concept art [`../concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp`](../concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp) |
+| UI-I Gameplay HUD, Visual Revision 1.0 as amended by Visual Revision 1.2, plus director implementation decisions of 2026-12-02 | **APPROVED** design (Checkpoint 1 r1 reviewed; Revision 1.2 implemented and submitted for review, EVN-UII-b01 r2) | [`../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md`](../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md); reference [`../concept-art/UI-I_REVISION_1.2_REFERENCE.webp`](../concept-art/UI-I_REVISION_1.2_REFERENCE.webp) (authoritative); earlier concept [`../concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp`](../concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp) |
 | Unified UI overhaul and design system | Task, palette provisional | Issue #36 |
 | System Menu (Tab) | Implemented (UI-D, approved L1); spec in issue #33 | Issue #33 |
 | System Menu QoL and responsive layout pass (QOL-UI-001–005, BUG-UI-001) | **APPROVED** backlog, not implemented; deferred (director priority correction 2026-12-02) | Issue #36 |
 
-**HUD layout (UI-I):** portrait and resources top-left, status effects beneath; compass top-center; minimap top-right (no zoom buttons) with the region plaque beneath; quest tracker right; chat bottom-left; class ability hotbar bottom-center; separate consumable hotbar bottom-right; one experience bar across the bottom edge. No shortcut strip, no logo, no duplicate XP bar. The HUD shows only values from approved systems: hotbar capacity, resources, status effects and consumable cooldowns follow §5, §6, §9 and §11 above, and stay hidden or empty while those are unresolved.
+**HUD layout (UI-I Revision 1.2):** compact status block top-left (name and level, class line, health, stamina, class resource, status effects); compass at the top edge, centred; minimap top-right (no zoom or shortcut icons) with the region plaque beneath; quest tracker right; chat bottom-left aligned with the hotbars; ability hotbar bottom-centre (1–4 plus a gold R ultimate); compact Z / C consumables with an X weapon-stance indicator to its right; one thin experience bar across the bottom edge; a minimal ivory aiming dot at screen centre when aiming is available. No shortcut strip, no logo, no duplicate XP bar. The HUD shows only values from approved, implemented systems: abilities, resources, stance, status effects and consumable cooldowns stay hidden, empty or inactive until those systems supply state.
 
-**HUD implementation status (UI-I Checkpoint 1, pending review).** This describes presentation only; no mechanic is defined by the HUD.
+**HUD implementation status (UI-I Checkpoint 1 Revision 1.2, EVN-UII-b01 r2, pending review).** This describes presentation only; no mechanic is defined by the HUD.
 
 | HUD element | Status in the build |
 |---|---|
 | Portrait, name, level, health, stamina, compass, minimap, region, quest tracker, General chat, XP bar | Implemented with live data |
-| Consumable hotbar (Z / X / C) | Implemented. Uses existing consumables through the server. Assignments are session-only. No cooldowns exist |
-| Ability hotbar (6 slots, 1–6) | Implemented as empty placeholder slots. Waits for approved class abilities (§5) |
-| Status effects, class resources, class crest | Hidden or neutral placeholders. Wait for §6, §9 and Awakening (§3) |
+| Consumable hotbar (Z / C) | Implemented. Uses existing consumables through the server. X no longer consumes; earlier Z / X / C assignments were reconciled. Assignments are session-only. No cooldowns exist |
+| Ability hotbar (1–4 plus Ultimate R) | Implemented as empty placeholder slots with all slot states supported. Waits for class ability implementation (COMBAT-001 Rev 2.1 is designed; CGA-04) |
+| Weapon stance indicator (X) | Inactive placeholder (unavailable). Waits for draw / sheathe state from the combat system |
+| Aiming dot | Implemented (8 × 8 ivory diamond); hidden whenever aiming is unavailable |
+| Status effects, class resources, class crest | Hidden or neutral placeholders. Class-resource presentation is data-driven per COMBAT-001 Rev 2.1 and appears only when runtime state exists. Status effects wait for §6; crest waits for Awakening (§3) |
 | Guild / Party chat | Visible but disabled. Waits for guild and party systems |
 | Quest sections Main / Side | Supported. Today's quest has no category, so it shows under "Quests" |

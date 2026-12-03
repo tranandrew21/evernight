@@ -5,13 +5,13 @@
 | Field | Value |
 |---|---|
 | Authorized Studio owner | **UI Development**: UI-I Gameplay HUD (director priority correction, 2026-12-02) |
-| Active development checkpoint | **UI-I Gameplay HUD, Checkpoint 1: submitted for director review** (no further Studio edits until the review) |
+| Active development checkpoint | **UI-I Gameplay HUD, Checkpoint 1 Visual Revision 1.2: submitted for director review** (r1 reviewed, approval withheld pending Revision 1.2; no further Studio edits until the review) |
 | Latest approved baseline | **EVN-CGA02-b01 r2 / v187 / `c95115d0`** (UI development baseline; recovery v182 / `751cb088`) |
-| Pending checkpoint | **EVN-UII-b01 r1 / v195 / `73266298`** (development switches saved off) |
+| Pending checkpoint | **EVN-UII-b01 r2 / v200 / `1ff29908`** (development switches and HUD test fixtures saved off). Recovery: r1 / v195 / `73266298` |
 | Handoff status | **Released** by Main Development on 2026-12-02 after director approval of CGA-02 r2. Final state: v187 / `c95115d0`, development switches saved off, asset manifest v2 `57516d18`. Ownership transferred to **UI Development** by director instruction (2026-12-02) |
 | Queued workstreams | None in the UI queue. System Menu QoL and responsive pass (issue #36) is **deferred to the backlog** (not started; no Studio changes were made for it). Main Development (CGA-03, CGA-03A Combat Design Bible first) waits for a director instruction and a recorded transfer back |
 | Blender | Asset production session owns the Blender files. Development sessions only read them |
-| Last recorded update | 2026-12-02 (UI-I Checkpoint 1 submitted; UI Development still holds Studio pending review) |
+| Last recorded update | 2026-12-02 (UI-I Revision 1.2 submitted; UI Development still holds Studio pending review) |
 
 ## Rules
 

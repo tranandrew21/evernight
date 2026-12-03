@@ -5,7 +5,7 @@
 **Reference Resolution:** 1920 × 1080  
 **Target:** Checkpoint 1 — Development Complete
 
-> Received 2026-12-02 and recorded verbatim. Approved concept artwork: `docs/concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp`. Implementation status: `docs/shared-context/CURRENT_BUILD_STATE.md`.
+> Received 2026-12-02 and recorded verbatim. Approved concept artwork: `docs/concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp`. **Amended by Visual Revision 1.2 (end of this document); its reference image `docs/concept-art/UI-I_REVISION_1.2_REFERENCE.webp` is authoritative where the two differ.** Implementation status: `docs/shared-context/CURRENT_BUILD_STATE.md`.
 
 ## 1. Development objective
 
@@ -853,3 +853,26 @@ These were approved with the readiness assessment and apply without further appr
 12. GitHub documentation keeps implemented functionality, approved design and unresolved gameplay decisions distinct.
 
 **Start condition (unchanged):** no Studio modification until CGA-02 r2 approval and a formal Studio ownership transfer are recorded in `docs/shared-context/`.
+
+---
+
+## Amendment: Visual Revision 1.2 (director, 2026-12-02; EVN-UII-b01 r2)
+
+Director revision directive after review of Checkpoint 1 r1 (v195). Final Checkpoint 1 approval was withheld pending this pass. Authoritative reference: [`../concept-art/UI-I_REVISION_1.2_REFERENCE.webp`](../concept-art/UI-I_REVISION_1.2_REFERENCE.webp). Where this amendment or the reference differs from Visual Revision 1.0 or the twelve implementation decisions above, **Revision 1.2 wins**. Decisions 2 and 3 are superseded as follows.
+
+| Element | Revision 1.2 requirement |
+|---|---|
+| Status panel (HUD-01) | About 460 × 170. Name and level; class icon and class name beneath; health and stamina bars 24–28 px; class resource 22–26 px directly beneath stamina; status effects beneath that |
+| Class resources | Data-driven per the Combat Design Bible (COMBAT-001 Rev 2.1): Guardian Fortitude (100, bar), Swordsman Resolve (5, diamonds), Assassin Momentum (100), Mage Arcane Energy (100), Ranger Focus (100), Cleric Grace (3, diamonds). Hidden until authoritative runtime state exists. Studio-only labelled fixtures allowed, off in saved builds. No class, character-record or schema changes |
+| Compass (HUD-03) | Top margin 8–12 px; 680–720 × 40–48; centred |
+| Ability hotbar (HUD-08) | **Supersedes decision 2.** 4 slots (keys 1–4) at 64 px plus a gold Ultimate (R) at about 72 px; spacing 8–10 px; panel about 460–500 × 90–100. States: Empty, Locked, Available, Active, Cooldown, Insufficient, UltimateReady. No new abilities |
+| Consumables (HUD-09) | **Supersedes decision 3.** 2 slots, Z and C, 48 px (75 % of ability slots), spacing 6–8 px, no heading or enclosing frame. X no longer consumes; existing assignments are reconciled safely (nothing deleted) |
+| Weapon stance indicator | X, 48 px, beside the consumables. States: drawn, sheathed, no weapon, unavailable. Inactive placeholder until the combat system supplies stance state; no simulated stance changes |
+| XP bar (HUD-10) | 16–20 px total, 4–6 px track, 98 % width, 8–12 px bottom margin |
+| Aiming dot | 8 × 8 diamond, fill `#FFF4DC`, 1 px outline `#80663E`, at the true camera centre. No glow, crossbars, rings, brackets, arrows or multiple dots. Hidden when aiming is unavailable |
+| Minimap (HUD-04 / 05) | 190–210 px; region label beneath; no zoom or shortcut icons |
+| Quest tracker (HUD-06) | 290–320 px wide; neutral heading when no Main / Side category exists |
+| Chat (HUD-07) | Aligned with the hotbars; Guild / Party stay placeholders |
+| Theme | Do not globally modify the shared Crimson theme token in this pass |
+
+Out of scope for this pass: System Menu QoL (still deferred), inventory and equipment redesign, world assets, new classes or abilities, persistence schema changes, balance, CGA-03, uploads, Robux, publishing, Studio ownership transfer.

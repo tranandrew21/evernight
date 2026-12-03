@@ -27,19 +27,21 @@ Implementer-reported CGA-02 r2 summary:
 
 | Item | Value |
 |---|---|
-| Build | **EVN-UII-b01 r1** (UI-I Gameplay HUD, Checkpoint 1: Development Complete) |
-| Studio version | **v195** |
-| Script fingerprint | **`73266298`** (125 scripts: 110 + 14 new `ReplicatedStorage.Evernight.HUD` modules + `Tests.HudLiveFixtures`; 1 modified: `Controllers.HUDController`) |
+| Build | **EVN-UII-b01 r2** (UI-I Gameplay HUD, Checkpoint 1: Visual Revision 1.2) |
+| Studio version | **v200** |
+| Script fingerprint | **`1ff29908`** (127 scripts: r1 + 2 new HUD components `StanceIndicator`, `AimDot`; 15 HUD and controller scripts modified; server code unchanged) |
 | Asset manifest | v2 `57516d18` (unchanged; no uploads) |
-| Recovery checkpoint | CGA-02 r2 / v187 / `c95115d0` (approved) |
+| Recovery checkpoint | **UI-I r1 / v195 / `73266298`** (reviewed; final approval withheld pending Revision 1.2). Previous approved baseline: CGA-02 r2 / v187 / `c95115d0` |
 | Status | **Submitted for director review.** Not approved |
 
-Implementer-reported UI-I summary:
-- **Built:** HUD-01 to HUD-10 per the approved concept, modular and data-driven. Live data: portrait (character preview with saved appearance and equipment), name, level, health, stamina, compass, minimap (schematic from authoritative zones), region, quest tracker, General chat on TextChatService, Z / X / C consumables (server-authoritative use, session-only assignment), XP bar (implemented development values).
-- **Placeholders** (provider contracts, no invented values): 6 empty ability slots, hidden status effects and class resources, neutral crest, disabled Guild / Party tabs, contract-only consumable cooldowns.
-- **Tests:** functional 86 / 86 (real paths plus labelled simulated fixtures); responsive 7 / 7 resolutions and a 60-size resize sweep, state preserved; regression 38 / 38, 26 / 26, 34 / 34, 71 / 71, 95 / 95, 47 / 47; Studio client 60 FPS.
-- **Not verified:** physical key presses, mobile / controller, live multiplayer chat, real kill-driven quest progress (Checkpoint 2).
-- Evidence: local `Development/Phase Reports/UI-I Gameplay HUD/` (report, implementation notes, test results, 14 screenshots); not published to this public repository.
+Implementer-reported UI-I Revision 1.2 summary:
+- **Reference:** director Revision 1.2 image, [`../concept-art/UI-I_REVISION_1.2_REFERENCE.webp`](../concept-art/UI-I_REVISION_1.2_REFERENCE.webp) (authoritative; supersedes the 1.0 concept where they differ).
+- **Changed:** compact 460 × 170 status block with a class line and a data-driven class-resource row (hidden until authoritative state exists); compass 700 × 44 at the top edge; 4 ability slots (1–4) plus a gold Ultimate (R) with Empty / Locked / Available / Active / Cooldown / Insufficient / UltimateReady states; 2 consumable slots (Z, C; X consumption removed; existing Z / X / C assignments reconciled); X weapon-stance indicator (inactive placeholder); 18 px XP bar at 98 % width; 8 × 8 ivory aiming dot (hidden when aiming is unavailable); minimap 200 px, quest tracker 305 px, chat aligned with the hotbars.
+- **Placeholders** (no invented values): abilities and ultimate, class resources, weapon stance, status effects, Awakening, Guild / Party tabs, consumable cooldowns. Studio-only labelled fixtures exist behind a test hook and are off in the saved build.
+- **Tests:** layout and bindings 37 / 37; assignment reconciliation 4 / 4; visibility 17 / 17; real keyboard input in Studio (X consumes nothing, Z / C consume through the server, 1 and R reach the ability handler, typing in chat triggers no hotkeys); 7 / 7 resolutions plus a 72-size continuous sweep over six aspect ratios; regression 311 / 311 (38, 26, 34, 71, 95, 47); Studio client 60 FPS.
+- **4K anchoring:** the "raised" bottom HUD in r1's 3840 × 2160 evidence was a viewport-emulation artefact, not an anchoring fault; the bottom HUD measures 10 units from the usable bottom at every size.
+- **Not verified:** mobile / controller, real-device performance, two-client chat, kill-driven quest progress.
+- Evidence: local `Development/Phase Reports/UI-I Gameplay HUD/` (report, notes, test results, 14 Revision 1.2 screenshots, r1 vs r2 vs reference comparison); not published to this public repository.
 
 ## Current development phase
 
@@ -48,7 +50,7 @@ Core Gameplay Alpha (gameplay-first pivot, approved 2026-12-02). Sequence (`api/
 ## Active UI development
 
 **Director priority correction (2026-12-02):** UI-I Gameplay HUD is the immediate priority. Studio owner: UI Development. Baseline: CGA-02 r2, v187 / `c95115d0`.
-- **UI-I Gameplay HUD** (Visual Revision 1.0 with the twelve director implementation decisions). Checkpoint 1 **submitted for director review** (EVN-UII-b01 r1 / v195 / `73266298`). Spec: [`../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md`](../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md).
+- **UI-I Gameplay HUD** (Visual Revision 1.2 reference, with the twelve director implementation decisions as amended by Revision 1.2). r1 (v195) reviewed; Checkpoint 1 Revision 1.2 **submitted for director review** (EVN-UII-b01 r2 / v200 / `1ff29908`). Spec: [`../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md`](../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md).
 
 ## Backlog (deferred)
 
@@ -57,7 +59,7 @@ Core Gameplay Alpha (gameplay-first pivot, approved 2026-12-02). Sequence (`api/
 ## Outstanding dependencies
 
 See [`MISSING_DOCUMENTATION.md`](MISSING_DOCUMENTATION.md). The ones blocking active work:
-- Class abilities, hotbar capacity, class resources, Awakening state: block UI-I HUD-08 and CGA-04.
+- Class ability implementation, ultimate state, class-resource runtime state, weapon stance (draw / sheathe) and Awakening state: designed in Combat Design Bible Rev 2.1 but not implemented; UI-I shows placeholders until CGA-03 / CGA-04 supply them.
 - Status effects: block UI-I HUD-02.
 - XP curve and level cap: progression (CGA-07).
 - Consumable effects and cooldowns: UI-I HUD-09.
