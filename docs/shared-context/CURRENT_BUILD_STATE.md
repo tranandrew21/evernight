@@ -142,7 +142,16 @@ Director authorized 2026-12-02: Main Development owns Studio for the consolidate
 
 ## Active UI development
 
-None. **UI-I Gameplay HUD Checkpoint 1 was director-approved on 2026-12-02** (EVN-UII-b01 r3 / v204 / `fac50648`). UI Development has **released Studio**. Ownership is assigned to Main Development for CGA-03 (`ACTIVE_DEVELOPMENT_LOCK.md`). No System Menu QoL or further UI development is authorized. The CGA-03 HUD combat providers (stance, class resource, status) are part of the pending Checkpoint 1.
+**UI-D Rev 2.0: Arcane Manifestation** (System Menu redesign; issue #100). The director authorized the initial implementation on 2026-12-03, subject to Studio ownership and the lock.
+- **Status:** preparation complete; **implementation is awaiting the Studio handoff.** Main Development holds Studio. UI Development has made no Studio changes.
+- **Specification and plan:** [`../ui-ux/UI-D_REV2_ARCANE_MANIFESTATION.md`](../ui-ux/UI-D_REV2_ARCANE_MANIFESTATION.md).
+- **First milestone:** initial visual review of the shared framework plus the Character page. This is not Checkpoint 1.
+- **Open before implementation:**
+  - the individual UIA PNG files;
+  - director confirmation of the equipment-position mapping (D9);
+  - confirmation that the concept art may be published;
+  - upload authorization for textures.
+- **Approved baseline:** UI-I Gameplay HUD Checkpoint 1 is unchanged (EVN-UII-b01 r3 / v204 / `fac50648`).
 
 ## UI-I Checkpoint 2 (outstanding)
 
@@ -168,7 +177,7 @@ These are preserved for a future director-scheduled UI-I Checkpoint 2; none has 
 
 ## Backlog (deferred)
 
-- **System Menu QoL and responsive layout pass** (issue #36: QOL-UI-001–005, BUG-UI-001, BUG-UI-002). Deferred by the director's priority correction; not started, and no Studio changes were made for it. It still covers the CGA-02 inventory responsive gaps (untested desktop sizes, live resizing, label truncation at ≤ 800 px). It needs a new director instruction to schedule.
+- **System Menu QoL and responsive layout pass** (issue #36: QOL-UI-001–005, BUG-UI-001, BUG-UI-002). **Folded into UI-D Rev 2.0 (#100):** QOL-UI-001 to 003, BUG-UI-001 and BUG-UI-002 are in the first milestone; QOL-UI-004 and 005 are in later Rev 2.0 phases. #83 (minimap) is tracked separately. Deferred by the director's priority correction; not started, and no Studio changes were made for it. It still covers the CGA-02 inventory responsive gaps (untested desktop sizes, live resizing, label truncation at ≤ 800 px). It needs a new director instruction to schedule.
 - **BUG-UI-002: Character page level / XP out of sync** (deferred System Menu bug; observed during UI-I r2 testing, 2026-12-02). After server-granted XP, the server and HUD showed level 3 while the System Menu Character page showed level 1, XP 0 / 80. Not investigated or fixed. It belongs to the deferred System Menu pass (issue #36).
 
 ## Outstanding dependencies
