@@ -91,6 +91,8 @@ Implementer-reported summary:
 
 **Conditional acceptance follow-ups:** (1) physical MMB lock-on targeting; (2) CHAR-01 appearance on actual R15 at partial armor and equip/unequip, with approved underarmour/fallback assets; (3) two-client disconnect riposte-cleanup retest; (4) independent audit, including server security and zero-offensive-stamina invariants. No P0/P1 accepted and no waived test marked as passed.
 
+**Void Reaver collection (Blender only; no build, Studio or manifest change):** ARM-203 Void Reaver Set and WPN-203 Void Reaver Dagger (Assassin, Transcendent) combined Stage A + B geometry submitted 2026-12-02, **pending** director review; Stage C not started. Open director decisions D-1 (dagger handle section versus R15 hand depth) and D-2 (grip orientation). See `memory/PROJECT_CONTEXT.md` → Void Reaver combined Stage A+B.
+
 ## Current development phase
 
 Core Gameplay Alpha (gameplay-first pivot, approved 2026-12-02). Sequence (`api/issues.js`): CGA-03 shared combat (CGA-03A Rev 2.1 approved; consolidated DEV-01 #69 and CHAR-01 #73 authorized), CGA-04 Swordsman, CGA-05 remaining classes, CGA-06 loot / economy, CGA-07 progression, CGA-08 enemies / bosses, CGA-09 quests / dungeons, CGA-10 multiplayer / persistence, CGA-11 Alpha QA, CGA-12 resume world production after approval. Permanent map production is paused.

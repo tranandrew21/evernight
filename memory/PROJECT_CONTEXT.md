@@ -360,3 +360,30 @@ Director approved PR #93. Approved:
 - the documentation corrections.
 
 Approving the package does **not** approve the registry's CONFIRM or PENDING MERGE entries. Director decisions DEC-01 to DEC-17 (`STANDARDS_RECONCILIATION.md` §J) remain open, and PRs #75 and #85 remain separate reviews.
+
+## Void Reaver combined Stage A+B — ARM-203 and WPN-203 submitted (2026-12-02, pending director review)
+**Director authorization (2026-12-02):** simultaneous production of ARM-203 Void Reaver Set and WPN-203 Void Reaver Dagger (Assassin, Transcendent, dual wield) as one collection, combined Stage A + B, from the approved concept artwork. Stop before Stage C. EVN-EQP-STD-002 is binding (already registered by PR #93).
+
+**Asset Team report (implementer-reported; measured on a diagnostic instance of EVN-RIG-R15-r1):**
+- Rig: the official file was used through a strict T-pose modelling instance and a separate diagnostic instance; all 15 part sizes matched the rig data exactly; the source was never modified.
+- ARM-203: 16 meshes, 7,536 / 9,500 tris (largest: helmet 1,732 / 1,800), all manifold.
+  - Hood: rigid pointed cowl with a recessed enclosed face, seated Y visor, and a silver face lip and brow crest following the shell.
+  - Pauldrons: three stacked lames on a fitted mounting strap, with an upper-arm band.
+  - Supports are modelled throughout (straps, bands, backing plates, crystal housings).
+  - No inner-thigh geometry; 0 left/right leg contacts in 59 diagnostic poses.
+  - Strict T-pose: no helmet contact.
+  - Clean or near-clean: rest, head yaw, shoulder flexion, elbow to 90°, wrist rotation, hip extension, knee to 110°.
+- WPN-203: one mesh, 1,410 tris per dagger; 4.000 / 1.200 / 2.800, width 0.820, thickness 0.258 (verified).
+  - Attachments (mesh-local): Grip (0, 0.875, 0) orientation (0, 90, −180) derived from the R15 hand frame; TrailBase (0, −0.42, 0); TrailTip (0, −2.80, 0).
+  - The same mesh and Grip serve both hands, with no mirroring.
+- Combined: daggers clear of armour and body in 50 of 59 poses; equipped total 10,356 / 15,500 tris.
+- **R15 lesson:** in the strict T-pose the upper-arm end face sits at x 0.80, 0.21 from the head's side. Helmet half-width must stay below it, and nothing on the arm may rise above its rest top.
+
+**Open:**
+- **D-1:** the approved 1.20 handle section cannot clear the 1.07-deep R15 hand in the forward grip; with the guard 0.05 clear, the pommel sits 0.135 inside the hand.
+- **D-2:** forward grip versus a reverse-grip variant.
+- Concept-fidelity compromises forced by the R15 constraints (hood width, pauldron coverage).
+- Articulation records (hip tassets, elbow beyond 105°, extreme wrist poses).
+- Development dependencies: `dual_daggers` weapon type, off-hand mounting, attachment creation, underarmour delivery (CHAR-01).
+
+**Status: pending director review; Stage C not started.** No export, upload, Studio or integration. Assets, renders and detailed reports remain local.
