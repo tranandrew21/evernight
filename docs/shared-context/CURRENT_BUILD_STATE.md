@@ -48,6 +48,40 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 ## Pending approval
 
+**EVN-UID2-b01 r1: UI-D Rev 2.0 Arcane Manifestation, initial visual review** (shared System Menu framework + Character page; issue #100). **Submitted for director visual review. Not Checkpoint 1.** Implementer-reported, not independently verified.
+
+| Item | Value |
+|---|---|
+| Studio version | **v273** |
+| Script fingerprint | **`3cc51772`** (147 scripts: 3 new: `SystemMenu.ArcaneStyle`, `SystemMenu.MenuAudit`, `Pages.DetailedStatsPage`) |
+| Asset manifest | v2 `57516d18` (unchanged; no uploads: the UIA PNG files were not received) |
+| Recovery | v267 / `43aead40` (CGA-03B r3, director-accepted) |
+| State | Development switches saved off. Not published |
+
+Implementer-reported summary:
+- **Shell:** centred, 72 % × 76 % of the viewport (grows instead of shrinking text below a minimum size). Arcane frame with corner ornaments. **SYSTEM crest centred within 0.00 px** at every size (director amendment). No logo. No CanvasGroup (a blur source at fractional scale).
+- **Navigation:** six diamond sigils (Character, Inventory, Map, Quests, Social, Settings); only the selected one glows. Sub-pages per category; every UI-D v1 page is relocated (the Inventory, Map, Quests, Social and Settings content is unchanged until framework approval).
+- **Character page:**
+  - CHARACTER information (live data; "No class" until earned);
+  - live projection with rune ring, summoning circle, rising particles and pulse (reduced motion respected);
+  - EQUIPMENT: nine slots around a silhouette (Ring I / Ring II labels; D9 positions provisional);
+  - Detailed Stats sub-page.
+- **Fixes:** BUG-UI-002 (level and XP now read the HUD's live source). Text clipping is replaced by truncation in shared rows.
+- **Tests:**
+  - rendered-bounds audit 168 / 168 (24 sub-pages × 7 resolutions) and a 53-size resize sweep;
+  - real-key input (Tab, Backspace, P; 0.00 studs of movement while open);
+  - reduced motion;
+  - leak test (10 cycles, 0 leftovers);
+  - 60 FPS in Studio;
+  - regression 480 / 481, matching the Main Development baseline (the one failure is the known #86 residual C2-07b).
+- **Visual differences** from the concept come from missing assets (UIA-001 to UIA-014), Roblox limitations (no particles or bloom in ViewportFrames; fonts) and documented implementation choices (spec §9, D1–D15).
+- **Not verified:** physical controller, mobile, real devices.
+- **Evidence:** local `Development/Phase Reports/UI-D Rev 2.0 Arcane Manifestation/` (report, 9 screenshot sets, concept comparison); not published to this public repository.
+
+**CGA-03B r3** (v267 / `43aead40`) was director-accepted on 2026-12-03; see `memory/PROJECT_CONTEXT.md`.
+
+Earlier pending records:
+
 **EVN-CGA03B-b01 r3: CGA-03B Character Creation & Selection (target L2 Visually Complete).** **Submitted for final director acceptance (2026-12-03). Pending.** Implementer-reported, not independently verified. Built on the conditionally accepted CGA-03 CP2 baseline v239 / `7d0a1c70`. r2 (v264 / `6d6f6ab0`) was conditionally director-accepted for continued development; r3 is the authorized face cleanup on it. r1 (v259 / `87738318`) is superseded.
 
 | Item | Value |
@@ -143,7 +177,7 @@ Director authorized 2026-12-02: Main Development owns Studio for the consolidate
 ## Active UI development
 
 **UI-D Rev 2.0: Arcane Manifestation** (System Menu redesign; issue #100). The director authorized the initial implementation on 2026-12-03, subject to Studio ownership and the lock.
-- **Status:** **Studio transferred to UI Development on 2026-12-03** (director instruction; Main Development released at CGA-03B r3 / `43aead40`). Implementation of the initial visual review (shared framework + Character page) starts from a recovery save.
+- **Status:** Studio transferred to UI Development on 2026-12-03. **Initial visual review submitted** (EVN-UID2-b01 r1 / v273 / `3cc51772`; see Pending approval). Development stopped until the director reviews the shared framework.
 - **Specification and plan:** [`../ui-ux/UI-D_REV2_ARCANE_MANIFESTATION.md`](../ui-ux/UI-D_REV2_ARCANE_MANIFESTATION.md).
 - **First milestone:** initial visual review of the shared framework plus the Character page. This is not Checkpoint 1.
 - **Open before implementation:**

@@ -1,5 +1,7 @@
 # UI-D Rev 2.0: Arcane Manifestation (System Menu redesign)
 
+> **Implementation status (2026-12-03):** Studio was transferred to UI Development (PR #102). The initial visual review (Phases A + B: shared framework + Character page) is **submitted for director review** as **EVN-UID2-b01 r1 / v273 / `3cc51772`**. It uses native stand-ins for all UIA assets (none received), the provisional D9 slot positions, a centred crest (0.00 px) and the scoped overrides D1–D5. The table below records the plan as written before implementation.
+
 | Item | Value |
 |---|---|
 | Workstream | UI Development: **UI-D Rev 2.0, Arcane Manifestation** (issue #100) |

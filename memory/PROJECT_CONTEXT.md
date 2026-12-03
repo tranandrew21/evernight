@@ -455,3 +455,28 @@ The state was verified read-only before the transfer:
 UI Development takes a recovery save before its first edit. The scope is the initial visual review: the shared System Menu framework plus the Character page, then stop.
 
 Main Development must not edit Studio until the lock records a transfer back. CGA-03B r3 final acceptance follow-ups and CGA-04 remain with Main Development and are not authorized during this hold.
+
+## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
+UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.
+
+**Shell and navigation:**
+- Centred shell at 72 % × 76 % of the viewport; SYSTEM crest centred within 0.00 px.
+- Six diamond sigils with sub-pages; all UI-D v1 pages relocated.
+
+**Character page:**
+- Information panel, live projection effects, and nine equipment slots with Ring I / Ring II labels.
+- D9 slot positions provisional; Detailed Stats sub-page.
+- BUG-UI-002 fixed.
+
+**Implementer-reported tests:**
+- Audit 168/168 plus a 53-size sweep.
+- Real-key input and isolation; reduced motion; leak test.
+- 60 FPS in Studio.
+- Regression 480/481 (known #86 residual).
+
+**Open items:**
+- UIA PNG assets were not received, so all decorative art is native stand-ins.
+- Inventory, Map, Quests, Social and Settings content awaits framework approval.
+- D1–D15 await the director.
+
+This is a visual review milestone, not Checkpoint 1. UI Development holds Studio and has stopped pending review.
