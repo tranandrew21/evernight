@@ -398,3 +398,20 @@ The director asked whether preserving the player avatar caused the face and hair
   - the non-forkable head-asset warning is gone.
 - **Unchanged:** body, joints, armour and animation contracts.
 - **Tests:** 479 / 480 (only the intermittent #86 C2-07b fails). Visual evidence re-shot.
+
+## CGA-03B r2 conditional director acceptance
+Director accepts continued development on EVN-CGA03B-b01 r2 / v264 / 6d6f6ab0, implementer-reported 29/29 creator and 479/480 regression. Authorizes narrow cleanup replacing seven unverified Marketplace faces with verified compatible assets (default fallback if none). PR #96 stays pending until cleanup and final director approval; independent audit not waived. #98 appearance fix conditionally accepted, production helmet fit deferred to CGA-04; #86 remains open, live persistence/multiplayer CGA-10, cinematic polish deferred. Original clothing and quest-based class acquisition unchanged. No CGA-04 implementation authorized yet.
+
+## CGA-03B r3 final face cleanup submitted (2026-12-03)
+Main Development submitted **EVN-CGA03B-b01 r3 / v267 / `43aead40`** (144 scripts; manifest unchanged; no uploads) for final director acceptance. **Pending; implementer-reported.**
+
+- **Face whitelist:** the engine-bundled default face only.
+- **Why no replacements:**
+  - the seven r1/r2 faces are Roblox classic faces, off-sale and not public domain (economy API, 2026-12-03);
+  - Roblox no longer sells classic faces (only dynamic-head bundles, incompatible with the standardized classic head);
+  - the engine ships only the default face;
+  - Creator Store face decals are third-party re-uploads with unverifiable licensing.
+- **Saved data:** retired face indices 2–8 are reserved; stored values are repaired to the default and rejected at creation.
+- **Preserved:** classic head, layered hair, UI, clothing and classless creation.
+- **Tests:** Char03BTests 30 / 30; regression 480 / 481 (only the intermittent #86 C2-07b). #86 stays open in the combat backlog.
+- **Deferred:** production helmet fit to CGA-04.

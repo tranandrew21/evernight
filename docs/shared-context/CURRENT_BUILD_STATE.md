@@ -48,14 +48,14 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 ## Pending approval
 
-**EVN-CGA03B-b01 r2: CGA-03B Character Creation & Selection (target L2 Visually Complete).** **Submitted for director review (2026-12-03). Pending.** Implementer-reported, not independently verified. Built on the conditionally accepted CGA-03 CP2 baseline v239 / `7d0a1c70`. r2 supersedes r1 (v259 / `87738318`); see "r2 appearance correction" below.
+**EVN-CGA03B-b01 r3: CGA-03B Character Creation & Selection (target L2 Visually Complete).** **Submitted for final director acceptance (2026-12-03). Pending.** Implementer-reported, not independently verified. Built on the conditionally accepted CGA-03 CP2 baseline v239 / `7d0a1c70`. r2 (v264 / `6d6f6ab0`) was conditionally director-accepted for continued development; r3 is the authorized face cleanup on it. r1 (v259 / `87738318`) is superseded.
 
 | Item | Value |
 |---|---|
-| Studio version | **v264** |
-| Script fingerprint | **`6d6f6ab0`** (144 scripts) |
+| Studio version | **v267** |
+| Script fingerprint | **`43aead40`** (144 scripts) |
 | Asset manifest | v2 `57516d18` (unchanged; the curated hair library sits outside the manifest; no uploads) |
-| Recovery | v259 (r1); v243 (identical scripts to v239 / `7d0a1c70`) |
+| Recovery | v264 (r2); v259 (r1); v243 (identical scripts to v239 / `7d0a1c70`) |
 | State | Development switches saved off; entry flow on (`PlayerEntryEnabled`). Not published. No live persistence (session / mock only) |
 
 Implementer-reported summary:
@@ -68,7 +68,7 @@ Implementer-reported summary:
   - the server rejects a class in the create request, and new characters start classless (`unassigned` in combat, no class resource);
   - existing characters keep their classes;
   - a one-time, server-only class-grant hook is in place for the future Chapter 1 quest. The quest is **not** implemented.
-- **Curated free Roblox Marketplace hair** (delegated curation): 45 Roblox-created, free variants across 12 styles, plus None; layered accessories fitted to the rig's wrap cages (r2). **Faces escalated:** licensing of the seven Marketplace faces is unconfirmed.
+- **Curated free Roblox Marketplace hair** (delegated curation): 45 Roblox-created, free variants across 12 styles, plus None; layered accessories fitted to the rig's wrap cages (r2). **Faces (r3):** the engine default face only. The seven earlier Marketplace faces were off-sale Roblox classic faces with unverified licensing; no verified compatible alternative exists (Roblox no longer sells classic faces), so the director's default-face fallback applies. Retired face indices are reserved; stored values are repaired to the default.
 - **r2 appearance correction** (director-requested investigation; director approved F1, 2026-12-03):
   - *Investigation result:* the player's avatar was not the cause. Only the classic shirt and pants ids are read, and no HumanoidDescription is applied at runtime.
   - *Root causes:*
@@ -79,10 +79,10 @@ Implementer-reported summary:
 - **Clothing (CHAR-01):** original classic shirt and pants captured at creation and shown in previews and in the world. Default clothing is a fallback only. Incompatible accessories and body packages are not applied.
 - **Saved-location restore:** the last valid standing position is restored on spawn (bounds, walkable ground and core-clearance checks); otherwise the normal spawn is used.
 - **Session-only profiles:** when saving is unavailable, selection explains it and disables create / enter. A Studio-only development route remains.
-- **Tests:** **479 / 480** (character-creation suite 29 / 29, including the rig head contract); the one failure is the intermittent #86 test C2-07b. r1: 478 / 478. Existing tests were updated for the classless rule (justified in the local report). The #86 residual test C2-07b passed in this run but is intermittent; #86 stays open. Two-client suites not run (multiplayer deferred).
+- **Tests (r3):** **480 / 481** (character-creation suite 30 / 30, including the rig head contract and the default-face whitelist); the one failure is the intermittent #86 test C2-07b (#86 stays open in the combat backlog). r2: 479 / 480; r1: 478 / 478. Existing tests were updated for the classless rule (justified in the local report). The #86 residual test C2-07b passed in this run but is intermittent; #86 stays open. Two-client suites not run (multiplayer deferred).
 - **Performance (Studio client, simulated):** preview update 0.17 ms median.
 - **Visual evidence:** re-shot with 3D rendering active in r2: creator, selection, world entry and helmet hair modes.
-- **Limitations:** production helmets still need a visual fit check on the classic head when imported. There is no in-game route back to character selection in the approved UI. No approved Chapter 1 class-acquisition quest contract exists. Classless combat values are prototype fixtures.
+- **Limitations:** production helmet fit checks are deferred to CGA-04 (director, r3). There is no in-game route back to character selection in the approved UI. No approved Chapter 1 class-acquisition quest contract exists. Classless combat values are prototype fixtures.
 - **Deferred by director:** cinematic creation, class preview animations, multiplayer validation, production equipment (CGA-04).
 
 **EVN-CGA03-b02 r1: CGA-03 Shared Combat Engine, Checkpoint 2 (L2).** Conditionally director-accepted for development; not full L2 or final CGA-03 acceptance. Implementer-reported, not independently verified.
@@ -134,7 +134,7 @@ Core Gameplay Alpha (gameplay-first pivot, approved 2026-12-02). Sequence (`api/
 
 ## Active development — CGA-03B
 
-Director authorized CGA-03B Character Creation & Selection (2026-12-02) on the CP2 baseline v239 / `7d0a1c70`, with the amendment (reuse title and menu) and the binding class correction (2026-12-03). **Submitted for director review** as EVN-CGA03B-b01 r1 / v259 / `87738318`, then corrected as **r2 / v264 / `6d6f6ab0`** after the director-requested appearance investigation (see "Pending approval"). Main Development holds Studio; no further edits until the director decides.
+Director authorized CGA-03B Character Creation & Selection (2026-12-02) on the CP2 baseline v239 / `7d0a1c70`, with the amendment (reuse title and menu) and the binding class correction (2026-12-03). **Submitted for director review** as EVN-CGA03B-b01 r1 / v259 / `87738318`, then corrected as r2 / v264 / `6d6f6ab0` after the director-requested appearance investigation (conditionally accepted for continued development), then **r3 / v267 / `43aead40`** (face cleanup), submitted for final director acceptance (see "Pending approval"). Main Development holds Studio; no further edits until the director decides.
 
 ## CGA-03 (conditionally accepted; open gates)
 
