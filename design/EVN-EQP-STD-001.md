@@ -1,5 +1,9 @@
 # EVN-EQP-STD-001 — Equipment production standard
 Revision 1.1 — CGA-01 coordination, 2026-12-02. Rig stabilization and proposed armor architecture pending director approval.
+
+## Director clarification — rounded R15 head (2026-12-03)
+The Director confirms the character head changed from blocky to rounded. The rounded classic R15 head is the authoritative target for future asset fitting, not the obsolete blocky head proxy. This is a geometry change as well as the previously reported CGA-03B face/hair correction (r3 v267, fingerprint 43aead40). Development reports unchanged head dimensions, attachments, wrap cage, body proportions, joints and animation contracts; exact rounded mesh and Blender parity are not independently verified. Development must supply the current authoritative head/rig reference to Asset and Animation Production, with revision identification and fit evidence. Revalidate ARM-001 and ARM-002 helmets on non-destructive copies; use the rounded reference for ARM-003–006 hoods, masks and helmets. Hold new headwear fitting until reference synchronization; no automatic remodelling, source unlock, Guardian hold release, Studio edits or export authorized. Preserve prior checkpoints and record fit defects separately. This clarification does not grant final CGA-03B acceptance.
+
 ## Reference
 EVN-CGA01-b01 / Studio v165 / fingerprint 98b55758 (reported by Development). Standardized blocky R15, height 5.64 studs; armored clearance reference 6.20 studs. Supersedes 5.18–5.20-stud proxy. Do not scale weapons automatically. Await validated Blender rig with exact dimensions, skeleton/rest transforms, grip, armor, hip/back stow, helmet/hair attachments, clearance envelopes and scale/axes. Do not invent coordinates or finalize fit.
 ## Weapons
