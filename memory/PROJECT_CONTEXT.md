@@ -586,3 +586,48 @@ No ARM-001 revision and no animation change are authorized for them.
 **L-4:** EVN-RIG-R15-r1 is accepted for initial animation authoring. Visual validation of both body appearances and their equipment compatibility remains **pending** for integration testing; untested appearances are not verified.
 
 AN-SWD-001 Stage C r3 stays accepted for development, with its AN-POL-001 deferrals.
+
+## AN-LOC-002 default unarmed jog submitted 2026-12-02 (pending director review)
+
+Director-authorized under L-2 (run/jog is the default movement at 14 studs/s). Adapted from the approved AN-LOC-001B walk, which was duplicated into a separate working action. The approved walk and idle are untouched. The walk was **not** sped up.
+
+**Derived from EVN-RIG-R15-r1 at 14 studs/s:**
+- stance travel 1.9 studs, so 0.136 s ground contact;
+- **0.70 s cycle (42 frames at 60 fps)**, cadence 171 steps/min;
+- stride 9.8 studs per cycle (step 4.9), flight 0.214 s per step;
+- pelvis bob ±0.075.
+
+**Motion:**
+- 7° forward lean; pelvis yaw ±6° and roll ±3°; chest counter-rotation ±10°;
+- running arms (elbows 64–84°, swing ±21°);
+- hip flexion ≤ 65°, knee 23–106°;
+- loop boundary in mid-flight.
+
+**Validation:**
+- **translated at exactly 14 studs/s:** footprints exactly 4.9 studs apart; median contact slip 0.0003, maximum 0.018 studs (one 240 Hz sample at touchdown);
+- in place and seamless; no envelope flags;
+- walk→jog and idle→jog transitions compatible (difference mainly elbow bend), with blends to be set with Development.
+
+**New for the deferred polish backlog:**
+- bare thigh ↔ upper torso 0.14 at jogging hip flexion (R15 short-pelvis geometry);
+- tunic skirt / belt ↔ thighs up to 0.32 (the deferred L-3 item, larger at running hip flexion).
+
+ARM-001 is not modified.
+
+**Integrity:** 62/62 locked sources unchanged. No sprint, export, upload, Studio or speed change.
+
+**Decisions requested:**
+- J-1: approve the jog baseline;
+- J-2: backlog LOC2-01 / LOC2-02.
+
+**Status: pending director review.**
+
+## AN-LOC-002 default jog director-approved 2026-12-03
+
+The director approved J-1 and J-2 on PR #95.
+
+**J-1:** `AN-LOC-002_UnarmedJog` (0.70 s cycle, 171 steps/min, 9.8-stud stride at 14 studs/s) is the **director-approved default 14 studs/s development baseline**. The approved source and a verified approval checkpoint are preserved locally.
+
+**J-2:** LOC2-01 (bare thigh ↔ upper torso 0.14) and LOC2-02 (tunic skirt / belt ↔ thighs up to 0.32) join the **deferred equipment and locomotion polish backlog** as nonblocking defects. They are not resolved. ARM-001 is not modified.
+
+The same authorization started AN-LOC-003 (unarmed sprint at 24 studs/s), reusing the approved jog as its foundation.
