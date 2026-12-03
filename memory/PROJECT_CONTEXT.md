@@ -612,3 +612,15 @@ Existing violations are recorded without reopening anything: ARM-001 (front + ba
 
 **Status: r7 pending director review; Stage C not started.**
 
+## ARM-203 Stage B r8 — ridged shoulder cap wrapped to the breastplate (2026-12-03, pending director review)
+**Director decision (2026-12-03):** the pauldrons are wrapped round the shoulder so they look continuous with the breastplate, the flat black slab on top is removed, and the shoulder design continues a little upward.
+
+**Implementation (implementer-reported):**
+- **Cap:** the flat top plate and chevron slab are removed. The top lame continues into an angular ridged cap (silver ridge) rising to 4.525 toward the outside.
+- **Connection:** the cap reaches inward to x 1.045, meeting the breastplate's roll edge. The shoulder articulates, so the pauldron stays a separate rigid part and the connection is visual.
+- **T-pose:** the ridge height follows the strict T-pose hood-clearance curve; no helmet contact.
+- **Arm raise:** grazes with the breastplate up to 0.042 (abduction 30, landing, slashes), the cost of the inward wrap.
+- 9,444 / 9,500 tris. WPN-203 50/59 unchanged. r7 is preserved.
+
+**Status: r8 pending director review; Stage C not started.**
+

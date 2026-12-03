@@ -18,9 +18,9 @@ ARM-001–006 concept stage; final fit blocked. Proposed rigid modular 3D geomet
 
 ### ARM-203 Void Reaver Set (Assassin, Transcendent)
 
-- Combined Stage A + B geometry with WPN-203 submitted 2026-12-02; Stage B r1 not approved, r2 rejected, r3 + r3.1 reviewed (targeted refinement requested); r4 geometry refinement; breastplate reconstruction r5 (unified continuous torso shell, EVN-EQP-STD-002 Rev 1.2); final geometry refinement r6; **r7 belt attachment (one Chest item: breastplate + 360 deg belt as two rigid parts) submitted 2026-12-03, pending** director review; Stage C not started.
+- Combined Stage A + B geometry with WPN-203 submitted 2026-12-02; Stage B r1 not approved, r2 rejected, r3 + r3.1 reviewed (targeted refinement requested); r4 geometry refinement; breastplate reconstruction r5 (unified continuous torso shell, EVN-EQP-STD-002 Rev 1.2); final geometry refinement r6; r7 belt attachment (one Chest item: breastplate + 360 deg belt as two rigid parts); **r8 ridged shoulder cap submitted 2026-12-03, pending** director review; Stage C not started.
 - **Director exception (2026-12-03):** fitted torso side armour for ARM-203 overrides the zero-clearance rule above; the concealed at-rest overlaps with the arms (≤ 0.031) are recorded.
-- Budget 9,500 tris (≤ 1,800 per piece); Stage B r7 16 meshes (hood + full fitted mask shell; unified breastplate including the back and top; 360 deg belt), 9,496 tris; slots Helmet / Chest / Gloves / Legs / Boots; shared 2048 master / 1024 runtime atlas planned.
+- Budget 9,500 tris (≤ 1,800 per piece); Stage B r7 16 meshes (hood + full fitted mask shell; unified breastplate including the back and top; 360 deg belt), 9,444 tris; slots Helmet / Chest / Gloves / Legs / Boots; shared 2048 master / 1024 runtime atlas planned.
 - Built to [EVN-EQP-STD-002](EVN-EQP-STD-002.md) (supported, connected construction) and the strict T-pose rules; no inner-thigh geometry; strict T-pose with no helmet contact.
 - Colour variants VOID_PURPLE (default), CRIMSON_SHADOW, AZURE_REAVER, SOLAR_ECLIPSE share geometry and UVs (proposed values; Stage C).
 
