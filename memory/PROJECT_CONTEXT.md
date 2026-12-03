@@ -600,3 +600,15 @@ Existing violations are recorded without reopening anything: ARM-001 (front + ba
 
 **Status: r6 pending director review; Stage C not started.**
 
+## ARM-203 Stage B r7 — belt attached to the breastplate, one Chest item (2026-12-03, pending director review)
+**Director decision (2026-12-03):** the belt attaches to the chestplate with a 360-degree wrap; the two will eventually be one item.
+
+**Implementation (implementer-reported):**
+- **Item structure:** one Chest-slot item made of two rigid parts: the breastplate (UpperTorso) and the belt (LowerTorso). The waist is an articulating joint, so the meshes are not fused (EVN-EQP-STD-001; EVN-EQP-STD-002 Rev 1.2).
+- **Belt:** rebuilt as a continuous 360-degree shell (same rounded footprint and 0.030 thickness as the breastplate) with buckle, keepers and gems seated on it. This clears its Rev 1.2 violation.
+- **Attachment:** the breastplate shell continues into a skirt that flares over the belt top on front / back (flush on the arm-contact sides), with a 0.010 articulation seam hidden by the flare.
+- **Waist articulation:** breastplate ↔ belt in torso lean −0.020 (r6 −0.018); no torso-twist contact. Belt ↔ resting forearm −0.031 under C-1.
+- 9,496 / 9,500 tris. WPN-203 50/59 unchanged. r6 is preserved.
+
+**Status: r7 pending director review; Stage C not started.**
+

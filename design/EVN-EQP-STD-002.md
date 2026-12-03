@@ -81,5 +81,5 @@ Registered by the Director as a permanent extension of this standard (ARM-203 St
 |---|---|---|
 | ARM-001 Swordsman Recruit Set | Approved, locked | Breastplate is a front plate plus a separate back plate (torso sides left as underarmour). Deferred revision item |
 | ARM-002 Guardian Recruit Set Rev 2.0 | Stage B under Director hold | Separate front chest plates and back plate; front-only greave plates. Recorded with the existing hold |
-| ARM-203 Void Reaver Set | In Stage B review | Breastplate **rebuilt to this rule in r5**. Still panel-built: belt (front / back belt with corner wraps and side panels) and leg guards (separate shin, outer and calf plates joined by bands). Recorded for a Director-directed revision; not changed in r5 |
+| ARM-203 Void Reaver Set | In Stage B review | Breastplate **rebuilt to this rule in r5**, belt **rebuilt in r7** (continuous 360 deg shell; attached to the breastplate as one Chest item of two rigid parts). Still panel-built: leg guards (separate shin, outer and calf plates joined by bands). Recorded for a Director-directed revision |
 | Weapons (WPN-001, WPN-002, WPN-203) | — | Not applicable (no body-wrapping shells) |
