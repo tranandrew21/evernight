@@ -1,6 +1,6 @@
 # Evernight: instructions for every Claude session
 
-This repository (`tranandrew21/evernight`, branch `main`) is the **single source of truth** for Evernight. Conversation history, local folders and the Obsidian Command Center are not authoritative. Obsidian is optional and never required.
+This repository (`tranandrew21/evernight`, branch `main`) is the **single source of truth** for Evernight and its shared synchronization and version-control layer. Conversation history and local folders are not authoritative. The director's Obsidian vault (Evernight Nexus) is the primary project brain for reading and navigation. It is mirrored automatically from this repository; see [Documentation workflow](#documentation-workflow-obsidian).
 
 ## Before any implementation
 
@@ -23,7 +23,7 @@ This repository (`tranandrew21/evernight`, branch `main`) is the **single source
 2. Canonical documents in the index.
 3. Command Center app content.
 4. Issue proposals.
-5. Local or Obsidian mirrors.
+5. Local files and hand-written Obsidian content. Synchronized vault notes are copies of items 1–4, not a separate source.
 
 ## Selective retrieval
 
@@ -35,7 +35,7 @@ Role-specific and section-specific retrieval is permitted and is the default. It
   - A local read-only copy of this repository may be used only while it is fresh: synchronized within the last 10 minutes, at the current `main` commit for the files you read.
   - Otherwise read from GitHub directly.
   - Freshness is not director approval. Record the commit SHA you read.
-- **Never current state:** Obsidian or vault copies (including `Sources/` snapshots) and `memory/HANDOFF.md`.
+- **Never current state:** the vault's `Sources/` snapshots, hand-written vault notes, and `memory/HANDOFF.md`. Synchronized vault notes (those with an `evernight_id`) are current only when their `source_commit` matches `main`. Read GitHub or the fresh cache for implementation.
 - **Not loaded by default:**
   - `index.html` in full: read single tabs such as `section#combatBible`;
   - `memory/PROJECT_CONTEXT.md` in full: read entries by heading, newest first;
@@ -73,6 +73,16 @@ When a value is missing, hide or stub the feature behind a documented contract a
 - UI must be responsive across the desktop resolution set. Use the existing `UI.Theme` / `UI.Components` / `UI.Motion` framework.
 - Every checkpoint needs regression results (passed / total), screenshot evidence, and simulated tests labelled as such.
 - No session approves its own work. Builds stay **pending** until a director decision is recorded.
+
+## Documentation workflow (Obsidian)
+
+Every agent follows the same workflow, so the vault stays a complete, current picture of development.
+
+- **The flow is one way: GitHub → Obsidian.** A synchronizer on the director's PC mirrors this repository into the vault at sign-in and every five minutes. It covers issues and pull requests (with comments), the roadmap, build state, the development lock, standards, director decisions, design bibles, balance data, lore, UI and asset specifications, and an index of local validation records. Nothing flows back automatically.
+- **Make every documentation change here**, through issues or a branch and pull request, never only in the vault. The vault shows the change within five minutes.
+- **Never edit the managed blocks** (`<!-- evernight-sync:begin -->` … `<!-- evernight-sync:end -->`) in vault notes. Edits inside them are reported as conflicts and not saved. Personal annotations go outside the blocks.
+- **Record things where the sync can find them.** [`DEVELOPMENT_STANDARDS.md`](docs/shared-context/DEVELOPMENT_STANDARDS.md#documentation-records-and-obsidian-synchronization) gives the conventions.
+- **Keep confidential material out of this public repository.** That covers local reports, evidence, Studio or asset IDs and credentials. The vault indexes local records by link only.
 
 ## After a checkpoint
 
