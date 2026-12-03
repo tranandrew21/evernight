@@ -361,6 +361,12 @@ Director approved PR #93. Approved:
 
 Approving the package does **not** approve the registry's CONFIRM or PENDING MERGE entries. Director decisions DEC-01 to DEC-17 (`STANDARDS_RECONCILIATION.md` §J) remain open, and PRs #75 and #85 remain separate reviews.
 
+## CGA-03B character creation design — CC-D01
+Director approved Option B: cinematic character creator with live 3D preview, atmospheric chamber, smooth camera transitions and class previews. Separate from Chapter 1 System awakening. Design approval only; no Studio implementation, production equipment import, or new assignment authorized. CC-D02 character slots and selection pending director decision.
+
+## CC-D01 revised — simplified character creator
+Director supersedes cinematic CC-D01 Option B for current production: regular functional character creator matching existing approved UI already available to Development Claude. Defer cinematic polish. Reuse existing character/slot systems; no new slot count or monetization decision. Preserve approved appearance/clothing and six-class contracts. No permanent world changes. Scope simplification approved; implementation dispatch to follow.
+
 ## Void Reaver combined Stage A+B — ARM-203 and WPN-203 submitted (2026-12-02, pending director review)
 **Director authorization (2026-12-02):** simultaneous production of ARM-203 Void Reaver Set and WPN-203 Void Reaver Dagger (Assassin, Transcendent, dual wield) as one collection, combined Stage A + B, from the approved concept artwork. Stop before Stage C. EVN-EQP-STD-002 is binding (already registered by PR #93).
 
@@ -387,3 +393,26 @@ Approving the package does **not** approve the registry's CONFIRM or PENDING MER
 - Development dependencies: `dual_daggers` weapon type, off-hand mounting, attachment creation, underarmour delivery (CHAR-01).
 
 **Status: pending director review; Stage C not started.** No export, upload, Studio or integration. Assets, renders and detailed reports remain local.
+
+## ARM-203 Stage B revision r2 + 360° equipment design continuity (2026-12-02, pending director review)
+**Director decisions (2026-12-02):**
+- ARM-203 Stage B r1 **not approved**. A geometry-only revision was ordered: continuous arm energy bands; torso side armour connecting front and rear; leg bands around the leg components with developed side and rear surfaces; sculpted, angular, layered pauldron upper surfaces; hood rebuilt without the conical peak (natural swept-back silhouette); a distinct fitted mask; no trim clipping or burying; concept fidelity through geometry. Budgets and source revisions preserved. Stop before Stage C.
+- New permanent **360° equipment design continuity** extension of EVN-EQP-STD-002 for all future equipment (`design/EVN-EQP-STD-002.md` Rev 1.1). Existing violations are deferred revisions only.
+
+**Asset Team report (implementer-reported; diagnostic instance of EVN-RIG-R15-r1):**
+- r2 geometry: 17 meshes (new separate fitted mask), 9,396 / 9,500 tris, all manifold.
+  - Hood: a real front opening with an integral raised rim; swept-back crown.
+  - Bands and channels: continuous round the front, outer face and back, with finished caps at the zero-clearance faces.
+  - Torso: corner wraps.
+  - Legs: outer shin, calf and rear thigh plates.
+  - Pauldrons: keeled lames with a chevron upper cap.
+- Results: rest clean; strict T-pose with no helmet contact; elbow improved; knee clean to 90° (110° graze −0.065); 0 cross-leg contacts; WPN-203 clear in 50 of 59 poses. r1 preserved unchanged.
+
+**Open (stricter reading followed):**
+- **C-1:** torso side plates versus the approved zero-clearance rule (arms touch the torso sides at 0.000).
+- **C-2:** leg bands end at the inner face (EQP-04; legs 0.0049 apart).
+- **C-3:** the pauldron upper surface can rise only about 0.05 under the strict T-pose / helmet rule.
+- WPN-203 D-1 and D-2 remain open.
+
+**Status: pending director review; Stage C not started.** No export, upload or Studio. Assets and reports remain local.
+

@@ -91,7 +91,7 @@ Implementer-reported summary:
 
 **Conditional acceptance follow-ups:** (1) physical MMB lock-on targeting; (2) CHAR-01 appearance on actual R15 at partial armor and equip/unequip, with approved underarmour/fallback assets; (3) two-client disconnect riposte-cleanup retest; (4) independent audit, including server security and zero-offensive-stamina invariants. No P0/P1 accepted and no waived test marked as passed.
 
-**Void Reaver collection (Blender only; no build, Studio or manifest change):** ARM-203 Void Reaver Set and WPN-203 Void Reaver Dagger (Assassin, Transcendent) combined Stage A + B geometry submitted 2026-12-02, **pending** director review; Stage C not started. Open director decisions D-1 (dagger handle section versus R15 hand depth) and D-2 (grip orientation). See `memory/PROJECT_CONTEXT.md` → Void Reaver combined Stage A+B.
+**Void Reaver collection (Blender only; no build, Studio or manifest change):** ARM-203 Void Reaver Set and WPN-203 Void Reaver Dagger (Assassin, Transcendent) combined Stage A + B geometry submitted 2026-12-02. ARM-203 Stage B r1 not approved; **revision r2 submitted 2026-12-02, pending** director review; Stage C not started. Open director decisions: D-1 (dagger handle section versus R15 hand depth), D-2 (grip orientation), C-1 to C-3 (ARM-203 torso sides, inner-leg band caps and pauldron height versus approved R15 zero-clearance and strict T-pose rules). See `memory/PROJECT_CONTEXT.md` → Void Reaver combined Stage A+B.
 
 ## Current development phase
 

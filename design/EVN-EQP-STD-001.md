@@ -18,8 +18,8 @@ ARM-001–006 concept stage; final fit blocked. Proposed rigid modular 3D geomet
 
 ### ARM-203 Void Reaver Set (Assassin, Transcendent)
 
-- Combined Stage A + B geometry with WPN-203 submitted 2026-12-02, **pending** director review; Stage C not started.
-- Budget 9,500 tris (≤ 1,800 per piece); Stage B 16 meshes, 7,536 tris; slots Helmet / Chest / Gloves / Legs / Boots; shared 2048 master / 1024 runtime atlas planned.
+- Combined Stage A + B geometry with WPN-203 submitted 2026-12-02; Stage B r1 not approved; **Stage B revision r2 submitted 2026-12-02, pending** director review; Stage C not started.
+- Budget 9,500 tris (≤ 1,800 per piece); Stage B r2 17 meshes (separate fitted mask), 9,396 tris; slots Helmet / Chest / Gloves / Legs / Boots; shared 2048 master / 1024 runtime atlas planned.
 - Built to [EVN-EQP-STD-002](EVN-EQP-STD-002.md) (supported, connected construction) and the strict T-pose rules; no inner-thigh geometry; strict T-pose with no helmet contact.
 - Colour variants VOID_PURPLE (default), CRIMSON_SHADOW, AZURE_REAVER, SOLAR_ECLIPSE share geometry and UVs (proposed values; Stage C).
 

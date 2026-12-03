@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Revision | 1.0 (2026-12-02) |
+| Revision | 1.1 (2026-12-02): adds §360° equipment design continuity (Director, ARM-203 Stage B revision; pending review in PR #94) |
 | Status | **Director-approved permanent standard** (EVN-STD-AI-001 §6.3; PR #93, 2026-12-02) |
 | Applies to | Weapons and Armor (concept handoff, Stage B geometry, Stage C refinement, QA); Independent QA |
 | Depends on | EVN-RIG-R15-r1; [EVN-EQP-STD-001](EVN-EQP-STD-001.md) (equipment production, joint rules); the armour production standard of 2026-12-02 (registry EQP-04) |
@@ -51,3 +51,14 @@ Unsupported floating geometry fails visual QA, whatever the collision metrics sa
 ## Existing assets
 
 Previously approved armour is **not** modified automatically. Violations found in approved sets are recorded as future revision items in the asset's defect register (ARM-001, ARM-002 and later).
+
+## Extension: 360° equipment design continuity (Rev 1.1, Director 2026-12-02)
+
+Registered by the Director as a permanent extension of this standard. It applies to **all future equipment**, armour and weapons alike.
+
+- **Intentional construction on every side.** Front, side, rear and upper surfaces are all deliberately designed. No unfinished side or rear surfaces.
+- **Continuity.** Circumferential metallic bands and continuous energy channels keep consistent thickness, alignment and continuity, with no abrupt termination.
+- **Trim.** Decorative trim follows the underlying geometry without clipping, burying or varying in thickness.
+- **Permitted exceptions.** Intentional asymmetry and deliberate termination points are allowed when an approved design supports them, including the zero-clearance faces of the standardized R15 (inner legs, arm ↔ torso contact faces), where EQP-04 and EVN-EQP-STD-001 require armour to stop. Terminations there are finished caps.
+- **Evidence.** Front, side, rear and upper views of each component; band and channel continuity views; trim clearance close-ups.
+- **Existing assets.** Violations in approved or held assets are recorded as deferred revisions and never reopened automatically: ARM-001, WPN-001 and WPN-002 are not yet audited; ARM-002 items stay under the existing Director hold.
