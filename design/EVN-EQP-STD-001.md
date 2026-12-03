@@ -33,7 +33,7 @@ ARM-001–006 concept stage; final fit blocked. Proposed rigid modular 3D geomet
   - Directional fabric patterns projected per face plane.
   - Bake margin below half the minimum UV island gap.
   - Palette and PBR ranges validated from the baked maps.
-- **Gloves.** No independent glove slot. The glove look is a body-texture appearance. Reconciling the equipment schema (`design/CORE_GAMEPLAY_SYSTEMS.md` still lists gloves) is a **pending Development task**, not an asset-production blocker.
+- **Hands / Gloves (director amendment 2026-12-02).** Retain the existing Gloves equipment slot as the single Hands category for gloves, gauntlets and bracers. Preserve the existing schema key and slot count; ARM-001 bracers occupy this slot, with the approved glove body texture unchanged. Development must verify item/icon mapping before registration (#52). No additional slot or locked asset revision authorized.
 - **Inventory icons.**
   - Follow Development's EVN-ICON-r1 master standard: 512 × 512 transparent PNG; fixed orthographic three-quarter framing and three-point lighting; nothing baked in.
   - Render from the approved models only.
@@ -41,5 +41,5 @@ ARM-001–006 concept stage; final fit blocked. Proposed rigid modular 3D geomet
   - No AI-generated replacement artwork.
   - One icon per actual approved inventory item.
 ## Production roadmap
-A concept approval; B modeling/texturing; C standardized rig compatibility; D final weapon approval; E combat design approval (CGA-03A); F combat prototype validation; G animation specifications; H production animations; I armor compatibility; J Roblox combat integration; K gameplay approval. Existing WPN-001 internal Stage C means materials, not roadmap gate C. Continue approved sword work only; no environment restart, production combat animations, import or publication without approval. Swordsman first reference implementation.
+A concept approval; B modeling/texturing; C standardized rig compatibility; D final weapon approval; E combat design approval (CGA-03A; COMBAT-001 Rev 2.1 director-approved 2026-12-02); F combat prototype validation; G animation specifications; H production animations; I armor compatibility; J Roblox combat integration; K gameplay approval. Existing WPN-001 internal Stage C means materials, not roadmap gate C. Continue approved sword work only; no environment restart, production combat animations, import or publication without approval. Swordsman first reference implementation.
 Track separately concept approved, model completed, texture completed, rig compatibility verified, final asset approved, animation completed, Roblox integrated, gameplay validated. Preserve source checkpoints; deliver blend, FBX after authorized export, textures, manifest, previews and QA report. Asset team owns models/appearance and future approved animations; Development owns rig, equipment system, animation playback, combat, hit/damage validation and integration. Both use same approved rig. Master gameplay roadmap remains authoritative.
