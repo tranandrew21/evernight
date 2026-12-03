@@ -301,3 +301,5 @@ Work stopped for director review. Checkpoint 1 subsequently received **condition
 Director reports MMB targeting works; basic real-input check passed by director, polish and edge-case validation remain. Dodge into enemy climbs over enemy; targeted collision correction required. F8 console did not open for director; verify both Studio attributes and input initialization. Director requests default shirt/pants; fallback approved in principle, universal replacement versus original-clothing preservation requires clarification. No independent verification or final acceptance.
 
 Director follow-up: F8 console activation now works in personal Studio playtest. Supersedes earlier activation concern; remaining DEV-01 acceptance and independent security verification still open.
+
+Director playtest defect #88: attack input with no weapon in hand triggers attack and VFX. Correct client prediction and server weapon/stance validation in CGA-03 CP2; damage and exact stance reproduction unverified. No unarmed combat or auto-draw scope expansion.
