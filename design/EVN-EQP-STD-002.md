@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Revision | 1.1 (2026-12-02): adds §360° equipment design continuity (Director, ARM-203 Stage B revision; pending review in PR #94) |
+| Revision | 1.2 (2026-12-03): adds §Unified Armor Shell Construction (Director, ARM-203 Stage B breastplate reconstruction). 1.1 (2026-12-02): adds §360° equipment design continuity. Both pending review in PR #94 |
 | Status | **Director-approved permanent standard** (EVN-STD-AI-001 §6.3; PR #93, 2026-12-02) |
 | Applies to | Weapons and Armor (concept handoff, Stage B geometry, Stage C refinement, QA); Independent QA |
 | Depends on | EVN-RIG-R15-r1; [EVN-EQP-STD-001](EVN-EQP-STD-001.md) (equipment production, joint rules); the armour production standard of 2026-12-02 (registry EQP-04) |
@@ -62,3 +62,24 @@ Registered by the Director as a permanent extension of this standard. It applies
 - **Permitted exceptions.** Intentional asymmetry and deliberate termination points are allowed when an approved design supports them, including the zero-clearance faces of the standardized R15 (inner legs, arm ↔ torso contact faces), where EQP-04 and EVN-EQP-STD-001 require armour to stop. Terminations there are finished caps.
 - **Evidence.** Front, side, rear and upper views of each component; band and channel continuity views; trim clearance close-ups.
 - **Existing assets.** Violations in approved or held assets are recorded as deferred revisions and never reopened automatically: ARM-001, WPN-001 and WPN-002 are not yet audited; ARM-002 items stay under the existing Director hold.
+
+## Extension: Unified Armor Shell Construction (Rev 1.2, Director 2026-12-03)
+
+Registered by the Director as a permanent extension of this standard (ARM-203 Stage B breastplate reconstruction). It applies to **future breastplates, helmets, vambraces, greaves and every other armour component that wraps a body region**.
+
+- **Continuous primary shell.** Primary armour shells use continuous, fitted geometry round their intended body region: one connected, closed surface with real topology, not a set of plates that happen to meet.
+- **No panel construction.** Circumferential armour is never built from disconnected front, rear and side panels.
+- **Supported decoration.** Decorative plates and trim sit on the underlying shell and are physically supported by it (seated into it, never floating above it). They are layers on the shell, not the shell's construction.
+- **Quality of the shell.** Consistent thickness, clean (rounded or deliberately angular) corner transitions and complete surface coverage of the region.
+- **Joining is not enough.** Joining disconnected meshes into one object does not satisfy this requirement; the underlying topology must be continuous.
+- **Articulation.** Independently articulating body regions stay separate pieces (for example UpperTorso breastplate and LowerTorso belt; upper arm and forearm), as §Limits of the rule and EVN-EQP-STD-001 already require.
+- **Zero-clearance faces.** Where the shell crosses a zero-clearance face of the standardized R15 (arm ↔ torso sides), it keeps its constant thickness only where a Director exception allows armour there (ARM-203 C-1), and raised decoration on that face is kept flush. Inner-leg faces still follow EQP-04 (finished terminations).
+- **Evidence.** Isolated views of the shell, wireframe of the primary shell alone (showing one connected component), side and corner close-ups, and articulation results for the neighbouring regions.
+- **Existing assets.** Recorded below and never reopened automatically.
+
+| Asset | Status | Recorded violation |
+|---|---|---|
+| ARM-001 Swordsman Recruit Set | Approved, locked | Breastplate is a front plate plus a separate back plate (torso sides left as underarmour). Deferred revision item |
+| ARM-002 Guardian Recruit Set Rev 2.0 | Stage B under Director hold | Separate front chest plates and back plate; front-only greave plates. Recorded with the existing hold |
+| ARM-203 Void Reaver Set | In Stage B review | Breastplate **rebuilt to this rule in r5**. Still panel-built: belt (front / back belt with corner wraps and side panels) and leg guards (separate shin, outer and calf plates joined by bands). Recorded for a Director-directed revision; not changed in r5 |
+| Weapons (WPN-001, WPN-002, WPN-203) | — | Not applicable (no body-wrapping shells) |

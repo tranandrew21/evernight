@@ -464,3 +464,37 @@ Director accepts continued development on EVN-CGA03B-b01 r2 / v264 / 6d6f6ab0, i
 
 **Status: r4 pending director review; Stage C not started.**
 
+## ARM-203 Stage B r5 — breastplate reconstruction + EVN-EQP-STD-002 Rev 1.2 (2026-12-03, pending director review)
+**Director decision (2026-12-03):** the ARM-203 breastplate is to be rebuilt as one continuous, connected armour shell round the torso, replacing the separate front, rear and side foundation plates. Requirements:
+- the existing angular design is carried round the torso with continuous metallic trim;
+- the chest crystal and the design identity are kept;
+- decorative layers are built on the shell;
+- upper / lower torso articulation is preserved;
+- joining the existing objects does not count.
+
+**New permanent standard (Director-mandated):** EVN-EQP-STD-002 Rev 1.2, **Unified Armor Shell Construction**:
+- primary armour shells (breastplates, helmets, vambraces, greaves and similar) use continuous fitted geometry round their body region, never disconnected front / rear / side panels;
+- decoration is supported by the shell;
+- the shell has consistent thickness, clean corners and full coverage;
+- joining meshes does not satisfy the rule;
+- independently articulating regions stay separate.
+
+Existing violations are recorded without reopening anything: ARM-001 (front + back plates), ARM-002 Rev 2.0 (held), and the ARM-203 belt and leg guards.
+
+**Asset Team report (implementer-reported):**
+- The UpperTorso armour is now one closed shell (24 points round the torso, 1 connected component, constant 0.030, true corner arcs, continuous silver top border and rim edges).
+- Pectorals, V plates, trims, crystal, gorget, back plates and hood mantle are rebuilt seated on the shell.
+- The 3.62 / 3.12 silver lines are carried continuously front → side → back; they are flush on the arm-contact side face.
+- The Backplate object is merged (16 meshes).
+- 9,480 / 9,500 tris. WPN-203 50/59 unchanged.
+- Against the r4 plates in the same poses:
+  - belt contacts improve (−0.027 → −0.018);
+  - the slash upper-arm contact (−0.373) is gone;
+  - resting arm overlap −0.033 (was −0.031);
+  - head-up hood contact −0.066 (was −0.056);
+  - shoulder flexion 170 −0.031 (was −0.022).
+- Pauldron topology was trimmed for budget with zero surface change.
+- r4 is preserved.
+
+**Status: r5 pending director review; Stage C not started.**
+
