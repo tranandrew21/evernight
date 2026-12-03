@@ -308,3 +308,6 @@ Director playtest defect #89: repeated overhead swing interrupts normal combo, e
 
 ## Character creation — Marketplace asset direction
 Director authorizes using curated free Roblox Marketplace hair and face assets instead of custom modeling. Verify in-experience usage permissions, availability, moderation, R15 compatibility and helmet clearance before integration. Use server-approved asset ID whitelist; no arbitrary asset imports. Proposed initial 16 hairstyles and 12 faces, recoloring only where supported; counts and specific assets not approved. Existing clothing-preservation contract remains pending explicit clarification; default civilian shirt/pants fallback. No purchase, upload or Studio implementation authorized by this design decision.
+
+## Binding director clarification — CHAR-01 clothing
+Director explicitly reconfirms CHAR-01 clothing policy: preserve player's original classic Roblox shirt/pants at character creation and whenever corresponding armor is absent; armor substitutes compatible underarmour and unequip restores original clothing. Default Evernight civilian clothing is fallback only. Remove interfering external accessories, layered clothing and incompatible body packages; curated approved Marketplace hair/faces allowed. This resolves all earlier pending clothing clarification statements and supersedes any default-outfit-only proposal.
