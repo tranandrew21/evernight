@@ -29,7 +29,7 @@ None.
 
 ## Current development phase
 
-Core Gameplay Alpha (gameplay-first pivot, approved 2026-12-02). Sequence (`api/issues.js`): CGA-03 shared combat (CGA-03A Combat Design Bible first), CGA-04 Swordsman, CGA-05 remaining classes, CGA-06 loot / economy, CGA-07 progression, CGA-08 enemies / bosses, CGA-09 quests / dungeons, CGA-10 multiplayer / persistence, CGA-11 Alpha QA, CGA-12 resume world production after approval. Permanent map production is paused.
+Core Gameplay Alpha (gameplay-first pivot, approved 2026-12-02). Sequence (`api/issues.js`): CGA-03 shared combat (CGA-03A design complete in Command Center; verify remaining source details before implementation), CGA-04 Swordsman, CGA-05 remaining classes, CGA-06 loot / economy, CGA-07 progression, CGA-08 enemies / bosses, CGA-09 quests / dungeons, CGA-10 multiplayer / persistence, CGA-11 Alpha QA, CGA-12 resume world production after approval. Permanent map production is paused.
 
 ## Active UI development
 
@@ -43,10 +43,10 @@ Core Gameplay Alpha (gameplay-first pivot, approved 2026-12-02). Sequence (`api/
 ## Outstanding dependencies
 
 See [`MISSING_DOCUMENTATION.md`](MISSING_DOCUMENTATION.md). The ones blocking active work:
-- Class abilities, hotbar capacity, class resources, Awakening state: block UI-I HUD-08 and CGA-04.
-- Status effects: block UI-I HUD-02.
-- XP curve and level cap: progression (CGA-07).
-- Consumable effects and cooldowns: UI-I HUD-09.
+- Combat Bible Rev 2.0 records five starter classes, four active skills plus ultimate, and class resources. Reconcile earlier HUD decisions; full ability contracts, runtime systems and Awakening mechanics remain pending.
+- Status effect types recorded; exact rules and runtime integration remain pending.
+- XP curve and level cap implemented as development values, not approved final balance (CGA-07).
+- Consumable baselines recorded but provisional; Z/C versus prior Z/X/C HUD conflict requires reconciliation.
 
 ## Approved checkpoint history
 
