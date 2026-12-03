@@ -127,9 +127,20 @@ Sources: `memory/CHARACTER_DESIGN.md` (the six classes); Command Center → Clas
 
 | Item | Status | Source |
 |---|---|---|
-| UI-I Gameplay HUD, Visual Revision 1.0, plus director implementation decisions of 2026-12-02 | **APPROVED** design (implementation in progress; immediate priority) | [`../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md`](../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md); concept art [`../concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp`](../concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp) |
+| UI-I Gameplay HUD, Visual Revision 1.0, plus director implementation decisions of 2026-12-02 | **APPROVED** design (Checkpoint 1 implemented and submitted for review, EVN-UII-b01 r1) | [`../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md`](../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md); concept art [`../concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp`](../concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp) |
 | Unified UI overhaul and design system | Task, palette provisional | Issue #36 |
 | System Menu (Tab) | Implemented (UI-D, approved L1); spec in issue #33 | Issue #33 |
 | System Menu QoL and responsive layout pass (QOL-UI-001–005, BUG-UI-001) | **APPROVED** backlog, not implemented; deferred (director priority correction 2026-12-02) | Issue #36 |
 
 **HUD layout (UI-I):** portrait and resources top-left, status effects beneath; compass top-center; minimap top-right (no zoom buttons) with the region plaque beneath; quest tracker right; chat bottom-left; class ability hotbar bottom-center; separate consumable hotbar bottom-right; one experience bar across the bottom edge. No shortcut strip, no logo, no duplicate XP bar. The HUD shows only values from approved systems: hotbar capacity, resources, status effects and consumable cooldowns follow §5, §6, §9 and §11 above, and stay hidden or empty while those are unresolved.
+
+**HUD implementation status (UI-I Checkpoint 1, pending review).** This describes presentation only; no mechanic is defined by the HUD.
+
+| HUD element | Status in the build |
+|---|---|
+| Portrait, name, level, health, stamina, compass, minimap, region, quest tracker, General chat, XP bar | Implemented with live data |
+| Consumable hotbar (Z / X / C) | Implemented. Uses existing consumables through the server. Assignments are session-only. No cooldowns exist |
+| Ability hotbar (6 slots, 1–6) | Implemented as empty placeholder slots. Waits for approved class abilities (§5) |
+| Status effects, class resources, class crest | Hidden or neutral placeholders. Wait for §6, §9 and Awakening (§3) |
+| Guild / Party chat | Visible but disabled. Waits for guild and party systems |
+| Quest sections Main / Side | Supported. Today's quest has no category, so it shows under "Quests" |

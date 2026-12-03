@@ -24,6 +24,9 @@ Nothing below has been filled in. Each gap waits for a director or design decisi
 | Armor, attribute, skill, enemy, loot, economy numbers | Balance Studio | **Absent** (pending tabs) | CGA-03 onward |
 | Region list and minimap data rules | everything | **Absent** as a document (the Chapter 1 layout exists in design decisions) | UI-I HUD-04 / 05 |
 | Chat channels (guild, party) | everything | Guilds and parties are a "proposed future system" | UI-I HUD-07 (General only) |
+| Quest categories (Main / Side) | `Config.Quests` | **Absent:** the implemented quest has no category | UI-I HUD-06 shows it under a neutral "Quests" heading |
+| Illustrated world / minimap art | everything | **Absent** | UI-I HUD-04 uses a schematic of authoritative zone bounds |
+| Shared-theme Crimson value | `UI.Theme` vs UI-I spec | **Conflict:** theme `#8B1E3F`, spec `#9B1E3F` (HUD uses the spec value) | Director decision: align the shared theme or not |
 
 ## B. Data outside the repository
 

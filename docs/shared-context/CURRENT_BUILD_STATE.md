@@ -25,7 +25,21 @@ Implementer-reported CGA-02 r2 summary:
 
 ## Pending approval
 
-None.
+| Item | Value |
+|---|---|
+| Build | **EVN-UII-b01 r1** (UI-I Gameplay HUD, Checkpoint 1: Development Complete) |
+| Studio version | **v195** |
+| Script fingerprint | **`73266298`** (125 scripts: 110 + 14 new `ReplicatedStorage.Evernight.HUD` modules + `Tests.HudLiveFixtures`; 1 modified: `Controllers.HUDController`) |
+| Asset manifest | v2 `57516d18` (unchanged; no uploads) |
+| Recovery checkpoint | CGA-02 r2 / v187 / `c95115d0` (approved) |
+| Status | **Submitted for director review.** Not approved |
+
+Implementer-reported UI-I summary:
+- **Built:** HUD-01 to HUD-10 per the approved concept, modular and data-driven. Live data: portrait (character preview with saved appearance and equipment), name, level, health, stamina, compass, minimap (schematic from authoritative zones), region, quest tracker, General chat on TextChatService, Z / X / C consumables (server-authoritative use, session-only assignment), XP bar (implemented development values).
+- **Placeholders** (provider contracts, no invented values): 6 empty ability slots, hidden status effects and class resources, neutral crest, disabled Guild / Party tabs, contract-only consumable cooldowns.
+- **Tests:** functional 86 / 86 (real paths plus labelled simulated fixtures); responsive 7 / 7 resolutions and a 60-size resize sweep, state preserved; regression 38 / 38, 26 / 26, 34 / 34, 71 / 71, 95 / 95, 47 / 47; Studio client 60 FPS.
+- **Not verified:** physical key presses, mobile / controller, live multiplayer chat, real kill-driven quest progress (Checkpoint 2).
+- Evidence: local `Development/Phase Reports/UI-I Gameplay HUD/` (report, implementation notes, test results, 14 screenshots); not published to this public repository.
 
 ## Current development phase
 
@@ -34,7 +48,7 @@ Core Gameplay Alpha (gameplay-first pivot, approved 2026-12-02). Sequence (`api/
 ## Active UI development
 
 **Director priority correction (2026-12-02):** UI-I Gameplay HUD is the immediate priority. Studio owner: UI Development. Baseline: CGA-02 r2, v187 / `c95115d0`.
-- **UI-I Gameplay HUD** (Visual Revision 1.0 with the twelve director implementation decisions). Checkpoint 1 **in progress**. Spec: [`../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md`](../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md).
+- **UI-I Gameplay HUD** (Visual Revision 1.0 with the twelve director implementation decisions). Checkpoint 1 **submitted for director review** (EVN-UII-b01 r1 / v195 / `73266298`). Spec: [`../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md`](../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md).
 
 ## Backlog (deferred)
 
