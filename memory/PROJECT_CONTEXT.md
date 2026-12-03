@@ -303,3 +303,5 @@ Director reports MMB targeting works; basic real-input check passed by director,
 Director follow-up: F8 console activation now works in personal Studio playtest. Supersedes earlier activation concern; remaining DEV-01 acceptance and independent security verification still open.
 
 Director playtest defect #88: attack input with no weapon in hand triggers attack and VFX. Correct client prediction and server weapon/stance validation in CGA-03 CP2; damage and exact stance reproduction unverified. No unarmed combat or auto-draw scope expansion.
+
+Director playtest defect #89: repeated overhead swing interrupts normal combo, especially during break. CP2 investigate combo/action sequencing, riposte eligibility and animation reconciliation; exact cause unverified.
