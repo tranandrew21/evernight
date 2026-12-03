@@ -2,6 +2,7 @@
 Revision 1.1 — CGA-01 coordination, 2026-12-02. Rig stabilization and proposed armor architecture pending director approval.
 ## Reference
 EVN-CGA01-b01 / Studio v165 / fingerprint 98b55758 (reported by Development). Standardized blocky R15, height 5.64 studs; armored clearance reference 6.20 studs. Supersedes 5.18–5.20-stud proxy. Do not scale weapons automatically. Await validated Blender rig with exact dimensions, skeleton/rest transforms, grip, armor, hip/back stow, helmet/hair attachments, clearance envelopes and scale/axes. Do not invent coordinates or finalize fit.
+**Reference rig (director, 2026-12-03):** EVN-RIG-R15-r2 is authoritative (gameplay rounded head; body, joints and attachments identical to r1); r1 is the recovery checkpoint. Visual reference meshes follow [EVN-RIG-FID-001](EVN-RIG-FID-001.md).
 ## Weapons
 Preserve concepts, IDs, palettes, tier distinctions. Existing weapon budgets: 400–3000 tris per asset subject to stricter individual limits; 512–1024 textures, one SurfaceAppearance, 1–3 meshes, massless/no collision. Required Grip, TrailBase, TrailTip metadata for sword; other weapon-specific points subject to validation. WPN-001 4.98 studs, 1334 tris, Stage A/B approved, Stage C authorized, opposite-side two-hand grip candidate only. Prior attachment and pose measurements provisional; no geometry change unless justified. Swordsman dedicated two-handed longsword. Revalidate proportions, handle, grip, pivot, stow, body/armor clipping and hand compatibility.
 | Asset | Target | Status |
