@@ -248,11 +248,11 @@
     {
       "team": "Main Development",
       "id": "CGA-05",
-      "title": "Remaining five starter classes",
+      "title": "Ranger and Mage starter class integration",
       "status": "planned",
-      "detail": "Future roadmap batch.",
+      "detail": "Director-approved three-class initial release scope: Swordsman, Ranger, Mage. Guardian, Assassin and Cleric deferred post-launch; preserve designs and assets.",
       "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate director authorization required."
+      "next": "Separate implementation authorization; class quest acquisition unchanged."
     },
     {
       "team": "Main Development",
@@ -316,6 +316,15 @@
       "detail": "Future roadmap batch.",
       "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
       "next": "Separate director authorization required."
+    },
+    {
+      "team": "Main Development",
+      "id": "POST-CLASSES",
+      "title": "Guardian, Assassin and Cleric",
+      "status": "deferred",
+      "detail": "Deferred from initial release by director; existing six-class design retained.",
+      "evidence": "Director decision 2026-12-03",
+      "next": "Post-launch scheduling and authorization."
     }
   ]
 }
