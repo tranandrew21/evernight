@@ -185,3 +185,25 @@ Director approved all five ARM-001 inventory icons as delivered: Helmet, Chest, 
 
 ## DEV-01 — Developer Console & Playtest Tools — Director authorization 2026-12-02
 Schedule immediately after UI-I Gameplay HUD acceptance and Studio ownership handoff, before CGA-03. Do not interrupt active HUD work. Studio-only F8 console: enable isolated Development Grounds, teleport to registered safe destinations, grant registered items, test level/class/gold, restore health/stamina, spawn registered enemies, supported quest controls, combat debugging and clean test reset. Unimplemented dependencies disabled. Server validation, mock/session-only data, no published-server access, no live persistence, no publishing/spending. Require recovery checkpoint, real-input playtest, negative security tests and regression before acceptance. Permanent map remains paused.
+
+## Swordsman collection Stage D export — 2026-12-02 (pending director review)
+**Director authorization:** Stage D collection export for the Swordsman collection, with 1024 delivery textures from the locked 2048 ARM-001 masters (2026-12-02).
+
+**Asset Team report (implementer-reported):**
+- **Six FBX files.**
+  - WPN-001, with `Grip`, `TrailBase`, `TrailTip` and `GripOffhand` empties (spec name), added in a separate export file.
+  - ARM-001 Helmet, Chest, Hands-slot bracers, Legs and Boots, each with its per-MeshPart Mount empties (EVN-EQP-ATT-r2).
+  - FBX settings are the same as ARC/DOM.
+- **Reimport:** vertex-identical to the locked sources; triangles exact (ARM-001 5,500; WPN-001 1,334).
+- **Empties:** positions exact. Orientations come back with Blender's constant FBX empty-axis turn, so Development builds Attachments from the manifest's Roblox values.
+- **Textures:** one shared 1024 ARM-001 set (70.4 px/stud), palette and PBR validated on every texel.
+- **Fit:** collection fit rendered on EVN-RIG-R15-r1.
+- **E-2 hand on grip:** 0.0044 to the guard-side end, 0.0003 to the pommel-side end. Runtime acceptance belongs to Development.
+- **Integrity:** locked sources unchanged (ARM-001 43/43, WPN-001 25/25, rig 6/6).
+- The package stays local: it is not added to this public repository.
+
+**Status: pending director review.**
+- Not uploaded, imported or registered.
+- Hands-piece item id: pending Development task (D-38).
+- Deferred animation, clipping, stowing and runtime defects are preserved; the set is not clipping-free.
+- Roblox integration, production animation and environment production are not authorized.
