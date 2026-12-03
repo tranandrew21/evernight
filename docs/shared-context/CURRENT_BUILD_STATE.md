@@ -50,7 +50,7 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 No Studio build is pending.
 
-**Asset checkpoint (Blender only; no build, Studio or manifest change):** WPN-002 Guardian Recruit Sword & Shield, Stage C final (shield orientation correction + final polish), submitted 2026-12-02, **pending** the consolidated director checkpoint. The proposed shield Grip orientation (90, 0, 90) also needs Development approval (EVN-EQP-ATT-r2 value) and a shield-carry idle layer. See `memory/PROJECT_CONTEXT.md` → WPN-002 Stage C final.
+**Asset checkpoints (Blender only; no build, Studio or manifest change):** WPN-002 Stage C is director-approved (2026-12-02); its source lock is held pending Development verification of the shield Grip, lock authorization and director decision S-1 (shield stance family). ARM-002 Guardian Recruit Set Stage A (planning proxies, no cape) submitted 2026-12-02, **pending** the director checkpoint. See `memory/PROJECT_CONTEXT.md` → WPN-002 Stage C director-approved; ARM-002 Stage A submitted.
 
 ## Current development phase
 

@@ -348,3 +348,14 @@ Director explicitly approved consolidated CGA-03 Shared Combat Engine including 
 - **Locked sources:** unchanged (rig, ARM-001, WPN-001, Swordsman Stage D with LOCK-REV-001).
 
 **Status: pending the consolidated Stage C director checkpoint.** No export, source lock, upload, Studio or ARM-002 work. Assets and internal reports remain local.
+
+## WPN-002 Stage C director-approved; ARM-002 Stage A submitted — 2026-12-02 (pending director checkpoint)
+**Director decisions (2026-12-02):** WPN-002 D-19 (4.60 sword), D-20 (final materials, PBR textures, icons), D-21 (darker weathered finish), D-22 (corrected shield orientation, rotated rear straps) and D-14 (C6 rear mount) **approved**; Stage C approved. WPN-002 source lock once the attachment configuration is verified and the lock gate is authorized; Stage D collection export held until ARM-002 is approved. ARM-002 Guardian Recruit Set authorized from Stage A using Concept v1.1, with a **permanent no-cape decision** (no rear hanging cloth, cape slot or cloth simulation; the front tabard is kept). No new equipment slots, gameplay statistics changes, Studio work, uploads or merging PR #75.
+
+**Asset Team report (implementer-reported; measured in Blender):**
+- **WPN-002:** final Development / Animation handoff prepared (dimensions, attachments, C6, shield-carry poses, open contacts, stowing, armour requirements). Source-lock readiness checklist prepared; **lock held** at G-1 (Development verifies the shield Grip (90, 0, 90)), G-2 (lock authorization) and **G-3 (new Director decision S-1)**.
+- **Finding S-1 (Asset Team error, now corrected):** the D-22 reference shield-carry stances were searched for shield clearance only; with the arm included they put the bare left forearm 0.19–0.39 inside the chest on EVN-RIG-R15-r1. The corrected mount has no arm-clear upright guard; the original mount (0, −90, 0) has an arm-clear elbow-out guard family and stays upright with the default idle. Recommended S-1B (return to the original mount, keep the D-21 materials); S-1A (keep D-22) remains possible.
+- **ARM-002 Stage A:** concept breakdown with director deviations; cape-free steel backplate; slot mapping Helmet / Chest / Gloves / Legs / Boots (19 meshes, 6,000-tri plan, ≤ 1,200 per mesh); shared 2048 master atlas, runtime 1024; underarmour appearance plan; planning proxies on EVN-RIG-R15-r1 with WPN-002. A joint-sweep-derived envelope is clean to elbow 90°, knee 120°, hip 60°, abduction 60°, shoulder flexion 170°. 37-pose attributed suite; open contacts recorded. Decisions S-1 to S-7, including an asymmetric shield-side pauldron and a segmented tabard.
+- **Locked sources:** unchanged (rig, ARM-001, WPN-001, Swordsman Stage D with LOCK-REV-001).
+
+**Status: ARM-002 Stage A pending the director checkpoint; WPN-002 source lock held.** No production armour geometry, export, upload or Studio work. Assets and internal reports remain local.
