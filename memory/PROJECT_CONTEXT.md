@@ -181,3 +181,7 @@ Director approved all five ARM-001 inventory icons as delivered: Helmet, Chest, 
 **Defects:** all deferred animation, clipping, stowing and runtime-compatibility defects remain open in the ARM-001 defect register.
 
 **Swordsman collection:** prepared for the next authorized gate, collection export (Stage D). Export, Studio import, uploads, production animation and environment production are not authorized by this decision.
+
+
+## DEV-01 — Developer Console & Playtest Tools — Director authorization 2026-12-02
+Schedule immediately after UI-I Gameplay HUD acceptance and Studio ownership handoff, before CGA-03. Do not interrupt active HUD work. Studio-only F8 console: enable isolated Development Grounds, teleport to registered safe destinations, grant registered items, test level/class/gold, restore health/stamina, spawn registered enemies, supported quest controls, combat debugging and clean test reset. Unimplemented dependencies disabled. Server validation, mock/session-only data, no published-server access, no live persistence, no publishing/spending. Require recovery checkpoint, real-input playtest, negative security tests and regression before acceptance. Permanent map remains paused.
