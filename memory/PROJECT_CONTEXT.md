@@ -389,3 +389,10 @@ Director explicitly confirms class selection occurs through an in-game quest, NO
 
 **Status: r2 pending director approval; r1 remains authoritative.** No Studio, export, upload, equipment, animation or gameplay change.
 
+## EVN-RIG-R15-r2 director approval (2026-12-03)
+**Director approved EVN-RIG-R15-r2** as the authoritative reference rig. It uses the gameplay rounded head mesh (asset 123480233606534); body geometry, joints, attachments and hierarchy are identical to r1.
+- EVN-RIG-R15-r1 is retained unchanged as the recovery checkpoint.
+- The standard EVN-RIG-FID-001 (reference rig fidelity) is in force.
+- New equipment and animation work uses r2.
+- Existing approved or held assets are not reopened automatically. The ARM-203 mask refit (it stands 0.06–0.30 off the rounded head at the corners) and the hood-crown narrowing now possible need explicit authorization.
+

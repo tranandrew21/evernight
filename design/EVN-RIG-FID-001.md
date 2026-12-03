@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Revision | 1.0 (2026-12-03) |
-| Status | **Director-mandated permanent standard** (EVN-RIG-R15 head geometry correction). Pending merge in its review PR |
+| Status | **Director-approved permanent standard** (EVN-RIG-R15 head geometry correction, 2026-12-03) |
 | Applies to | Weapons and Armor, Animation, Environment and Assets, Independent QA, Development (reference rigs only) |
 | Depends on | CHR-01 (R15 character standard), EVN-EQP-STD-001, EVN-EQP-STD-002 |
 | Registry | [`docs/shared-context/STANDARDS_REGISTRY.md`](../docs/shared-context/STANDARDS_REGISTRY.md) → EVN-RIG-FID-001 |
@@ -20,4 +20,4 @@ Visual reference meshes used for production (fitting, concept comparison, review
 
 ## Known application
 
-- EVN-RIG-R15-r2 replaces the r1 cubic head with the gameplay rounded head (MeshPart, asset 123480233606534). Everything else is identical to r1. Pending Director approval; r1 stays authoritative until then.
+- EVN-RIG-R15-r2 replaces the r1 cubic head with the gameplay rounded head (MeshPart, asset 123480233606534). Everything else is identical to r1. **Director-approved 2026-12-03:** r2 is the authoritative reference rig; r1 is kept as the recovery checkpoint.
