@@ -330,3 +330,56 @@ Director instruction: conduct an animation tooling preflight before production. 
 AN-SWD-001 decisions A-1…A-7 still gate Stage B.
 
 **Status: pending director review.** No production animation started.
+
+## AN-SWD-001 Stage B — control rig and static pose validation submitted 2026-12-02 (pending director review)
+Director authorization (PR #77 comment): Stage B for the control rig, static poses and grip validation only. Conditions: A-1…A-7; T-1 conditional on D-36 calibration; T-2 RBXMonkey Blender-side sandbox before Stage D. Animation Design session on the Animation Blender (port 9913) only, implementer-reported. The detailed report and working file stay local.
+
+**Control rig EVN-CTRL-R15 v1:**
+- separate IK/FK armature over an appended copy of EVN-RIG-R15-r1; 40 bones;
+- weapon control bone frame = Roblox Handle frame; hand sockets at `Grip` / `GripOffhand`;
+- modes `fk` / `one_hand` / `two_hand`;
+- rest invariance exact (0.0) in all modes;
+- class profiles for all six starter classes: Swordsman built; the other five are stubs awaiting approved grip data (no values invented).
+
+**A-4 attachment name:** `GripOffhand` is canonical. `OffhandGrip` is a legacy alias in WPN-001 asset docs and two planning documents (identical values). No locked or other-team file edited; owners to update at their next revision.
+
+**A-5 grip clearance, reconciled on the exact mesh with the correct hand orientation:**
+- crossguard 0.0003 (touching), collar 0.040, pommel 0.120;
+- socket ferrule and grip-side collar band lie inside the fist (accepted);
+- B.2's 0.024 / 0.021 came from a hand box with swapped axes; Stage D's 0.0044 / 0.0003 measured to the crossguard chamfer ring and the collar band;
+- minor residual on B.2's pommel-side figure escalated; the weld is rigid, so no pose is affected.
+
+**D-36 calibration:**
+- The R14 "shoulder horizontal rotation" sweep reproduced exactly with the asset team's own stress scripts (copies) as upper-arm twist with the arms hanging: 60° helmet 0.0607; 90° 0.0757.
+- The QA metric now measures twist; flag above 30°.
+- Compound raise plus cross-body contacts are not caught by angle screens, so the mesh suite stays authoritative.
+
+**Static key poses** (two-handed diagonal slash, high right to low left; 60 fps; exact-second events):
+- poses: ready 0.000, anticipation 0.140, strike 0.190 (presentation), follow-through 0.240, recovery 0.450;
+- event metadata exact (Δ 0.000 ms), keys on fractional frames 8.4 / 11.4 / 14.4, never quantised;
+- both hands on the grip within 0.00002 stud in every pose and at keyed playback; feet planted; in place;
+- angle screen clean.
+- Suite attribution: ready-guard forearm ↔ torso matches the validated SWD-003 benchmark (0.17–0.18).
+- **Open findings SB-01…SB-07 with proposed fixes:**
+  - helmet ↔ left forearm 0.076 at the ready guard (above the D-22 0.047);
+  - blade or pommel ↔ chest plates 0.053 at the strike;
+  - left forearm ↔ torso 0.43 / 0.52 at the follow-through (beyond B.2's inherent range);
+  - nearly locked elbows reading stiff;
+  - blade across the face line at the ready guard;
+  - shin box below ground in deep knee bend;
+  - angle-screen blind spot.
+- D-12…D-24, D-26, D-27, D-35…D-37 preserved. Transitions (D-24) not evaluated (static only).
+
+**Skill `evernight-animation` v1.0:** finalized (calibrated D-36, canonical grip table, 60 fps events, control rig, Blender 5.x slotted actions).
+
+**Integrity:** 62/62 locked source files unchanged (hashes before and after). No Studio, port 9876, global MCP, HUD, export, upload or production motion. RBXMonkey sandbox not yet started (authorized for before Stage D).
+
+**Decisions requested:**
+- B-1: control rig;
+- B-2: key poses as the Stage C basis, findings to fix or accept;
+- B-3: clearance table and tolerance;
+- B-4: D-36 calibration rule;
+- B-5: skill v1.0;
+- B-6: Stage C authorization.
+
+**Status: pending director review.** Stage C not started.
