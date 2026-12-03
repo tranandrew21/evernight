@@ -251,3 +251,29 @@ Director authorized WPN-002 production starting with Stage A (preflight and stru
 - The Swordsman Stage D lock discrepancy (a post-lock status-line edit) is documented as an auditable revision. The lock is unchanged and no hash was replaced.
 
 **Status: pending director approval.** No production geometry, export, import or upload.
+
+## WPN-002 combined Stage A finalization + Stage B geometry — 2026-12-02 (pending director checkpoint)
+**Director decisions (2026-12-02):**
+- A2R approved as the WPN-002 design direction (D-9).
+- D-10 to be resolved concurrently, without an unnecessarily restrictive armour envelope.
+- D-11 approved as animation-validation requirements, not resolved defects.
+- D-12: 1.00 guard. D-13: 2.50 width retained.
+- D-7: sword hip stow remains a Development dependency.
+- D-8: LOCK-REV-001 and the original lock manifest preserved.
+- **Stage A finalization and Stage B detailed geometry authorized to proceed concurrently**, stopping at a combined Stage A/B checkpoint before Stage C. This supersedes the earlier PR #75 comment that withheld Stage B.
+
+**Asset Team report (implementer-reported; measured in Blender):**
+- **Geometry:** detailed sword 4.00 (632 tris) and heater shield 3.20 × 2.50 (848 tris); combined 1,480 / 2,400. Closed meshes, outward normals, one material per item, logical palette regions prepared.
+- **Hand clearance:** 0.040 at guard and pommel.
+- **Heavy-armour study:** diagnostic (non-production) heavy ARM-002 proxies were used.
+  - Proposed shield rear mount **C6**: strap gap 0.13, 0.32 battens, forearm strap moved toward the wrist. No rig or attachment-system change.
+  - Fits a 0.12 vambrace and 0.06 gauntlet. Clears 0.30 upper-arm armour to 75° (lames) and 105° (cap).
+  - A visible gap on a bare arm is the trade-off; an armour-aware runtime offset is proposed as an optional Development dependency.
+- **Dynamic test:** 20 poses with interpolation, on the bare rig and with the proxies (types A/B share envelopes).
+  - No weapon-limited armour contact.
+  - Open animation-validation contacts are documented and handed to Animation Design (D-11; not passed).
+- **New ARM-002 input:** a clear zone in front of the right wrist for the 1.00 sword guard.
+- **Stowing:** no fully clean arrangement; candidates documented; remains a Development dependency.
+- **Locked sources:** unchanged.
+
+**Status: pending the combined Stage A/B director checkpoint.** No Stage C, export, upload, Studio or production ARM-002 work. Assets and internal reports remain local.
