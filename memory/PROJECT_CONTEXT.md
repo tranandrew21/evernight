@@ -415,3 +415,29 @@ Director explicitly reconfirms CHAR-01 clothing policy: preserve player's origin
 - Locked sources unchanged.
 
 **Status: amended Stage A pending the director checkpoint.** No production geometry, export, upload or Studio work.
+
+## ARM-002 Rev 2.0 redesign + permanent armour production standard — 2026-12-02 (Stage A pending)
+**Director decisions (2026-12-02):** ARM-002 Rev 1.0 **rejected** (excessively rectangular, insufficient detail and layering, silhouette not representative of the Guardian or the concept). Restart completely from the **ARM-002 Rev 2.0 concept** (supersedes v1.1); archive Rev 1.0 with its reports and findings; no reuse of Rev 1.0 geometry; Rev 1.0 placement restrictions not carried forward without re-validation.
+
+**Permanent armour production standard (all current and future armour):**
+1. Exact official R15 proportions (the armour fits the character; never the reverse).
+2. Strict T-pose modelling on a non-destructive working instance of EVN-RIG-R15-r1; diagnostic movement on a separate instance.
+3. No artificial limb separation.
+4. No inner-thigh geometry where clearance is unavailable; front and outer plates, inner surfaces by underarmour appearance.
+5. No capes or cloaks.
+6. No tabards or hanging fabric.
+7. No physics-dependent accessories.
+8. Separate visual and technical acceptance.
+9. Separate weapon-compatibility testing.
+10. No weapon-fit illustrations in primary armour concept sheets.
+
+**Asset Team report (implementer-reported; measured on the official rig):**
+- Rev 1.0 archived unchanged (`_Archive/Rev_1.0_Rejected_2026-12-02`).
+- Rev 2.0 working file from the verified rig, with a strict T-pose modelling instance and a separate diagnostic instance.
+- R15 fit constraints measured: legs 0.0049 apart, feet overlap 0.012, arms touch the torso sides at rest, head sits 0.015 into the torso; the strict T-pose sinks the upper-arm top 0.21 into the torso (bare-rig property).
+- Diagnostic fit map produced (armour-capable / zero-clearance / joint-overlap faces).
+- Concept analysed component by component with construction intent.
+- 16 meshes across Helmet / Chest / Gloves / Legs / Boots; 6,000 tris (≤ 1,200 per mesh); shared 2048 master / 1024 runtime atlas.
+- Open: gauntlet treatment (G-1), calf-back treatment (G-2); dependencies: CHAR-01 underarmour delivery format, WPN-002 shield mount S-1 (tested separately later).
+
+**Status: Rev 2.0 Stage A pending director approval. No armour geometry, export, upload or Studio work.** Assets and internal reports remain local.
