@@ -565,3 +565,24 @@ Responds to the PR #87 director review: C2-1 conditional motion-direction approv
 - L-4: body-variant coverage.
 
 **Status: pending director review.**
+
+## AN-LOC-001 base locomotion — director-approved development baselines (2026-12-02)
+
+**L-1:** AN-LOC-001A Unarmed Idle and AN-LOC-001B Unarmed Walk are **approved as development baselines**. No further revisions are required. Source files, actions, previews, QA and recovery checkpoints are preserved.
+
+**L-2 movement direction:** idle stationary; walk for slower states; **run (jog) = default movement at 14 studs/s**; sprint 24 studs/s.
+- Gameplay speeds are unchanged.
+- Never play the walk at 5×.
+- Separate run and sprint animations are required. Runtime playback scaling and transition thresholds are to be set with Development.
+
+**L-3 deferred, not resolved:** these are nonblocking development defects for a later equipment and locomotion polish pass:
+- tunic skirt and waist cloth into the thighs;
+- boot armour below ground during foot rotation;
+- boot ↔ greave;
+- minor forearm ↔ torso and thigh ↔ thigh grazes.
+
+No ARM-001 revision and no animation change are authorized for them.
+
+**L-4:** EVN-RIG-R15-r1 is accepted for initial animation authoring. Visual validation of both body appearances and their equipment compatibility remains **pending** for integration testing; untested appearances are not verified.
+
+AN-SWD-001 Stage C r3 stays accepted for development, with its AN-POL-001 deferrals.
