@@ -7,7 +7,7 @@ Preserve concepts, IDs, palettes, tier distinctions. Existing weapon budgets: 40
 | Asset | Target | Status |
 |---|---|---|
 | WPN-001 | 4.5–5 studs; 2000 tris max | Model approved; textures pending verification; rig fit pending |
-| WPN-002 | sword 3–3.5 studs; 2400 tris combined | Concept; offhand fit pending |
+| WPN-002 | sword 3–3.5 studs; 2400 tris combined | Concept v1.0; Stage A plan submitted 2026-12-02 (sword 3.50, 0.04 hand margins; shield 2.70 × 2.10 on EVN_ShieldAttachment), pending director approval |
 | WPN-003 | 1.8–2.3 studs each; 2000 tris combined | Concept; dual grip pending |
 | WPN-004 | 3.8–4.2 studs; 1400 tris | Concept; hand fit pending |
 | WPN-005 | 3.8–4.2 studs; 1800 tris | Concept; bow hand fit pending |

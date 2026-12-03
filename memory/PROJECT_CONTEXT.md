@@ -215,3 +215,16 @@ Amends prior CGA-01/CGA-02 clothing removal rule only. Retain classic Roblox shi
 
 ## CGA-03 consolidated batch scheduling amendment
 Director requested merging DEV-01 (#69) and CHAR-01 (#73) into the next development stage, CGA-03 Shared Combat Engine, after UI-I acceptance and Studio handoff. Supersedes separate pre-CGA-03 batch scheduling. Internal order developer tools, clothing compatibility, shared combat per completed Combat Design Bible, equipment/HUD integration, prototype validation. Two checkpoints L1 functional and L2 visually complete. Preserve security and appearance requirements, production class-specific animation and finished Swordsman integration remain CGA-04. Review actual Bible before drafting implementation instructions; no interruption of HUD or asset work, no concurrent Studio writers, publishing or live persistence.
+
+## WPN-002 Guardian Recruit Sword & Shield — production authorized 2026-12-02 (Stage A pending approval)
+Director authorized WPN-002 production starting with Stage A (preflight and structural plan). Blender-only; the Swordsman collection stays locked; UI Development keeps Studio ownership. Stages are gated: A plan → B geometry → C materials, textures and icons → source lock. The collection export is held until ARM-002 (not yet authorized).
+
+**Stage A submission (Asset Team, implementer-reported):**
+- **Sword:** OneHand, 3.50 studs, 1.149 free grip (0.04 hand margin each side, measured on EVN-RIG-R15-r1).
+- **Shield:** OffHandShield, 2.70 × 2.10 heater on `EVN_ShieldAttachment`; strap gap 0.03 to the bare forearm.
+- **Budgets:** about 850 + 1,150 triangles (≤ 2,400).
+- **Textures:** one material per asset; shield 1024 runtime, sword 512 runtime, matched density.
+
+**Decisions requested:** D-1 to D-8, including the ARM-002 left bracer and pauldron constraints from the shield placement, separate sword and shield item ids, and the stow study.
+
+**Status: pending director approval.** No production geometry, export, import or upload.
