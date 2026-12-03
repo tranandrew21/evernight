@@ -328,3 +328,6 @@ Other changes:
 **Director instruction (2026-12-02):** multiplayer validation is pushed back until multiplayer functionality is implemented. All two-client CP2 checks are deferred, not performed: the riposte-disconnect retest, the defects with two clients, and replication.
 
 Work has stopped for review. Issues #69, #73, #86, #88 and #89 stay open.
+
+## CP2 director acceptance
+Director conditionally accepted CP2 as working development baseline v239 / 7d0a1c70 (141 scripts); not full L2 or final CGA-03 acceptance. #86 residual C2-07b remains failing; #88/#89 corrections accepted for development, independent verification pending; #69 F8 and MMB basic functionality director verified; #73 assets pending. Two-client tests deferred until CGA-10 multiplayer. All five issues remain open. No new Studio assignment authorized.
