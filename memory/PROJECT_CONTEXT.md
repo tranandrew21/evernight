@@ -369,3 +369,23 @@ Director supersedes cinematic CC-D01 Option B for current production: regular fu
 
 ## Binding CGA-03B correction — class acquisition
 Director explicitly confirms class selection occurs through an in-game quest, NOT character creation. New characters begin without an assigned class; no automatic Swordsman or other default class. Creator handles appearance and identity only; existing earned classes preserved. Supersedes all prior creator class-selection instructions and proposals. Retrieve approved Chapter 1 quest contract before implementing class acquisition; no new quest implementation authorized by this correction.
+
+## EVN-RIG-R15-r2 head geometry correction + reference rig fidelity (2026-12-03, pending director approval)
+**Director decisions (2026-12-03):**
+- The R15 reference body is accurate except the head: the Blender rig used a cube, while the gameplay character uses a rounded head.
+- Replace only the cubic head mesh with the actual gameplay head. Preserve all body geometry, dimensions, joints, attachments and hierarchy.
+- Keep r1 as a recovery checkpoint and save the corrected rig as EVN-RIG-R15-r2.
+- Submit r2 for approval before it replaces the authoritative rig.
+- New permanent standard **EVN-RIG-FID-001 reference rig fidelity** (`design/EVN-RIG-FID-001.md`).
+
+**Asset Team report (implementer-reported):**
+- The gameplay head is a MeshPart (asset 123480233606534; Size identical to the r1 head box). It was retrieved through Open Cloud legacy asset delivery, with the director's authorization, and decoded: 1,161 vertices, 1,802 triangles.
+- It was swapped into the r1 Head object with the same skinning, transform and material. Its bounds are identical to r1.
+- 94 objects were verified identical to r1 apart from the head mesh. r1 was not modified.
+- **Impact (no equipment modified):** the rounded head sits inside the r1 box, so no new intersections are possible.
+  - ARM-203 hood minimum clearance rises from 0.016 to 0.104, and its crown could narrow substantially.
+  - The ARM-203 mask now stands 0.06–0.30 off the head at its corners and would need refitting.
+  - Helmets on ARM-001 and ARM-002 may show larger interior gaps; recorded as future checks only.
+
+**Status: r2 pending director approval; r1 remains authoritative.** No Studio, export, upload, equipment, animation or gameplay change.
+

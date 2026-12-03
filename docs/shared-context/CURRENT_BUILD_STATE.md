@@ -91,6 +91,8 @@ Implementer-reported summary:
 
 **Conditional acceptance follow-ups:** (1) physical MMB lock-on targeting; (2) CHAR-01 appearance on actual R15 at partial armor and equip/unequip, with approved underarmour/fallback assets; (3) two-client disconnect riposte-cleanup retest; (4) independent audit, including server security and zero-offensive-stamina invariants. No P0/P1 accepted and no waived test marked as passed.
 
+**Reference rig (Blender only; no build, Studio or manifest change):** EVN-RIG-R15-r2 (r1 with the cubic head replaced by the gameplay rounded head mesh, asset 123480233606534; all body geometry, joints, attachments and hierarchy identical) submitted 2026-12-03, **pending** director approval. EVN-RIG-R15-r1 remains authoritative until approved. New standard EVN-RIG-FID-001 (reference rig fidelity).
+
 ## Current development phase
 
 Core Gameplay Alpha (gameplay-first pivot, approved 2026-12-02). Sequence (`api/issues.js`): CGA-03 shared combat (CGA-03A Rev 2.1 approved; consolidated DEV-01 #69 and CHAR-01 #73 authorized), CGA-04 Swordsman, CGA-05 remaining classes, CGA-06 loot / economy, CGA-07 progression, CGA-08 enemies / bosses, CGA-09 quests / dungeons, CGA-10 multiplayer / persistence, CGA-11 Alpha QA, CGA-12 resume world production after approval. Permanent map production is paused.
