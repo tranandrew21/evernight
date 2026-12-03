@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Revision | 1.0 (2026-12-02) |
-| Status | **Director-mandated permanent standard.** Registered by EVN-STD-AI-001 §6.3; documentation pending director review |
+| Status | **Director-approved permanent standard** (EVN-STD-AI-001 §6.3; PR #93, 2026-12-02) |
 | Applies to | Weapons and Armor (concept handoff, Stage B geometry, Stage C refinement, QA); Independent QA |
 | Depends on | EVN-RIG-R15-r1; [EVN-EQP-STD-001](EVN-EQP-STD-001.md) (equipment production, joint rules); the armour production standard of 2026-12-02 (registry EQP-04) |
 | Registry | [`docs/shared-context/STANDARDS_REGISTRY.md`](../docs/shared-context/STANDARDS_REGISTRY.md) → EVN-EQP-STD-002 |

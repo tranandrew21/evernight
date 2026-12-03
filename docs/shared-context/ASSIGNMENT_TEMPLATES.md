@@ -1,6 +1,6 @@
 # Assignment templates
 
-Compact director assignment formats (EVN-STD-AI-001 §17; revision 1.0, pending director review).
+Compact director assignment formats (EVN-STD-AI-001 §17; revision 1.0, director-approved 2026-12-02, PR #93).
 
 **How these work:**
 - Fill in only the bracketed fields.

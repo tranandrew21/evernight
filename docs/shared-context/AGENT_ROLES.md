@@ -1,6 +1,6 @@
 # Agent roles
 
-Canonical role instructions (EVN-STD-AI-001 §16; revision 1.0, pending director review). Global rules live in `CLAUDE.md` and [`AGENT_PROTOCOL.md`](AGENT_PROTOCOL.md) and are not repeated here. Each role reads only its registry categories in [`STANDARDS_REGISTRY.md`](STANDARDS_REGISTRY.md), plus any standard its assignment names or its deliverable touches.
+Canonical role instructions (EVN-STD-AI-001 §16; revision 1.0, director-approved 2026-12-02, PR #93). Global rules live in `CLAUDE.md` and [`AGENT_PROTOCOL.md`](AGENT_PROTOCOL.md) and are not repeated here. Each role reads only its registry categories in [`STANDARDS_REGISTRY.md`](STANDARDS_REGISTRY.md), plus any standard its assignment names or its deliverable touches.
 
 **Local entry points:** `EvernightGame\AgentContext\<ROLE>.md` files point to this document. The startup helper prints the lock, the role's build-state sections and this role's section:
 

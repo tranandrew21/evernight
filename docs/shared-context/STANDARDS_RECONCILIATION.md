@@ -1,6 +1,6 @@
 # Standards reconciliation (EVN-STD-AI-001)
 
-Revision 1.0, 2026-12-02. **Pending director review.**
+Revision 1.0, 2026-12-02. **Director-approved 2026-12-02 (PR #93).** The DEC items in §J remain open until the director decides each one.
 - **Reconciled at:** `main` `3b1fe792e138ddef1833939abbb164f8077946ef`.
 - **Open PRs read:** #70, #75, #77, #78, #79, #82, #85, #87, #90, #91.
 - **Local sources read:** the OneDrive project folder (headings and status lines only), the vault structure and sync log, and the Command Center tabs.
@@ -65,7 +65,7 @@ This file holds deliverables B and F to J. Deliverables A, C, D and E are separa
 
 | Layer | Role | State (verified 2026-12-02) |
 |---|---|---|
-| GitHub `main` | Canonical records | This PR adds the registry and protocol documents under `docs/shared-context/` and `design/`. Pending review |
+| GitHub `main` | Canonical records | Registry and protocol documents under `docs/shared-context/` and `design/`, director-approved and merged by PR #93 |
 | Obsidian (Evernight Nexus) | Readable knowledge interface | A **one-way GitHub → vault synchronizer runs on the director's PC** at sign-in and every 5 minutes (`Tools/Sync`, `sync-map.json`). Its last run rendered `main` `3b1fe79` with 0 conflicts (vault Sync log) |
 | Command Center (`index.html`, `api/issues.js`) | Visual status | Roadmap, bugs, approvals and design tabs are served from this repository. No registry tab exists |
 

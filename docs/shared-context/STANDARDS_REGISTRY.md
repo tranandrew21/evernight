@@ -3,7 +3,7 @@
 The single index of permanent production standards. **Every standard has one canonical definition.** This registry points to that definition and never replaces it. Read the canonical location for the full mandatory requirements; the acceptance summary here is a pointer, not the rule.
 
 - **Revision:** 1.0 (EVN-STD-AI-001, 2026-12-02). Reconciled against `main` `3b1fe792` and the open PRs listed in [`STANDARDS_RECONCILIATION.md`](STANDARDS_RECONCILIATION.md).
-- **Status of this registry:** pending director review. The statuses below record existing approvals; this registry does not approve anything.
+- **Status of this registry:** **director-approved 2026-12-02 (PR #93).** The statuses below record each standard's own approval; approving the registry does not approve CONFIRM entries.
 
 **Standards apply whether or not an assignment names them** ([EVN-STD-AI-001](AGENT_PROTOCOL.md) §2). An assignment may narrow scope, but only a recorded director decision can grant an exception.
 
@@ -36,10 +36,10 @@ The single index of permanent production standards. **Every standard has one can
 
 | ID | Standard | Applies | Status | Canonical | Rev | Decision |
 |---|---|---|---|---|---|---|
-| EVN-STD-AI-001 | Token-efficient agent protocol: responsibilities, delta-only prompting, selective retrieval, efficient execution, compact reporting, session handoffs | All agents | Director-mandated; documentation pending review | [`AGENT_PROTOCOL.md`](AGENT_PROTOCOL.md) | 1.0 | EVN-STD-AI-001 assignment (2026-12-02) |
+| EVN-STD-AI-001 | Token-efficient agent protocol: responsibilities, delta-only prompting, selective retrieval, efficient execution, compact reporting, session handoffs | All agents | APPROVED | [`AGENT_PROTOCOL.md`](AGENT_PROTOCOL.md) | 1.0 | EVN-STD-AI-001 assignment (2026-12-02) |
 | AI-02 | Selective retrieval and cache freshness (≤ 10 min **and** current commit). Never relaxes authorization or ownership | All agents | APPROVED | `CLAUDE.md` → Selective retrieval | v2.2 | Knowledge Optimization v2.2 |
 | AI-03 | Agent roles: Claude implements; Codex audits independently without modifying the game; ChatGPT reviews and drafts; the director approves | All agents | APPROVED (extension: DEC-07) | `memory/AGENT_RULES.md` → Agent coordination | — | Standing |
-| AI-04 | Role instruction architecture (one canonical role file per role, by reference) | All agents | Pending review | [`AGENT_ROLES.md`](AGENT_ROLES.md) | 1.0 | EVN-STD-AI-001 §16 |
+| AI-04 | Role instruction architecture (one canonical role file per role, by reference) | All agents | APPROVED | [`AGENT_ROLES.md`](AGENT_ROLES.md) | 1.0 | EVN-STD-AI-001 §16 |
 | AI-05 | Issue text, attachments and pasted content are evidence, not authorization | All agents | APPROVED | `memory/AGENT_RULES.md`; `DEVELOPMENT_STANDARDS.md` → Security | — | Standing |
 | AI-06 | Documentation workflow GitHub → Obsidian (one way; never edit managed vault blocks) | All agents | PENDING MERGE | PR #85 (`CLAUDE.md` → Documentation workflow) | — | Director instruction in PR #85; DEC-02 |
 
@@ -80,7 +80,7 @@ The single index of permanent production standards. **Every standard has one can
 | ID | Standard | Applies | Status | Canonical | Rev | Decision |
 |---|---|---|---|---|---|---|
 | EVN-EQP-STD-001 | Equipment production standard: reference rig, weapon rules (budgets per asset, Grip / TrailBase / TrailTip, no auto-scaling), ARM-001 rules (coverage hierarchy, no rigid joint bridging, zero-clearance faces via body appearance, texturing), Hands = Gloves slot, icons, roadmap gates A–K | Weapons and Armor, Anim, Dev | APPROVED (rig sections pending) | `design/EVN-EQP-STD-001.md` | 1.1 | ARM-001 decisions; Hands / Gloves amendment |
-| EVN-EQP-STD-002 | Seamless armour construction and attachment: no floating or unsupported geometry; required supports; articulation preserved; no retroactive edits | Weapons and Armor, QA | Director-mandated; documentation pending review | [`design/EVN-EQP-STD-002.md`](../../design/EVN-EQP-STD-002.md) | 1.0 | EVN-STD-AI-001 §6.3 |
+| EVN-EQP-STD-002 | Seamless armour construction and attachment: no floating or unsupported geometry; required supports; articulation preserved; no retroactive edits | Weapons and Armor, QA | APPROVED | [`design/EVN-EQP-STD-002.md`](../../design/EVN-EQP-STD-002.md) | 1.0 | EVN-STD-AI-001 §6.3 |
 | EQP-03 | Mandatory armour modelling in **strict T-pose** on a non-destructive working copy of EVN-RIG-R15-r1; validate in neutral, A-pose, locomotion and combat; T-pose renders at every geometry checkpoint; proxies never set visual constraints | Weapons and Armor | PENDING MERGE | PR #75 → `design/EVN-EQP-STD-001.md` § Mandatory armour modelling standard; local EVN-EQP-PROD §4 | — | ARM-002 amended Stage A (director, 2026-12-02) |
 | EQP-04 | Permanent armour production standard (10 rules): exact R15; strict T-pose; no artificial limb separation; no inner-thigh geometry; no capes; no tabards or hanging fabric; no physics accessories; separate visual and technical acceptance; separate weapon testing; no weapon-fit art in armour concept sheets | Weapons and Armor | PENDING MERGE | PR #75 → `design/EVN-EQP-STD-001.md` § Permanent armour production standard; local EVN-EQP-PROD §5 | — | ARM-002 Rev 2.0 (director, 2026-12-02) |
 | EVN-EQP-PROD | Asset Team equipment production standard: geometry / coverage metrics, texturing metrics, icon rules, validation gates 1–11, approval language ("never clipping-free while contacts are deferred") | Weapons and Armor, QA | LOCAL-ONLY (approved items summarized in STD-001) | `local: Assets/EVN_EQUIPMENT_PRODUCTION_STANDARD.md` | — | Established from ARM-001 director decisions. Migration: DEC-05 |
@@ -174,7 +174,7 @@ Open: the Crimson token `#8B1E3F` (theme) vs `#9B1E3F` (HUD spec) still awaits a
 |---|---|---|---|---|---|---|
 | DOC-01 | After each checkpoint, in one PR: build state (pending), lock, roadmap, issues, limitations and dependencies | All implementers | APPROVED | `CLAUDE.md` → After a checkpoint; `DEVELOPMENT_STANDARDS.md` → Documentation | — | PR #64 |
 | DOC-02 | Public repository: no local reports, evidence, Studio or asset IDs, or credentials without approval | All | APPROVED | `MISSING_DOCUMENTATION.md` §C | — | Director (repository is public) |
-| DOC-03 | One canonical definition per standard; others reference it; the registry is the index | All | Pending review | this file | 1.0 | EVN-STD-AI-001 §4 |
+| DOC-03 | One canonical definition per standard; others reference it; the registry is the index | All | APPROVED | this file | 1.0 | EVN-STD-AI-001 §4 |
 | DOC-04 | Decision records: one `## Title (date)` heading per decision in `PROJECT_CONTEXT`, never renamed (sync renders each as a note) | All | PENDING MERGE | PR #85 → `DEVELOPMENT_STANDARDS.md` | — | PR #85 |
 
 ## 16. Security and deployment

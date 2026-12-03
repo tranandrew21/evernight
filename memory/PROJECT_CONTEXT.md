@@ -350,3 +350,13 @@ Documentation-only assignment (director-approved). Submitted for director review
 **Not changed:** standards in open PRs #75 and #85 are indexed as PENDING MERGE, not duplicated. Local-only approved standards are indexed by name and status only; migration needs a director decision.
 
 No Studio, Blender, asset, gameplay or ownership change.
+
+## EVN-STD-AI-001 director approval (2026-12-02)
+Director approved PR #93. Approved:
+- the standards registry, with statuses as recorded per standard;
+- EVN-STD-AI-001 (`AGENT_PROTOCOL.md`);
+- `AGENT_ROLES.md` and `ASSIGNMENT_TEMPLATES.md`;
+- `design/EVN-EQP-STD-002.md`;
+- the documentation corrections.
+
+Approving the package does **not** approve the registry's CONFIRM or PENDING MERGE entries. Director decisions DEC-01 to DEC-17 (`STANDARDS_RECONCILIATION.md` §J) remain open, and PRs #75 and #85 remain separate reviews.

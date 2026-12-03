@@ -1,6 +1,6 @@
 # EVN-STD-AI-001: Token-efficient agent protocol
 
-Revision 1.0 (2026-12-02). **Director-mandated** by assignment EVN-STD-AI-001; this documentation is pending director review. Registry: [`STANDARDS_REGISTRY.md`](STANDARDS_REGISTRY.md) → §2.
+Revision 1.0 (2026-12-02). **Director-approved 2026-12-02** (assignment EVN-STD-AI-001; PR #93). Registry: [`STANDARDS_REGISTRY.md`](STANDARDS_REGISTRY.md) → §2.
 
 **Principle:**
 - Reduce repetition, not quality.
