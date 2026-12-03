@@ -251,3 +251,40 @@ Director instruction: proceed with AN-SWD-001 Stage A only (read-only inspection
 - A-7: opening slash shape.
 
 **Status: pending director review.** Stage B not started.
+
+## Animation tooling preflight and `evernight-animation` skill — submitted 2026-12-02 (pending director review)
+Director instruction: conduct an animation tooling preflight before production. Evaluate Staticaliza's Blender Animation Tools, RBXMonkey, "RigBridge MCP", Rokoko Studio Live and Cascadeur against Blender 5.3, EVN-RIG-R15-r1, rigid modular equipment, the Roblox animation pipeline and the Animation Blender MCP (port 9913). Create a project-level Claude skill. Animation Design session, implementer-reported; the detailed report stays local.
+
+**Environment:** Animation Blender 5.3.0, built-in add-ons only (FBX 5.15.0), MCP for Blender on port 9913. Nothing was installed or downloaded, and no remote install was run. Global MCP settings, the asset team's Blender (port 9876), locked equipment files, the reference rig and Studio were untouched.
+
+**Findings:** every third-party Blender tool documents support only up to Blender 5.2 (5.3 unverified).
+- **RBXMonkey (GPL-3.0):** best pipeline fit. It imports the Studio rig and syncs animations to Studio over localhost, but needs a Studio plugin.
+- **Staticaliza tools (GPL-3.0):** useful extras (IK, Dynamic Parent, onion skin, impact frames). Its setup extension auto-downloads the latest versions; small project.
+- **"RigBridge MCP":** no MCP server by that name found. The RigBridge add-ons found are not Roblox tools.
+- **Rokoko Studio Live:** needs an account, the app and hardware or video AI; mocap fits rigid blocky R15 poorly.
+- **Cascadeur:** standalone app with its own Python API, not controllable through the Blender MCP; the community bridge is stale.
+- Blender-side add-ons are controllable through `bpy.ops` over the 9913 MCP. Studio plugins and standalone apps are not.
+
+**Recommended:**
+- nothing third-party needed for Stage B / C;
+- RBXMonkey Blender add-on (pinned, source-reviewed) for sandbox evaluation before Stage D; its Studio plugin only at Stage E with the Studio owner;
+- Staticaliza tools optional, as pinned per-tool zips without the auto-download setup;
+- Rokoko and Cascadeur deferred;
+- "RigBridge MCP" dropped unless identified.
+
+**Skill `evernight-animation` (DRAFT v0.1, local project skill in the Animations folder):**
+- **Contents:** hard limits and gates; COMBAT-001 Rev 2.1 timing; animation principles for blocky rigid R15; Option A IK requirements; WPN-001 grip validation; ARM-001 clipping envelope; reference analysis; export conventions; automated QA; reporting.
+- **QA script:** read-only, tested on copies; reproduces the Stage A grip figures, closes the hand-to-grip chain to 0.0, flags envelope breaches.
+- **Limits:** the D-36 metric needs calibration; the export route is unproven until Stage D / E.
+
+**Decisions requested:**
+- T-1: approve the skill;
+- T-2: RBXMonkey sandbox evaluation;
+- T-3: Staticaliza tools;
+- T-4: identify RigBridge or drop it;
+- T-5: Rokoko / Cascadeur;
+- T-6: recorded by this entry.
+
+AN-SWD-001 decisions A-1…A-7 still gate Stage B.
+
+**Status: pending director review.** No production animation started.
