@@ -6,7 +6,6 @@ Lumen's Rest and Whisperwood are a private solo, semi-open tutorial region, targ
 Public progression recognized in-world; hidden player-exclusive System layer in personal narrative. Specific powers, dialogue, event, mechanics and balance pending story/design review. No automatic advanced class awakening approved.
 Phase 2.2.1 is reversible layout planning only; preserve production world. No permanent construction, publication, spending, live data or further phase advancement without approval. GitHub issues are authoritative task records; runtime claims require evidence.
 
-
 ### Architecture asset production — 2026-12-01
 - ARC-001 Rev 2.1: implemented, conditional approval; reported 16 × 24 × 3 studs, 1,540 triangles, bottom-center pivot.
 - ARC-002: director accepted integration; Blender Rev 1.1 reported 1,214 vertices / 2,424 triangles, 16 × 24 × 3 studs, 11-stud clear opening, one atlas/UV, 2048 master and 1024 optimized PBR. Integrated asset IDs and checkpoint remain unverified.
@@ -19,14 +18,11 @@ Creative Director design approval for EVN-2.2.1-PLAN-rc1 v75: compact 12-structu
 ## Approved R2 superseding scope
 See design/PHASE_2_2_1_R2.md and issue #49. Expanded experience and layout revision authorized, 220×180 village and 600×800 forest trial targets, 2–3 minute direct traversal, 35–45 minute main chapter. Preserve 12 structures, three main and one optional fight, direct catastrophe departure. Correct #43/#48; independent audit and director approval before 2.2.2. Exact catastrophe lore pending.
 
-
 ## Director-approved narrative amendment
 Chapter 1 quests and pacing are incomplete and provisional. Continue reversible R2 planning; permanent 2.2.2 construction requires finalized Chapter 1 narrative requirements and revised layout approval. Reconcile before independent audit. Core gameplay systems now planned in 2.4.1, after combat and before UI; see design/CORE_GAMEPLAY_SYSTEMS.md, issues #50–57. No implementation authorization yet.
 
-
 ## ARC integration director decision — v90
 Reported EVN-2.1.0-rc4, script fingerprint a7832588. ARC-001–009 integrated, 9/9 registry and 23/23 geometry checks reported. Director holds integration approval pending independent audit. ARC-005 geometry approved; functional doors deferred. ARC-009 ordinary railings jumpable. R3 reversible narrative reconciliation may proceed using v90 recovery baseline; no permanent construction. Verify actual world/lighting/manifest and script count. Real-device performance unverified; multipart collision tolerance 0.25 studs requires audit. #59 camera clipping, #58 stamina investigation remain open.
-
 
 ## Latest R3 director approval (supersedes conflicting earlier planning)
 # R3 Creative Director decision register — 2026-12-01
@@ -56,7 +52,6 @@ Audit 006 remains pending. R3 report: 12 main quests, 5 side quests, 5 discoveri
 
 No technical acceptance, issue closure, publication, spending, live data, permanent construction or Phase 2.2.2 authorization follows from this creative approval. Preserve R1/R2 and production baseline. Targeted corrections and independent verification precede final planning lock.
 
-
 ## Audit 006 — R3 conditional planning acceptance
 Reported v96, recovery v90; independently matched rc4 a7832588 (35 fingerprinted/37 authored), World 83a05f90, Lighting de4a5f38, manifest 34838fa0. Cloud history 403; no audit save. R3 55 inert reservations, 12 MQ/5 SQ/5 discoveries mapped; full route and MQ12 pending. #48 and #58 closed in tested scope; published cleanup deferred. #59 high, #61 sprint accounting (client exploitability unverified), #43 per-asset collision bounds, #62 manifest coverage, #63 documentation corrective batch. #49 open conditional; #60 ARC-003–009 hold remains. ARC-005 approved geometry, ARC-009 jumpable. DOM-001–005 isolated integration authorized after audit; recommend sequential after corrections and verification. No permanent construction until gate approval. Bedroom director-approved 18×22 interior, 20×24 footprint, 14 clear height; retest after camera correction. Audit screenshot capture white 3D layer, device rendering unverified.
 
@@ -84,16 +79,13 @@ EVN-2.2.2-b01 reported v109, scripts 33616d78 (37/39), terrain layout 812e28d0. 
 ## Combined construction authorization
 Director authorizes Batch 02A infrastructure and irregular peripheral terrain refinement plus Batch 05A ancient ruins (Watchpost, Collapsed Lookout, Sanctuary) using ARC-001–009. No DOM assets integrated; defer domestic assembly until integration. Preserve R3, D20 interior stair, D09 open-sky chamber, unique sealed doorway reservation, MQ12 gameplay deferred. L1 functional, accelerated production, no desktop control or publication/spending.
 
-
 ## Director sequencing decision — 2026-12-02
 
 Director decision 2026-12-02: Finish Lumen’s Rest (DOM integration, approved village architecture, essential interiors and environmental detailing), then pause further map construction including Whisperwood and sanctuary expansion. Preserve existing terrain and ruins. Prioritize standardized R15 rig, six starter weapons and Tier 1 armor sets, shared equipment/combat framework, Swordsman reference class then remaining five starter classes, animations, VFX and initial balance. UI may continue in parallel. Resume map expansion only after class milestone review and director authorization. This changes sequencing, not phase completion or import authorization.
 
-
 ## Gameplay-first pivot — director approved
 
 Director-approved gameplay-first pivot (2026-12-02): finish and validate the currently active DOM integration, save a safe checkpoint, then pause permanent map construction (including unfinished Lumen’s Rest), environmental asset production and visual world refinement. Preserve existing assets, terrain and ruins. Supersedes the earlier finish-Lumen’s-Rest-first sequencing. Core Gameplay Alpha priorities: standardized R15 and character persistence; shared combat; six starter classes with weapons and Tier 1 armor; inventory/equipment/loot/economy; progression; enemies and bosses; quests and multiplayer; functional UI, security and QA throughout. Use isolated internal greybox Development Grounds. Resume permanent world production only after Alpha acceptance and director authorization. No new Studio assignment, publication or spending authorized by this roadmap change.
-
 
 ## VB001 r2 integration handoff
 
@@ -182,7 +174,6 @@ Director approved all five ARM-001 inventory icons as delivered: Helmet, Chest, 
 
 **Swordsman collection:** prepared for the next authorized gate, collection export (Stage D). Export, Studio import, uploads, production animation and environment production are not authorized by this decision.
 
-
 ## DEV-01 — Developer Console & Playtest Tools — Director authorization 2026-12-02
 Schedule immediately after UI-I Gameplay HUD acceptance and Studio ownership handoff, before CGA-03. Do not interrupt active HUD work. Studio-only F8 console: enable isolated Development Grounds, teleport to registered safe destinations, grant registered items, test level/class/gold, restore health/stamina, spawn registered enemies, supported quest controls, combat debugging and clean test reset. Unimplemented dependencies disabled. Server validation, mock/session-only data, no published-server access, no live persistence, no publishing/spending. Require recovery checkpoint, real-input playtest, negative security tests and regression before acceptance. Permanent map remains paused.
 
@@ -208,10 +199,8 @@ Schedule immediately after UI-I Gameplay HUD acceptance and Studio ownership han
 - Deferred animation, clipping, stowing and runtime defects are preserved; the set is not clipping-free.
 - Roblox integration, production animation and environment production are not authorized.
 
-
 ## CHAR-01 — Original Clothing Compatibility — Director approved 2026-12-02
 Amends prior CGA-01/CGA-02 clothing removal rule only. Retain classic Roblox shirts/pants; fallback civilian clothing if unavailable. Evernight customization and standardized EVN-RIG-R15-r1 unchanged; external accessories, layered clothing, body packages and animation packs remain excluded. Preserve original clothing IDs per character; chest/leg equipment substitutes corresponding Evernight underarmour textures, unequip restores original clothing. Verify actual texture layering and partial equipment coverage before implementation; no rig or armor geometry changes authorized. Validate creation, previews, equip/unequip, respawn, character switching and mock persistence. Schedule alongside DEV-01 after UI-I acceptance and before CGA-03; no interruption of active HUD or asset work, no live persistence or publishing.
-
 
 ## CGA-03 consolidated batch scheduling amendment
 Director requested merging DEV-01 (#69) and CHAR-01 (#73) into the next development stage, CGA-03 Shared Combat Engine, after UI-I acceptance and Studio handoff. Supersedes separate pre-CGA-03 batch scheduling. Internal order developer tools, clothing compatibility, shared combat per completed Combat Design Bible, equipment/HUD integration, prototype validation. Two checkpoints L1 functional and L2 visually complete. Preserve security and appearance requirements, production class-specific animation and finished Swordsman integration remain CGA-04. Review actual Bible before drafting implementation instructions; no interruption of HUD or asset work, no concurrent Studio writers, publishing or live persistence.
@@ -224,7 +213,6 @@ Director statements to the Animation Design session: "The combat design bible ha
 - **Animation Design:** authorized to begin AN-SWD-001 Stage A rig preflight only (read-only inspection of EVN-RIG-R15-r1, WPN-001 and ARM-001 and the Blender-to-Roblox import route; report and stop). No export, upload, Studio edits or production animation.
 - **Open conflict for director reconciliation:** the draft AN-SWD-001 brief proposes a 1.0 s attack (wind-up ends 0.25 s, strike ends 0.45 s); the Bible's opening slash is windup 0–140 ms, active 140–240 ms, recovery 240–450 ms. Animation work follows the Bible unless the director decides otherwise.
 - PR #70 (dependency-record registration) describes Rev 2.0 with five starter classes and is superseded on that point by Rev 2.1; reconcile it before merging.
-
 
 ## Hands / Gloves retention — Director amendment 2026-12-02
 Supersedes earlier glove-slot removal and reconciliation instructions only. Retain existing Gloves schema slot as the single Hands equipment category for gloves, gauntlets and bracers. Preserve slot count, existing identifiers and persistence compatibility. ARM-001 locked bracers, approved icon and body-texture glove appearance remain unchanged. Development verifies mapping and equip/unequip under #52 before registration; no schema removal or extra slot. Future hand equipment may use rigid geometry or compatible appearance layers subject to normal fit and animation QA. No Studio handoff, asset unlock, export or publication authorized.
@@ -370,6 +358,9 @@ Director supersedes cinematic CC-D01 Option B for current production: regular fu
 ## Binding CGA-03B correction — class acquisition
 Director explicitly confirms class selection occurs through an in-game quest, NOT character creation. New characters begin without an assigned class; no automatic Swordsman or other default class. Creator handles appearance and identity only; existing earned classes preserved. Supersedes all prior creator class-selection instructions and proposals. Retrieve approved Chapter 1 quest contract before implementing class acquisition; no new quest implementation authorized by this correction.
 
+## CGA-03B r2 conditional director acceptance
+Director accepts continued development on EVN-CGA03B-b01 r2 / v264 / 6d6f6ab0, implementer-reported 29/29 creator and 479/480 regression. Authorizes narrow cleanup replacing seven unverified Marketplace faces with verified compatible assets (default fallback if none). PR #96 stays pending until cleanup and final director approval; independent audit not waived. #98 appearance fix conditionally accepted, production helmet fit deferred to CGA-04; #86 remains open, live persistence/multiplayer CGA-10, cinematic polish deferred. Original clothing and quest-based class acquisition unchanged. No CGA-04 implementation authorized yet.
+
 ## Void Reaver combined Stage A+B — ARM-203 and WPN-203 submitted (2026-12-02, pending director review)
 **Director authorization (2026-12-02):** simultaneous production of ARM-203 Void Reaver Set and WPN-203 Void Reaver Dagger (Assassin, Transcendent, dual wield) as one collection, combined Stage A + B, from the approved concept artwork. Stop before Stage C. EVN-EQP-STD-002 is binding (already registered by PR #93).
 
@@ -453,4 +444,23 @@ Director explicitly confirms class selection occurs through an in-game quest, NO
 - r3 is preserved. Crown faceting is left for Stage C smoothing.
 
 **Status: r3 + r3.1 pending director review; Stage C not started.**
+
+## ARM-203 Stage B r4 — geometry refinement (2026-12-03, pending director review)
+**Director decision (2026-12-03):** r3 / r3.1 called "a significant improvement". The director asked for a targeted refinement on the approved rounded-head rig, refining rather than rebuilding:
+- hood: closer fit, pointed silhouette kept, tapered rear instead of a cylinder, a transition into the breastplate and collar without restricting head articulation;
+- mask: a complete shell connected to the hood, Y kept;
+- pauldrons: layered upper surfaces with more vertical depth;
+- arms: thinner, uniform, symmetric energy strips.
+
+**Asset Team report (implementer-reported):**
+- **Mask:** now a full fitted head shell; the head is fully covered.
+- **Hood:** seated on the mask with a smaller brow; the rear tapers to a flared, hollow base.
+- **Torso:** a rear hood mantle (Backplate) and a front gorget (Chestplate) stay below the hood base. Head yaw is clean; the head-nod grazes grow slightly.
+- **Pauldrons:** three stepped, keeled lames (offset ≤ 0.30) plus a layered top kept at 4.44.
+- **Arms:** 0.030 strips and 0.035 borders at constant height, mirrored left and right.
+- 9,440 / 9,500 tris. WPN-203 clear in 50 of 59 poses (unchanged).
+- Rear transition width and the rest-pose pauldron top are reported as **partial**: the strict T-pose clearance rule (C-3) limits both.
+- r3.1 is preserved.
+
+**Status: r4 pending director review; Stage C not started.**
 
