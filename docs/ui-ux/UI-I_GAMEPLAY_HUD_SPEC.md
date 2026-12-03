@@ -853,3 +853,6 @@ These were approved with the readiness assessment and apply without further appr
 12. GitHub documentation keeps implemented functionality, approved design and unresolved gameplay decisions distinct.
 
 **Start condition (unchanged):** no Studio modification until CGA-02 r2 approval and a formal Studio ownership transfer are recorded in `docs/shared-context/`.
+
+## Combat Bible dependency correction (2026-12-02)
+COMBAT-001 Rev 2.0 exists in `index.html` → `section#combatBible` (13/13 decisions approved, 15 chapters). Chapters 2 and 8 specify four active skills (1–4), ultimate R, four selectable passives, Z/C reserved consumables and X weapon draw. Chapter 7 records five starter classes and their resources; chapter 9 records status types. These conflict with the earlier six-slot and Z/X/C UI decisions. Report the discrepancy and obtain director reconciliation before changing the approved layout or bindings; do not invent a sixth class, third consumable binding or runtime mechanics. Continue unaffected HUD work with existing placeholder contracts. Numerical examples remain provisional; no Studio ownership or scope change.
