@@ -48,7 +48,7 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 
 | Document | Path | Status |
 |---|---|---|
-| UI-I Gameplay HUD specification | `docs/ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md` | **Director-approved design**, Visual Revision 1.0, with the placeholder amendment and director implementation decisions (2026-12-02); implementation **in progress** (immediate priority) |
+| UI-I Gameplay HUD specification | `docs/ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md` | **Director-approved design**, Visual Revision 1.0 as amended by **Visual Revision 1.2** (2026-12-02), with the placeholder amendment and director implementation decisions; mandatory layout corrections / permanent spacing standard; Checkpoint 1 **director-approved 2026-12-02** (EVN-UII-b01 r3) |
 | System Menu QoL and responsive layout pass (QOL-UI-001–005, BUG-UI-001) | GitHub issue #36 → "Approved System Menu QoL & Responsive Layout Pass" | **Approved** backlog; **deferred** (director priority correction 2026-12-02) |
 | Unified UI overhaul | GitHub issue #36 | Task; palette provisional |
 | System Menu | GitHub issue #33 | Implemented (UI-D, approved L1) |
@@ -96,7 +96,8 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 
 | Artwork | Path | Status |
 |---|---|---|
-| UI-I Gameplay HUD | `docs/concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp` | **Director-approved** (Visual Revision 1.0) |
+| UI-I Gameplay HUD: Visual Revision 1.2 | `docs/concept-art/UI-I_REVISION_1.2_REFERENCE.webp` | **Authoritative director reference** (2026-12-02); supersedes 1.0 where they differ |
+| UI-I Gameplay HUD: Visual Revision 1.0 | `docs/concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp` | Director-approved (Visual Revision 1.0); superseded by 1.2 where they differ |
 | Weapons WPN-001–006, armor ARM-001–006 | `assets/weapons/`, `assets/armor/` | Concepts (approval per item in the Command Center) |
 | Official logo | `assets/branding/Evernight_Logo_Official_v1.png` | **Approved** canonical branding asset |
 

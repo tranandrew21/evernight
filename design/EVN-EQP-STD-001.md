@@ -7,7 +7,7 @@ Preserve concepts, IDs, palettes, tier distinctions. Existing weapon budgets: 40
 | Asset | Target | Status |
 |---|---|---|
 | WPN-001 | 4.5–5 studs; 2000 tris max | Model approved; textures pending verification; rig fit pending |
-| WPN-002 | sword 4.00 (director-approved A2R); 2400 tris combined | A2R approved; combined Stage A/B (detailed geometry 632 + 848 tris, rear mount C6 proposed) submitted 2026-12-02, pending director checkpoint |
+| WPN-002 | sword 4.60 (director length correction; was A2R 4.00); 2400 tris combined | A2R approved; Stage A/B accepted (shield approved, rear mount C6); sword length correction + Stage C (UVs, PBR runtime 512 / 1024, icons) submitted 2026-12-02, pending director checkpoint |
 | WPN-003 | 1.8–2.3 studs each; 2000 tris combined | Concept; dual grip pending |
 | WPN-004 | 3.8–4.2 studs; 1400 tris | Concept; hand fit pending |
 | WPN-005 | 3.8–4.2 studs; 1800 tris | Concept; bow hand fit pending |
