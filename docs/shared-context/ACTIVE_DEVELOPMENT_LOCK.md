@@ -4,14 +4,14 @@
 
 | Field | Value |
 |---|---|
-| Authorized Studio owner | **UI Development**: UI-I Gameplay HUD (director priority correction, 2026-12-02) |
-| Active development checkpoint | **UI-I Gameplay HUD, Checkpoint 1 (Visual Revision 1.2 + mandatory layout corrections): submitted for director review** (no further Studio edits until the review) |
-| Latest approved baseline | **EVN-CGA02-b01 r2 / v187 / `c95115d0`** (UI development baseline; recovery v182 / `751cb088`) |
-| Pending checkpoint | **EVN-UII-b01 r3 / v204 / `fac50648`** (development switches saved off). Recovery: r2 / v200 / `1ff29908`; r1 / v195 / `73266298` |
-| Handoff status | **Released** by Main Development on 2026-12-02 after director approval of CGA-02 r2. Final state: v187 / `c95115d0`, development switches saved off, asset manifest v2 `57516d18`. Ownership transferred to **UI Development** by director instruction (2026-12-02) |
-| Queued workstreams | None in the UI queue. System Menu QoL and responsive pass (issue #36) is **deferred to the backlog** (not started; no Studio changes were made for it). Main Development (CGA-03, CGA-03A Combat Design Bible first) waits for a director instruction and a recorded transfer back |
+| Authorized Studio owner | **None: awaiting the next director-authorized handoff.** UI Development released Studio on 2026-12-02 after director approval of UI-I Checkpoint 1 |
+| Active development checkpoint | **None.** UI-I Gameplay HUD Checkpoint 1 is **director-approved** (2026-12-02). No development is authorized until a new director instruction records a handoff here |
+| Latest approved baseline | **EVN-UII-b01 r3 / v204 / `fac50648`** (UI-I Gameplay HUD Checkpoint 1; approved development baseline). Recovery: r2 / v200 / `1ff29908`; previous approved baseline CGA-02 r2 / v187 / `c95115d0` |
+| Pending checkpoint | None |
+| Handoff status | **Released** by UI Development on 2026-12-02 after director approval of UI-I Checkpoint 1. Final state: Studio v204 / `fac50648` (128 scripts), development switches (`EVN_DevGrounds`, `EVN_DevMemoryPersistence`) saved off, asset manifest v2 `57516d18`, no uploads, not published. **Awaiting the next director-authorized handoff** |
+| Queued workstreams | None authorized. Backlog (needs a director instruction): System Menu QoL and responsive pass with BUG-UI-001 / BUG-UI-002 (issue #36); UI-I Checkpoint 2 (see `CURRENT_BUILD_STATE.md`); Main Development CGA-03 combat (Combat Design Bible Rev 2.1 approved; implementation on hold) |
 | Blender | Asset production session owns the Blender files. Development sessions only read them |
-| Last recorded update | 2026-12-02 (UI-I mandatory layout corrections submitted as r3; UI Development still holds Studio pending review) |
+| Last recorded update | 2026-12-02 (UI-I Checkpoint 1 director-approved; Studio released by UI Development, awaiting handoff) |
 
 ## Rules
 

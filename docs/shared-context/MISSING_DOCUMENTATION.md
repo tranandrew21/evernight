@@ -28,7 +28,7 @@ Nothing below has been filled in. Each gap waits for a director or design decisi
 | Illustrated world / minimap art | everything | **Absent** | UI-I HUD-04 uses a schematic of authoritative zone bounds |
 | Shared-theme Crimson value | `UI.Theme` vs UI-I spec | **Conflict:** theme `#8B1E3F`, spec `#9B1E3F` (HUD uses the spec value). Revision 1.2 directs that the shared token is not changed in this pass | Director decision: align the shared theme or not |
 | Weapon stance (draw / sheathe) runtime state | COMBAT-001 Rev 2.1 (X = draw) | **Not implemented.** UI-I Revision 1.2 shows an inactive X stance indicator (unavailable) | CGA-03 / CGA-04; UI-I stance indicator |
-| System Menu Character page level / XP | System Menu vs server | **Observed discrepancy** (UI-I r2 testing): after server-granted XP the HUD and server showed level 3 while the Character page showed level 1, XP 0 / 80. Not investigated (out of UI-I scope) | Deferred System Menu work (issue #36) |
+| System Menu Character page level / XP | System Menu vs server | **Observed discrepancy, logged as BUG-UI-002** (UI-I r2 testing): after server-granted XP the HUD and server showed level 3 while the Character page showed level 1, XP 0 / 80. Not investigated | Deferred System Menu bug backlog (issue #36) |
 
 ## B. Data outside the repository
 
@@ -44,7 +44,7 @@ The Studio Development sessions keep detailed records in the local project folde
 | Local path | Content |
 |---|---|
 | `Shared Context/CURRENT_BUILD_STATE.md` | Full build log (summarized here in `CURRENT_BUILD_STATE.md`) |
-| `Development/Phase Reports/*` | Checkpoint reports: UI-A, UI-B/C, UI-D, Phase 3A, VB001, CGA-01, CGA-02; UI-I registration |
+| `Development/Phase Reports/*` | Checkpoint reports: UI-A, UI-B/C, UI-D, Phase 3A, VB001, CGA-01, CGA-02; UI-I (registration, Checkpoint 1 r1–r3, screenshots) |
 | `Development/Documentation/` | Local roadmap, `EVERNIGHT_UI_FRAMEWORK.md`, `GAMEPLAY_BACKLOG.md`, asset standards and pipeline |
 | `Development/Coordination/` | Asset Team handoffs |
 | `Assets/VILLAGE_BATCH_001/` | `MODULAR_CONTRACT.md`, backlog, release registry, Roblox asset IDs |

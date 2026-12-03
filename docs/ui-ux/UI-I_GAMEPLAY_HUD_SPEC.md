@@ -5,6 +5,8 @@
 **Reference Resolution:** 1920 × 1080  
 **Target:** Checkpoint 1 — Development Complete
 
+> **Checkpoint 1 director-approved 2026-12-02: EVN-UII-b01 r3 / Studio v204 / `fac50648`.** The permanent spacing standard and the responsive layout rules in this document remain binding for future HUD work.
+>
 > Received 2026-12-02 and recorded verbatim. Approved concept artwork: `docs/concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp`. **Amended by Visual Revision 1.2 (end of this document); its reference image `docs/concept-art/UI-I_REVISION_1.2_REFERENCE.webp` is authoritative where the two differ.** Implementation status: `docs/shared-context/CURRENT_BUILD_STATE.md`.
 
 ## 1. Development objective

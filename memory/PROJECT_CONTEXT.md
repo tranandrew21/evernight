@@ -252,3 +252,18 @@ UI Development reports EVN-UII-b01 r3, Studio v204, fingerprint fac50648 (128 sc
 - Regression 311/311; 60 FPS.
 
 Pending director review; not approved.
+
+## UI-I Gameplay HUD Checkpoint 1: director-approved (2026-12-02)
+The director approved UI-I Gameplay HUD Checkpoint 1: EVN-UII-b01 r3 / Studio v204 / fingerprint fac50648. It is now the approved development baseline (recovery r2 v200 / 1ff29908; previous approved baseline CGA-02 r2 v187 / c95115d0).
+
+The permanent HUD standards from the UI-I spec amendments remain binding for all future UI development:
+- Rendered-bounds spacing and non-intersection; no ZIndex concealment.
+- Responsive layout: 1920×1080 reference; scale clamp 0.75–1.5; safe-area anchoring; required desktop resolutions and continuous resizing.
+
+Outstanding UI-I Checkpoint 2 requirements and unimplemented combat integrations are preserved in docs/shared-context/CURRENT_BUILD_STATE.md:
+- Checkpoint 2 verification: mobile/controller, real devices, multiplayer chat, kill-driven quests, HUD persistence.
+- Unimplemented integrations: abilities/ultimate, class resources, weapon stance, status effects, Awakening, consumable cooldowns, quest categories, Guild/Party.
+
+The Character page level/XP discrepancy is logged as BUG-UI-002 in the deferred System Menu backlog (issue #36).
+
+UI Development released Studio; ownership awaits the next director-authorized handoff. No System Menu QoL, further UI development or combat implementation is authorized.
