@@ -523,3 +523,66 @@ Responds to the PR #87 director review: C2-1 conditional motion-direction approv
 - C3-4: body-variant coverage.
 
 **Status: pending director review.**
+
+## AN-SWD-001 Stage C r3 accepted for development; AN-LOC-001 base locomotion submitted 2026-12-02 (pending director review)
+
+**Director decision (2026-12-02):** AN-SWD-001 Stage C r3 is **accepted for development**. The remaining sword defects are deferred to **AN-POL-001**, and sword revisions are not resumed. The r3 working file is preserved with a verified recovery checkpoint.
+
+**AN-LOC-001** (unarmed base locomotion; authored locally in the Animation Blender on EVN-RIG-R15-r1 / EVN-CTRL-R15, unarmoured first, then validated with ARM-001):
+
+**AN-LOC-001A idle** (4.00 s, 60 fps, loop, in place):
+- relaxed contrapposto, soft knees, arms 5° out with 12° elbows;
+- one breath and one weight shift per loop; head stabilised;
+- feet planted (slip ≤ 0.00003 studs per frame).
+
+**AN-LOC-001B walk** (1.00 s cycle, 60 fps, loop, in place):
+- heel strike, flat, heel-off and toe-off contact phases; velocity-matched swing;
+- pelvis bob ±0.045, yaw ±6°, roll ±3°; chest counter-rotation ±9.5° relative to the pelvis;
+- opposing arms ±13°; knee 19–76°.
+
+**Validation:**
+- maximum contact slip 0.0095 studs in one 120 Hz sample;
+- loops continuous; no envelope flags; in place;
+- contacts reported by class.
+
+**Movement configuration (no speed changed):** WalkSpeed 14 / sprint 24 / block 7 / guard break 4 studs/s, per the Development reports.
+- The natural stride on this rig is 2.8 studs per 1 s cycle, so 14 studs/s would need 5× playback.
+- That makes 14 effectively a run pace. Decision requested: a run cycle versus walk-playback scaling.
+
+**Armour-fit findings for the Asset Team** (the animation was not distorted to hide them):
+- tunic skirt and waist cloth into the thighs, 0.13–0.16 at walking hip flexion;
+- boot sole 0.040 below ground during the foot roll;
+- boot ↔ greave 0.051.
+
+**Body variants:** only EVN-RIG-R15-r1 is available; types A and B share it per D-02.
+
+**Integrity:** 62/62 locked sources unchanged; no export, upload, Studio or publishing.
+
+**Decisions requested:**
+- L-1: approve the idle and walk;
+- L-2: walk at WalkSpeed 14;
+- L-3: armour-fit handoff;
+- L-4: body-variant coverage.
+
+**Status: pending director review.**
+
+## AN-LOC-001 base locomotion — director-approved development baselines (2026-12-02)
+
+**L-1:** AN-LOC-001A Unarmed Idle and AN-LOC-001B Unarmed Walk are **approved as development baselines**. No further revisions are required. Source files, actions, previews, QA and recovery checkpoints are preserved.
+
+**L-2 movement direction:** idle stationary; walk for slower states; **run (jog) = default movement at 14 studs/s**; sprint 24 studs/s.
+- Gameplay speeds are unchanged.
+- Never play the walk at 5×.
+- Separate run and sprint animations are required. Runtime playback scaling and transition thresholds are to be set with Development.
+
+**L-3 deferred, not resolved:** these are nonblocking development defects for a later equipment and locomotion polish pass:
+- tunic skirt and waist cloth into the thighs;
+- boot armour below ground during foot rotation;
+- boot ↔ greave;
+- minor forearm ↔ torso and thigh ↔ thigh grazes.
+
+No ARM-001 revision and no animation change are authorized for them.
+
+**L-4:** EVN-RIG-R15-r1 is accepted for initial animation authoring. Visual validation of both body appearances and their equipment compatibility remains **pending** for integration testing; untested appearances are not verified.
+
+AN-SWD-001 Stage C r3 stays accepted for development, with its AN-POL-001 deferrals.
