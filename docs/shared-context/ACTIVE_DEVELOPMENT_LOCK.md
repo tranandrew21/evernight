@@ -5,13 +5,13 @@
 | Field | Value |
 |---|---|
 | Authorized Studio owner | **Main Development — CGA-03** (director-authorized 2026-12-02) |
-| Active development checkpoint | CGA-03 Checkpoint 1 (L1 Functional), including DEV-01 #69 and CHAR-01 #73: **conditionally director-accepted at L1 Functional** (2026-12-02). Checkpoint 2 L2 authorized only for targeted verification and presentation; final CGA-03 signoff pending |
+| Active development checkpoint | CGA-03 Checkpoint 2 (L2): **conditionally director-accepted for development** (2026-12-02). Checkpoint 1 (L1, including DEV-01 #69 and CHAR-01 #73) remains conditionally director-accepted; final CGA-03 signoff pending |
 | Latest approved baseline | **EVN-UII-b01 r3 / v204 / `fac50648`** (UI-I Gameplay HUD Checkpoint 1; approved development baseline). Recovery: r2 / v200 / `1ff29908`; previous approved baseline CGA-02 r2 / v187 / `c95115d0` |
-| Pending checkpoint | **EVN-CGA03-b01 r1 / v216 / `ffc907c0`** (138 scripts): conditionally director-accepted L1, not independently verified. Final L2, clothing visual coverage, MMB physical input, riposte two-client rerun and approved underarmour remain outstanding. Recovery: v213 / `24a09be8` and baseline v204 / `fac50648` |
-| Handoff status | **Assigned** to Main Development for CGA-03 Checkpoint 2 L2 after conditional L1 director acceptance. Baseline v216 / `ffc907c0` is the conditional development checkpoint, not an independently verified release baseline. Check for other open Studio sessions before editing |
-| Queued workstreams | CGA-03 Checkpoint 2 L2 authorized; mandatory recheck of real MMB lock-on, two-client riposte disconnect cleanup, appearance textures/fallback and independent audit; System Menu QoL, UI-I Checkpoint 2, CGA-04 and permanent world production remain deferred |
+| Pending checkpoint | **EVN-CGA03-b02 r1 / v239 / `7d0a1c70`** (141 scripts; asset manifest v2 `57516d18` unchanged; development switches saved off; not published), conditionally accepted working development baseline, not independently verified. Recovery: v218 (identical scripts to CP1 v216 / `ffc907c0`). Conditional L1 checkpoint: EVN-CGA03-b01 r1 / v216 / `ffc907c0` |
+| Handoff status | **Held** by Main Development; CP2 conditionally accepted, stopped pending next director assignment. Baseline v216 / `ffc907c0` was verified before the first edit. No further Studio edits until next director authorization |
+| Queued workstreams | Open CGA-03 gates: the #86 moving-enemy residual; MMB targeting edge cases (MMB polish deferred); approved fallback / underarmour assets; independent audit. **Two-client validation deferred by director instruction (2026-12-02) until multiplayer functionality is implemented.** System Menu QoL, UI-I Checkpoint 2, CGA-04 and permanent world production remain deferred |
 | Blender | Asset production session owns the Blender files. Development sessions only read them |
-| Last recorded update | 2026-12-02 — CGA-03 Checkpoint 1 conditional L1 director acceptance; L2 authorized with open verification gates |
+| Last recorded update | 2026-12-02 — CGA-03 Checkpoint 2 submitted for director review (EVN-CGA03-b02 r1 / v239 / `7d0a1c70`) |
 
 ## Rules
 
@@ -19,3 +19,5 @@
 2. Taking ownership needs a director instruction. Record it here (owner, checkpoint, baseline, date) **before** opening Studio for edits.
 3. Releasing ownership: set handoff status to "Released", give the final Studio version and fingerprint, and update `CURRENT_BUILD_STATE.md`.
 4. Never run development and an independent Studio audit at the same time (`memory/AGENT_RULES.md`).
+
+Director conditionally accepted CP2 as working development baseline v239 / 7d0a1c70 (141 scripts); not full L2 or final CGA-03 acceptance. #86 residual C2-07b remains failing; #88/#89 corrections accepted for development, independent verification pending; #69 F8 and MMB basic functionality director verified; #73 assets pending. Two-client tests deferred until CGA-10 multiplayer. All five issues remain open. No new Studio assignment authorized.

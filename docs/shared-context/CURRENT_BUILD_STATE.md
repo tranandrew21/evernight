@@ -48,6 +48,45 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 ## Pending approval
 
+**EVN-CGA03-b02 r1: CGA-03 Shared Combat Engine, Checkpoint 2 (L2).** Conditionally director-accepted for development; not full L2 or final CGA-03 acceptance. Implementer-reported, not independently verified.
+
+| Item | Value |
+|---|---|
+| Studio version | **v239** |
+| Script fingerprint | **`7d0a1c70`** (141 scripts) |
+| Asset manifest | v2 `57516d18` (unchanged; no uploads) |
+| Recovery | v218 (identical scripts to CP1 v216 / `ffc907c0`) |
+| State | Development switches saved off. Not published. No live persistence |
+
+Implementer-reported summary:
+- **#86 dodge rolls over enemies.**
+  - Root causes: the dodge's collision probe excluded enemies, and the roll pose swept the rig through the floor (about 1.1-stud pop, also over enemies).
+  - Fix: a body probe (always obstructs, shortens the roll), a dead stop, and a pose-only lift. I-frames unchanged.
+  - Real input: the roll now stops about 3 studs short of a stationary enemy, with no rise (before: it ended inside the body).
+  - **Open residual:** a charging Thornwolf can lift the stopped player 3–5 studs about 0.4 s after a shortened roll. Root cause not isolated; kept as a failing test.
+- **#88 weaponless attacks.**
+  - Root cause: presentation. The client only refused "Sheathed", and scheduled slash VFX, trail and audio survived rejection.
+  - The server already rejected these requests. Its gap: a mid-swing unequip still dealt damage, now cancelled.
+  - Real input: sheathed and unequipped clicks show no animation, VFX, trail or request.
+- **#89 repeated overhead swing.** Mechanical and visual.
+  - Mechanical: the riposte was chosen whenever any enemy offered one (out of reach or the wrong target) and was not consumed on a whiff.
+  - Visual: client chain prediction never reset after a pause (a stray L4 overhead, then a snap back).
+  - Fix: target-bound, single-use riposte; client chain reset; client riposte prediction.
+  - Real input through a break: exactly one riposte, then a normal combo, with 0 corrections. The overhead animation was not replaced.
+- **CHAR-01.**
+  - A CP1 defect is fixed: armour kept showing the original layer while reporting it covered.
+  - Default civilian fallback slot added (preservation contract unchanged).
+  - Draft templates are with Asset Production. **Assets not approved or uploaded; covered layers still show body colour (not visually complete).**
+- **Responsiveness and presentation (Ch12).**
+  - Localized pose-only hitstop on the attacker's own confirmed hits.
+  - Camera shake on confirmed hits only, reduced and globally scalable.
+  - Reduced effects for other players' hits; riposte confirmation.
+  - Timing contracts unchanged; offence costs 0 stamina. New values tagged `PROTOTYPE_FIXTURE`.
+- **Tests:** 450 / 451. The 414 baseline is intact, and two new suites add 37 tests. The one failure is the visible #86 residual.
+- **Production mode:** DEV-01 and the new Studio-only test bridge stay Studio-only.
+- **Performance (Studio desktop):** 60 FPS in combat; server hit sampling 0.15 ms average.
+- **Deferred by director (2026-12-02):** all two-client validation, until multiplayer functionality is implemented. This includes the riposte-disconnect retest and the three defects with two clients.
+
 **EVN-CGA03-b01 r1: CGA-03 Shared Combat Engine, Checkpoint 1 (L1 Functional), including DEV-01 #69 and CHAR-01 #73.** **Conditionally director-accepted as L1 Functional** on 2026-12-02. The implementation is not independently verified; final CGA-03 acceptance is pending. CGA-03 Checkpoint 2 (L2) is authorized for targeted follow-up and presentation.
 
 | Item | Value |
@@ -93,7 +132,7 @@ Core Gameplay Alpha (gameplay-first pivot, approved 2026-12-02). Sequence (`api/
 
 ## Active development — CGA-03
 
-Director authorized 2026-12-02: Main Development owns Studio for the consolidated batch, from v204 / `fac50648`. **Checkpoint 1 (L1 Functional) received conditional director acceptance** as EVN-CGA03-b01 r1 / v216 / `ffc907c0`; **Checkpoint 2 (L2 Visually Complete) is authorized but has not started**. Final CGA-03 signoff requires real-input MMB targeting, real visual clothing coverage and approved fallback/underarmour, two-client riposte-disconnect retest, and independent validation; no skipped test counts as passed. No production class animation, finished equipment import, publication or live persistence.
+Director authorized 2026-12-02: Main Development owns Studio for the consolidated batch, from v204 / `fac50648`. **Checkpoint 1 (L1 Functional) received conditional director acceptance** as EVN-CGA03-b01 r1 / v216 / `ffc907c0`; **Checkpoint 2 (L2) was submitted for director review on 2026-12-02** as EVN-CGA03-b02 r1 / v239 / `7d0a1c70` (see "Pending approval"); director conditionally accepted the working checkpoint; no further Studio edits authorized. Final CGA-03 signoff requires real-input MMB targeting, real visual clothing coverage and approved fallback/underarmour, two-client riposte-disconnect retest (deferred by director instruction until multiplayer functionality is implemented), resolution of the #86 moving-enemy residual, and independent validation; no skipped test counts as passed. No production class animation, finished equipment import, publication or live persistence.
 
 ## Active UI development
 
@@ -149,3 +188,6 @@ See [`MISSING_DOCUMENTATION.md`](MISSING_DOCUMENTATION.md). The ones blocking ac
 | EVN-UII-b01 r3 (UI-I Gameplay HUD) | v204 | `fac50648` | 2026-12-02, Checkpoint 1 |
 
 **Detailed local record:** the Development team's full build log (`Shared Context/CURRENT_BUILD_STATE.md` in the local project folder) and the phase reports are **not yet in this repository** (see `MISSING_DOCUMENTATION.md` → Local-only documents). This file is the canonical summary.
+
+## Director CP2 disposition
+Director conditionally accepted CP2 as working development baseline v239 / 7d0a1c70 (141 scripts); not full L2 or final CGA-03 acceptance. #86 residual C2-07b remains failing; #88/#89 corrections accepted for development, independent verification pending; #69 F8 and MMB basic functionality director verified; #73 assets pending. Two-client tests deferred until CGA-10 multiplayer. All five issues remain open. No new Studio assignment authorized.
