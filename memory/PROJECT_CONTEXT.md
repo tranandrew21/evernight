@@ -296,3 +296,6 @@ During the two-client run a riposte-record cleanup gap on player departure was f
 - Every value absent from the Bible is a labelled `PROTOTYPE_FIXTURE` awaiting director values.
 
 Work stopped for director review. Checkpoint 1 subsequently received **conditional L1 director acceptance** on 2026-12-02. CGA-03 Checkpoint 2 L2 is authorized; Main Development retains exclusive Studio ownership after the handoff. Before final CGA-03 signoff, test MMB lock-on with real input, verify classic clothing/partial armor textures and approved fallback/underarmour assets, rerun two-client riposte disconnect cleanup, and obtain independent QA. Neither a skipped test nor the implementer's tests count as independent validation. Issues #69 and #73 remain open; no publishing or live persistence.
+
+## CGA-03 director playtest follow-up
+Director reports MMB targeting works; basic real-input check passed by director, polish and edge-case validation remain. Dodge into enemy climbs over enemy; targeted collision correction required. F8 console did not open for director; verify both Studio attributes and input initialization. Director requests default shirt/pants; fallback approved in principle, universal replacement versus original-clothing preservation requires clarification. No independent verification or final acceptance.
