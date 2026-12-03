@@ -359,3 +359,59 @@ Director explicitly approved consolidated CGA-03 Shared Combat Engine including 
 - **Locked sources:** unchanged (rig, ARM-001, WPN-001, Swordsman Stage D with LOCK-REV-001).
 
 **Status: ARM-002 Stage A pending the director checkpoint; WPN-002 source lock held.** No production armour geometry, export, upload or Studio work. Assets and internal reports remain local.
+
+## CGA-03 Checkpoint 1 submitted for director review (2026-12-02)
+Main Development submitted **EVN-CGA03-b01 r1 / Studio v216 / `ffc907c0` (138 scripts)**. Asset manifest v2 `57516d18` unchanged; switches saved off; not published. Recovery: v213 / `24a09be8` (internal) and approved baseline v204 / `fac50648`. **Pending, not approved.**
+
+Implementer-reported scope (not independently verified):
+- **DEV-01 (#69):** F8 console, Studio only, registered commands only.
+- **CHAR-01 (#73):** original classic clothing stored per character, with armour layer substitution.
+- **Shared combat engine** per COMBAT-001 Rev 2.1 (Swordsman reference chain as engine fixture).
+- **Equipment statistics** applied to combat.
+- **HUD providers:** stance, class resource, status. The Mage "Proposed" label is removed; Crimson token unchanged.
+- **CGA-03-D01:** fixed with an exact volume.
+
+Implementer-reported results:
+- regression 414 / 414;
+- two real Studio clients: 22 / 22 plus 10 / 10 respawn and disconnect checks;
+- real-client remote forging rejected.
+
+During the two-client run a riposte-record cleanup gap on player departure was found and fixed. The fix was regression-tested solo; **the director waived the two-client rerun** (2026-12-02).
+
+**Gaps and provisional values:**
+- Missing approved fallback clothing and underarmour assets.
+- CHAR-01 texture coverage not visually verified.
+- MMB lock-on not real-input tested.
+- Every value absent from the Bible is a labelled `PROTOTYPE_FIXTURE` awaiting director values.
+
+Work stopped for director review. Checkpoint 1 subsequently received **conditional L1 director acceptance** on 2026-12-02. CGA-03 Checkpoint 2 L2 is authorized; Main Development retains exclusive Studio ownership after the handoff. Before final CGA-03 signoff, test MMB lock-on with real input, verify classic clothing/partial armor textures and approved fallback/underarmour assets, rerun two-client riposte disconnect cleanup, and obtain independent QA. Neither a skipped test nor the implementer's tests count as independent validation. Issues #69 and #73 remain open; no publishing or live persistence.
+
+## CGA-03 director playtest follow-up
+Director reports MMB targeting works; basic real-input check passed by director, polish and edge-case validation remain. Dodge into enemy climbs over enemy; targeted collision correction required. F8 console did not open for director; verify both Studio attributes and input initialization. Director requests default shirt/pants; fallback approved in principle, universal replacement versus original-clothing preservation requires clarification. No independent verification or final acceptance.
+
+Director follow-up: F8 console activation now works in personal Studio playtest. Supersedes earlier activation concern; remaining DEV-01 acceptance and independent security verification still open.
+
+Director playtest defect #88: attack input with no weapon in hand triggers attack and VFX. Correct client prediction and server weapon/stance validation in CGA-03 CP2; damage and exact stance reproduction unverified. No unarmed combat or auto-draw scope expansion.
+
+Director playtest defect #89: repeated overhead swing interrupts normal combo, especially during break. CP2 investigate combo/action sequencing, riposte eligibility and animation reconciliation; exact cause unverified.
+
+## Character creation — Marketplace asset direction
+Director authorizes using curated free Roblox Marketplace hair and face assets instead of custom modeling. Verify in-experience usage permissions, availability, moderation, R15 compatibility and helmet clearance before integration. Use server-approved asset ID whitelist; no arbitrary asset imports. Proposed initial 16 hairstyles and 12 faces, recoloring only where supported; counts and specific assets not approved. Existing clothing-preservation contract remains pending explicit clarification; default civilian shirt/pants fallback. No purchase, upload or Studio implementation authorized by this design decision.
+
+## Binding director clarification — CHAR-01 clothing
+Director explicitly reconfirms CHAR-01 clothing policy: preserve player's original classic Roblox shirt/pants at character creation and whenever corresponding armor is absent; armor substitutes compatible underarmour and unequip restores original clothing. Default Evernight civilian clothing is fallback only. Remove interfering external accessories, layered clothing and incompatible body packages; curated approved Marketplace hair/faces allowed. This resolves all earlier pending clothing clarification statements and supersedes any default-outfit-only proposal.
+
+## ARM-002 amended Stage A + mandatory T-pose armour modelling standard — 2026-12-02 (pending director checkpoint)
+**Director decisions (2026-12-02):**
+- ARM-002 Stage A **not approved** (design preservation review): diagnostic fitting proxies must not become visual-design constraints. Preserve the Concept v1.1 heavy silhouette (rounded layered pauldrons, enclosed helmet, sculpted breast / backplate, substantial upper-arm protection, heavy vambraces and gauntlets, full-looking greaves and boots, pointed navy tabard with gold edging, complete dark underarmour, no cape).
+- The D-22 shield poses are not approved animation targets.
+- **Mandatory armour modelling standard (all current and future sets):** construct on a non-destructive T-posed working copy of EVN-RIG-R15-r1 (primary modelling pose), validate in neutral / A-pose / movement / combat, never modify the authoritative rig, keep complete underarmour coverage, and provide front / rear / side / three-quarter T-pose renders at every geometry approval checkpoint.
+- Not authorized: Stage B, WPN-002 changes or lock, export, Studio, uploads, merging PR #75.
+
+**Asset Team report (implementer-reported; measured on planning proxies):**
+- Concept-preserving alternatives: symmetric full-size pauldrons (front shell on the outer half), an upper-arm front lame under the pauldron, wrap-around greaves (calf back by appearance), a split riding tabard (pointed flaps meeting at the centre seam). Envelope clean to elbow 90°, knee 120°, hip 60°, abduction 60°, shoulder flexion 170°. A single rigid tabard panel, a torso-mounted shoulder cap and rigid calf back plates were measured and not recommended.
+- Shield mounts with full-body collision: original (0, −90, 0) has arm-clear upright guards for all five guard targets; D-22 (90, 0, 90) and a diagonal (45, −90, 0) have none (forearm through the chest). Recommendation S-1: original mount.
+- New dependency from CHAR-01: underarmour delivery format (classic shirt / pants vs equipment body texture) to be confirmed with Development.
+- Locked sources unchanged.
+
+**Status: amended Stage A pending the director checkpoint.** No production geometry, export, upload or Studio work.

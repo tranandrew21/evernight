@@ -40,10 +40,18 @@ ARM-001–006 concept stage; final fit blocked. Proposed rigid modular 3D geomet
   - Use mannequin-supported presentation where armour would show open inner geometry.
   - No AI-generated replacement artwork.
   - One icon per actual approved inventory item.
+### Mandatory armour modelling standard (director, 2026-12-02; all current and future armour sets)
+
+- Construct armour on a non-destructive **T-posed working copy** of EVN-RIG-R15-r1 (arms horizontal; primary modelling pose, not only a validation pose). Model each piece around its own segment; never only in the arms-down pose.
+- Return to the neutral stance and validate fit across A-pose, locomotion, combat and joint articulation.
+- Never modify the authoritative rig (proportions, joints, hierarchy, attachments). Keep complete underarmour texture coverage, including normally hidden surfaces.
+- Provide front, rear, side and three-quarter **T-pose renders** at every geometry approval checkpoint.
+- Diagnostic fitting proxies are for technical testing only and never become visual-design constraints by themselves.
+
 ### ARM-002 Guardian Recruit Set (2026-12-02)
 
 - Concept v1.1. **Permanent director decision: no cape** (no rear hanging cloth, no cape slot, no cloth simulation); the front tabard is kept.
-- Stage A submitted 2026-12-02, pending director checkpoint: planning proxies only; slots Helmet / Chest / Gloves / Legs / Boots; 6,000 tris (≤ 1,200 per mesh); shared 2048 atlas; complete underarmour appearance plan; cape-free steel backplate.
+- Stage A not approved (design preservation review); amended Stage A submitted 2026-12-02, pending director checkpoint: concept-preserving planning proxies only; slots Helmet / Chest / Gloves / Legs / Boots; 6,000 tris (≤ 1,200 per mesh); shared 2048 atlas; complete underarmour appearance plan; cape-free steel backplate.
 - Open: S-1 shield stance family (shared with WPN-002), S-2 asymmetric shield-side pauldron, S-3 segmented tabard.
 ## Production roadmap
 A concept approval; B modeling/texturing; C standardized rig compatibility; D final weapon approval; E combat design approval (CGA-03A; COMBAT-001 Rev 2.1 director-approved 2026-12-02); F combat prototype validation; G animation specifications; H production animations; I armor compatibility; J Roblox combat integration; K gameplay approval. Existing WPN-001 internal Stage C means materials, not roadmap gate C. Continue approved sword work only; no environment restart, production combat animations, import or publication without approval. Swordsman first reference implementation.
