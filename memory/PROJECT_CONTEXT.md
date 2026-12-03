@@ -465,3 +465,6 @@ Director requests project-wide brain audit, current assignments, completed/appro
 
 ## Initial release class scope — 2026-12-03
 Director reduces initial starter roster to Swordsman, Ranger and Mage. Guardian, Assassin and Cleric deferred post-launch; preserve existing designs and assets. Quest-based class acquisition unchanged. Christmas target remains conditional; no production standards waived, no new Studio assignment authorized.
+
+## Christmas Alpha platform and release scope — 2026-12-03
+Director authorizes PC-first three-class Alpha planning, targeting December 23–24, 2026 conditionally. Mobile and controller support and physical validation are deferred until their supported-platform release; desktop responsiveness, live multiplayer/persistence, security, performance, regression and final director approval remain mandatory. Swordsman, Ranger and Mage only at initial release; quest-based class acquisition unchanged. No publication, spending, live persistence activation or Studio ownership transfer authorized. Main Development waits for UI handoff. Dates are targets, not commitments.
