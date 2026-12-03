@@ -621,3 +621,13 @@ ARM-001 is not modified.
 - J-2: backlog LOC2-01 / LOC2-02.
 
 **Status: pending director review.**
+
+## AN-LOC-002 default jog director-approved 2026-12-03
+
+The director approved J-1 and J-2 on PR #95.
+
+**J-1:** `AN-LOC-002_UnarmedJog` (0.70 s cycle, 171 steps/min, 9.8-stud stride at 14 studs/s) is the **director-approved default 14 studs/s development baseline**. The approved source and a verified approval checkpoint are preserved locally.
+
+**J-2:** LOC2-01 (bare thigh ↔ upper torso 0.14) and LOC2-02 (tunic skirt / belt ↔ thighs up to 0.32) join the **deferred equipment and locomotion polish backlog** as nonblocking defects. They are not resolved. ARM-001 is not modified.
+
+The same authorization started AN-LOC-003 (unarmed sprint at 24 studs/s), reusing the approved jog as its foundation.
