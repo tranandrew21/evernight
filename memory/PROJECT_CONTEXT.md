@@ -640,3 +640,16 @@ Existing violations are recorded without reopening anything: ARM-001 (front + ba
 
 **Status: r9 pending director review; Stage C not started.**
 
+## ARM-203 Stage B r10 — pauldron layers wrapped all the way round (2026-12-03, pending director review)
+**Director decisions (2026-12-03):**
+- revert the raised-pauldron / inner-shoulder-plate attempt;
+- the sides of the pauldron should wrap around with the energy band beneath them (the cut-off ends looked unfinished).
+
+**Implementation (implementer-reported):**
+- The attempt is fully reverted (pauldron and breastplate as r9).
+- The pauldron's three stepped layers are now closed rings round the upper arm, like the energy band: front, outer, back and a thin (0.024) inner face against the torso, concealed under C-1.
+- The inner-face wrap moves into the torso in arm abduction (−0.11 / −0.18) and the dodge-roll tuck (−0.30). It is hidden inside the body and recorded.
+- 9,452 / 9,500 tris. WPN-203 50/59 unchanged. r9 is preserved.
+
+**Status: r10 pending director review; Stage C not started.**
+
