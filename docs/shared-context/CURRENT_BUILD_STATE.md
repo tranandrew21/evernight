@@ -87,46 +87,11 @@ Implementer-reported summary:
 - **Performance (Studio desktop):** 60 FPS in combat; server hit sampling 0.15 ms average.
 - **Deferred by director (2026-12-02):** all two-client validation, until multiplayer functionality is implemented. This includes the riposte-disconnect retest and the three defects with two clients.
 
-**EVN-CGA03-b01 r1: CGA-03 Shared Combat Engine, Checkpoint 1 (L1 Functional), including DEV-01 #69 and CHAR-01 #73.** **Conditionally director-accepted as L1 Functional** on 2026-12-02. The implementation is not independently verified; final CGA-03 acceptance is pending. CGA-03 Checkpoint 2 (L2) is authorized for targeted follow-up and presentation.
+**EVN-CGA03-b01 r1: CGA-03 Shared Combat Engine, Checkpoint 1 (L1 Functional), including DEV-01 #69 and CHAR-01 #73.** **Conditionally director-accepted as L1 Functional** (2026-12-02); superseded as the working baseline by CP2 above. v216 / `ffc907c0` (138 scripts); recovery v213 / `24a09be8`. Full implementer summary: `memory/PROJECT_CONTEXT.md` → "CGA-03 Checkpoint 1 submitted for director review (2026-12-02)" (condensed here by EVN-STD-AI-001 to remove duplication; nothing removed from the record).
 
-| Item | Value |
-|---|---|
-| Studio version | **v216** |
-| Script fingerprint | **`ffc907c0`** (138 scripts) |
-| Asset manifest | v2 `57516d18` (unchanged; no uploads) |
-| Recovery | v213 / `24a09be8` (internal); approved baseline v204 / `fac50648` |
-| State | Development switches saved off. Not published. No live persistence |
+**Conditional acceptance follow-ups:** (1) physical MMB lock-on targeting; (2) CHAR-01 appearance on actual R15 at partial armor and equip/unequip, with approved underarmour/fallback assets; (3) two-client disconnect riposte-cleanup retest; (4) independent audit, including server security and zero-offensive-stamina invariants. No P0/P1 accepted and no waived test marked as passed.
 
-Implementer-reported summary (not independently verified):
-- **DEV-01 developer console (F8, Studio only):** Development Grounds, Character, Items, Combat and Quests sections.
-  - Only registered commands, destinations, items, enemies and spawn points; no code, paths or coordinates; type, range and rate validation.
-  - Character, item and quest changes need in-memory profiles. Published servers create no remote and refuse all requests.
-- **CHAR-01 original clothing:** the player's original classic Shirt / Pants are stored per character and never overwritten by armour.
-  - Chest armour substitutes the upper layer and legs armour the lower; unequipping restores. Previews use the same path.
-  - **Missing dependency:** no approved civilian fallback or underarmour asset (covered layers show body colour).
-  - Texture coverage on body regions is not visually verified.
-- **Shared combat engine** (Combat Design Bible Rev 2.1):
-  - server-authoritative intents with client prediction and reconciliation;
-  - windup / active / recovery phases with damage only in active windows (one hit per target per strike);
-  - Swordsman reference chain as engine fixture (L1–L4, heavy and branches, sprint, riposte; aerial contract disabled);
-  - guard arc, parry, dodge i-frames, posture break, protection, riposte;
-  - offensive actions cost zero stamina (LOCKED);
-  - class-resource infrastructure (Resolve live as a labelled fixture);
-  - authoritative X draw / sheathe;
-  - collision-aware advances. CGA-03-D01 fixed with an exact volume (no hitbox inflation).
-- **Equipment statistics applied to combat** (Chapter 9 pipeline; cached and invalidated; no stacking, forging or swap restoration). WPN-001 / ARM-001 not imported.
-- **HUD:** Revision 1.2 layout preserved. Stance, class-resource and status providers live. Mage "Proposed" label removed. Crimson token unchanged.
-- **Tests:**
-  - regression 414 / 414, including 53 + 50 new combat tests;
-  - two real Studio clients: 22 / 22 isolation, simultaneous-combat and forging checks, plus 10 / 10 respawn and disconnect checks;
-  - real-client remote forging rejected;
-  - real mouse / keyboard input for attacks, stance and the console.
-  - The riposte-cleanup fix found in the two-client run was regression-tested solo; the prior two-client rerun was not performed; a targeted two-client rerun of the riposte-disconnect cleanup is required before final CGA-03 signoff.
-- **Performance (Studio desktop):** server hit sampling 0.24 ms average / 0.62 ms max; client 60 FPS in combat.
-- **Unverified:** MMB lock-on with real input, mobile / controller / real devices, live persistence, independent audit.
-- **Provisional values:** every value the Bible doesn't give is tagged `PROTOTYPE_FIXTURE` in `CombatDefs` and listed for director values (`MISSING_DOCUMENTATION.md`).
-
-**Conditional acceptance follow-ups:** (1) physical MMB lock-on targeting; (2) CHAR-01 appearance on actual R15 at partial armor and equip/unequip, with approved underarmour/fallback assets; (3) two-client disconnect riposte-cleanup retest; (4) independent audit, including server security and zero-offensive-stamina invariants. No P0/P1 accepted and no waived test marked as passed.\n\n## Current development phase
+## Current development phase
 
 Core Gameplay Alpha (gameplay-first pivot, approved 2026-12-02). Sequence (`api/issues.js`): CGA-03 shared combat (CGA-03A Rev 2.1 approved; consolidated DEV-01 #69 and CHAR-01 #73 authorized), CGA-04 Swordsman, CGA-05 remaining classes, CGA-06 loot / economy, CGA-07 progression, CGA-08 enemies / bosses, CGA-09 quests / dungeons, CGA-10 multiplayer / persistence, CGA-11 Alpha QA, CGA-12 resume world production after approval. Permanent map production is paused.
 

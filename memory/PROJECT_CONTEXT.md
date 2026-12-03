@@ -331,3 +331,32 @@ Work has stopped for review. Issues #69, #73, #86, #88 and #89 stay open.
 
 ## CP2 director acceptance
 Director conditionally accepted CP2 as working development baseline v239 / 7d0a1c70 (141 scripts); not full L2 or final CGA-03 acceptance. #86 residual C2-07b remains failing; #88/#89 corrections accepted for development, independent verification pending; #69 F8 and MMB basic functionality director verified; #73 assets pending. Two-client tests deferred until CGA-10 multiplayer. All five issues remain open. No new Studio assignment authorized.
+
+## EVN-STD-AI-001 standards and agent workflow infrastructure submitted (2026-12-02)
+Documentation-only assignment (director-approved). Submitted for director review; **pending, not approved**. Reconciled at `main` `3b1fe79`.
+
+**New records:**
+- `docs/shared-context/STANDARDS_REGISTRY.md`: 16 categories, one canonical location per standard.
+- `AGENT_PROTOCOL.md`: EVN-STD-AI-001.
+- `AGENT_ROLES.md`: 8 roles.
+- `ASSIGNMENT_TEMPLATES.md`.
+- `STANDARDS_RECONCILIATION.md`: reconciliation matrix, director decision register (DEC-01 to DEC-17), sync, token, validation and migration reports.
+- `design/EVN-EQP-STD-002.md`: seamless armour construction, director-mandated by this assignment.
+
+**Corrections:**
+- A literal `\n\n` in `CURRENT_BUILD_STATE.md` hid the "Current development phase" heading, so role startups had silently skipped that section.
+- The superseded CGA-03 CP1 build-state entry is condensed to a pointer; its follow-ups are kept.
+
+**Not changed:** standards in open PRs #75 and #85 are indexed as PENDING MERGE, not duplicated. Local-only approved standards are indexed by name and status only; migration needs a director decision.
+
+No Studio, Blender, asset, gameplay or ownership change.
+
+## EVN-STD-AI-001 director approval (2026-12-02)
+Director approved PR #93. Approved:
+- the standards registry, with statuses as recorded per standard;
+- EVN-STD-AI-001 (`AGENT_PROTOCOL.md`);
+- `AGENT_ROLES.md` and `ASSIGNMENT_TEMPLATES.md`;
+- `design/EVN-EQP-STD-002.md`;
+- the documentation corrections.
+
+Approving the package does **not** approve the registry's CONFIRM or PENDING MERGE entries. Director decisions DEC-01 to DEC-17 (`STANDARDS_RECONCILIATION.md` §J) remain open, and PRs #75 and #85 remain separate reviews.

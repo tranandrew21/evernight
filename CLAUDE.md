@@ -40,22 +40,34 @@ Role-specific and section-specific retrieval is permitted and is the default. It
   - `index.html` in full: read single tabs such as `section#combatBible`;
   - `memory/PROJECT_CONTEXT.md` in full: read entries by heading, newest first;
   - historical reports.
-- **Measured startup retrieval** (2026-12-02): documentation tokens read at normal role startup. These are estimates, not total session usage or guaranteed savings.
+- **Measured startup retrieval** (EVN-STD-AI-001, 2026-12-02): characters printed by `Get-StartupContext.ps1 -Role <Role>`, divided by 4. These are estimates, not total session usage or guaranteed savings. They include each role's registry categories and role section; the earlier v2.1 figures (Main ~3,300) had drifted to ~6,100 as the build state grew.
 
   | Role | Tokens |
   |---|---|
-  | Main Development | ~3,300 |
-  | UI Development | ~3,400 |
-  | Independent Audit | ~3,100 |
-  | Asset Production | ~2,600 |
-  | Animation Production | ~2,300 |
+  | Main Development | ~6,700 |
+  | UI Development | ~6,150 |
+  | Independent Audit | ~5,650 |
+  | Weapons and Armor | ~5,450 |
+  | Documentation | ~4,900 |
+  | Environment and Assets | ~4,100 |
+  | Animation | ~4,000 |
+  | VFX | ~3,650 |
 
 - Don't repeat full infrastructure diagnostics during normal startup.
+
+## Standards and agent protocol
+
+- **Registry:** [`docs/shared-context/STANDARDS_REGISTRY.md`](docs/shared-context/STANDARDS_REGISTRY.md) indexes every permanent production standard by ID, with its status and **one canonical definition**.
+- **Binding:** every applicable standard binds even when an assignment doesn't mention it. A prompt can narrow scope but never waive a standard; exceptions need a recorded director decision.
+- **Protocol (EVN-STD-AI-001):** [`AGENT_PROTOCOL.md`](docs/shared-context/AGENT_PROTOCOL.md) covers responsibilities, delta-only assignments, retrieval, compact reports and handoffs.
+- **Roles:** [`AGENT_ROLES.md`](docs/shared-context/AGENT_ROLES.md) lists which registry categories each role reads.
+- **Templates:** [`ASSIGNMENT_TEMPLATES.md`](docs/shared-context/ASSIGNMENT_TEMPLATES.md).
+- **Open questions:** conflicts and items awaiting director confirmation are in [`STANDARDS_RECONCILIATION.md`](docs/shared-context/STANDARDS_RECONCILIATION.md) → Director decision register. Until the director decides, follow the stricter reading and report the conflict.
 
 ## Scope and ownership
 
 - **Roblox Studio:** only the owner in `ACTIVE_DEVELOPMENT_LOCK.md` edits the place. Others read only. Take a recovery save before edits. Never run development and an audit at the same time.
-- **Blender:** owned by the asset production session. Development sessions read only.
+- **Blender:** owned by the asset production session. Development sessions read only. A separate Animation Blender instance is in use; its ownership awaits confirmation (decision register DEC-04). Never edit another workstream's instance or global MCP settings.
 - Do only what the current authorization covers.
 - Never publish the game, spend Robux, enable live products, enable live persistence, or expose credentials.
 
