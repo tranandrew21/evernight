@@ -325,6 +325,15 @@
       "detail": "Deferred from initial release by director; existing six-class design retained.",
       "evidence": "Director decision 2026-12-03",
       "next": "Post-launch scheduling and authorization."
+    },
+    {
+      "team": "Documentation & QA",
+      "id": "ALPHA-XMAS",
+      "title": "Christmas PC Alpha release gate",
+      "status": "planned",
+      "detail": "Director authorizes PC-first three-class Alpha planning, targeting December 23–24, 2026 conditionally. Mobile and controller support and physical validation are deferred until their supported-platform release; desktop responsiveness, live multiplayer/persistence, security, performance, regression and final director approval remain mandatory. Swordsman, Ranger and Mage only at initial release; quest-based class acquisition unchanged. No publication, spending, live persistence activation or Studio ownership transfer authorized. Main Development waits for UI handoff. Dates are targets, not commitments.",
+      "evidence": "Director continuation decision 2026-12-03",
+      "next": "Confirm release content and balance contracts; complete UI handoff, three classes, playable content and production QA."
     }
   ]
 }
