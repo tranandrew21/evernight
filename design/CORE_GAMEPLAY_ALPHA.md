@@ -51,3 +51,6 @@ CGA-02 v182 (751cb088, asset manifest 57516d18) implementer-reported 311/311 sui
 
 ## Initial release scope amendment — 2026-12-03
 Director approves three initial starter classes: Swordsman, Ranger and Mage. Guardian, Assassin and Cleric deferred to post-launch; preserve six-class design and existing assets. Class acquisition remains quest-based. No other release scope, deadline, standards waiver, or implementation authorization implied. Main Development remains on hold until UI handoff.
+
+## Christmas Alpha platform and release scope — 2026-12-03
+Director authorizes PC-first three-class Alpha planning, targeting December 23–24, 2026 conditionally. Mobile and controller support and physical validation are deferred until their supported-platform release; desktop responsiveness, live multiplayer/persistence, security, performance, regression and final director approval remain mandatory. Swordsman, Ranger and Mage only at initial release; quest-based class acquisition unchanged. No publication, spending, live persistence activation or Studio ownership transfer authorized. Main Development waits for UI handoff. Dates are targets, not commitments.
