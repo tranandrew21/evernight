@@ -384,3 +384,17 @@ Main Development submitted **EVN-CGA03B-b01 r1 / Studio v259 / `87738318` (144 s
 - **Open:** a visual re-shoot with 3D rendering active (Studio window rendering was paused during the final captures); no in-game route back to character selection in the approved UI; classless combat values are prototype fixtures.
 
 Work has stopped for review. Main Development holds Studio.
+
+## CGA-03B r2 appearance correction (2026-12-03)
+The director asked whether preserving the player avatar caused the face and hair problems, and then approved F1. Main Development submitted **EVN-CGA03B-b01 r2 / v264 / `6d6f6ab0`**, superseding r1. **Pending; implementer-reported.**
+
+- **Avatar not the cause:** only the classic shirt and pants ids are read, and no HumanoidDescription is applied at runtime. The live character matches the standardized rig.
+- **Root causes:**
+  - the blank-description rig build received the engine's default dynamic head, whose painted face doubled every selected face;
+  - r1 mounted the layered hairs rigidly, which buried them in the torso.
+- **Fix:**
+  - the classic R15 head mesh (built-in content) replaces the dynamic head at the same size, with attachments, joint and wrap cage kept;
+  - the 45 hairs are layered again;
+  - the non-forkable head-asset warning is gone.
+- **Unchanged:** body, joints, armour and animation contracts.
+- **Tests:** 479 / 480 (only the intermittent #86 C2-07b fails). Visual evidence re-shot.
