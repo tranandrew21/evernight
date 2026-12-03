@@ -27,21 +27,30 @@ Implementer-reported CGA-02 r2 summary:
 
 | Item | Value |
 |---|---|
-| Build | **EVN-UII-b01 r2** (UI-I Gameplay HUD, Checkpoint 1: Visual Revision 1.2) |
-| Studio version | **v200** |
-| Script fingerprint | **`1ff29908`** (127 scripts: r1 + 2 new HUD components `StanceIndicator`, `AimDot`; 15 HUD and controller scripts modified; server code unchanged) |
+| Build | **EVN-UII-b01 r3** (UI-I Gameplay HUD, Checkpoint 1: Visual Revision 1.2 plus the director's mandatory layout corrections) |
+| Studio version | **v204** |
+| Script fingerprint | **`fac50648`** (128 scripts: r2 plus new `HUD.HudLayoutAudit`; modified `AbilityBar`, `Vitals`, `HudConfig`, `HudRoot`; server code unchanged) |
 | Asset manifest | v2 `57516d18` (unchanged; no uploads) |
-| Recovery checkpoint | **UI-I r1 / v195 / `73266298`** (reviewed; final approval withheld pending Revision 1.2). Previous approved baseline: CGA-02 r2 / v187 / `c95115d0` |
+| Recovery checkpoint | **UI-I r2 / v200 / `1ff29908`**; r1 / v195 / `73266298`. Previous approved baseline: CGA-02 r2 / v187 / `c95115d0` |
 | Status | **Submitted for director review.** Not approved |
 
-Implementer-reported UI-I Revision 1.2 summary:
+Implementer-reported summary:
 - **Reference:** director Revision 1.2 image, [`../concept-art/UI-I_REVISION_1.2_REFERENCE.webp`](../concept-art/UI-I_REVISION_1.2_REFERENCE.webp) (authoritative; supersedes the 1.0 concept where they differ).
-- **Changed:** compact 460 × 170 status block with a class line and a data-driven class-resource row (hidden until authoritative state exists); compass 700 × 44 at the top edge; 4 ability slots (1–4) plus a gold Ultimate (R) with Empty / Locked / Available / Active / Cooldown / Insufficient / UltimateReady states; 2 consumable slots (Z, C; X consumption removed; existing Z / X / C assignments reconciled); X weapon-stance indicator (inactive placeholder); 18 px XP bar at 98 % width; 8 × 8 ivory aiming dot (hidden when aiming is unavailable); minimap 200 px, quest tracker 305 px, chat aligned with the hotbars.
-- **Placeholders** (no invented values): abilities and ultimate, class resources, weapon stance, status effects, Awakening, Guild / Party tabs, consumable cooldowns. Studio-only labelled fixtures exist behind a test hook and are off in the saved build.
-- **Tests:** layout and bindings 37 / 37; assignment reconciliation 4 / 4; visibility 17 / 17; real keyboard input in Studio (X consumes nothing, Z / C consume through the server, 1 and R reach the ability handler, typing in chat triggers no hotkeys); 7 / 7 resolutions plus a 72-size continuous sweep over six aspect ratios; regression 311 / 311 (38, 26, 34, 71, 95, 47); Studio client 60 FPS.
-- **4K anchoring:** the "raised" bottom HUD in r1's 3840 × 2160 evidence was a viewport-emulation artefact, not an anchoring fault; the bottom HUD measures 10 units from the usable bottom at every size.
+- **Revision 1.2 (r2):** compact status block with a data-driven class-resource row (hidden until authoritative state exists); compass at the top edge; 4 ability slots (1–4) plus a gold Ultimate (R); 2 consumable slots (Z, C; X consumption removed; assignments reconciled); X weapon-stance indicator (inactive placeholder); thin XP bar; minimal aiming dot; slimmer minimap, quest tracker and chat.
+- **Mandatory layout corrections (r3):**
+  - The ability frame is computed from its slots: 388 × 97 at 1920 × 1080, with equal 12 px side padding and 7 / 7.5 px vertical padding.
+  - The centre diamond is reduced, centred (0.00 px offset), and raised 5.1 px clear of the slots and their state rings.
+  - The portrait and the information column have separate boundaries. Every info row starts 9.6 px past the portrait's rightmost rendered point, and the bar left edges are aligned.
+  - A permanent spacing standard: decorative elements never touch functional ones. It is checked on rendered bounds by `HUD.HudLayoutAudit`.
+- **Placeholders** (no invented values): abilities and ultimate, class resources, weapon stance, status effects, Awakening, Guild / Party tabs, consumable cooldowns. Studio-only labelled fixtures are off in the saved build.
+- **Tests:**
+  - Rendered-bounds audit: 80 / 80 (10 fixture states × 8 resolutions), 128 / 128 continuous resize sizes, native viewport.
+  - Regression: 311 / 311.
+  - Inputs: 1–4, R, Z, C pass; X is not bound.
+  - Studio client: 60 FPS.
+  - r2 also reported real keyboard input in Studio.
 - **Not verified:** mobile / controller, real-device performance, two-client chat, kill-driven quest progress.
-- Evidence: local `Development/Phase Reports/UI-I Gameplay HUD/` (report, notes, test results, 14 Revision 1.2 screenshots, r1 vs r2 vs reference comparison); not published to this public repository.
+- Evidence: local `Development/Phase Reports/UI-I Gameplay HUD/` (reports, screenshots, comparison); not published to this public repository.
 
 ## Current development phase
 
@@ -50,7 +59,7 @@ Core Gameplay Alpha (gameplay-first pivot, approved 2026-12-02). Sequence (`api/
 ## Active UI development
 
 **Director priority correction (2026-12-02):** UI-I Gameplay HUD is the immediate priority. Studio owner: UI Development. Baseline: CGA-02 r2, v187 / `c95115d0`.
-- **UI-I Gameplay HUD** (Visual Revision 1.2 reference, with the twelve director implementation decisions as amended by Revision 1.2). r1 (v195) reviewed; Checkpoint 1 Revision 1.2 **submitted for director review** (EVN-UII-b01 r2 / v200 / `1ff29908`). Spec: [`../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md`](../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md).
+- **UI-I Gameplay HUD** (Visual Revision 1.2 reference, with the twelve director implementation decisions as amended by Revision 1.2). r1 (v195) reviewed; Checkpoint 1 Revision 1.2 (r2, v200) followed by the director's mandatory layout corrections, **submitted for director review** (EVN-UII-b01 r3 / v204 / `fac50648`). Spec: [`../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md`](../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md).
 
 ## Backlog (deferred)
 

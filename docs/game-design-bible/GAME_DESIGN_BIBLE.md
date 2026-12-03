@@ -127,14 +127,14 @@ Sources: `memory/CHARACTER_DESIGN.md` (the six classes); Command Center → Clas
 
 | Item | Status | Source |
 |---|---|---|
-| UI-I Gameplay HUD, Visual Revision 1.0 as amended by Visual Revision 1.2, plus director implementation decisions of 2026-12-02 | **APPROVED** design (Checkpoint 1 r1 reviewed; Revision 1.2 implemented and submitted for review, EVN-UII-b01 r2) | [`../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md`](../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md); reference [`../concept-art/UI-I_REVISION_1.2_REFERENCE.webp`](../concept-art/UI-I_REVISION_1.2_REFERENCE.webp) (authoritative); earlier concept [`../concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp`](../concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp) |
+| UI-I Gameplay HUD, Visual Revision 1.0 as amended by Visual Revision 1.2 and the mandatory layout corrections / permanent spacing standard, plus director implementation decisions of 2026-12-02 | **APPROVED** design (Checkpoint 1 r1 and r2 reviewed; layout corrections implemented and submitted for review, EVN-UII-b01 r3) | [`../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md`](../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md); reference [`../concept-art/UI-I_REVISION_1.2_REFERENCE.webp`](../concept-art/UI-I_REVISION_1.2_REFERENCE.webp) (authoritative); earlier concept [`../concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp`](../concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp) |
 | Unified UI overhaul and design system | Task, palette provisional | Issue #36 |
 | System Menu (Tab) | Implemented (UI-D, approved L1); spec in issue #33 | Issue #33 |
 | System Menu QoL and responsive layout pass (QOL-UI-001–005, BUG-UI-001) | **APPROVED** backlog, not implemented; deferred (director priority correction 2026-12-02) | Issue #36 |
 
 **HUD layout (UI-I Revision 1.2):** compact status block top-left (name and level, class line, health, stamina, class resource, status effects); compass at the top edge, centred; minimap top-right (no zoom or shortcut icons) with the region plaque beneath; quest tracker right; chat bottom-left aligned with the hotbars; ability hotbar bottom-centre (1–4 plus a gold R ultimate); compact Z / C consumables with an X weapon-stance indicator to its right; one thin experience bar across the bottom edge; a minimal ivory aiming dot at screen centre when aiming is available. No shortcut strip, no logo, no duplicate XP bar. The HUD shows only values from approved, implemented systems: abilities, resources, stance, status effects and consumable cooldowns stay hidden, empty or inactive until those systems supply state.
 
-**HUD implementation status (UI-I Checkpoint 1 Revision 1.2, EVN-UII-b01 r2, pending review).** This describes presentation only; no mechanic is defined by the HUD.
+**HUD implementation status (UI-I Checkpoint 1 Revision 1.2 with mandatory layout corrections, EVN-UII-b01 r3, pending review).** This describes presentation only; no mechanic is defined by the HUD.
 
 | HUD element | Status in the build |
 |---|---|

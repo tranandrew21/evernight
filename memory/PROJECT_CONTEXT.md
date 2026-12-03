@@ -235,3 +235,20 @@ UI Development reports UI-I Gameplay HUD Checkpoint 1 complete: EVN-UII-b01 r1, 
 ## UI-I Visual Revision 1.2 submitted (EVN-UII-b01 r2, 2026-12-02)
 Director reviewed r1 and withheld final Checkpoint 1 approval pending Revision 1.2. The director's Revision 1.2 reference image (`docs/concept-art/UI-I_REVISION_1.2_REFERENCE.webp`) is authoritative for UI-I and supersedes the 1.0 concept where they differ. Decisions recorded by the directive: 4 ability slots (1–4) plus a gold Ultimate (R); 2 consumable slots (Z, C), X consumption removed and existing assignments reconciled; X becomes a weapon-stance indicator (inactive until the combat system supplies stance state; no simulated stance changes); minimal 8×8 ivory aiming dot (#FFF4DC, outline #80663E) hidden when aiming is unavailable; class resources data-driven per Combat Design Bible Rev 2.1 and hidden until authoritative state exists; Guild/Party chat stay placeholders; System Menu QoL remains deferred; shared Crimson theme token not changed.
 UI Development reports: EVN-UII-b01 r2, Studio v200, fingerprint 1ff29908 (127 scripts: 2 new HUD components, 15 modified; server code unchanged), recovery r1 v195 / 73266298 and approved CGA-02 r2 v187 / c95115d0, manifest unchanged, no uploads, switches off. Implementer-reported tests: layout/bindings 37/37, reconciliation 4/4, visibility 17/17, real keyboard input (X inert, Z/C consume, 1 and R reach the ability handler, chat typing does not trigger hotkeys), 7/7 resolutions plus a 72-size sweep, regression 311/311, 60 FPS in Studio. The r1 "raised HUD" at 4K was an emulation artefact, not an anchoring fault. Not verified: mobile/controller, real-device performance, two-client chat. Pending director review; not approved.
+
+## UI-I mandatory layout corrections submitted (EVN-UII-b01 r3, 2026-12-02)
+The director identified three visual defects in r2 and made their correction mandatory for UI-I Checkpoint 1 approval (not deferrable as QoL):
+1. The ability bar's oversized outer frame.
+2. The centre diamond intersecting an ability slot.
+3. The health and stamina bars extending into the diamond portrait.
+
+The director also set a permanent HUD spacing standard: decorations may cross only their own frame borders; nothing is hidden with ZIndex; validation uses rendered bounds.
+
+UI Development reports EVN-UII-b01 r3, Studio v204, fingerprint fac50648 (128 scripts; new HUD.HudLayoutAudit; AbilityBar, Vitals, HudConfig, HudRoot modified), recovery r2 v200 / 1ff29908, switches off, no uploads:
+- Ability frame 388×97 with 12/12 side padding.
+- Diamond centred (0.00 px) and 5.1 px clear of the slots and state rings.
+- Info column 9.6 px clear of the portrait, with aligned left edges.
+- Rendered-bounds audit 80/80 across resolutions and fixture states, plus 128/128 resize sizes.
+- Regression 311/311; 60 FPS.
+
+Pending director review; not approved.

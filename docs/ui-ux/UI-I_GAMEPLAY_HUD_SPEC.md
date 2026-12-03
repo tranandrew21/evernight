@@ -876,3 +876,23 @@ Director revision directive after review of Checkpoint 1 r1 (v195). Final Checkp
 | Theme | Do not globally modify the shared Crimson theme token in this pass |
 
 Out of scope for this pass: System Menu QoL (still deferred), inventory and equipment redesign, world assets, new classes or abilities, persistence schema changes, balance, CGA-03, uploads, Robux, publishing, Studio ownership transfer.
+
+---
+
+## Amendment: mandatory layout corrections and permanent HUD spacing standard (director, 2026-12-02; EVN-UII-b01 r3)
+
+Mandatory for UI-I Checkpoint 1 approval; not QoL work.
+
+1. **Ability bar outer frame:** tightly fits the five slots. Equal horizontal padding of 8–12 px and vertical padding of 6–8 px at 1920 × 1080. The width is calculated from the actual slot sizes and spacing. Slot sizes are never increased to fill space.
+2. **Ability bar centre diamond:** centred on the complete bar (within one rendered pixel). Raised so its lowest point keeps at least 4–6 px of clearance from every ability slot; it may cross the frame's own border but never a slot. It may be reduced in size. Side ornaments stay symmetrical.
+3. **Portrait and player information:** separate layout boundaries. Health, stamina, class resources, name, class icon and status effects start 6–10 px beyond the portrait's rightmost decorative boundary, with consistent left edges. Nothing enters the portrait. Portrait size is preserved unless responsive constraints require otherwise. ViewportFrame masking and framing must be correct.
+4. **Permanent spacing standard (all HUD components):** decorative elements may intersect their own outer frame borders but must never obstruct functional elements, icons, text or resource indicators. Intersections are corrected in the layout geometry, never hidden with ZIndex or layering. Validation uses actual rendered bounds, including decorative extensions, not nominal container sizes.
+5. **Acceptance:**
+   - zero diamond / slot and portrait / bar intersection;
+   - diamond centred within one pixel;
+   - equal side padding with no excess frame space;
+   - consistent clearance;
+   - no unintended text clipping or overlap;
+   - correct at all required desktop resolutions and during continuous resizing.
+
+Implementation note: functional HUD elements carry the `EVN_Func` attribute and decorations carry `EVN_Decor` (plus `EVN_DecorOf` for a decoration that may cross a named element's own border). `HUD.HudLayoutAudit` checks the rules above on rendered bounds.
