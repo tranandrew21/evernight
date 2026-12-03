@@ -268,6 +268,9 @@ The Character page level/XP discrepancy is logged as BUG-UI-002 in the deferred 
 
 UI Development released Studio; ownership awaits the next director-authorized handoff. No System Menu QoL, further UI development or combat implementation is authorized.
 
+## CGA-03 — Director authorization and Studio handoff (2026-12-02)
+Director explicitly approved consolidated CGA-03 Shared Combat Engine including DEV-01 (#69) and CHAR-01 (#73), and requested Studio handoff and roadmap update. Main Development is assigned Studio from approved UI-I r3 v204 / fac50648 (128 scripts, manifest 57516d18). Verify baseline and exclusive access before edits. Internal order DEV-01, CHAR-01, shared combat per COMBAT-001 Rev 2.1, equipment/HUD integration, prototype validation. Checkpoint 1 L1 Functional then Checkpoint 2 L2 Visually Complete; no automatic acceptance. Rev 2.1 six classes and approved HUD 1–4/R, Z/C, X stance supersede PR #70 Rev 2.0 assumptions. Numerical baselines provisional; verify unresolved original-source details. CGA-04 production class animation and finished equipment integration, UI-I Checkpoint 2, System Menu QoL and permanent map remain deferred. No publication, spending, live persistence or concurrent Studio writers. Implementation not yet started.
+
 ## AN-SWD-001 Swordsman basic attack — Stage A rig preflight submitted 2026-12-02 (pending director review)
 Director instruction: proceed with AN-SWD-001 Stage A only (read-only inspection of EVN-RIG-R15-r1, WPN-001, ARM-001 and the Blender-to-Roblox animation route), with COMBAT-001 Rev 2.1 as timing authority. Animation Design session, implementer-reported; the detailed report stays local.
 
