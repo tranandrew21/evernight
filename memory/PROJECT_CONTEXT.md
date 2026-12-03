@@ -207,3 +207,7 @@ Schedule immediately after UI-I Gameplay HUD acceptance and Studio ownership han
 - Hands-piece item id: pending Development task (D-38).
 - Deferred animation, clipping, stowing and runtime defects are preserved; the set is not clipping-free.
 - Roblox integration, production animation and environment production are not authorized.
+
+
+## CHAR-01 — Original Clothing Compatibility — Director approved 2026-12-02
+Amends prior CGA-01/CGA-02 clothing removal rule only. Retain classic Roblox shirts/pants; fallback civilian clothing if unavailable. Evernight customization and standardized EVN-RIG-R15-r1 unchanged; external accessories, layered clothing, body packages and animation packs remain excluded. Preserve original clothing IDs per character; chest/leg equipment substitutes corresponding Evernight underarmour textures, unequip restores original clothing. Verify actual texture layering and partial equipment coverage before implementation; no rig or armor geometry changes authorized. Validate creation, previews, equip/unequip, respawn, character switching and mock persistence. Schedule alongside DEV-01 after UI-I acceptance and before CGA-03; no interruption of active HUD or asset work, no live persistence or publishing.
