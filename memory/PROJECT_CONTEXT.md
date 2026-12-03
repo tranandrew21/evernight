@@ -624,3 +624,19 @@ Existing violations are recorded without reopening anything: ARM-001 (front + ba
 
 **Status: r8 pending director review; Stage C not started.**
 
+## ARM-203 Stage B r9 — level arm bands, pauldron wrapped front and back (2026-12-03, pending director review)
+**Director decisions (2026-12-03):**
+- the pauldron front and back sections should wrap round;
+- both arm bands should keep the front's size and shape all round;
+- the top band's larger black area under the energy stripe should run all round;
+- if it clips the elbow, shorten it all round.
+
+**Implementation (implementer-reported):**
+- **Pauldron:** lames and the ridged cap start at x 1.045 on the front and back (wrapping to the breastplate), thinning toward their inner ends (no torso contact in the dodge-roll tuck).
+- **Upper-arm band:** level all round, with the stripe group just under the pauldron (4.05–4.135) and a black band below to 3.95. It was shortened from 3.62, which clipped the forearm at elbow 90 (−0.309).
+- **Forearm band:** level all round at the front's size (2.72–2.88); vambrace plate removed.
+- **Elbow:** clean to 90 degrees; deep flexion (105+) touches more than r8.
+- 9,244 / 9,500 tris. WPN-203 50/59 unchanged. r8 is preserved.
+
+**Status: r9 pending director review; Stage C not started.**
+
