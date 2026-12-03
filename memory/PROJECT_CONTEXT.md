@@ -673,3 +673,61 @@ Director-authorized on 2026-12-03 (L-2: sprint at 24 studs/s as a separate anima
 - S-3: transition routing note for Development.
 
 **Status: submitted for director review, not approved.**
+
+## AN-LOC-003 sprint director-approved 2026-12-03: core unarmed locomotion authoring complete
+
+The director approved S-1, S-2 and S-3 on PR #103.
+
+**S-1:** `AN-LOC-003_UnarmedSprint` is the **director-approved 24 studs/s sprint development baseline**. No further revisions are required. Approved specification:
+
+| Specification | Value |
+|---|---|
+| Cycle | 0.60 s (36 frames at 60 fps) |
+| Cadence | 200 steps/min |
+| Stride / step | 14.4 / 7.2 studs |
+| Forward lean | 11.5° |
+| Ground contact per step | 0.0875 s |
+| Airborne per step | 0.2125 s |
+
+The approved source, a byte-identical approval checkpoint (verified by reopening), the submission checkpoint and the full evidence (33 videos, contact sheets, foot-contact and stride charts, collision measurements and the transition report) are preserved locally.
+
+**S-2: deferred, nonblocking polish backlog** (not resolved; ARM-001 not modified):
+
+| ID | Item |
+|---|---|
+| LOC3-01 | Tunic skirt / belt ↔ thighs up to 0.37 / 0.27 studs at sprint hip flexion |
+| LOC3-02 | Boot sole 0.063 studs below ground during push-off |
+| LOC3-VIS | Future improvement: clearer visual distinction between jog and sprint, particularly from the rear gameplay camera |
+
+These stay deferred alongside the earlier items:
+- LOC2-01 (bare thigh ↔ upper torso 0.14);
+- LOC2-02 (tunic / belt ↔ thighs at the jog);
+- L-3 (tunic / waist cloth ↔ thighs, boot below ground during the roll, boot ↔ greave, minor forearm / thigh grazes);
+- the AN-SWD-001 Stage C r3 defects deferred to AN-POL-001.
+
+**S-3: Development handoff.** These are transition recommendations, not runtime settings. No implementation is authorized.
+
+| Transition | Recommendation |
+|---|---|
+| Jog ↔ sprint | Phase-matched blend of 0.15–0.25 s. Both clips share phase offset 0.30, so jog frame k ↔ sprint frame ≈ k × 36/42. Best pair: jog f6 ↔ sprint f4 (8°) |
+| Idle / walk ↔ sprint | Evaluate routing through the jog, or a direct blend of 0.3–0.4 s (63–70° pose difference, mainly elbows and legs) |
+| Earlier recommendations | Walk → jog: 0.2–0.3 s at walk f33 ↔ jog f2. Idle → jog: 0.2–0.3 s into jog f0 |
+
+Development must validate responsiveness, movement synchronization (stride against WalkSpeed 14 / sprint 24), interruptions and animation state changes during real Roblox gameplay.
+
+**Core unarmed locomotion authoring complete (director, 2026-12-03).** All four are director-approved development baselines:
+
+| ID | Animation | Speed | Status |
+|---|---|---|---|
+| AN-LOC-001A | Idle | 0 studs/s | Approved |
+| AN-LOC-001B | Walk | 2.8 studs/s authored reference | Approved |
+| AN-LOC-002 | Jog | 14 studs/s | Approved |
+| AN-LOC-003 | Sprint | 24 studs/s | Approved |
+
+The locomotion system and the Animation workstream are **not** complete. These remain separate, unauthorized milestones:
+- export;
+- Roblox import and integration;
+- runtime transition implementation and validation;
+- armed locomotion;
+- additional movement animations;
+- body-appearance validation (L-4).
