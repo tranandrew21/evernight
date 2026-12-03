@@ -363,3 +363,6 @@ Approving the package does **not** approve the registry's CONFIRM or PENDING MER
 
 ## CGA-03B character creation design — CC-D01
 Director approved Option B: cinematic character creator with live 3D preview, atmospheric chamber, smooth camera transitions and class previews. Separate from Chapter 1 System awakening. Design approval only; no Studio implementation, production equipment import, or new assignment authorized. CC-D02 character slots and selection pending director decision.
+
+## CC-D01 revised — simplified character creator
+Director supersedes cinematic CC-D01 Option B for current production: regular functional character creator matching existing approved UI already available to Development Claude. Defer cinematic polish. Reuse existing character/slot systems; no new slot count or monetization decision. Preserve approved appearance/clothing and six-class contracts. No permanent world changes. Scope simplification approved; implementation dispatch to follow.
