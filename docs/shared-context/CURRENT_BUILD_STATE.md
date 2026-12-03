@@ -180,6 +180,11 @@ These are preserved for a future director-scheduled UI-I Checkpoint 2; none has 
 - **System Menu QoL and responsive layout pass** (issue #36: QOL-UI-001–005, BUG-UI-001, BUG-UI-002). **Folded into UI-D Rev 2.0 (#100):** QOL-UI-001 to 003, BUG-UI-001 and BUG-UI-002 are in the first milestone; QOL-UI-004 and 005 are in later Rev 2.0 phases. #83 (minimap) is tracked separately. Deferred by the director's priority correction; not started, and no Studio changes were made for it. It still covers the CGA-02 inventory responsive gaps (untested desktop sizes, live resizing, label truncation at ≤ 800 px). It needs a new director instruction to schedule.
 - **BUG-UI-002: Character page level / XP out of sync** (deferred System Menu bug; observed during UI-I r2 testing, 2026-12-02). After server-granted XP, the server and HUD showed level 3 while the System Menu Character page showed level 1, XP 0 / 80. Not investigated or fixed. It belongs to the deferred System Menu pass (issue #36).
 
+- **Animation and equipment polish backlog (deferred, nonblocking; director 2026-12-02/03).** Not resolved; no ARM-001 or locked-asset change:
+  - locomotion: tunic skirt / belt ↔ thighs (L-3, LOC2-02, LOC3-01: up to 0.37 / 0.27 studs at the sprint); boot sole below ground during the roll and push-off (L-3, LOC3-02: up to 0.063); boot ↔ greave and minor forearm / thigh grazes (L-3); bare thigh ↔ upper torso 0.14 (LOC2-01);
+  - future improvement: clearer jog vs sprint distinction, particularly from the rear gameplay camera (LOC3-VIS);
+  - AN-SWD-001 Stage C r3 sword defects deferred to AN-POL-001.
+
 ## Outstanding dependencies
 
 See [`MISSING_DOCUMENTATION.md`](MISSING_DOCUMENTATION.md). The ones blocking active work:
@@ -187,6 +192,8 @@ See [`MISSING_DOCUMENTATION.md`](MISSING_DOCUMENTATION.md). The ones blocking ac
 - Status effects: block UI-I HUD-02.
 - XP curve and level cap: progression (CGA-07).
 - Consumable effects and cooldowns: UI-I HUD-09.
+- **Core unarmed locomotion: authoring complete, integration not authorized (director 2026-12-03).** Idle, walk (2.8 studs/s authored reference), jog (14 studs/s; 0.70 s, 9.8-stud stride) and sprint (24 studs/s; 0.60 s, 200 steps/min, 14.4-stud stride) are director-approved development baselines on EVN-RIG-R15-r1, in place, 60 fps. Records: `memory/PROJECT_CONTEXT.md` via the AN-LOC PR stack (#91 → #95 → #103). Not started and separately authorized: export, Roblox import, runtime transitions, armed locomotion, more movement animations, body-appearance validation (L-4).
+  - **Development handoff (recommendations, not runtime settings):** jog ↔ sprint phase-matched blend 0.15–0.25 s; idle / walk ↔ sprint through the jog or a direct 0.3–0.4 s blend; walk → jog and idle → jog 0.2–0.3 s. Development validates responsiveness, stride synchronization with WalkSpeed 14 / sprint 24, interruptions and animation state changes in real Roblox gameplay.
 
 ## Approved checkpoint history
 
