@@ -158,7 +158,7 @@ Director approved ARM-001 Swordsman Recruit Set **Rev 1.4 geometry** and **Stage
 **Director decisions:**
 - The corner-wrap geometry and the textured underarmour approach are accepted.
 - The current movement envelope is accepted **for Blender asset completion only**. Remaining movement defects stay in the ARM-001 defect register for production animation and Roblox integration validation. **The armour is not to be described as clipping-free.**
-- **Gloves are removed as an independent equipment slot**, subject to reconciliation with the approved equipment schema. The CGA-02 schema still lists Gloves, mapped to the ARM-001 Hands piece (bracers). The glove appearance is kept through the body texture system.
+- **Gloves were previously proposed for removal as an independent equipment slot (superseded by the Hands/Gloves director amendment below)**, subject to reconciliation with the approved equipment schema. The CGA-02 schema still lists Gloves, mapped to the ARM-001 Hands piece (bracers). The glove appearance is kept through the body texture system.
 - Cloaks stay excluded from this set.
 - Weapon stowing and body-appearance integration are deferred to their gameplay workstreams.
 - Final inventory icon pass authorized: rendered from the approved models, mannequin-supported where open inner geometry would show, consistent framing, lighting, orientation, transparent background and size, one per actual approved item, no AI-generated artwork.
@@ -224,3 +224,7 @@ Director statements to the Animation Design session: "The combat design bible ha
 - **Animation Design:** authorized to begin AN-SWD-001 Stage A rig preflight only (read-only inspection of EVN-RIG-R15-r1, WPN-001 and ARM-001 and the Blender-to-Roblox import route; report and stop). No export, upload, Studio edits or production animation.
 - **Open conflict for director reconciliation:** the draft AN-SWD-001 brief proposes a 1.0 s attack (wind-up ends 0.25 s, strike ends 0.45 s); the Bible's opening slash is windup 0–140 ms, active 140–240 ms, recovery 240–450 ms. Animation work follows the Bible unless the director decides otherwise.
 - PR #70 (dependency-record registration) describes Rev 2.0 with five starter classes and is superseded on that point by Rev 2.1; reconcile it before merging.
+
+
+## Hands / Gloves retention — Director amendment 2026-12-02
+Supersedes earlier glove-slot removal and reconciliation instructions only. Retain existing Gloves schema slot as the single Hands equipment category for gloves, gauntlets and bracers. Preserve slot count, existing identifiers and persistence compatibility. ARM-001 locked bracers, approved icon and body-texture glove appearance remain unchanged. Development verifies mapping and equip/unequip under #52 before registration; no schema removal or extra slot. Future hand equipment may use rigid geometry or compatible appearance layers subject to normal fit and animation QA. No Studio handoff, asset unlock, export or publication authorized.
