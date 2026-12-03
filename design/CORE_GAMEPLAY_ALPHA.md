@@ -8,7 +8,7 @@ Director-approved gameplay-first pivot. VB001 r2 v157 / 6a088f78 / manifest 5751
 | CGA-02 | Item registry, inventory, equipment, gold and existing UI integration |
 | CGA-03 | Shared combat engine |
 | CGA-04 | Swordsman reference class |
-| CGA-05 | Remaining five starter classes |
+| CGA-05 | Ranger and Mage (initial release); other three classes deferred |
 | CGA-06 | Loot, economy expansion and crafting |
 | CGA-07 | Attributes, leveling and skill trees |
 | CGA-08 | Enemy AI and boss encounters |
@@ -48,3 +48,6 @@ CGA-02 authorized: shared item registry, per-character inventory, equipment, gol
 
 ## CGA-02 r2 director authorization
 CGA-02 v182 (751cb088, asset manifest 57516d18) implementer-reported 311/311 suite checks; multiplayer pending. Director authorized r2 refinement, not final acceptance: defer combat stat application to CGA-03; two expandable accessory slots; approved production icon uploads only, no temporary uploads or Robux; static character preview; eight desktop columns responsive smaller; enlarge inspection and pin actions, hide/restore gameplay HUD; complete multiplayer and regression, preserve v182. Development Team owns model-derived icon pipeline and interactive inspection. No live persistence, publication, map or CGA-03 work.
+
+## Initial release scope amendment — 2026-12-03
+Director approves three initial starter classes: Swordsman, Ranger and Mage. Guardian, Assassin and Cleric deferred to post-launch; preserve six-class design and existing assets. Class acquisition remains quest-based. No other release scope, deadline, standards waiver, or implementation authorization implied. Main Development remains on hold until UI handoff.
