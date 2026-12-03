@@ -416,3 +416,25 @@ Director supersedes cinematic CC-D01 Option B for current production: regular fu
 
 **Status: pending director review; Stage C not started.** No export, upload or Studio. Assets and reports remain local.
 
+## ARM-203 Stage B corrective revision r3 (2026-12-03, pending director review)
+**Director decisions (2026-12-03):** ARM-203 Stage B r2 **rejected**. Geometry corrections ordered:
+- **Hood:** discard and rebuild from the concept (pointed crown, sloping contours, no cylinder or rear bulge, angular opening, integrated brow ornament, angular fitted mask, violet Y kept).
+- **Arms:** complete fitted shells with front, rear, upper and underside construction.
+- **Pauldrons:** sculpted and tapered.
+- **Torso:** actual fitted side armour; corner wraps are not enough under 360° continuity. This is an explicit exception to the zero-clearance rule.
+- **Legs:** clean, level circumferential bands.
+- Visual concept fidelity must be judged independently of numerical tests. Stop before Stage C.
+
+**Asset Team report (implementer-reported; diagnostic instance of EVN-RIG-R15-r1):**
+- r3: 17 meshes, 8,464 / 9,500 tris, all manifold.
+- Hood rebuilt (teardrop pointed crown, brow overhang, angular opening, crest projected onto the shell); angular fitted mask.
+- Arm shells wrap all four faces; one tapered pauldron cap; fitted torso side plates; level leg bands.
+- Exception overlaps at rest are concealed between arm and torso (≤ 0.031) and recorded.
+- Rest otherwise clean; strict T-pose with no helmet contact; elbow and knee clean to 90°; 0 cross-leg contacts; WPN-203 clear in 50 of 59 poses.
+- **Not reported as passed:** the hood's side and rear silhouette still read rounder than the concept, and the pauldron is limited in height. Both are driven by the strict T-pose helmet-clearance rule and the R15 head size.
+- r1 and r2 preserved.
+
+**Open:** C-2 (inner-leg band caps), C-3 (T-pose clearance versus hood flare and pauldron height), D-1, D-2.
+
+**Status: pending director review; Stage C not started.**
+
