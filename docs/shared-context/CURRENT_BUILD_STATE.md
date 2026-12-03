@@ -1,6 +1,6 @@
 # Current build state
 
-**Last updated:** 2026-12-02. Roblox universe 10780128562, place 107134714408974. **The game has never been published.**
+**Last updated:** 2026-12-03. Roblox universe 10780128562, place 107134714408974. **The game has never been published.**
 
 Every implementer report below is *implementer-reported*. Director acceptance is stated where it was given; independent verification is not established unless stated.
 
@@ -48,6 +48,43 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 ## Pending approval
 
+**EVN-CGA03B-b01 r3: CGA-03B Character Creation & Selection (target L2 Visually Complete).** **Submitted for final director acceptance (2026-12-03). Pending.** Implementer-reported, not independently verified. Built on the conditionally accepted CGA-03 CP2 baseline v239 / `7d0a1c70`. r2 (v264 / `6d6f6ab0`) was conditionally director-accepted for continued development; r3 is the authorized face cleanup on it. r1 (v259 / `87738318`) is superseded.
+
+| Item | Value |
+|---|---|
+| Studio version | **v267** |
+| Script fingerprint | **`43aead40`** (144 scripts) |
+| Asset manifest | v2 `57516d18` (unchanged; the curated hair library sits outside the manifest; no uploads) |
+| Recovery | v264 (r2); v259 (r1); v243 (identical scripts to v239 / `7d0a1c70`) |
+| State | Development switches saved off; entry flow on (`PlayerEntryEnabled`). Not published. No live persistence (session / mock only) |
+
+Implementer-reported summary:
+- **Flow:** the approved title screen and main menu are reused. Title → Main Menu → Character Selection → Character Creation (when the account has none) → World Entry. Built from the approved UI framework in the existing panel layout; no redesign.
+- **Creator (simplified, CC-D01 revised):**
+  - pages Name / Body (type A / B, 8 skin tones) / Hair (13 styles, 4 colours) / Face (8);
+  - interactive drag-to-rotate 3D preview;
+  - server-validated names (format, duplicates, text filter).
+- **No class at creation** (binding director correction, `memory/PROJECT_CONTEXT.md`):
+  - the server rejects a class in the create request, and new characters start classless (`unassigned` in combat, no class resource);
+  - existing characters keep their classes;
+  - a one-time, server-only class-grant hook is in place for the future Chapter 1 quest. The quest is **not** implemented.
+- **Curated free Roblox Marketplace hair** (delegated curation): 45 Roblox-created, free variants across 12 styles, plus None; layered accessories fitted to the rig's wrap cages (r2). **Faces (r3):** the engine default face only. The seven earlier Marketplace faces were off-sale Roblox classic faces with unverified licensing; no verified compatible alternative exists (Roblox no longer sells classic faces), so the director's default-face fallback applies. Retired face indices are reserved; stored values are repaired to the default.
+- **r2 appearance correction** (director-requested investigation; director approved F1, 2026-12-03):
+  - *Investigation result:* the player's avatar was not the cause. Only the classic shirt and pants ids are read, and no HumanoidDescription is applied at runtime.
+  - *Root causes:*
+    - the rig builder's blank description gave the engine's default **dynamic head**, whose painted face doubled every selected face;
+    - r1 mounted the layered hairs rigidly, which put them inside the torso (invisible in play).
+  - *Fix:* the standardized head is now the engine's classic R15 head mesh (same part size, attachments, joint and wrap cage; no painted texture or FaceControls; the non-forkable head-asset warning is gone), and the hair masters were restored as layered accessories.
+  - *Unchanged:* body, joints, mount attachments, armour and animation contracts.
+- **Clothing (CHAR-01):** original classic shirt and pants captured at creation and shown in previews and in the world. Default clothing is a fallback only. Incompatible accessories and body packages are not applied.
+- **Saved-location restore:** the last valid standing position is restored on spawn (bounds, walkable ground and core-clearance checks); otherwise the normal spawn is used.
+- **Session-only profiles:** when saving is unavailable, selection explains it and disables create / enter. A Studio-only development route remains.
+- **Tests (r3):** **480 / 481** (character-creation suite 30 / 30, including the rig head contract and the default-face whitelist); the one failure is the intermittent #86 test C2-07b (#86 stays open in the combat backlog). r2: 479 / 480; r1: 478 / 478. Existing tests were updated for the classless rule (justified in the local report). The #86 residual test C2-07b passed in this run but is intermittent; #86 stays open. Two-client suites not run (multiplayer deferred).
+- **Performance (Studio client, simulated):** preview update 0.17 ms median.
+- **Visual evidence:** re-shot with 3D rendering active in r2: creator, selection, world entry and helmet hair modes.
+- **Limitations:** production helmet fit checks are deferred to CGA-04 (director, r3). There is no in-game route back to character selection in the approved UI. No approved Chapter 1 class-acquisition quest contract exists. Classless combat values are prototype fixtures.
+- **Deferred by director:** cinematic creation, class preview animations, multiplayer validation, production equipment (CGA-04).
+
 **EVN-CGA03-b02 r1: CGA-03 Shared Combat Engine, Checkpoint 2 (L2).** Conditionally director-accepted for development; not full L2 or final CGA-03 acceptance. Implementer-reported, not independently verified.
 
 | Item | Value |
@@ -91,19 +128,32 @@ Implementer-reported summary:
 
 **Conditional acceptance follow-ups:** (1) physical MMB lock-on targeting; (2) CHAR-01 appearance on actual R15 at partial armor and equip/unequip, with approved underarmour/fallback assets; (3) two-client disconnect riposte-cleanup retest; (4) independent audit, including server security and zero-offensive-stamina invariants. No P0/P1 accepted and no waived test marked as passed.
 
-**Void Reaver collection (Blender only; no build, Studio or manifest change):** ARM-203 Void Reaver Set and WPN-203 Void Reaver Dagger (Assassin, Transcendent) combined Stage A + B geometry submitted 2026-12-02. ARM-203 Stage B r1 not approved, r2 rejected, r3 + r3.1 reviewed with a targeted refinement requested; geometry refinement r4 (full fitted mask shell, closer tapered hood, rear mantle and front gorget, layered pauldrons, thin even energy strips); **breastplate reconstruction r5 (one continuous fitted torso shell with the decoration rebuilt on it; Backplate merged; 16 meshes, 9,480 / 9,500 tris) submitted 2026-12-03, pending** director review; new EVN-EQP-STD-002 Rev 1.2 Unified Armor Shell Construction (pending merge); Stage C not started. Director exception: ARM-203 torso side armour overrides the zero-clearance rule (concealed at-rest overlaps recorded). Open decisions: D-1 (dagger handle section versus R15 hand depth), D-2 (grip orientation), C-2 (inner-leg band caps), C-3 (hood flare and pauldron height versus the strict T-pose helmet-clearance rule). See `memory/PROJECT_CONTEXT.md` → Void Reaver combined Stage A+B.
+**Void Reaver collection (Blender only; no build, Studio or manifest change):** ARM-203 Void Reaver Set and WPN-203 Void Reaver Dagger (Assassin, Transcendent) combined Stage A + B geometry submitted 2026-12-02. ARM-203 Stage B r1 not approved, r2 rejected, r3 + r3.1 reviewed with a targeted refinement requested; geometry refinement r4 (full fitted mask shell, closer tapered hood, rear mantle and front gorget, layered pauldrons, thin even energy strips); breastplate reconstruction r5 (one continuous fitted torso shell; Backplate merged); **final geometry refinement r6 (master arm energy pattern below the pauldrons, shell completed over the torso top, rear corners recontoured, deeper hood overhang, longer Y stem; 16 meshes, 9,456 / 9,500 tris) submitted 2026-12-03, pending** director review; new EVN-EQP-STD-002 Rev 1.2 Unified Armor Shell Construction (pending merge); Stage C not started. Director exception: ARM-203 torso side armour overrides the zero-clearance rule (concealed at-rest overlaps recorded). Open decisions: D-1 (dagger handle section versus R15 hand depth), D-2 (grip orientation), C-2 (inner-leg band caps), C-3 (hood flare and pauldron height versus the strict T-pose helmet-clearance rule). See `memory/PROJECT_CONTEXT.md` → Void Reaver combined Stage A+B.
 
 ## Current development phase
 
 Core Gameplay Alpha (gameplay-first pivot, approved 2026-12-02). Sequence (`api/issues.js`): CGA-03 shared combat (CGA-03A Rev 2.1 approved; consolidated DEV-01 #69 and CHAR-01 #73 authorized), CGA-04 Swordsman, CGA-05 remaining classes, CGA-06 loot / economy, CGA-07 progression, CGA-08 enemies / bosses, CGA-09 quests / dungeons, CGA-10 multiplayer / persistence, CGA-11 Alpha QA, CGA-12 resume world production after approval. Permanent map production is paused.
 
-## Active development — CGA-03
+## Active development — CGA-03B
+
+Director authorized CGA-03B Character Creation & Selection (2026-12-02) on the CP2 baseline v239 / `7d0a1c70`, with the amendment (reuse title and menu) and the binding class correction (2026-12-03). **Submitted for director review** as EVN-CGA03B-b01 r1 / v259 / `87738318`, then corrected as r2 / v264 / `6d6f6ab0` after the director-requested appearance investigation (conditionally accepted for continued development), then **r3 / v267 / `43aead40`** (face cleanup), submitted for final director acceptance (see "Pending approval"). Main Development holds Studio; no further edits until the director decides.
+
+## CGA-03 (conditionally accepted; open gates)
 
 Director authorized 2026-12-02: Main Development owns Studio for the consolidated batch, from v204 / `fac50648`. **Checkpoint 1 (L1 Functional) received conditional director acceptance** as EVN-CGA03-b01 r1 / v216 / `ffc907c0`; **Checkpoint 2 (L2) was submitted for director review on 2026-12-02** as EVN-CGA03-b02 r1 / v239 / `7d0a1c70` (see "Pending approval"); director conditionally accepted the working checkpoint; no further Studio edits authorized. Final CGA-03 signoff requires real-input MMB targeting, real visual clothing coverage and approved fallback/underarmour, two-client riposte-disconnect retest (deferred by director instruction until multiplayer functionality is implemented), resolution of the #86 moving-enemy residual, and independent validation; no skipped test counts as passed. No production class animation, finished equipment import, publication or live persistence.
 
 ## Active UI development
 
-None. **UI-I Gameplay HUD Checkpoint 1 was director-approved on 2026-12-02** (EVN-UII-b01 r3 / v204 / `fac50648`). UI Development has **released Studio**. Ownership is assigned to Main Development for CGA-03 (`ACTIVE_DEVELOPMENT_LOCK.md`). No System Menu QoL or further UI development is authorized. The CGA-03 HUD combat providers (stance, class resource, status) are part of the pending Checkpoint 1.
+**UI-D Rev 2.0: Arcane Manifestation** (System Menu redesign; issue #100). The director authorized the initial implementation on 2026-12-03, subject to Studio ownership and the lock.
+- **Status:** **Studio transferred to UI Development on 2026-12-03** (director instruction; Main Development released at CGA-03B r3 / `43aead40`). Implementation of the initial visual review (shared framework + Character page) starts from a recovery save.
+- **Specification and plan:** [`../ui-ux/UI-D_REV2_ARCANE_MANIFESTATION.md`](../ui-ux/UI-D_REV2_ARCANE_MANIFESTATION.md).
+- **First milestone:** initial visual review of the shared framework plus the Character page. This is not Checkpoint 1.
+- **Open before implementation:**
+  - the individual UIA PNG files;
+  - director confirmation of the equipment-position mapping (D9);
+  - confirmation that the concept art may be published;
+  - upload authorization for textures.
+- **Approved baseline:** UI-I Gameplay HUD Checkpoint 1 is unchanged (EVN-UII-b01 r3 / v204 / `fac50648`).
 
 ## UI-I Checkpoint 2 (outstanding)
 
@@ -129,7 +179,7 @@ These are preserved for a future director-scheduled UI-I Checkpoint 2; none has 
 
 ## Backlog (deferred)
 
-- **System Menu QoL and responsive layout pass** (issue #36: QOL-UI-001–005, BUG-UI-001, BUG-UI-002). Deferred by the director's priority correction; not started, and no Studio changes were made for it. It still covers the CGA-02 inventory responsive gaps (untested desktop sizes, live resizing, label truncation at ≤ 800 px). It needs a new director instruction to schedule.
+- **System Menu QoL and responsive layout pass** (issue #36: QOL-UI-001–005, BUG-UI-001, BUG-UI-002). **Folded into UI-D Rev 2.0 (#100):** QOL-UI-001 to 003, BUG-UI-001 and BUG-UI-002 are in the first milestone; QOL-UI-004 and 005 are in later Rev 2.0 phases. #83 (minimap) is tracked separately. Deferred by the director's priority correction; not started, and no Studio changes were made for it. It still covers the CGA-02 inventory responsive gaps (untested desktop sizes, live resizing, label truncation at ≤ 800 px). It needs a new director instruction to schedule.
 - **BUG-UI-002: Character page level / XP out of sync** (deferred System Menu bug; observed during UI-I r2 testing, 2026-12-02). After server-granted XP, the server and HUD showed level 3 while the System Menu Character page showed level 1, XP 0 / 80. Not investigated or fixed. It belongs to the deferred System Menu pass (issue #36).
 
 ## Outstanding dependencies

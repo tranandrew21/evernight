@@ -54,7 +54,8 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Document | Path | Status |
 |---|---|---|
 | UI-I Gameplay HUD specification | `docs/ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md` | **Director-approved design**, Visual Revision 1.0 as amended by **Visual Revision 1.2** (2026-12-02), with the placeholder amendment and director implementation decisions; mandatory layout corrections / permanent spacing standard; Checkpoint 1 **director-approved 2026-12-02** (EVN-UII-b01 r3) |
-| System Menu QoL and responsive layout pass (QOL-UI-001–005, BUG-UI-001) | GitHub issue #36 → "Approved System Menu QoL & Responsive Layout Pass" | **Approved** backlog; **deferred** (director priority correction 2026-12-02) |
+| UI-D Rev 2.0: Arcane Manifestation (System Menu redesign) | `docs/ui-ux/UI-D_REV2_ARCANE_MANIFESTATION.md`; issue #100 | **Director-authorized** 2026-12-03 (initial implementation); plan prepared; **awaiting Studio handoff**. Concept art held locally pending publication confirmation |
+| System Menu QoL and responsive layout pass (QOL-UI-001–005, BUG-UI-001) | GitHub issue #36 → "Approved System Menu QoL & Responsive Layout Pass" | **Approved** backlog; QOL-UI-001 to 005, BUG-UI-001 and BUG-UI-002 **folded into UI-D Rev 2.0** (#100) |
 | Unified UI overhaul | GitHub issue #36 | Task; palette provisional |
 | System Menu | GitHub issue #33 | Implemented (UI-D, approved L1) |
 | Custom interaction UI | GitHub issue #35 | Task |

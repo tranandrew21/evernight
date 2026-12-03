@@ -358,8 +358,91 @@ Director supersedes cinematic CC-D01 Option B for current production: regular fu
 ## Binding CGA-03B correction — class acquisition
 Director explicitly confirms class selection occurs through an in-game quest, NOT character creation. New characters begin without an assigned class; no automatic Swordsman or other default class. Creator handles appearance and identity only; existing earned classes preserved. Supersedes all prior creator class-selection instructions and proposals. Retrieve approved Chapter 1 quest contract before implementing class acquisition; no new quest implementation authorized by this correction.
 
+## CGA-03B Character Creation & Selection submitted for director review (2026-12-03)
+Main Development submitted **EVN-CGA03B-b01 r1 / Studio v259 / `87738318` (144 scripts)** on the CP2 baseline v239 / `7d0a1c70`. Asset manifest v2 `57516d18` unchanged (curated hair library outside the manifest); no uploads; switches saved off; entry flow on; not published. Recovery: v243 (identical scripts to v239). **Pending, not approved; implementer-reported, not independently verified.**
+
+- **Flow:** the approved title and menu are reused. Title -> Main Menu -> Character Selection -> Character Creation (when the account has none) -> World Entry.
+- **Creator (simplified):** Name / Body / Hair / Face pages with an interactive 3D preview; no redesign.
+- **Class:** none at creation, per the binding correction. New characters are classless (`unassigned`); earned classes are kept. A server-only, one-time grant hook waits for the Chapter 1 quest; no approved quest contract exists, and the quest is not implemented.
+- **Assets:** 45 curated free Roblox-created hair variants, mounted rigidly (wrap layer removed). Seven Marketplace faces are escalated for licensing.
+- **Clothing (CHAR-01):** original clothing captured at creation.
+- **Saved-location restore:** last valid standing spot, otherwise default spawn. A clearance false positive (character standing against a rotated prop collider) was found and fixed during validation.
+- **Session-only profiles:** handled in the UI.
+- **Tests:** 478 / 478 (new suite of 27). The C2-07b #86 residual passed this run but is intermittent; #86 stays open. Two-client suites not run (deferred).
+- **Open:** a visual re-shoot with 3D rendering active (Studio window rendering was paused during the final captures); no in-game route back to character selection in the approved UI; classless combat values are prototype fixtures.
+
+Work has stopped for review. Main Development holds Studio.
+
+## CGA-03B r2 appearance correction (2026-12-03)
+The director asked whether preserving the player avatar caused the face and hair problems, and then approved F1. Main Development submitted **EVN-CGA03B-b01 r2 / v264 / `6d6f6ab0`**, superseding r1. **Pending; implementer-reported.**
+
+- **Avatar not the cause:** only the classic shirt and pants ids are read, and no HumanoidDescription is applied at runtime. The live character matches the standardized rig.
+- **Root causes:**
+  - the blank-description rig build received the engine's default dynamic head, whose painted face doubled every selected face;
+  - r1 mounted the layered hairs rigidly, which buried them in the torso.
+- **Fix:**
+  - the classic R15 head mesh (built-in content) replaces the dynamic head at the same size, with attachments, joint and wrap cage kept;
+  - the 45 hairs are layered again;
+  - the non-forkable head-asset warning is gone.
+- **Unchanged:** body, joints, armour and animation contracts.
+- **Tests:** 479 / 480 (only the intermittent #86 C2-07b fails). Visual evidence re-shot.
+
 ## CGA-03B r2 conditional director acceptance
 Director accepts continued development on EVN-CGA03B-b01 r2 / v264 / 6d6f6ab0, implementer-reported 29/29 creator and 479/480 regression. Authorizes narrow cleanup replacing seven unverified Marketplace faces with verified compatible assets (default fallback if none). PR #96 stays pending until cleanup and final director approval; independent audit not waived. #98 appearance fix conditionally accepted, production helmet fit deferred to CGA-04; #86 remains open, live persistence/multiplayer CGA-10, cinematic polish deferred. Original clothing and quest-based class acquisition unchanged. No CGA-04 implementation authorized yet.
+
+## CGA-03B r3 final face cleanup submitted (2026-12-03)
+Main Development submitted **EVN-CGA03B-b01 r3 / v267 / `43aead40`** (144 scripts; manifest unchanged; no uploads) for final director acceptance. **Pending; implementer-reported.**
+
+- **Face whitelist:** the engine-bundled default face only.
+- **Why no replacements:**
+  - the seven r1/r2 faces are Roblox classic faces, off-sale and not public domain (economy API, 2026-12-03);
+  - Roblox no longer sells classic faces (only dynamic-head bundles, incompatible with the standardized classic head);
+  - the engine ships only the default face;
+  - Creator Store face decals are third-party re-uploads with unverifiable licensing.
+- **Saved data:** retired face indices 2–8 are reserved; stored values are repaired to the default and rejected at creation.
+- **Preserved:** classic head, layered hair, UI, clothing and classless creation.
+- **Tests:** Char03BTests 30 / 30; regression 480 / 481 (only the intermittent #86 C2-07b). #86 stays open in the combat backlog.
+- **Deferred:** production helmet fit to CGA-04.
+
+## Director final acceptance — CGA-03B r3 (2026-12-03)
+Director accepted CGA-03B r3 / Studio v267 / fingerprint 43aead40 with engine default face only, functional layered hair, engine classic R15 head, original Roblox shirt/pants, existing title/menu/creator UI, and no class selection (class acquired by quest). PR #96 documentation merged as squash 1e0176815c7ec70db27debce5a6f67990ee746cd. Additional face art deferred to #99, no new uploads authorized. #86 C2-07b remains open/intermittent (480/481 regression), independent audit not yet established; live persistence/multiplayer deferred to CGA-10, production helmet/head fit to CGA-04; class quest specification still missing. No CGA-04 Studio work automatically authorized.
+
+## UI-D Rev 2.0 — Arcane Manifestation authorized (2026-12-03)
+The director authorized the initial implementation of the redesigned in-game System Menu (UI-D Rev 2.0, Arcane Manifestation; issue #100), subject to Studio ownership and the development lock.
+
+**Visual reference:** the director's concept art "System Menu UI Concept (Rev 2.0) — Arcane Manifestation UI, Final Concept + Asset Package". It governs composition, ornamentation, effects and navigation. Approved Evernight UI standards govern implementation; where they conflict, the standard is kept and the discrepancy is documented.
+
+**Direction:**
+- About 72 % W × 76 % H, centred; the in-game logo is removed.
+- **The SYSTEM title crest is centred on the menu** (director amendment 2026-12-03; the concept draws it off-centre).
+- Six bottom diamond sigils: Character, Inventory, Map, Quests, Social, Settings. Existing pages are relocated as sub-pages.
+- Three-part Character page: information, live projection with rune ring, summoning circle and particles, then equipment around a silhouette.
+- Ring I / Ring II for the two accessory positions; Hands / Gloves mapping preserved.
+- Accanthis ADF Std Bold and Builder Sans at the specified sizes; no blanket TextScaled.
+- 150–200 ms transitions; reduced motion respected.
+- Functional preservation: Tab, P, Escape, input suppression, server-authoritative data.
+- First milestone: Phase A shared framework plus Phase B Character page, then stop for the initial visual review. Not Checkpoint 1.
+
+**Preparation (UI Development):** specification and plan in `docs/ui-ux/UI-D_REV2_ARCANE_MANIFESTATION.md`.
+- **Ring I / II:** presentation labels on `Accessory1` / `Accessory2`; no schema migration. A rings-only restriction is a separately authorized backend change.
+- **Equipment positions:** the concept shows 8; 9 are approved. The proposed mapping (D9) awaits the director.
+- **Assets:** the individual UIA PNG files were not received; UIA-013 and the silhouette are unaccounted for.
+- **Concept art:** held locally until the director confirms it may be published (it shows a player character name).
+- **Backlog:** QOL-UI-001–005, BUG-UI-001 and BUG-UI-002 folded in; #83 tracked separately.
+
+**Implementation awaits a director-authorized Studio handoff; Main Development holds Studio.**
+
+## Studio transfer to UI Development — UI-D Rev 2.0 (2026-12-03)
+By director instruction, Studio ownership passes from Main Development to UI Development for UI-D Rev 2.0 Arcane Manifestation (#100).
+
+The state was verified read-only before the transfer:
+- EVN-CGA03B-b01 r3, fingerprint 43aead40 (computed matches recorded), 144 scripts;
+- development switches off;
+- Studio v267 per Main Development's record.
+
+UI Development takes a recovery save before its first edit. The scope is the initial visual review: the shared System Menu framework plus the Character page, then stop.
+
+Main Development must not edit Studio until the lock records a transfer back. CGA-03B r3 final acceptance follow-ups and CGA-04 remain with Main Development and are not authorized during this hold.
 
 ## Void Reaver combined Stage A+B — ARM-203 and WPN-203 submitted (2026-12-02, pending director review)
 **Director authorization (2026-12-02):** simultaneous production of ARM-203 Void Reaver Set and WPN-203 Void Reaver Dagger (Assassin, Transcendent, dual wield) as one collection, combined Stage A + B, from the approved concept artwork. Stop before Stage C. EVN-EQP-STD-002 is binding (already registered by PR #93).
@@ -497,4 +580,23 @@ Existing violations are recorded without reopening anything: ARM-001 (front + ba
 - r4 is preserved.
 
 **Status: r5 pending director review; Stage C not started.**
+
+## ARM-203 Stage B r6 — final geometry refinement (2026-12-03, pending director review)
+**Director decision (2026-12-03):** targeted corrections of r5:
+- arms: the front energy pattern is the master, continued uniformly round the sides and rear, with the upper channel entirely below the pauldron;
+- breastplate: the unified shell is completed across the torso top (no flat platform), integrated with the front / side / rear, and the rear corners are recontoured;
+- hood: slightly deeper forward overhang at the face only;
+- visor: the Y stem extended downward;
+- shoulder, neck and waist articulation preserved.
+
+**Asset Team report (implementer-reported):**
+- **Arms:** one master pattern (silver 0.035 / violet 0.030 / silver 0.020) on every face of both arm shells. The upper-arm group is level at 4.02–4.105, and the pauldron lames are raised (lowest edge 4.13) so the channel sits below them.
+- **Breastplate:** the shell now rolls over the torso top (chamfered silver edge, top at 4.503 under the hood base at 4.51, oval neck opening 0.53 × 0.505); still one connected component. The rear plates sit inside the corner arcs and the mantle is recontoured.
+- **Hood:** face overhang +0.029 (brow 0.13, lip 0.06); width unchanged.
+- **Visor:** Y stem to 4.72, seated on the panel.
+- 9,456 / 9,500 tris. Head yaw clean; head-up improves (−0.047). WPN-203 50/59 unchanged.
+- **Reported trade-off:** covering the shoulder corners adds the shell thickness to the R15 rig's own T-pose / shoulder-raise overlap (T-pose −0.241, landing −0.138, slash −0.118, ART-ARMOUR). Stopping the top at |x| 0.78 would restore the r5 shoulder results; that is a director decision.
+- r5 is preserved.
+
+**Status: r6 pending director review; Stage C not started.**
 
