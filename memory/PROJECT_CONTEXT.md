@@ -383,3 +383,43 @@ Director authorization (PR #77 comment): Stage B for the control rig, static pos
 - B-6: Stage C authorization.
 
 **Status: pending director review.** Stage C not started.
+
+## AN-SWD-001 Stage C — continuous opening slash submitted 2026-12-02 (pending director review; not final acceptance)
+Director authorization: PR #79, B-6. Local production motion on the Animation Blender (port 9913) only. Animation Design session, implementer-reported. The working file, previews and full report stay local.
+
+**Motion:**
+- continuous, in-place, two-handed (Option A) diagonal opening slash, high right to low left, on EVN-CTRL-R15 v1;
+- ready on an offset right guard; windup coil to 33° torso twist; peak blade speed in the active window (310 studs/s at 0.183 s); follow-through low left; rise-and-settle recovery back to the identical ready pose (loopable);
+- built from smooth time functions: grip arcs about a chest pivot, monotone hips, eased phase timing;
+- keyed at 120 Hz plus the exact key times.
+
+**Timing:** COMBAT-001 Rev 2.1 preserved. Windup 0–0.140, active 0.140–0.240, recovery 0.240–0.450 s; 60 fps; combat events stored in exact seconds (Δ 0.000 ms); last key at 0.450 s.
+
+**QA:** asset suite `attribute()` from copies, on the keyed playback, with full ARM-001 and WPN-001; 71 samples (120 Hz over the clip, 240 Hz over the active window).
+- **Helmet contacts:** none anywhere.
+- **Grip:** both hands on it (weld and left-hand error 0.00000) at every sample.
+- **Ground:** bare body ≥ −0.0061 (graze); armour never below.
+- **Angle screen:** no flags; in place.
+- **Contacts:** 19 BODY (R15 inherent), 2 BODY+ARMOUR, 2 ARMOUR.
+
+**Stage B findings:**
+- **Resolved:** SB-01 (no helmet contact), SB-03 at the follow-through (0.25 / 0.36), SB-05 (blade off the face line at ready), SB-06 (ground), SB-07 (suite sweep of the keyed clip replaces the key-only and angle-only checks).
+- **Largely resolved:** SB-04 (elbows 14–37° at keys; four transient samples below 10°).
+
+**Escalated, not waived:**
+- **E-1 (SB-02):** weapon ↔ chest plates 0.057 (about 45 ms after contact) and weapon ↔ scarf 0.051 (recovery), ARMOUR, transient.
+- **SC-02:** ready-guard left forearm ↔ torso 0.469 bare body, 0.03 over B.2's inherent 0.44.
+- **SC-03:** right forearm ↔ torso 0.456 at peak swing.
+- **SC-04:** hands ↔ chest armour up to 0.10 (ARMOUR).
+- Option A blade ↔ forearm contacts stay within the D-23 range (≤ 0.19).
+- Register defects D-12…D-24, D-26, D-27, D-35…D-37 preserved. Cancel and defence transitions are untested (need A-6 cancel windows).
+
+**Integrity:** 62/62 locked source files unchanged; Stage B deliverable unchanged. No Stage D, export, Studio, upload, port 9876 or HUD work.
+
+**Decisions requested:**
+- C-1: motion review;
+- C-2: dispose E-1 / SC-04;
+- C-3: dispose SC-02 / SC-03;
+- C-4: RBXMonkey sandbox, then the Stage D gate.
+
+**Status: pending director review.**
