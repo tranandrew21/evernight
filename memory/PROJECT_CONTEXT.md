@@ -372,3 +372,28 @@ Director explicitly confirms class selection occurs through an in-game quest, NO
 
 ## CGA-03B r2 conditional director acceptance
 Director accepts continued development on EVN-CGA03B-b01 r2 / v264 / 6d6f6ab0, implementer-reported 29/29 creator and 479/480 regression. Authorizes narrow cleanup replacing seven unverified Marketplace faces with verified compatible assets (default fallback if none). PR #96 stays pending until cleanup and final director approval; independent audit not waived. #98 appearance fix conditionally accepted, production helmet fit deferred to CGA-04; #86 remains open, live persistence/multiplayer CGA-10, cinematic polish deferred. Original clothing and quest-based class acquisition unchanged. No CGA-04 implementation authorized yet.
+
+## UI-D Rev 2.0 — Arcane Manifestation authorized (2026-12-03)
+The director authorized the initial implementation of the redesigned in-game System Menu (UI-D Rev 2.0, Arcane Manifestation; issue #100), subject to Studio ownership and the development lock.
+
+**Visual reference:** the director's concept art "System Menu UI Concept (Rev 2.0) — Arcane Manifestation UI, Final Concept + Asset Package". It governs composition, ornamentation, effects and navigation. Approved Evernight UI standards govern implementation; where they conflict, the standard is kept and the discrepancy is documented.
+
+**Direction:**
+- About 72 % W × 76 % H, centred; the in-game logo is removed.
+- **The SYSTEM title crest is centred on the menu** (director amendment 2026-12-03; the concept draws it off-centre).
+- Six bottom diamond sigils: Character, Inventory, Map, Quests, Social, Settings. Existing pages are relocated as sub-pages.
+- Three-part Character page: information, live projection with rune ring, summoning circle and particles, then equipment around a silhouette.
+- Ring I / Ring II for the two accessory positions; Hands / Gloves mapping preserved.
+- Accanthis ADF Std Bold and Builder Sans at the specified sizes; no blanket TextScaled.
+- 150–200 ms transitions; reduced motion respected.
+- Functional preservation: Tab, P, Escape, input suppression, server-authoritative data.
+- First milestone: Phase A shared framework plus Phase B Character page, then stop for the initial visual review. Not Checkpoint 1.
+
+**Preparation (UI Development):** specification and plan in `docs/ui-ux/UI-D_REV2_ARCANE_MANIFESTATION.md`.
+- **Ring I / II:** presentation labels on `Accessory1` / `Accessory2`; no schema migration. A rings-only restriction is a separately authorized backend change.
+- **Equipment positions:** the concept shows 8; 9 are approved. The proposed mapping (D9) awaits the director.
+- **Assets:** the individual UIA PNG files were not received; UIA-013 and the silhouette are unaccounted for.
+- **Concept art:** held locally until the director confirms it may be published (it shows a player character name).
+- **Backlog:** QOL-UI-001–005, BUG-UI-001 and BUG-UI-002 folded in; #83 tracked separately.
+
+**Implementation awaits a director-authorized Studio handoff; Main Development holds Studio.**
