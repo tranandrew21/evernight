@@ -423,3 +423,51 @@ Director authorization: PR #79, B-6. Local production motion on the Animation Bl
 - C-4: RBXMonkey sandbox, then the Stage D gate.
 
 **Status: pending director review.**
+
+## AN-SWD-001 Stage C r2 — animation quality and elbow clipping correction submitted 2026-12-02 (pending director review; not final acceptance)
+
+Responds to director comments C-1…C-4 and the elbow-clipping comment on PR #82. Stage C r1 stays unaccepted; PR #82 stays pending, and this entry stacks on it.
+
+**Motion:**
+- Every key is now solved by the asset team's validated two-handed solver (run from read-only copies) and transferred chest-relative into EVN-CTRL-R15, with an elbow pole search.
+- 13 keys:
+  - an intentional high-right guard and coil;
+  - a diagonal cut across the upper-torso line, peak tip speed 283 studs/s at 0.228 s;
+  - a low-left follow-through, tip never below 1.34 studs (r1 reached −0.26);
+  - a recovery that turns the blade over on the left and rises tip-up inside the attack arc, so it doesn't reverse the cut.
+- The draft-r2 forward-horizontal recovery, where the pommel entered the chest (up to 0.33), is removed.
+- Same cameras as r1, plus a fixed three-quarter view.
+
+**Timing:** unchanged. Events at exactly 0.140 / 0.240 / 0.450 s (Δ 0.000 ms).
+- Grip locked: weld and left-hand error 0 on every sample.
+- No envelope flags; upper-arm twist ≤ 25°; in place.
+
+**Elbows, new open defect SC-07** (forearm armour ↔ chest, visible):
+- r2 peaks: right 0.378, left 0.393. r1 peaks: 0.35 / 0.39.
+- The elbow joint itself is clean (≤ 0.03).
+- The armour depth is always below the bare R15 forearm ↔ torso overlap (0.50–0.56). The cause is the R15 two-handed crossing, not the IK or the armour shapes.
+- A solver lower bound over reachable grips shows contact is never zero. Floors:
+  - centred grips 0.116;
+  - the grips a right-to-left diagonal cut must pass through, 0.24–0.31.
+- About 0.05–0.10 remains reducible by polish.
+- A targeted ARM-001 revision (slimmer sleeve/bracer inner faces, flatter chest front over the crossing zone) is proposed only. Locked assets are untouched.
+
+**Re-evaluated defects, none waived:**
+- **E-1:** weapon ↔ plates 0.072 (about 0.06 s); scarf none.
+- **SC-02:** improved to 0.355 at the guard.
+- **SC-03:** open; the bare crossing peaks at 0.555 during recovery (part of SC-07).
+- **SC-04:** hands ↔ scarf ≤ 0.11, transient.
+- **SC-05:** two samples with the left elbow at 5°.
+- **SC-06:** resolved (no reach correction needed).
+- **New SC-08:** about 1–2 frames of screen-horizontal blade at the contact crossing and the turnover.
+- **New SC-09:** visible wrist bend 50–56° for about 0.01–0.05 s.
+
+**Integrity:** 62/62 locked source files unchanged; Stage B and Stage C r1 working files unchanged. No Stage D, export, Studio, upload, port 9876, global MCP or HUD work.
+
+**Decisions requested:**
+- C2-1: accept the r2 motion direction;
+- C2-2: SC-07 polish, the ARM-001 revision, or a grip/cut change;
+- C2-3: dispose E-1 / SC-04;
+- C2-4: queue SC-03 / SC-05 / SC-08 / SC-09 for polish.
+
+**Status: pending director review.**
