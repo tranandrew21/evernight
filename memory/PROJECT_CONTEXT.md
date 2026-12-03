@@ -367,6 +367,9 @@ Director approved Option B: cinematic character creator with live 3D preview, at
 ## CC-D01 revised — simplified character creator
 Director supersedes cinematic CC-D01 Option B for current production: regular functional character creator matching existing approved UI already available to Development Claude. Defer cinematic polish. Reuse existing character/slot systems; no new slot count or monetization decision. Preserve approved appearance/clothing and six-class contracts. No permanent world changes. Scope simplification approved; implementation dispatch to follow.
 
+## Binding CGA-03B correction — class acquisition
+Director explicitly confirms class selection occurs through an in-game quest, NOT character creation. New characters begin without an assigned class; no automatic Swordsman or other default class. Creator handles appearance and identity only; existing earned classes preserved. Supersedes all prior creator class-selection instructions and proposals. Retrieve approved Chapter 1 quest contract before implementing class acquisition; no new quest implementation authorized by this correction.
+
 ## Void Reaver combined Stage A+B — ARM-203 and WPN-203 submitted (2026-12-02, pending director review)
 **Director authorization (2026-12-02):** simultaneous production of ARM-203 Void Reaver Set and WPN-203 Void Reaver Dagger (Assassin, Transcendent, dual wield) as one collection, combined Stage A + B, from the approved concept artwork. Stop before Stage C. EVN-EQP-STD-002 is binding (already registered by PR #93).
 
@@ -437,4 +440,17 @@ Director supersedes cinematic CC-D01 Option B for current production: regular fu
 **Open:** C-2 (inner-leg band caps), C-3 (T-pose clearance versus hood flare and pauldron height), D-1, D-2.
 
 **Status: pending director review; Stage C not started.**
+
+## ARM-203 Stage B r3.1 — hood and mask refit to EVN-RIG-R15-r2 (2026-12-03, pending director review)
+**Director decision (2026-12-03):** after approving EVN-RIG-R15-r2 as the authoritative rig, the director approved refitting the ARM-203 mask and narrowing the hood crown against the rounded gameplay head.
+
+**Asset Team report (implementer-reported):**
+- The working rig instances now carry the r2 head.
+- **Hood:** rounder, narrower teardrop sections with a sharper pointed crown. From the rear it now reads as a pointed teardrop, the main r3 shortfall. Minimum clearance to the head 0.032.
+- **Mask:** refitted onto the outermost head surface (gap 0.025–0.124, nothing inside); it sits 0.023 inside the hood.
+- Other pieces are unchanged; 8,464 tris.
+- **Head poses:** rest, strict T-pose and yaw ±70 clean for the hood; nod grazes are the same as r3. WPN-203 is clear in 50 of 59 poses.
+- r3 is preserved. Crown faceting is left for Stage C smoothing.
+
+**Status: r3 + r3.1 pending director review; Stage C not started.**
 
