@@ -8,20 +8,43 @@ Every implementer report below is *implementer-reported*. Director acceptance is
 
 | Item | Value |
 |---|---|
-| Build | **EVN-CGA02-b01 r2** (CGA-02 item, inventory and equipment systems, r2 refinement) |
-| Studio version | **v187** |
-| Script fingerprint | **`c95115d0`** (110 scripts) |
-| Asset manifest | v2 `57516d18` |
-| Recovery checkpoint | CGA-02 r1 / v182 / `751cb088`. Previous approved baseline: CGA-01 r2 / v170 / `548938b0` |
-| Approval | Director-approved 2026-12-02 (Checkpoint 1, Development Complete). **UI development baseline.** Unverified: live persistence, live migration of player records, live text filtering, the full desktop resolution set (2560 × 1600, 3440 × 1440, 3840 × 2160, continuous resizing), real devices, independent audit |
+| Build | **EVN-UII-b01 r3** (UI-I Gameplay HUD, Checkpoint 1: Visual Revision 1.2 plus the mandatory layout corrections) |
+| Studio version | **v204** |
+| Script fingerprint | **`fac50648`** (128 scripts) |
+| Asset manifest | v2 `57516d18` (unchanged; no uploads) |
+| Recovery checkpoint | UI-I r2 / v200 / `1ff29908`; r1 / v195 / `73266298`. Previous approved baseline: CGA-02 r2 / v187 / `c95115d0` |
+| Approval | **Director-approved 2026-12-02 (UI-I Checkpoint 1). Approved development baseline.** Development switches saved off. Not published |
 
-Implementer-reported CGA-02 r2 summary:
+Implementer-reported UI-I summary (approved Checkpoint 1):
+- **Reference:** director Revision 1.2 image, [`../concept-art/UI-I_REVISION_1.2_REFERENCE.webp`](../concept-art/UI-I_REVISION_1.2_REFERENCE.webp), over Visual Revision 1.0 and the twelve implementation decisions as amended (spec: [`../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md`](../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md)).
+- **Live:**
+  - portrait, name, level, class line, health, stamina;
+  - compass, minimap, region, quest tracker;
+  - General chat;
+  - Z / C consumables (server-authoritative use, session-only assignments);
+  - thin XP bar (implemented development values, not approved balance);
+  - minimal aiming dot.
+- **Placeholders** (provider contracts, no invented values):
+  - 4 ability slots (1–4) and the Ultimate (R);
+  - class-resource row (hidden until authoritative state exists);
+  - X weapon-stance indicator (inactive);
+  - status effects, Awakening crest;
+  - Guild / Party tabs;
+  - consumable cooldowns.
+- **Permanent standards** (spec amendments; apply to all future HUD work):
+  - **Spacing:** decorative elements may cross only their own frame borders and never obstruct functional elements, icons, text or resource indicators. Intersections are corrected in the layout geometry, never with ZIndex. Validation uses rendered bounds; `HUD.HudLayoutAudit` runs through the Studio test hook.
+  - **Responsive layout:** reference 1920 × 1080; scale clamp(min(vx / 1920, vy / 1080), 0.75, 1.5); anchored to the usable safe area. Verified at the required desktop resolutions and during continuous resizing.
+- **Tests:**
+  - rendered-bounds audit 80 / 80 (10 states × 8 resolutions) and a 128-size resize sweep;
+  - regression 311 / 311;
+  - real keyboard input in Studio (r2);
+  - Studio client 60 FPS.
+- **Unverified (Checkpoint 2):** see "UI-I Checkpoint 2 (outstanding)" below.
+
+Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 - **Item systems:** server-authoritative item registry, six-tier rarity, per-character inventory (40 slots, development configuration), equipment (7 slots + 2 accessories), per-character Gold with transaction ledger.
-- **UI:** Character and Inventory tabs (8-column responsive grid, fixed action footer); gameplay HUD hidden while the System Menu is open.
-- **Icons:** production icons uploaded for WPN-000 and WPN-001 (WPN-001 not registered or grantable until the Swordsman package is approved); the 24 temporary test icons were not uploaded.
-- **Not yet approved values:** equipment stats are displayed but not applied to combat (deferred to CGA-03); the Studio-only test items carry placeholder values that are not approved.
-- **Regression:** 95/95, 47/47, 71/71, 38/38, 26/26, 34/34.
-- **Validation:** two-player Studio validation reported; persistence evidence is simulated (in-memory).
+- **Not yet applied:** equipment stats are displayed, not applied to combat (CGA-03).
+- **Unverified:** live persistence, live migration, live text filtering, real devices, independent audit.
 
 ## Pending approval
 
@@ -33,17 +56,39 @@ Core Gameplay Alpha (gameplay-first pivot, approved 2026-12-02). Sequence (`api/
 
 ## Active UI development
 
-**Director priority correction (2026-12-02):** UI-I Gameplay HUD is the immediate priority. Studio owner: UI Development. Baseline: CGA-02 r2, v187 / `c95115d0`.
-- **UI-I Gameplay HUD** (Visual Revision 1.0 with the twelve director implementation decisions). Checkpoint 1 **in progress**. Spec: [`../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md`](../ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md).
+None. **UI-I Gameplay HUD Checkpoint 1 was director-approved on 2026-12-02** (EVN-UII-b01 r3 / v204 / `fac50648`). UI Development has **released Studio**. Ownership is awaiting the next director-authorized handoff (`ACTIVE_DEVELOPMENT_LOCK.md`). No System Menu QoL, further UI development or combat implementation has started.
+
+## UI-I Checkpoint 2 (outstanding)
+
+These are preserved for a future director-scheduled UI-I Checkpoint 2; none has started.
+- **Verification:**
+  - mobile and touch layout, controller input;
+  - real-device performance and memory;
+  - two-client (multiplayer) chat;
+  - kill-driven quest progress;
+  - live persistence of HUD state.
+- **Integrations waiting on gameplay systems** (designed in Combat Design Bible Rev 2.1 where noted; not implemented):
+  - class abilities and the ultimate: slot states, cooldowns, unlock levels 3 / 5 / 8 / 12 / 15 (CGA-04 / CGA-05);
+  - class-resource runtime state: Fortitude, Resolve, Momentum, Arcane Energy, Focus, Grace;
+  - weapon draw / sheathe stance state for the X indicator (CGA-03);
+  - status effects (types, durations, stacking);
+  - Awakening state and the class crest;
+  - consumable effects and cooldowns;
+  - per-character consumable-assignment persistence;
+  - Main / Side quest categories;
+  - Guild and Party chat channels.
+- **Data label:** `HudConfig.ClassResources` still marks Mage as "Proposed". It is presentation data only, to update now that COM-D05-B is approved.
+- **Theme:** the shared `UI.Theme` Crimson `#8B1E3F` vs the HUD `#9B1E3F` awaits a director decision.
 
 ## Backlog (deferred)
 
-- **System Menu QoL and responsive layout pass** (issue #36: QOL-UI-001–005, BUG-UI-001). Deferred by the director's priority correction; not started, and no Studio changes were made for it. It still covers the CGA-02 inventory responsive gaps (untested desktop sizes, live resizing, label truncation at ≤ 800 px). It needs a new director instruction to schedule.
+- **System Menu QoL and responsive layout pass** (issue #36: QOL-UI-001–005, BUG-UI-001, BUG-UI-002). Deferred by the director's priority correction; not started, and no Studio changes were made for it. It still covers the CGA-02 inventory responsive gaps (untested desktop sizes, live resizing, label truncation at ≤ 800 px). It needs a new director instruction to schedule.
+- **BUG-UI-002: Character page level / XP out of sync** (deferred System Menu bug; observed during UI-I r2 testing, 2026-12-02). After server-granted XP, the server and HUD showed level 3 while the System Menu Character page showed level 1, XP 0 / 80. Not investigated or fixed. It belongs to the deferred System Menu pass (issue #36).
 
 ## Outstanding dependencies
 
 See [`MISSING_DOCUMENTATION.md`](MISSING_DOCUMENTATION.md). The ones blocking active work:
-- Class abilities, hotbar capacity, class resources, Awakening state: block UI-I HUD-08 and CGA-04.
+- Class ability implementation, ultimate state, class-resource runtime state, weapon stance (draw / sheathe) and Awakening state: designed in Combat Design Bible Rev 2.1 but not implemented; UI-I shows placeholders until CGA-03 / CGA-04 supply them.
 - Status effects: block UI-I HUD-02.
 - XP curve and level cap: progression (CGA-07).
 - Consumable effects and cooldowns: UI-I HUD-09.
@@ -60,5 +105,6 @@ See [`MISSING_DOCUMENTATION.md`](MISSING_DOCUMENTATION.md). The ones blocking ac
 | EVN-VB001-b01 r2 (Village Batch 001) | v157 | `6a088f78` | 2026-12-02 |
 | EVN-CGA01-b01 r2 | v170 | `548938b0` | 2026-12-02 |
 | EVN-CGA02-b01 r2 | v187 | `c95115d0` | 2026-12-02, Checkpoint 1 |
+| EVN-UII-b01 r3 (UI-I Gameplay HUD) | v204 | `fac50648` | 2026-12-02, Checkpoint 1 |
 
 **Detailed local record:** the Development team's full build log (`Shared Context/CURRENT_BUILD_STATE.md` in the local project folder) and the phase reports are **not yet in this repository** (see `MISSING_DOCUMENTATION.md` → Local-only documents). This file is the canonical summary.
