@@ -5,13 +5,13 @@
 | Field | Value |
 |---|---|
 | Authorized Studio owner | **Main Development — CGA-03** (director-authorized 2026-12-02) |
-| Active development checkpoint | CGA-03 Checkpoint 1 (L1 Functional), including DEV-01 #69 and CHAR-01 #73; implementation authorized, not yet started |
+| Active development checkpoint | CGA-03 Checkpoint 1 (L1 Functional), including DEV-01 #69 and CHAR-01 #73: **implemented and submitted for director review** (2026-12-02). Checkpoint 2 not started |
 | Latest approved baseline | **EVN-UII-b01 r3 / v204 / `fac50648`** (UI-I Gameplay HUD Checkpoint 1; approved development baseline). Recovery: r2 / v200 / `1ff29908`; previous approved baseline CGA-02 r2 / v187 / `c95115d0` |
-| Pending checkpoint | None |
-| Handoff status | **Assigned** to Main Development from released UI-I baseline v204 / `fac50648`; verify actual Studio baseline and exclusive access before edits |
+| Pending checkpoint | **EVN-CGA03-b01 r1 / v216 / `ffc907c0`** (138 scripts; asset manifest v2 `57516d18` unchanged; development switches saved off; not published). Recovery: v213 / `24a09be8` (internal) and the approved baseline v204 / `fac50648` |
+| Handoff status | **Held** by Main Development and stopped for director review of CGA-03 Checkpoint 1. Baseline v204 / `fac50648` was verified before the first edit. No further Studio edits until the director decides |
 | Queued workstreams | CGA-03 Checkpoint 2 after Checkpoint 1 acceptance; System Menu QoL, UI-I Checkpoint 2, CGA-04 and permanent world production remain deferred |
 | Blender | Asset production session owns the Blender files. Development sessions only read them |
-| Last recorded update | 2026-12-02 — director authorized consolidated CGA-03 and Studio handoff |
+| Last recorded update | 2026-12-02 — CGA-03 Checkpoint 1 submitted for director review (EVN-CGA03-b01 r1 / v216 / `ffc907c0`) |
 
 ## Rules
 

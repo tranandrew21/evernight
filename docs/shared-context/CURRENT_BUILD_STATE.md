@@ -48,7 +48,44 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 ## Pending approval
 
-None.
+**EVN-CGA03-b01 r1: CGA-03 Shared Combat Engine, Checkpoint 1 (L1 Functional), including DEV-01 #69 and CHAR-01 #73.** Submitted for director review 2026-12-02. Not approved.
+
+| Item | Value |
+|---|---|
+| Studio version | **v216** |
+| Script fingerprint | **`ffc907c0`** (138 scripts) |
+| Asset manifest | v2 `57516d18` (unchanged; no uploads) |
+| Recovery | v213 / `24a09be8` (internal); approved baseline v204 / `fac50648` |
+| State | Development switches saved off. Not published. No live persistence |
+
+Implementer-reported summary (not independently verified):
+- **DEV-01 developer console (F8, Studio only):** Development Grounds, Character, Items, Combat and Quests sections.
+  - Only registered commands, destinations, items, enemies and spawn points; no code, paths or coordinates; type, range and rate validation.
+  - Character, item and quest changes need in-memory profiles. Published servers create no remote and refuse all requests.
+- **CHAR-01 original clothing:** the player's original classic Shirt / Pants are stored per character and never overwritten by armour.
+  - Chest armour substitutes the upper layer and legs armour the lower; unequipping restores. Previews use the same path.
+  - **Missing dependency:** no approved civilian fallback or underarmour asset (covered layers show body colour).
+  - Texture coverage on body regions is not visually verified.
+- **Shared combat engine** (Combat Design Bible Rev 2.1):
+  - server-authoritative intents with client prediction and reconciliation;
+  - windup / active / recovery phases with damage only in active windows (one hit per target per strike);
+  - Swordsman reference chain as engine fixture (L1–L4, heavy and branches, sprint, riposte; aerial contract disabled);
+  - guard arc, parry, dodge i-frames, posture break, protection, riposte;
+  - offensive actions cost zero stamina (LOCKED);
+  - class-resource infrastructure (Resolve live as a labelled fixture);
+  - authoritative X draw / sheathe;
+  - collision-aware advances. CGA-03-D01 fixed with an exact volume (no hitbox inflation).
+- **Equipment statistics applied to combat** (Chapter 9 pipeline; cached and invalidated; no stacking, forging or swap restoration). WPN-001 / ARM-001 not imported.
+- **HUD:** Revision 1.2 layout preserved. Stance, class-resource and status providers live. Mage "Proposed" label removed. Crimson token unchanged.
+- **Tests:**
+  - regression 414 / 414, including 53 + 50 new combat tests;
+  - two real Studio clients: 22 / 22 isolation, simultaneous-combat and forging checks, plus 10 / 10 respawn and disconnect checks;
+  - real-client remote forging rejected;
+  - real mouse / keyboard input for attacks, stance and the console.
+  - The riposte-cleanup fix found in the two-client run was regression-tested solo; the director waived the two-client rerun.
+- **Performance (Studio desktop):** server hit sampling 0.24 ms average / 0.62 ms max; client 60 FPS in combat.
+- **Unverified:** MMB lock-on with real input, mobile / controller / real devices, live persistence, independent audit.
+- **Provisional values:** every value the Bible doesn't give is tagged `PROTOTYPE_FIXTURE` in `CombatDefs` and listed for director values (`MISSING_DOCUMENTATION.md`).
 
 ## Current development phase
 
@@ -56,11 +93,11 @@ Core Gameplay Alpha (gameplay-first pivot, approved 2026-12-02). Sequence (`api/
 
 ## Active development — CGA-03
 
-Director authorized 2026-12-02: Main Development owns Studio for the consolidated batch, starting from v204 / `fac50648`. Internal order: DEV-01 developer tools, CHAR-01 clothing compatibility, shared combat engine per COMBAT-001 Rev 2.1, equipment/HUD integration, prototype validation. Checkpoint 1 L1 Functional then Checkpoint 2 L2 Visually Complete; preserve separate approval and independent verification requirements. No production class animation, finished equipment import, publication or live persistence. No implementation evidence yet.
+Director authorized 2026-12-02: Main Development owns Studio for the consolidated batch, from v204 / `fac50648`. **Checkpoint 1 (L1 Functional) is submitted for director review** as EVN-CGA03-b01 r1 / v216 / `ffc907c0` (see "Pending approval"). Work has stopped for review. Checkpoint 2 (L2 Visually Complete) has not started and needs director acceptance of Checkpoint 1; separate approval and independent verification requirements still apply. No production class animation, finished equipment import, publication or live persistence.
 
 ## Active UI development
 
-None. **UI-I Gameplay HUD Checkpoint 1 was director-approved on 2026-12-02** (EVN-UII-b01 r3 / v204 / `fac50648`). UI Development has **released Studio**. Ownership is assigned to Main Development for CGA-03 (`ACTIVE_DEVELOPMENT_LOCK.md`). No System Menu QoL or further UI development is authorized. Combat implementation has not yet started.
+None. **UI-I Gameplay HUD Checkpoint 1 was director-approved on 2026-12-02** (EVN-UII-b01 r3 / v204 / `fac50648`). UI Development has **released Studio**. Ownership is assigned to Main Development for CGA-03 (`ACTIVE_DEVELOPMENT_LOCK.md`). No System Menu QoL or further UI development is authorized. The CGA-03 HUD combat providers (stance, class resource, status) are part of the pending Checkpoint 1.
 
 ## UI-I Checkpoint 2 (outstanding)
 
@@ -81,7 +118,7 @@ These are preserved for a future director-scheduled UI-I Checkpoint 2; none has 
   - per-character consumable-assignment persistence;
   - Main / Side quest categories;
   - Guild and Party chat channels.
-- **Data label:** `HudConfig.ClassResources` still marks Mage as "Proposed". It is presentation data only, to update now that COM-D05-B is approved.
+- **Data label:** the Mage "Proposed" flag in `HudConfig.ClassResources` was removed in CGA-03 Checkpoint 1 (pending review).
 - **Theme:** the shared `UI.Theme` Crimson `#8B1E3F` vs the HUD `#9B1E3F` awaits a director decision.
 
 ## Backlog (deferred)
@@ -92,7 +129,7 @@ These are preserved for a future director-scheduled UI-I Checkpoint 2; none has 
 ## Outstanding dependencies
 
 See [`MISSING_DOCUMENTATION.md`](MISSING_DOCUMENTATION.md). The ones blocking active work:
-- Class ability implementation, ultimate state, class-resource runtime state, weapon stance (draw / sheathe) and Awakening state: designed in Combat Design Bible Rev 2.1 but not implemented; UI-I shows placeholders until CGA-03 / CGA-04 supply them.
+- Class ability implementation, ultimate state and Awakening state: designed in Combat Design Bible Rev 2.1 but not implemented; UI-I shows placeholders until CGA-04 / CGA-05 supply them. Weapon stance and class-resource runtime infrastructure are in the pending CGA-03 Checkpoint 1.
 - Status effects: block UI-I HUD-02.
 - XP curve and level cap: progression (CGA-07).
 - Consumable effects and cooldowns: UI-I HUD-09.
