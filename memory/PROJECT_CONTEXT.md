@@ -441,3 +441,16 @@ Director explicitly reconfirms CHAR-01 clothing policy: preserve player's origin
 - Open: gauntlet treatment (G-1), calf-back treatment (G-2); dependencies: CHAR-01 underarmour delivery format, WPN-002 shield mount S-1 (tested separately later).
 
 **Status: Rev 2.0 Stage A pending director approval. No armour geometry, export, upload or Studio work.** Assets and internal reports remain local.
+
+## ARM-002 Rev 2.0 Stage B — 2026-12-02 (pending director review)
+**Director decisions (2026-12-02):** Rev 2.0 Stage A **approved**: G-1 slim gauntlet cuff plus glove appearance; G-2 calf back by underarmour appearance first, re-tested in Stage B; G-3 mesh layout, slots and budget; G-4 2048 master / 1024 runtime atlas; G-5 Stage B authorized. Stop for director approval before Stage C.
+
+**Asset Team report (implementer-reported; measured on a diagnostic instance of EVN-RIG-R15-r1):**
+- Production geometry modelled from scratch in strict T-pose: 16 meshes (helmet, chestplate, backplate, belt, pauldrons, vambraces, gauntlets, hip plates, greaves, boots), 5,780 / 6,000 tris (largest 924), all closed and manifold; 5 material slots.
+- No limb separation and no inner-thigh geometry: 0 left/right leg contacts across 57 poses and joint sweeps.
+- Clean ranges: elbow 90°, knee 110° (G-2 re-test; Rev 1.0 proxy was 90°), hip flexion 90°, shoulder abduction 60°, shoulder flexion 170°, ankle ±30°.
+- Open: the pauldrons cross the helmet in the strict T-pose itself (90° abduction); visual gaps versus the concept (thinner gold trim, high arched pauldrons, front-only chest, visible helmet facets); sword crossguard grazes the right vambrace at the wrist; shield grazes the left pauldron in sprint and dodge in both mounts; body-limited contacts in deep crouch, attack recovery and horizontal slash. A geometry polish pass (B.1) is proposed.
+- WPN-002 compatibility tested separately for both shield mounts; S-1 remains open (no mount approved or reverted).
+- Protected assets verified unchanged (official rig, ARM-001, WPN-001, Swordsman Stage D baseline, Rev 1.0 archive, WPN-002 sources).
+
+**Status: Rev 2.0 Stage B pending director review; Stage C not started.** No export, upload, Studio or integration work. Assets and internal reports remain local.

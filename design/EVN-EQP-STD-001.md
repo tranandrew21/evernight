@@ -64,8 +64,9 @@ ARM-001–006 concept stage; final fit blocked. Proposed rigid modular 3D geomet
 ### ARM-002 Guardian Recruit Set (2026-12-02)
 
 - Rev 1.0 (concept v1.1) rejected and archived. **Rev 2.0** concept authoritative; no cape, no tabard, no hanging fabric.
-- Rev 2.0 Stage A submitted 2026-12-02, pending director approval: plan and measured R15 fit constraints only; slots Helmet / Chest / Gloves / Legs / Boots; 16 meshes, 6,000 tris (≤ 1,200 per mesh); shared 2048 atlas (runtime 1024).
-- Open: G-1 gauntlet treatment, G-2 calf-back treatment; dependency WPN-002 S-1.
+- Rev 2.0 Stage A director-approved 2026-12-02: slots Helmet / Chest / Gloves / Legs / Boots; 16 meshes, 6,000 tris (≤ 1,200 per mesh); shared 2048 atlas (runtime 1024); G-1 slim gauntlet cuff with glove appearance; G-2 calf back by underarmour appearance first.
+- Rev 2.0 Stage B (production geometry) submitted 2026-12-02, pending director review: 16 meshes, 5,780 tris; no inner-thigh geometry; elbow clean to 90°, knee 110°, hip flexion 90°, shoulder abduction 60°.
+- Open: pauldrons cross the helmet in the strict T-pose (90° abduction); gold trim and pauldron shape versus the concept; dependency WPN-002 S-1.
 
 ## Production roadmap
 A concept approval; B modeling/texturing; C standardized rig compatibility; D final weapon approval; E combat design approval (CGA-03A; COMBAT-001 Rev 2.1 director-approved 2026-12-02); F combat prototype validation; G animation specifications; H production animations; I armor compatibility; J Roblox combat integration; K gameplay approval. Existing WPN-001 internal Stage C means materials, not roadmap gate C. Continue approved sword work only; no environment restart, production combat animations, import or publication without approval. Swordsman first reference implementation.
