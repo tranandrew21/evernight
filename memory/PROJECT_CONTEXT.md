@@ -270,3 +270,29 @@ UI Development released Studio; ownership awaits the next director-authorized ha
 
 ## CGA-03 — Director authorization and Studio handoff (2026-12-02)
 Director explicitly approved consolidated CGA-03 Shared Combat Engine including DEV-01 (#69) and CHAR-01 (#73), and requested Studio handoff and roadmap update. Main Development is assigned Studio from approved UI-I r3 v204 / fac50648 (128 scripts, manifest 57516d18). Verify baseline and exclusive access before edits. Internal order DEV-01, CHAR-01, shared combat per COMBAT-001 Rev 2.1, equipment/HUD integration, prototype validation. Checkpoint 1 L1 Functional then Checkpoint 2 L2 Visually Complete; no automatic acceptance. Rev 2.1 six classes and approved HUD 1–4/R, Z/C, X stance supersede PR #70 Rev 2.0 assumptions. Numerical baselines provisional; verify unresolved original-source details. CGA-04 production class animation and finished equipment integration, UI-I Checkpoint 2, System Menu QoL and permanent map remain deferred. No publication, spending, live persistence or concurrent Studio writers. Implementation not yet started.
+
+## CGA-03 Checkpoint 1 submitted for director review (2026-12-02)
+Main Development submitted **EVN-CGA03-b01 r1 / Studio v216 / `ffc907c0` (138 scripts)**. Asset manifest v2 `57516d18` unchanged; switches saved off; not published. Recovery: v213 / `24a09be8` (internal) and approved baseline v204 / `fac50648`. **Pending, not approved.**
+
+Implementer-reported scope (not independently verified):
+- **DEV-01 (#69):** F8 console, Studio only, registered commands only.
+- **CHAR-01 (#73):** original classic clothing stored per character, with armour layer substitution.
+- **Shared combat engine** per COMBAT-001 Rev 2.1 (Swordsman reference chain as engine fixture).
+- **Equipment statistics** applied to combat.
+- **HUD providers:** stance, class resource, status. The Mage "Proposed" label is removed; Crimson token unchanged.
+- **CGA-03-D01:** fixed with an exact volume.
+
+Implementer-reported results:
+- regression 414 / 414;
+- two real Studio clients: 22 / 22 plus 10 / 10 respawn and disconnect checks;
+- real-client remote forging rejected.
+
+During the two-client run a riposte-record cleanup gap on player departure was found and fixed. The fix was regression-tested solo; **the director waived the two-client rerun** (2026-12-02).
+
+**Gaps and provisional values:**
+- Missing approved fallback clothing and underarmour assets.
+- CHAR-01 texture coverage not visually verified.
+- MMB lock-on not real-input tested.
+- Every value absent from the Bible is a labelled `PROTOTYPE_FIXTURE` awaiting director values.
+
+Work stopped for director review. Checkpoint 1 subsequently received **conditional L1 director acceptance** on 2026-12-02. CGA-03 Checkpoint 2 L2 is authorized; Main Development retains exclusive Studio ownership after the handoff. Before final CGA-03 signoff, test MMB lock-on with real input, verify classic clothing/partial armor textures and approved fallback/underarmour assets, rerun two-client riposte disconnect cleanup, and obtain independent QA. Neither a skipped test nor the implementer's tests count as independent validation. Issues #69 and #73 remain open; no publishing or live persistence.

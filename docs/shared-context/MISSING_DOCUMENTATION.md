@@ -14,8 +14,10 @@ Nothing below has been filled in. Each gap waits for a director or design decisi
 |---|---|---|---|
 | Class ability specifications (per-class ability lists) | `index.html` → `section#combatBible` (COMBAT-001 Rev 2.1) | **Designed, not implemented.** Combat Design Bible Rev 2.1 (director-approved 2026-12-02) defines four actives, four passives and one ultimate per class; numerical values provisional; implementation on hold | CGA-04 / CGA-05; UI-I HUD-08 shows placeholders |
 | Total learnable / maximum equipped / passive / ultimate abilities | COMBAT-001 Rev 2.1 | **Designed, not implemented.** 4 equipped actives (1–4) + ultimate (R); unlocks class level 3, slots 5 / 8 / 12, ultimate 15. UI-I Revision 1.2 uses this layout | Gameplay implementation (CGA-04) |
-| Class-specific resources | COMBAT-001 Rev 2.1 | **Designed, not implemented:** Fortitude, Resolve, Momentum, Arcane Energy, Focus, Grace. No runtime state exists, so the HUD row stays hidden | UI-I HUD-01 (live data), CGA-04 / CGA-05 |
-| Combat Design Bible (CGA-03A) | `index.html` → `section#combatBible` | **Written and director-approved** (Rev 2.1, 2026-12-02); implementation on hold | — |
+| Class-specific resources | COMBAT-001 Rev 2.1 | **Infrastructure only (CGA-03 Checkpoint 1 conditionally accepted L1; independent validation pending):** runtime state and HUD row for all six; generation rules are not in the Bible. Resolve runs on a labelled fixture (+1 per finisher or riposte hit); the other five have no generation | Director values; CGA-04 / CGA-05 |
+| Combat Design Bible (CGA-03A) | `index.html` → `section#combatBible` | **Written and director-approved** (Rev 2.1, 2026-12-02); shared engine implementer-reported in CGA-03 Checkpoint 1 (conditional L1 acceptance, not independently verified) | — |
+| CGA-03 combat values the Bible does not give | COMBAT-001 Rev 2.1 | **Prototype fixtures** (tagged `PROTOTYPE_FIXTURE` in `CombatDefs`), needing director values: phase splits for actions other than the opening slash; LH / LLH / LLLH coefficients (2.2); sprint and riposte timings; cancel fractions; hold-to-heavy 0.30 s; combo reset / latency grace; melee volume dimensions; posture thresholds (100), blocked-hit posture, block stamina per damage, guard-break chip; parry start leniency; Resolve gain; stance toggle 0.35 s; lock-on range / cone / break range; legacy default class | Director values; CGA-03 Checkpoint 2 / CGA-04 |
+| CHAR-01 civilian fallback clothing and Evernight underarmour | everything | **Absent (no approved assets).** A player without avatar clothing, or a body region covered by armour, shows body colour | Asset production + director approval |
 | Unawakened state and Awakening mechanics | everything | **Absent.** Only constraints (no automatic awakening; Phase 7) and narrative names | UI-I HUD-01 / HUD-08 presentation |
 | Status effects (types, durations, stacking) | everything | **Absent** | UI-I HUD-02 |
 | Approved level cap, XP curve, quest XP | Balance Studio | **No approved values.** The build's implemented development curve is recorded in the balance dataset under `implementedDevelopmentValues` (not approved) | CGA-07. UI-I HUD-10 uses the implemented values (director decision 2026-12-02) |
@@ -27,7 +29,7 @@ Nothing below has been filled in. Each gap waits for a director or design decisi
 | Quest categories (Main / Side) | `Config.Quests` | **Absent:** the implemented quest has no category | UI-I HUD-06 shows it under a neutral "Quests" heading |
 | Illustrated world / minimap art | everything | **Absent** | UI-I HUD-04 uses a schematic of authoritative zone bounds |
 | Shared-theme Crimson value | `UI.Theme` vs UI-I spec | **Conflict:** theme `#8B1E3F`, spec `#9B1E3F` (HUD uses the spec value). Revision 1.2 directs that the shared token is not changed in this pass | Director decision: align the shared theme or not |
-| Weapon stance (draw / sheathe) runtime state | COMBAT-001 Rev 2.1 (X = draw) | **Not implemented.** UI-I Revision 1.2 shows an inactive X stance indicator (unavailable) | CGA-03 / CGA-04; UI-I stance indicator |
+| Weapon stance (draw / sheathe) runtime state | COMBAT-001 Rev 2.1 (X = draw) | **Implementer-reported in CGA-03 Checkpoint 1 (conditional L1 acceptance):** authoritative X draw / sheathe; the HUD stance indicator is live. Toggle time is a fixture | Director value for toggle time |
 | System Menu Character page level / XP | System Menu vs server | **Observed discrepancy, logged as BUG-UI-002** (UI-I r2 testing): after server-granted XP the HUD and server showed level 3 while the Character page showed level 1, XP 0 / 80. Not investigated | Deferred System Menu bug backlog (issue #36) |
 
 ## B. Data outside the repository
@@ -44,7 +46,7 @@ The Studio Development sessions keep detailed records in the local project folde
 | Local path | Content |
 |---|---|
 | `Shared Context/CURRENT_BUILD_STATE.md` | Full build log (summarized here in `CURRENT_BUILD_STATE.md`) |
-| `Development/Phase Reports/*` | Checkpoint reports: UI-A, UI-B/C, UI-D, Phase 3A, VB001, CGA-01, CGA-02; UI-I (registration, Checkpoint 1 r1–r3, screenshots) |
+| `Development/Phase Reports/*` | Checkpoint reports: UI-A, UI-B/C, UI-D, Phase 3A, VB001, CGA-01, CGA-02; UI-I (registration, Checkpoint 1 r1–r3, screenshots); CGA-03 Checkpoint 1 (report, script manifest, screenshots, director playtest instructions) |
 | `Development/Documentation/` | Local roadmap, `EVERNIGHT_UI_FRAMEWORK.md`, `GAMEPLAY_BACKLOG.md`, asset standards and pipeline |
 | `Development/Coordination/` | Asset Team handoffs |
 | `Assets/VILLAGE_BATCH_001/` | `MODULAR_CONTRACT.md`, backlog, release registry, Roblox asset IDs |
