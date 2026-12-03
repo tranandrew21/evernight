@@ -143,7 +143,7 @@ Director authorized 2026-12-02: Main Development owns Studio for the consolidate
 ## Active UI development
 
 **UI-D Rev 2.0: Arcane Manifestation** (System Menu redesign; issue #100). The director authorized the initial implementation on 2026-12-03, subject to Studio ownership and the lock.
-- **Status:** preparation complete; **implementation is awaiting the Studio handoff.** Main Development holds Studio. UI Development has made no Studio changes.
+- **Status:** **Studio transferred to UI Development on 2026-12-03** (director instruction; Main Development released at CGA-03B r3 / `43aead40`). Implementation of the initial visual review (shared framework + Character page) starts from a recovery save.
 - **Specification and plan:** [`../ui-ux/UI-D_REV2_ARCANE_MANIFESTATION.md`](../ui-ux/UI-D_REV2_ARCANE_MANIFESTATION.md).
 - **First milestone:** initial visual review of the shared framework plus the Character page. This is not Checkpoint 1.
 - **Open before implementation:**

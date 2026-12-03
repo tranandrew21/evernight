@@ -443,3 +443,15 @@ The director authorized the initial implementation of the redesigned in-game Sys
 - **Backlog:** QOL-UI-001–005, BUG-UI-001 and BUG-UI-002 folded in; #83 tracked separately.
 
 **Implementation awaits a director-authorized Studio handoff; Main Development holds Studio.**
+
+## Studio transfer to UI Development — UI-D Rev 2.0 (2026-12-03)
+By director instruction, Studio ownership passes from Main Development to UI Development for UI-D Rev 2.0 Arcane Manifestation (#100).
+
+The state was verified read-only before the transfer:
+- EVN-CGA03B-b01 r3, fingerprint 43aead40 (computed matches recorded), 144 scripts;
+- development switches off;
+- Studio v267 per Main Development's record.
+
+UI Development takes a recovery save before its first edit. The scope is the initial visual review: the shared System Menu framework plus the Character page, then stop.
+
+Main Development must not edit Studio until the lock records a transfer back. CGA-03B r3 final acceptance follow-ups and CGA-04 remain with Main Development and are not authorized during this hold.
