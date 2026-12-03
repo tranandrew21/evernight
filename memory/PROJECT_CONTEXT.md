@@ -466,3 +466,15 @@ Director explicitly reconfirms CHAR-01 clothing policy: preserve player's origin
 - Permanent requirements reaffirmed: exact official R15 rig, strict T-pose modelling, no thigh separation or proportion changes, no inner-thigh geometry, no capes / tabards / hanging fabric / physics accessories, 6,000-tri budget, separate weapon testing, separate visual and technical acceptance.
 
 **Status: Stage B preserved, not finally approved; Stage B.1 and Stage C on hold pending explicit director authorization.** No export, source lock, upload, Studio or merge.
+
+## ARM-002 Rev 2.0 B-02 deferral clarification — 2026-12-02 (DIRECTOR HOLD)
+**Director decision (2026-12-02; PR #75 comment 7368974774):** documentation only; ARM-002 Rev 2.0 remains on hold.
+
+| Defect | Status |
+|---|---|
+| B-01: pauldron penetration into helmet (0.237) and head (0.077) | **OPEN — not resolved or waived.** Any future acceptance of concealed overlap must be an explicit director decision, with the head contact assessed independently. Measurements stay documented. |
+| B-02: thin, flat gold trim relative to the concept | **DEFERRED — DIRECTOR HOLD.** When Stage B.1 resumes: deeper, raised gold edges integrated into the steel plates, keeping the restrained gold detailing and the Common Tier 1 starter look; no excess ornament. |
+| B-03: floating pauldrons | **DEFERRED — DIRECTOR HOLD** |
+| B-11: helmet side geometry | **DEFERRED — DIRECTOR HOLD** |
+
+**Status: Stage B preserved (16 pieces, 5,780 tris), reviewed but not finally approved; Stage B.1 and Stage C on hold pending explicit director authorization.** No modelling, WPN-002 changes, source lock, export, Studio or merge.
