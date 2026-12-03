@@ -45,7 +45,8 @@
       "status": "blocked",
       "detail": "Next gameplay assignment; production weapon, armor, animations and class mechanics.",
       "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "UI owns Studio; rig fit, asset/animation integration authorization and provisional values."
+      "next": "UI owns Studio; rig fit, asset/animation integration authorization and provisional values.",
+      "targetDue": "2026-12-10"
     },
     {
       "team": "UI Development",
@@ -63,7 +64,8 @@
       "status": "accepted",
       "detail": "v204 / fac50648; approved visual revision 1.2.",
       "evidence": "PR #74",
-      "next": "CP2 and minimap #83 remain open."
+      "next": "CP2 and minimap #83 remain open.",
+      "targetDue": "2026-12-06"
     },
     {
       "team": "UI Development",
@@ -72,7 +74,8 @@
       "status": "review",
       "detail": "Studio owner; initial visual review v273 / 3cc51772 submitted; framework + Character page, not CP1.",
       "evidence": "PR #104; #100; lock",
-      "next": "Director review, UIA assets, D9 positions, remaining pages. Latest local edits not verified."
+      "next": "Director review, UIA assets, D9 positions, remaining pages. Latest local edits not verified.",
+      "targetDue": "2026-12-06"
     },
     {
       "team": "Weapons & Armor",
@@ -225,7 +228,8 @@
       "status": "design",
       "detail": "Working narrative baseline; private tutorial and quest-based class acquisition.",
       "evidence": "design/TUTORIAL_AND_SYSTEM.md; project context",
-      "next": "Exact class quest contract and implementation pending."
+      "next": "Exact class quest contract and implementation pending.",
+      "targetDue": "2026-12-18"
     },
     {
       "team": "Documentation & QA",
@@ -243,7 +247,8 @@
       "status": "blocked",
       "detail": "Historical audit rejections retained; no concurrent Studio audit.",
       "evidence": "Active lock; #37–39",
-      "next": "Wait for authorized handoff; live persistence and multiplayer CGA-10."
+      "next": "Wait for authorized handoff; live persistence and multiplayer CGA-10.",
+      "targetDue": "2026-12-23"
     },
     {
       "team": "Main Development",
@@ -252,7 +257,8 @@
       "status": "planned",
       "detail": "Director-approved three-class initial release scope: Swordsman, Ranger, Mage. Guardian, Assassin and Cleric deferred post-launch; preserve designs and assets.",
       "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate implementation authorization; class quest acquisition unchanged."
+      "next": "Separate implementation authorization; class quest acquisition unchanged.",
+      "targetDue": "2026-12-14"
     },
     {
       "team": "Main Development",
@@ -261,7 +267,8 @@
       "status": "planned",
       "detail": "Future roadmap batch.",
       "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate director authorization required."
+      "next": "Separate director authorization required.",
+      "targetDue": "2026-12-18"
     },
     {
       "team": "Main Development",
@@ -270,7 +277,8 @@
       "status": "planned",
       "detail": "Future roadmap batch.",
       "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate director authorization required."
+      "next": "Separate director authorization required.",
+      "targetDue": "2026-12-18"
     },
     {
       "team": "Main Development",
@@ -279,7 +287,8 @@
       "status": "planned",
       "detail": "Future roadmap batch.",
       "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate director authorization required."
+      "next": "Separate director authorization required.",
+      "targetDue": "2026-12-18"
     },
     {
       "team": "Main Development",
@@ -288,7 +297,8 @@
       "status": "planned",
       "detail": "Future roadmap batch.",
       "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate director authorization required."
+      "next": "Separate director authorization required.",
+      "targetDue": "2026-12-18"
     },
     {
       "team": "Main Development",
@@ -297,7 +307,8 @@
       "status": "planned",
       "detail": "Future roadmap batch.",
       "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate director authorization required."
+      "next": "Separate director authorization required.",
+      "targetDue": "2026-12-21"
     },
     {
       "team": "Main Development",
@@ -306,7 +317,8 @@
       "status": "planned",
       "detail": "Future roadmap batch.",
       "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate director authorization required."
+      "next": "Separate director authorization required.",
+      "targetDue": "2026-12-23"
     },
     {
       "team": "Main Development",
@@ -333,7 +345,78 @@
       "status": "planned",
       "detail": "Director authorizes PC-first three-class Alpha planning, targeting December 23–24, 2026 conditionally. Mobile and controller support and physical validation are deferred until their supported-platform release; desktop responsiveness, live multiplayer/persistence, security, performance, regression and final director approval remain mandatory. Swordsman, Ranger and Mage only at initial release; quest-based class acquisition unchanged. No publication, spending, live persistence activation or Studio ownership transfer authorized. Main Development waits for UI handoff. Dates are targets, not commitments.",
       "evidence": "Director continuation decision 2026-12-03",
-      "next": "Confirm release content and balance contracts; complete UI handoff, three classes, playable content and production QA."
+      "next": "Confirm release content and balance contracts; complete UI handoff, three classes, playable content and production QA.",
+      "targetDue": "2026-12-24"
     }
-  ]
+  ],
+  "releaseSchedule": {
+    "title": "Christmas PC Alpha",
+    "targetStart": "2026-12-23",
+    "targetEnd": "2026-12-24",
+    "note": "Director-approved planning deadlines, not guaranteed completion or publication authorization. Release requires all supported-platform production gates. Studio work remains sequential.",
+    "milestones": [
+      {
+        "start": "2026-12-03",
+        "due": "2026-12-06",
+        "title": "UI completion and Studio handoff",
+        "ids": [
+          "UI-D Rev 2.0",
+          "UI-I CP1"
+        ]
+      },
+      {
+        "start": "2026-12-06",
+        "due": "2026-12-10",
+        "title": "Swordsman integration",
+        "ids": [
+          "CGA-04"
+        ]
+      },
+      {
+        "start": "2026-12-10",
+        "due": "2026-12-14",
+        "title": "Ranger and Mage integration",
+        "ids": [
+          "CGA-05"
+        ]
+      },
+      {
+        "start": "2026-12-14",
+        "due": "2026-12-18",
+        "title": "Playable world and Chapter 1",
+        "ids": [
+          "CGA-06",
+          "CGA-07",
+          "CGA-08",
+          "CGA-09",
+          "CH1"
+        ]
+      },
+      {
+        "start": "2026-12-18",
+        "due": "2026-12-21",
+        "title": "Production readiness",
+        "ids": [
+          "CGA-10"
+        ]
+      },
+      {
+        "start": "2026-12-21",
+        "due": "2026-12-23",
+        "title": "Final independent QA",
+        "ids": [
+          "CGA-11",
+          "QA"
+        ]
+      },
+      {
+        "start": "2026-12-23",
+        "due": "2026-12-24",
+        "title": "Conditional public Alpha",
+        "ids": [
+          "ALPHA-XMAS"
+        ]
+      }
+    ]
+  }
 }
