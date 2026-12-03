@@ -65,7 +65,7 @@ Sources: `memory/CHARACTER_DESIGN.md` (the six classes); Command Center → Clas
 | Passive and ultimate abilities | **UNRESOLVED** | — |
 | Skill trees: three branches per class, active / passive nodes, level gates, skill points, respec | PROPOSED ("provisional") | Issue #29 |
 | Specialized abilities in Phase 8 | **APPROVED** roadmap direction | `memory/CHARACTER_DESIGN.md` |
-| Class ability specifications | **MISSING**: expected from the CGA-03A Combat Design Bible and the CGA-04 Swordsman package | `api/issues.js` roadmap |
+| Class ability specifications | Signature abilities and branches recorded; full implementation contracts pending | Combat Bible chapters 7–8 |
 
 ## 6. Class-specific resources
 
@@ -78,7 +78,7 @@ Sources: `memory/CHARACTER_DESIGN.md` (the six classes); Command Center → Clas
 | Implemented prototype combat: three-hit combo, block, parry, dodge, sprint, stamina | Implemented (Phase 1); not a final design | `README.md` milestone; build history |
 | Basic attacks free of stamina; stamina funds dodge (15), sprint (5/s), block (5–15) per 100 stamina | PROPOSED ("values provisional") | Issue #19 |
 | Damage formula | PROPOSED | Balance dataset `formula` |
-| Combat Design Bible (CGA-03A), which comes before the combat prototype and animation specs | **MISSING** (scheduled) | `api/issues.js` roadmap |
+| Combat Design Bible (CGA-03A), COMBAT-001 Rev 2.0 | **DESIGN COMPLETE**; 13/13 decisions approved; implementation on hold | `index.html` → `section#combatBible` |
 | Elevated-hit behaviour: combat defect CGA-03-D01 | **APPROVED** classification | `memory/PROJECT_CONTEXT.md` |
 
 ## 8. Progression
@@ -133,3 +133,6 @@ Sources: `memory/CHARACTER_DESIGN.md` (the six classes); Command Center → Clas
 | System Menu QoL and responsive layout pass (QOL-UI-001–005, BUG-UI-001) | **APPROVED** backlog, not implemented; deferred (director priority correction 2026-12-02) | Issue #36 |
 
 **HUD layout (UI-I):** portrait and resources top-left, status effects beneath; compass top-center; minimap top-right (no zoom buttons) with the region plaque beneath; quest tracker right; chat bottom-left; class ability hotbar bottom-center; separate consumable hotbar bottom-right; one experience bar across the bottom edge. No shortcut strip, no logo, no duplicate XP bar. The HUD shows only values from approved systems: hotbar capacity, resources, status effects and consumable cooldowns follow §5, §6, §9 and §11 above, and stay hidden or empty while those are unresolved.
+
+## Combat Bible reconciliation notice (2026-12-02)
+COMBAT-001 Rev 2.0 is present in the Command Center (`index.html`, `section#combatBible`). Its approved directions are binding; numerical examples are provisional. Chapters 2, 7–9 record four active skills (1–4), ultimate R, four selectable passives, Z/C reserved consumables, X weapon draw, five starter classes (Guardian, Swordsman, Assassin, Ranger, Cleric), class resources Fortitude/Resolve/Momentum/Focus/Grace, and status types. Earlier six-class and HUD slot/keybind records above are historical conflicting decisions requiring director reconciliation before affected implementation; do not silently migrate characters or change approved UI layout. Full ability contracts, exact status rules and Awakening mechanics remain pending.
