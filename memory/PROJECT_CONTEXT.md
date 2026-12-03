@@ -454,3 +454,15 @@ Director explicitly reconfirms CHAR-01 clothing policy: preserve player's origin
 - Protected assets verified unchanged (official rig, ARM-001, WPN-001, Swordsman Stage D baseline, Rev 1.0 archive, WPN-002 sources).
 
 **Status: Rev 2.0 Stage B pending director review; Stage C not started.** No export, upload, Studio or integration work. Assets and internal reports remain local.
+
+## ARM-002 Rev 2.0 Stage B deferral — 2026-12-02 (DIRECTOR HOLD)
+**Director decisions (2026-12-02; PR #75 comment 7368806689, superseding the Stage B.1 execution authorization in comment 7368792467):** no further modelling now; preserve the current Stage B geometry and evidence.
+
+- **Deferred — director hold (not rejected, completed or resolved):**
+  - pauldron corrections: lower toward the upper arms, eliminate the floating appearance and the empty space beneath, keep the curved layered steel design, make them look securely fitted, keep shoulder articulation without rig changes;
+  - helmet corrections: side pieces to wrap the shell curvature and connect naturally, with no floating side geometry.
+- Keep the existing helmet design and the raised gold support; its intentional gap is visually acceptable.
+- **Accepted visual compromise:** minor *concealed* pauldron-to-helmet clipping may be accepted when it does not noticeably compromise visuals or gameplay. Do not over-simplify the armour or compromise the silhouette only to remove every mathematical intersection. Existing clipping measurements (T-pose: helmet 0.237, head 0.077) stay documented and are not classified as fixed.
+- Permanent requirements reaffirmed: exact official R15 rig, strict T-pose modelling, no thigh separation or proportion changes, no inner-thigh geometry, no capes / tabards / hanging fabric / physics accessories, 6,000-tri budget, separate weapon testing, separate visual and technical acceptance.
+
+**Status: Stage B preserved, not finally approved; Stage B.1 and Stage C on hold pending explicit director authorization.** No export, source lock, upload, Studio or merge.
