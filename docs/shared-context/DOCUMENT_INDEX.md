@@ -94,7 +94,7 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Asset Design Studio and asset bible | `index.html` → `section#gallery` | Draft specifications |
 | Animation Design Studio | `index.html` → `section#animations` | Draft |
 | Village Batch 001 modular contract and asset IDs | Local only (`MISSING_DOCUMENTATION.md` §C) | Released and approved; not in GitHub |
-| Nexus environment record (NEX-001): conventions, master layout, Stage A validation | `design/NEXUS_NEX-001.md` | **Stage B01 Revision 2 (Central Plaza and Axis) accepted**; Revision 3 in review (sections 8.8 and 8.9); Stage B02 r1 rejected, Revision 2 conditionally approved as massing (D1–D9), g1 accepted with corrections, g2 accepted, detail revision d1r2 accepted for now (sections 9.7 to 9.12.1); Stage A Revision 4 approved as the greybox baseline |
+| Nexus environment record (NEX-001): conventions, master layout, Stage A validation | `design/NEXUS_NEX-001.md` | **Stage B01 Revision 2 (Central Plaza and Axis) accepted**; Revision 3 in review (sections 8.8 and 8.9); Stage B02 r1 rejected, Revision 2 conditionally approved as massing (D1–D9), g1 accepted with corrections, g2 accepted, detail revision d1r2 accepted for now (sections 9.7 to 9.12.1), banner stars and spire tips submitted (9.12.2); NEX-G01 Portal District Gate r3 submitted (section 10); Stage A Revision 4 approved as the greybox baseline |
 | Nexus design gates NEX-D01 to NEX-D10: titles, status, recorded content | `design/NEXUS_DESIGN_GATES.md` | **D01–D05 approved (narrative subject to lore reconciliation); D06–D10 pending.** On the review branch |
 
 ## Lore and storyline
@@ -110,6 +110,7 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | UI-I Gameplay HUD: Visual Revision 1.2 | `docs/concept-art/UI-I_REVISION_1.2_REFERENCE.webp` | **Authoritative director reference** (2026-12-02); supersedes 1.0 where they differ |
 | Nexus NEX-C01 Aetherian Axis concept (replacement) | `docs/concept-art/NEX-C01_Aetherian_Axis.png` | **Director-approved replacement** visual reference (2026-12-04); approved written dimensions and lore override the artwork |
 | Nexus NEX-C03 Portal Sanctuary concept | `docs/concept-art/NEX-C03_Portal_Sanctuary.png` | **Director-approved** single-level production concept (2026-12-03); illustrative plan and exploded view are not validated geometry; Stage A dimensions, accessibility and D06 govern |
+| Nexus NEX-G01 Portal District Gate concept | `docs/concept-art/NEX-G01_Portal_District_Gate.webp` | **Director-approved** production concept (2026-12-04); passage width marked TBD in the concept; Stage A circulation and accessibility govern placement and width |
 | UI-I Gameplay HUD: Visual Revision 1.0 | `docs/concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp` | Director-approved (Visual Revision 1.0); superseded by 1.2 where they differ |
 | Weapons WPN-001–006, armor ARM-001–006 | `assets/weapons/`, `assets/armor/` | Concepts (approval per item in the Command Center) |
 | Official logo | `assets/branding/Evernight_Logo_Official_v1.png` | **Approved** canonical branding asset |

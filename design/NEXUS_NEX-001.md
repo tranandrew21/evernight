@@ -10,7 +10,7 @@
 | Next stage | Director review of B01 Revision 3 and of the B02 g2 corrections (wing clearance, cross-gable roofs, symmetrical rear parapet) (D6-B and the 133.2 width confirmed 2026-12-04; separate packages); B02 detailing waits for D9. The Arrival and Class sanctuaries are not authorized |
 | Design gates | NEX-D01 to NEX-D10 approved; narrative elements remain subject to lore reconciliation. See [`NEXUS_DESIGN_GATES.md`](NEXUS_DESIGN_GATES.md) |
 | Source | Editable `.blend`, procedural generator, renders and validation data. They stay in the local project folder (`Assets/NEX-001_Nexus/StageA/`, `Assets/NEX-001_Nexus/StageB01/`, `Assets/NEX-001_Nexus/StageB02_Portal/`), as other asset sources do. Evidence is not copied into this public repository without director approval |
-| Visual references | NEX-C01 Aetherian Axis replacement concept, director-approved: [`docs/concept-art/NEX-C01_Aetherian_Axis.png`](../docs/concept-art/NEX-C01_Aetherian_Axis.png). NEX-C02 Central Plaza, director-approved (PR #108). NEX-C03 Portal Sanctuary concept, director-approved: [`docs/concept-art/NEX-C03_Portal_Sanctuary.png`](../docs/concept-art/NEX-C03_Portal_Sanctuary.png). Written dimensions override artwork |
+| Visual references | NEX-C01 Aetherian Axis replacement concept, director-approved: [`docs/concept-art/NEX-C01_Aetherian_Axis.png`](../docs/concept-art/NEX-C01_Aetherian_Axis.png). NEX-C02 Central Plaza, director-approved (PR #108). NEX-C03 Portal Sanctuary concept, director-approved: [`docs/concept-art/NEX-C03_Portal_Sanctuary.png`](../docs/concept-art/NEX-C03_Portal_Sanctuary.png). NEX-G01 Portal District Gate concept, director-approved: [`docs/concept-art/NEX-G01_Portal_District_Gate.webp`](../docs/concept-art/NEX-G01_Portal_District_Gate.webp). Written dimensions override artwork |
 
 ## 1. Director decisions recorded with this assignment
 
@@ -275,6 +275,7 @@ Still open:
 | 2026-12-04 | B02 detail pass d1 submitted (section 9.12): NEX-C03 detail set (gold arch rims and archivolts, lancet tower windows, string courses, rear-window tracery, buttresses, plinth, ridge caps, interior glow strips, floor lines, nosings). Corrections: turret 1.0 proud of the wing end wall with the roof stopping at the turret (director feedback); visible coplanar overlaps removed. 42/42 targets; 53,338 triangles. Not accepted |
 | 2026-12-04 | B02 detail revision d1r2 submitted (section 9.12.1), after director feedback: facade and rear gables raised into parapets standing 0.45 above the roof; roof and facade gold joined into one connected network (ridge caps into copings, wing-gable ridges and barges, pier caps, tower bands). 42/42 targets; 53,868 triangles. Not accepted |
 | 2026-12-04 | Director accepted detail revision d1r2 "for now" (provisional detail baseline; gable pitch and opening-rim bands left open; no further stage authorised) |
+| 2026-12-04 | NEX-G01 Portal District Gate r3 submitted (section 10) from the director-approved NEX-G01 concept (registered at `docs/concept-art/NEX-G01_Portal_District_Gate.webp`): two slender towers, layered two-centred pointed arch, apex crest, banners; clear width 60 (Stage A maximum, keeps the step-free ramp landing open), axis y 189.5; clipping, mesh, symmetry, circulation and coplanar checks clean; 2,710 triangles. Sanctuary banner stars and gold spire tips added at the director's request (section 9.12.2; 54,420 sanctuary triangles). Not accepted |
 | 2026-12-03 | Stage B01 Revision 3 submitted (Workstream A, section 8.9): radial placement, merged inlays, layered arcades, unified obelisks, staircase classification, craftsmanship audit clean; triangles 264,609 → 248,937 by chord reductions; about 69,000 over the provisional 180,000 (director decision). Not accepted |
 | 2026-12-03 | Stage B01 Revision 2 submitted after director review (section 8.6): integrated buttresses replace pavilions, 8 stair-head lanterns, well braziers removed, continuous facades and stairs, blind arcades, profiled gold, well mechanism, profiled rings, elongated crystal; continuity audit clean. Not accepted; B02 not started |
 | 2026-12-04 | Stage A Revision 4 submitted (Axis only): platform 110, pedestal 85 × 20 with monumental stairs, buttresses and an energy well; visual-only energy beam restored as a separate VFX object; Axis 180 / crystal 60 / rings 200 kept. Not approved; Stage B not started |
@@ -533,7 +534,7 @@ Director accepts latest single-level production concept sheet. Open Gothic entra
 
 Repository placement (recorded 2026-12-03, not part of the director's text above): [`docs/concept-art/NEX-C03_Portal_Sanctuary.png`](../docs/concept-art/NEX-C03_Portal_Sanctuary.png).
 
-## 9. Stage B02 — Portal Sanctuary architecture (r1 rejected; Revision 2 conditionally approved as massing; g1 accepted with corrections; g2 accepted; detail revision d1r2 accepted for now)
+## 9. Stage B02 — Portal Sanctuary architecture (r1 rejected; Revision 2 conditionally approved as massing; g1 accepted with corrections; g2 accepted; detail revision d1r2 accepted for now; banner stars and spire tips submitted)
 
 **Status: r1 rejected by the director on 2026-12-04 (section 9.7). Revision 2 simplified massing (section 9.8) was followed the same day by the director's full-footprint revision directive. The Revision 2 full-footprint massing (section 9.9) received conditional massing approval (D1–D9); the g1 refinement (section 9.10) was accepted with corrections; g2 (section 9.11) is accepted as the massing baseline and D9 detailing is authorised; detail pass d1 in progress.** PR #108 is not merged. Sections 9.1 to 9.6 record r1.
 
@@ -1031,3 +1032,80 @@ The director's chat feedback (2026-12-04) asked for a facade standing on the top
 2. Accept the facade gable at the roof pitch (apex 83.65), or keep a steeper gable at the original 84 apex.
 3. Keep opening rims as separate frames, or tie them into continuous bands.
 
+
+#### 9.12.2 Sanctuary additions with NEX-G01 (director chat request, 2026-12-04; submitted, not accepted)
+
+The director asked for the banner star emblem on the sanctuary's banners, inside and outside, and for gold tips on the sanctuary spire tips, as on the gate.
+
+- **Banner stars:** an eight-point gold star on both exterior tower banners (x ±34.5, z 38) and on every interior nave banner (both faces of the four interior banners, z 26.4). Each star is keyed into its banner (no floating parts).
+- **Gold spire tips:** the top 28 % of every sanctuary spire is now a gold cap that sits over the stone spire. This covers the facade pinnacles, the main and corner tower spires, the aisle rear turret spires and the wing turret spires (10 gold objects, kind trim).
+- **Validation:** the d1 validator re-run gives 42/42 targets, mesh clean and symmetry exact. The coplanar scan shows no new pairs against d1r2. The stacked-surface scan shows no new pairs either; the existing lancet-head and window recesses are by design. Every new star and tip touches its support. The sanctuary now has 54,420 triangles (massing 26,634, trim 14,788, detail 12,998).
+
+## 10. NEX-G01 Portal District Gate (submitted for director review, 2026-12-04; not accepted)
+
+**Brief (director, 2026-12-04):**
+- Reconstruct the approved NEX-G01 concept in Blender to Nexus production standards: slender Gothic towers, a layered pointed arch, violet accents and restrained gold.
+- No windows, lanterns, doors or teleport effects.
+- Align the gate with the Portal avenue so it frames the Portal Sanctuary.
+- Preserve circulation, accessibility and accepted geometry.
+- Not authorised: other districts, export, Studio changes or merges.
+
+**Concept:** [`docs/concept-art/NEX-G01_Portal_District_Gate.webp`](../docs/concept-art/NEX-G01_Portal_District_Gate.webp). The director approved it as the production concept. Its passage width is marked "TBD".
+
+**Construction:**
+- **Collections:** the gate is in `NEX_G01_PortalDistrictGate`, as 10 fused objects in four modules that follow the concept's exploded diagram: towers, arch set, crest and banners.
+- **Exact boolean unions:** every module is built from them. Trims stand proud and are embedded. No coplanar faces.
+- **Towers:** chamfered octagonal plan with a plinth, a shaft with recessed panels, a crown and a spire with four corner pinnacles. Gold base, cap and crown bands; a gold spire tip; panel frame strips.
+- **Arch:**
+  - Layered pointed arch: an outer order with a straight-raked top (concept rake 0.55) and a recessed inner order.
+  - Gold intrados rolls on both faces and a gold coping along both rakes.
+  - The head is a concentric two-centred pointed arch: radius 33.15, centres 3.15 beyond the axis, convex everywhere.
+  - The r1 head dipped at the crown, and a rounder Bezier trial produced an ogee. The director rejected both shapes ("upside-down" bulge).
+- **Crest:** a gold diamond frame holding a violet aether crystal.
+- **Banners:** violet, on the approach faces, in gold frames with a star emblem and a gold hanging rod.
+- **Excluded, as the brief asks:** no windows, lanterns, doors or effects.
+
+**Dimensions (Blender studs):**
+
+| Item | Value |
+|---|---|
+| Axis | y 189.5 (Stage A r = 186 moved back 3.5, so the plinths clear the platform's front parapet) |
+| Clear width | 60.0 at every height to the springing. This is the Stage A maximum: the Stage A step-free ramp lands at x 20–28 and its side wall reaches x 29.4 |
+| Springing / opening apex | 27.0 / 60.0 above the avenue (rise 33 = 1.1 × half-width) |
+| Band top at towers / at crest | 52.2 / 71.2 above the avenue |
+| Spire tips | 84.9 above the avenue |
+| Tower centres / shaft / plinth | x ±40.8 / 12.4 / 18.2 |
+| Overall width / arch depth | 99.8 / 5.0 |
+| Triangles | 2,710 (10 objects) |
+
+**Validation (Blender geometry only; Roblox runtime not validated):**
+- **Clipping:** no unexpected contacts with Nexus geometry. The plinths stand on the Portal platform at every footprint sample, and the bottoms embed 0.2.
+- **Mesh:** 0 non-manifold edges, 0 loose vertices, 0 zero-area faces. Tessellation error is 0.
+- **Symmetry:** exact; worst mirror distance 0.0.
+- **Circulation:**
+  - Clear width is 60.0 up to z 40, and 59.0 at z 48.5 inside the head.
+  - Headroom over the avenue width (x ±18) is 52.4.
+  - An R15-sized agent (radius 1, height 7) has a free span of 58–61 at every station across the gate line, with the centre free.
+  - The Stage A approach (stairs and the right-hand step-free ramp and landing) is untouched and unobstructed.
+- **Lamps:** clearance to lamps 023/024 is 10.0; to lamps 025/026 it is 22.8.
+- **Structure:** every component is connected to the towers. All gate gold forms one connected network.
+- **Coplanar overlaps:** none in the gate region.
+- **Stage A stand-in:** the stand-in `NEX_POR_EntryArch` is superseded. It is hidden in the working file, not deleted.
+
+**Evidence (local only):**
+- **Checkpoint:** `NEX001_Nexus_G01_Gate_SubmissionCheckpoint_r3.blend`.
+- **Renders:**
+  - isolated front, rear and side elevations, and an isolated three-quarter view;
+  - a three-quarter view and a front elevation framing the sanctuary;
+  - a plan, and a player-level approach that frames the sanctuary through the arch;
+  - close-ups of the crest, spire, banner and plinth, the arch head and the tower base at the ramp landing;
+  - sanctuary star and spire-tip views.
+- **Comparison sheets:** concept against Blender for the front, rear, side, three-quarter, plan and detail views; the context sheet; the contact sheet.
+- **Records:** the validation JSON and the scripts.
+
+**Director decisions requested:**
+1. Accept G01 r3, or list corrections.
+2. **Width:** 60 clear (the Stage A maximum) keeps the step-free ramp landing open, but it makes the gate wider than the concept proportion. The alternative is 44 clear at concept proportions, which needs the ramp landing rerouted inward (an accessibility geometry change).
+3. **Height:** the springing at 27 is below the Stage A placeholder range of 30–34. It keeps the concept's pointed head at a 60-wide span without the gate overtopping the sanctuary. Alternatively, raise the whole gate.
+4. **Position:** the axis moves from y 186 to 189.5 to clear the front parapet.
+5. Retire the hidden Stage A stand-in arch (`NEX_POR_EntryArch`).
