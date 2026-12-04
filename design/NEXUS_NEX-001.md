@@ -1265,7 +1265,7 @@ The director asked that "the gates going into the districts should display banne
 2. Accept the Stage C reserve outlines (six areas, 11.3).
 3. **Rear corners:** keep the 1-stud base-apron step (landscaping only), or have Stage C add a short ramp.
 
-## 12. NEX-C04 Arrival Sanctuary (r1 returned; r2 superseded by concept v2; r3 submitted for review, 2026-12-04; not accepted)
+## 12. NEX-C04 Arrival Sanctuary (r1 returned; r2 superseded by concept v2; r3 revised to r3b and submitted for review, 2026-12-04; not accepted)
 
 **Director instruction (2026-12-04):** begin the Arrival Sanctuary architecture in Blender from the NEX-C04 concept and the existing Nexus production standards: Gothic silhouette, central spire, open archways, curved colonnades and suspended crystal; one accessible arrival level with clear circulation toward the Central Plaza; approved district dimensions and routes preserved; no excess lanterns, filler buildings or portals. Vegetation, final materials, lighting and VFX are deferred. Concept dimensions and gameplay labels are illustrative; this Bible governs. **Director feedback during the build (implemented):** gold arch ornaments on both faces of the curved colonnade walls, and the NEX-G01 gate reused as the Arrival gate to the Central Axis.
 
@@ -1390,3 +1390,33 @@ Checkpoint `NEX001_Nexus_ArrivalC04_SubmissionCheckpoint_r1.blend`. Renders A01�
 6. Terraces L2/R2 stay hidden (the wings occupy part of their area).
 7. The G01 r3c change (banners on both faces) to the accepted r3b baseline, applied to the Portal gate and its Arrival reuse.
 8. The ramp-head fix (12.3) and the deferrals above.
+
+### 12.10 Revision r3b (director feedback on r3; submitted 2026-12-04; not accepted)
+**Director feedback (2026-12-04):** "remove the front pillar and walls and angle the rear pillar to geometrically align with the wall".
+- **Removed:**
+  - the front half of the oval rim: the low balustrade, its posts and both cheek pedestals;
+  - the north gateway towers;
+  - the north side-landing rails and their corner posts.
+
+  The court is now open at the front and to the north of the cross street. The gateways have no tower on that side.
+- **Rear (wing end) towers:** each is squared to the chord of its wing's last arch bay, so the wall runs straight into the tower's side face. This is a rotation of 11.7° from the ellipse tangent. The towers keep their banners on both faces.
+- **Kept:** the south side-landing rail and its corner post on each side.
+
+**Validation:**
+- 0 own defects; symmetry worst 0.047.
+- No unexpected clipping; no coplanar pairs from r3b geometry.
+- Accessibility: 30,732 walkable cells, 29,030 step-free. All 23 destinations are reachable and step-free, except the gate centre on the Stage A stairs (ramp alternative).
+- Clearances are unchanged from 12.9, except that the front-rim and gateway probes were dropped because those elements are gone.
+
+**Triangles: 17,024:**
+- hall and portal 5,002;
+- wings and end towers 3,560;
+- gate 3,170;
+- spire 2,652;
+- interior 2,256;
+- banner towers 256;
+- landing rails 128.
+
+**Evidence (local only):** checkpoint `NEX001_Nexus_ArrivalC04_SubmissionCheckpoint_r3b.blend`; renders A01–A20 and P01; concept v2 comparison sheets. The r3 evidence is archived.
+
+**Decisions:** as 12.9. Item 1 becomes "accept r3b, or list corrections".
