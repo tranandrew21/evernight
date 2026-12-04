@@ -73,6 +73,18 @@ Rev 1.4 stays locked as the blocky-head checkpoint. Export, the UV clean-up pass
   - A consolidated Development handoff is prepared. The outdated icon line in the approved manifest is superseded by a status addendum, not edited.
   - **Asset-ready, not integrated.** Nothing imported, uploaded or registered; each step needs separate authorization. Registration stays blocked on #52.
 
+- **Rev 1.6 belt coverage correction (2026-12-03; implementer-reported): submitted for Director review.**
+  - Defect: the belt covered only the front and back of the lower torso. It stopped short of the torso corners and had no side completion, so the sides read as gambeson in game. It originates in the Blender model.
+  - Correction, in a separate Rev 1.6 working copy:
+    - the belt is corner-wrapped to the torso contact planes, with no new triangles; buckle, thickness, material, colour and UVs unchanged;
+    - a Chest-owned leather belt band is added to the lower-torso body appearance, completing the sides.
+    That gives continuous 360° coverage. Physical side geometry is not possible: the arms rest on those faces.
+  - Validation: rest and core poses clean; no joint bridging; triangle budgets unchanged. A few existing hand-to-torso contacts in torso-twist and extreme test animations deepen slightly; deferred to production animation.
+  - Set-wide wraparound audit: no other encircling component is uncovered. Two small corner gaps (boot inner face, tunic corners), already completed by body textures, are reported and not modified.
+  - Rev 1.5 sources, the approved package and all locked files are unchanged. The helmet is untouched; its fit issue stays open.
+  - New permanent standard: encircling components need continuous 360° coverage (EVN-EQP-STD-001).
+  - **Stopped before final export, icon updates and Studio integration.** In game, the side band needs Development's body-appearance implementation.
+
 ## Latest approved build
 
 | Item | Value |

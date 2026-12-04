@@ -578,3 +578,21 @@ Director assignment: verify the complete three-slot package and prepare the Deve
 - **Readiness:** asset-ready only. Upload, Studio import, registration and integration are not authorized; registration stays blocked on #52.
 
 **Director approval (2026-12-03):** the complete Stage D Rev 1.5 package and the CGA-04 Development handoff are approved. The package is asset-ready for Development. Upload, Studio import, registration and integration still need separate authorization; registration stays blocked on #52, and the live rig version must move to r2 during integration.
+
+## ARM-001 Rev 1.6 belt coverage correction — submitted for Director review (2026-12-03)
+
+Director directive: the CGA-04 runtime armour coverage defect (belt visible only at the front and back) originates in the Blender model. Correct it in a separate Rev 1.6 working copy, audit the whole set, and set a permanent standard.
+- **Defect (implementer-reported):** the belt was a front band and a back band, each ending flat just short of the lower-torso corners. It had no corner wrap, unlike every other band, and the lower-torso body appearance had no belt band. The sides therefore read as gambeson.
+- **Correction:**
+  - geometry corner-wrapped to just short of the torso contact planes, with no new triangles; buckle, thickness, material, colour and UVs unchanged;
+  - a Chest-owned leather band in the lower-torso body appearance over the belt's height.
+  Together they give continuous 360° coverage. Physical side straps are ruled out because the arms rest on the torso sides.
+- **Validation:**
+  - rest clearance kept, with no vertices inside the arms or hands;
+  - strict T-pose, neutral, idle and combat stance unchanged;
+  - triangle budgets and three-slot architecture unchanged.
+  - Existing hand contacts in torso-twist and extreme test animations deepen by at most the wrap distance. Deferred to production animation, like the earlier lower-torso-corner items.
+- **Audit:** no other encircling component (arm bands, bracers, straps, sleeves, boot shafts, trousers) has an uncovered face. Two minor corner gaps already completed by body textures (boot inner face, tunic corners) are reported, not modified.
+- **Preserved:** Rev 1.5 sources, the approved Stage D Rev 1.5 package and all locked files are unchanged. The helmet is untouched; its fit issue stays open. WPN-001 untouched.
+- **Standard (permanent, all future sets):** every component encircling a body segment gives continuous 360° coverage. Geometry wraps to the corners, and equipment-controlled body textures complete the contact faces. A per-face coverage audit is required before export.
+- **Stopped for Director review** before final export, icon updates and Studio integration. In game, the side band depends on Development's body-appearance implementation.
