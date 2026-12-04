@@ -44,9 +44,11 @@
 
 ## 4. Starting classes and identities
 
+**Release scope:** six-class design roster; initial Alpha only Swordsman, Ranger and Mage. Guardian, Assassin and Cleric deferred post-launch.
+
 | Class | Starter weapon | Role | Armor weight | Status |
 |---|---|---|---|---|
-| Swordsman | Longsword (WPN-001 Ashbound Longsword) | Balanced melee DPS | Medium | Class list **APPROVED**; roles and armor PROPOSED |
+| Swordsman | Longsword (WPN-001 Ashbound Longsword) | Balanced melee DPS | Medium | Class roster and combat identities **APPROVED**; equipment approval tracked separately |
 | Guardian | Sword & Shield | Tank and protection | Heavy | as above |
 | Assassin | Dual Daggers | Burst DPS and mobility | Light | as above |
 | Mage | Staff | Magical ranged DPS | Cloth | as above |
@@ -57,29 +59,15 @@ Sources: `memory/CHARACTER_DESIGN.md` (the six classes); Command Center → Clas
 
 ## 5. Abilities
 
-| Item | Status | Source |
-|---|---|---|
-| Total learnable abilities per class | **UNRESOLVED** | — |
-| Maximum equipped abilities (class design) | **UNRESOLVED**: "slot count … remain[s] undecided" | `memory/CHARACTER_DESIGN.md` |
-| HUD ability slots | **APPROVED UI decision** (Visual Revision 1.2, 2026-12-02; supersedes the earlier six-slot decision): 4 ability slots (keys 1–4) plus a gold Ultimate (R), matching Combat Design Bible Rev 2.1. Unavailable abilities appear as intentional empty or locked slots | UI-I spec (Revision 1.2 amendment); COMBAT-001 Rev 2.1 |
-| Passive and ultimate abilities | **UNRESOLVED** | — |
-| Skill trees: three branches per class, active / passive nodes, level gates, skill points, respec | PROPOSED ("provisional") | Issue #29 |
-| Specialized abilities in Phase 8 | **APPROVED** roadmap direction | `memory/CHARACTER_DESIGN.md` |
-| Class ability specifications | **MISSING**: expected from the CGA-03A Combat Design Bible and the CGA-04 Swordsman package | `api/issues.js` roadmap |
+**APPROVED design:** [Combat Design Bible Rev 2.1](COMBAT_DESIGN_BIBLE.md), four active slots, four selectable passives, one ultimate; three branches per class. Full six-class design roster; initial Alpha release only Swordsman, Ranger and Mage. Detailed skill coefficients remain provisional.
 
 ## 6. Class-specific resources
 
-**UNRESOLVED.** Health and stamina exist in the build. No mana, energy, rage or other class resource is approved. The Roblox UI framework's `ProgressBar` "Mana" kind is a UI capability, not a design decision.
+**APPROVED design:** universal health/stamina, mana and six class resources (Resolve, Fortitude, Momentum, Arcane Energy, Focus, Grace). See combat Bible; numerical tuning deferred.
 
 ## 7. Combat mechanics
 
-| Item | Status | Source |
-|---|---|---|
-| Implemented prototype combat: three-hit combo, block, parry, dodge, sprint, stamina | Implemented (Phase 1); not a final design | `README.md` milestone; build history |
-| Basic attacks free of stamina; stamina funds dodge (15), sprint (5/s), block (5–15) per 100 stamina | PROPOSED ("values provisional") | Issue #19 |
-| Damage formula | PROPOSED | Balance dataset `formula` |
-| Combat Design Bible (CGA-03A), which comes before the combat prototype and animation specs | **MISSING** (scheduled) | `api/issues.js` roadmap |
-| Elevated-hit behaviour: combat defect CGA-03-D01 | **APPROVED** classification | `memory/PROJECT_CONTEXT.md` |
+**APPROVED design:** COM-D01–D13, COM-D01-A and COM-D05-B. Hybrid targeting, no dedicated target-switch keys, Z/C consumables, zero offensive stamina, directional defense, posture, server-authoritative combat. Ranged distances authorized as provisional development baselines on 2026-12-03. Prototype is not final implementation. See [Combat Design Bible](COMBAT_DESIGN_BIBLE.md). No new Studio assignment authorized.
 
 ## 8. Progression
 
@@ -93,7 +81,7 @@ Sources: `memory/CHARACTER_DESIGN.md` (the six classes); Command Center → Clas
 
 ## 9. Status effects
 
-**UNRESOLVED.** No status effect, duration or stacking rule exists in the repository.
+**APPROVED design direction:** shared elemental and status framework in [Combat Design Bible](COMBAT_DESIGN_BIBLE.md); exact tuning provisional.
 
 ## 10. Equipment
 
