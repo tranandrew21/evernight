@@ -537,6 +537,10 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
   - **Result:** buried-surface scan B01 hits about 193,000 → 0; audit clean.
   - **Open:** triangles about 265,000 against the provisional 180,000 (director decision).
   - **Status:** submitted on PR #108; not accepted; Portal Sanctuary not started.
+- **Stage B01 Revision 3 submitted (2026-12-03, Workstream A):**
+  - **R3-01 to R3-06:** radial placement; merged inlays; layered arcades; unified obelisks; staircase classification (Stage A placeholders); craftsmanship audit clean.
+  - **Triangles:** 264,609 → 248,937 by chord reductions only; the remaining overage of about 69,000 is a director decision.
+  - **Status:** submitted on PR #108; not accepted. See `design/NEXUS_NEX-001.md` section 8.9.
 
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.

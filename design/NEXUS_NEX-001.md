@@ -6,7 +6,7 @@
 |---|---|
 | Workstream | Environment and Assets (Blender) |
 | Assignment | NEX-001, director assignment of 2026-12-03 |
-| Current stage | **Stage B01: Central Plaza and Aetherian Axis architecture. Revision 2 accepted as the baseline (2026-12-03); Revision 3 in progress, with the critical geometry distortion correction submitted for director review (section 8.8); not accepted.** Stage A Revision 4 is the director-approved greybox baseline (camera validation deferred to Roblox integration) |
+| Current stage | **Stage B01: Central Plaza and Aetherian Axis architecture. Revision 2 accepted as the baseline (2026-12-03); Revision 3 submitted for director review (sections 8.8 and 8.9); not accepted.** Stage A Revision 4 is the director-approved greybox baseline (camera validation deferred to Roblox integration) |
 | Next stage | B02 (Arrival, Portal, Class). Needs director review of the B01 distortion correction and Revision 3, and a separate scoped authorization; not started |
 | Design gates | NEX-D01 to NEX-D10 approved; narrative elements remain subject to lore reconciliation. See [`NEXUS_DESIGN_GATES.md`](NEXUS_DESIGN_GATES.md) |
 | Source | Editable `.blend`, procedural generator, renders and validation data. They stay in the local project folder (`Assets/NEX-001_Nexus/StageA/`, `Assets/NEX-001_Nexus/StageB01/`), as other asset sources do. Evidence is not copied into this public repository without director approval |
@@ -264,6 +264,7 @@ Still open:
 | 2026-12-04 | Stage B01 submitted (Central Plaza and Aetherian Axis architecture, section 8). NEX-C01 replacement registered. Not accepted; B02 not started |
 | 2026-12-03 | Stage B01 Revision 2 accepted by the director as submitted (section 8.7). B02 not started and not authorized |
 | 2026-12-03 | Stage B01 critical geometry distortion correction (Revision 3 in progress, section 8.8): root cause stacked solids with hidden faces 0.02–0.3 behind visible ones; layers integrated by exact boolean union; buried-surface scan B01 hits about 193,000 → 0; audit clean. Submitted for review; not accepted; B02 not started |
+| 2026-12-03 | Stage B01 Revision 3 submitted (Workstream A, section 8.9): radial placement, merged inlays, layered arcades, unified obelisks, staircase classification, craftsmanship audit clean; triangles 264,609 → 248,937 by chord reductions; about 69,000 over the provisional 180,000 (director decision). Not accepted |
 | 2026-12-03 | Stage B01 Revision 2 submitted after director review (section 8.6): integrated buttresses replace pavilions, 8 stair-head lanterns, well braziers removed, continuous facades and stairs, blind arcades, profiled gold, well mechanism, profiled rings, elongated crystal; continuity audit clean. Not accepted; B02 not started |
 | 2026-12-04 | Stage A Revision 4 submitted (Axis only): platform 110, pedestal 85 × 20 with monumental stairs, buttresses and an energy well; visual-only energy beam restored as a separate VFX object; Axis 180 / crystal 60 / rings 200 kept. Not approved; Stage B not started |
 
@@ -442,7 +443,61 @@ The director reported widespread visual distortion consistent with severe z-figh
 - **Viewport clip start (recommended, not applied).** A clip start of 0.1–0.5 suits this 1-stud scale.
 - **Out of scope.** Faint far-distance viewport striping on Stage A district geometry, outside B01, was not modified.
 
-**Still to come:** the remaining Revision 3 evidence package. Portal Sanctuary (B02) has not started and awaits review of this correction.
+**Superseded:** the Revision 3 package is complete and submitted (section 8.9).
+
+### 8.9 Revision 3 submitted (Workstream A, 2026-12-03)
+
+**Status: submitted for director review; not accepted.** This package completes the targeted quality pass B01-R3-01 to R3-06 on the accepted Revision 2. It keeps the distortion correction (section 8.8); the corrected checkpoint is preserved unchanged, and this submission is a new checkpoint.
+
+| Item | Result |
+|---|---|
+| R3-01 radial placement | Gate pylons on r 101, obelisks on r 130, plaza lanterns on r 98.5. In each district segment the sequence pylon, lantern, lantern, pylon is evenly spaced at 8.535°. Mirror-symmetry error 0. 16 of each type. Lantern plinths seated in cut-outs in the gold ring |
+| R3-02 floor and inlays | One gold inlay network set into the paving; runner slabs as their own solid; edge kerb closes the seam to the Stage A inner ring; no stacked strips |
+| Z-fighting audit | Section 8.8. Re-verified on this build: buried-surface scan B01 = 0 |
+| R3-03 arcades | Layered Gothic arcades on the unchanged footprint and height envelope (piers with capitals and abaci, ribs, colonnettes, two-order pointed arches, recessed spandrels, continuous entablature and parapet, pinnacles). Hanging lanterns on integrated mounts (34 / 34). Gold reduced to hood mouldings, fillets, cornice band and finials (D06) |
+| R3-04 obelisks | Unified obelisks with panels following the taper; heights and the 6 × 6 envelope kept |
+| R3-05 district staircases | Classified as Stage A placeholders: the approach stairs beyond the plaza edge belong to the district packages. Only self-overlaps were merged; shapes unchanged |
+| R3-06 craftsmanship audit | 0 floating, 0 z-fighting, 0 unseated, 0 stair holes or deviations, 0 wall gaps, 0 flipped normals, 0 zero-area faces |
+
+**Topology reduction.**
+- **Applied:** chord counts reduced where the change is not visible:
+  - tier mouldings 1.5° → 2.5° (sag at most 0.01 studs);
+  - ring profiles 192 → 144;
+  - floor gold rings 192 → 144;
+  - platform 160 → 128.
+- **Result:** B01 render triangles 264,609 → **248,937**, instances counted (226,295 unique mesh data).
+- **Not applied:** a coplanar convex face-merge pass, evaluated at about 3 % saving. Limited dissolve stays excluded.
+- **Triangulation check:** triangulated area matches polygon area within 1.9 % on every face. The 1.9 % occurs on cylindrically wrapped arch faces and is caused by curvature; no triangle spans a hole.
+- **Remaining overage, for director decision:** about 69,000 (38 %) over the provisional 180,000. The exact boolean integration added about 78,000. Further cuts need visible simplification or a dedicated retopology pass.
+- **Options for the director:**
+  - (a) accept about 249,000 within the 800,000 district and 1.5 million totals;
+  - (b) authorize a retopology pass;
+  - (c) name the ornament to simplify.
+
+**Validation (Blender only; Roblox runtime validation pending):**
+- Same results as section 8.8:
+  - 4,642 path samples; the 18 obstructions are by the Stage A Convergence Gate on the Portal avenue;
+  - no overhead clearance under 7;
+  - 31 / 38 sightlines;
+  - longest jog 25.8 s;
+  - 17 stairs pass;
+  - 48 doors pass;
+  - void edges 1,065 / 1,065;
+  - step-free to every district.
+- Locked dimensions unchanged.
+
+**Evidence (local, not in this public repository):**
+- 31 EEVEE and 16 neutral renders. Every Revision 2 camera is repeated with identical placement, plus new views:
+  - radial spacing (top-down);
+  - inlay and lantern seat;
+  - arcade front, rear and side;
+  - lantern mount;
+  - obelisk;
+  - the four staircase-classification views.
+- Comparison sheets: Revision 2 vs Revision 3 (two rendered sheets and one neutral sheet) and a detail sheet.
+- The distortion before/after set.
+- Report: `Assets/NEX-001_Nexus/StageB01R3/NEX001_STAGE_B01R3_REPORT.md`.
+
 
 ## Director approval — NEX-C03 Portal Sanctuary
 Director accepts latest single-level production concept sheet. Open Gothic entrance, unobstructed central hall, rear interior Convergence Gate, no upper floor or balcony, sparse lanterns. Dark front elevation must not be interpreted as a wall. Illustrative floor plan and exploded view are not validated geometry; approved Stage A dimensions, accessibility and D06 palette govern. Concept approval only; B01 R3 acceptance and separate scoped B02 Portal Sanctuary authorization remain required. PNG placement/upload pending. No merge, export or Studio changes.

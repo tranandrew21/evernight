@@ -197,6 +197,7 @@ Consolidate D01–D09 and reconcile with canonical lore, Chapter One progression
 
 | Date | Change |
 |---|---|
+| 2026-12-03 | Stage B01 Revision 3 submitted (`NEXUS_NEX-001.md` section 8.9). Gate statuses unchanged |
 | 2026-12-03 | Stage B01 critical geometry distortion correction submitted within Revision 3 (`NEXUS_NEX-001.md` section 8.8). Gate statuses unchanged |
 | 2026-12-03 | Stage B01 Revision 2 accepted by the director (`NEXUS_NEX-001.md` section 8.7). B02 not authorized. Gate statuses unchanged |
 | 2026-12-04 | NEX-C01 replacement registered (`docs/concept-art/NEX-C01_Aetherian_Axis.png`). Stage B01 submitted for review (`NEXUS_NEX-001.md` section 8). Gate statuses unchanged |
