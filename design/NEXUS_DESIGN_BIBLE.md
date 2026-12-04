@@ -193,3 +193,5 @@ Director approves the latest replacement Aetherian Axis concept as a visual refe
 
 ## Director approval — NEX-C03 Portal Sanctuary
 Director accepts latest single-level production concept sheet. Open Gothic entrance, unobstructed central hall, rear interior Convergence Gate, no upper floor or balcony, sparse lanterns. Dark front elevation must not be interpreted as a wall. Illustrative floor plan and exploded view are not validated geometry; approved Stage A dimensions, accessibility and D06 palette govern. Concept approval only; B01 R3 acceptance and separate scoped B02 Portal Sanctuary authorization remain required. PNG placement/upload pending. No merge, export or Studio changes.
+
+Repository placement (recorded 2026-12-03, not part of the director's text above): [`docs/concept-art/NEX-C03_Portal_Sanctuary.png`](../docs/concept-art/NEX-C03_Portal_Sanctuary.png).

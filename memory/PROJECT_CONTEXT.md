@@ -542,6 +542,12 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
   - **Triangles:** 264,609 → 248,937 by chord reductions only; the remaining overage of about 69,000 is a director decision.
   - **Radial alignment correction (added):** a plaza-wide audit from the plaza centre corrected systematic entrance markings at all eight entrances (centreline-parallel frame lines, octagram strips clipped at the runners, overlapping stars removed). 248,621 triangles.
   - **Status:** submitted on PR #108; not accepted. See `design/NEXUS_NEX-001.md` section 8.9.
+- **Stage B02 Portal Sanctuary r1 submitted (2026-12-03, Workstream B):**
+  - **Scope:** the parallel production directive extended GOV-04 to the Portal Sanctuary architecture only. NEX-C03 registered at `docs/concept-art/NEX-C03_Portal_Sanctuary.png`.
+  - **Layout:** director decision "forecourt sanctuary": Gate kept at r 318 in the rear chamber; rear door onto the Stage A rear stairs; Stage A pathways preserved.
+  - **Validation:** buried-surface scan B02 = 0; 22 / 22 route targets; 37,572 triangles.
+  - **Open:** director decisions on proportion and Gate size (Stage A vs concept), the rear Stage A towers and the side wings.
+  - **Status:** submitted on PR #108; not accepted. See `design/NEXUS_NEX-001.md` section 9.
 
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.

@@ -245,7 +245,7 @@ Implementer-reported summary:
 
 **Conditional acceptance follow-ups:** (1) physical MMB lock-on targeting; (2) CHAR-01 appearance on actual R15 at partial armor and equip/unequip, with approved underarmour/fallback assets; (3) two-client disconnect riposte-cleanup retest; (4) independent audit, including server security and zero-offensive-stamina invariants. No P0/P1 accepted and no waived test marked as passed.
 
-## Environment development — NEX-001 Nexus (Stage B01 Revision 2 accepted; Revision 3 in review)
+## Environment development — NEX-001 Nexus (Stage B01 Revision 2 accepted; Revision 3 and B02 Portal Sanctuary r1 in review)
 
 **NEX-001 Stage B01: Central Plaza and Aetherian Axis architecture. The director required revision of r1; Revision 2 accepted by the director on 2026-12-03 as the B01 architecture baseline (PR #108, not merged).** Stage A Revision 4 is the director-approved greybox baseline. NEX-D01–D10 are approved. The work is in Blender only, under the director's B01-only GOV-04 exception. It is not exported to Roblox, and Studio is unchanged.
 
@@ -270,7 +270,14 @@ Implementer-reported summary:
     - **Fixes:** entrance-mouth ticks replaced by frame lines parallel to each avenue's centreline; octagram strips clipped at the runners; overlapping stars removed.
     - **Result:** placements exact; 248,621 triangles.
   - **Status:** not accepted.
-- **Next:** director review of the distortion correction and the rest of Revision 3. B02 (Portal Sanctuary) is not started and needs separate director authorization. No Stage C, export or Studio work.
+- **Stage B02 Portal Sanctuary r1 submitted (2026-12-03, Workstream B; `design/NEXUS_NEX-001.md` section 9):**
+  - **Authorization:** the parallel production directive extended the GOV-04 exception to the Portal Sanctuary architecture only. Reference NEX-C03 ([`docs/concept-art/NEX-C03_Portal_Sanctuary.png`](../../docs/concept-art/NEX-C03_Portal_Sanctuary.png)).
+  - **Layout:** director decision "forecourt sanctuary" (Stage A forecourt zone; Gate stays at r 318 in the rear chamber; rear door onto the Stage A rear stairs). All Stage A pathways preserved; final detailing of shared paths stays with B04.
+  - **Build:** open nested-arch entrance with step-free ramps; single-level nave; vault; front and rear towers; ceremonial platform; Gate as separate components with an energy-surface proxy; modular kit; collision proxies. Separate working file, nothing integrated.
+  - **Validation (Blender only):** buried-surface scan B02 = 0; mesh checks clean; mirror-exact; 22 / 22 route targets (step-free to the Gate platform, aisles, ambulatory and both dormant portals); 37,572 triangles against the D07 guide of about 100,000.
+  - **Decisions requested:** overall proportion and Gate size (Stage A vs concept), rear Stage A towers, side wings.
+  - **Status:** not accepted.
+- **Next:** director review of Revision 3 and of B02 r1 (separate packages). The Arrival and Class sanctuaries are not authorized. No Stage C, export or Studio work.
 
 ## Current development phase
 

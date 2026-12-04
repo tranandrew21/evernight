@@ -197,6 +197,7 @@ Consolidate D01–D09 and reconcile with canonical lore, Chapter One progression
 
 | Date | Change |
 |---|---|
+| 2026-12-03 | Stage B02 Portal Sanctuary r1 submitted (`NEXUS_NEX-001.md` section 9); NEX-C03 PNG registered. Gate statuses unchanged |
 | 2026-12-03 | Stage B01 Revision 3 submitted (`NEXUS_NEX-001.md` section 8.9). Gate statuses unchanged |
 | 2026-12-03 | Stage B01 critical geometry distortion correction submitted within Revision 3 (`NEXUS_NEX-001.md` section 8.8). Gate statuses unchanged |
 | 2026-12-03 | Stage B01 Revision 2 accepted by the director (`NEXUS_NEX-001.md` section 8.7). B02 not authorized. Gate statuses unchanged |
@@ -221,3 +222,5 @@ Director approves the latest replacement Aetherian Axis concept as a visual refe
 
 ## Director approval — NEX-C03 Portal Sanctuary
 Director accepts latest single-level production concept sheet. Open Gothic entrance, unobstructed central hall, rear interior Convergence Gate, no upper floor or balcony, sparse lanterns. Dark front elevation must not be interpreted as a wall. Illustrative floor plan and exploded view are not validated geometry; approved Stage A dimensions, accessibility and D06 palette govern. Concept approval only; B01 R3 acceptance and separate scoped B02 Portal Sanctuary authorization remain required. PNG placement/upload pending. No merge, export or Studio changes.
+
+Repository placement (recorded 2026-12-03, not part of the director's text above): [`docs/concept-art/NEX-C03_Portal_Sanctuary.png`](../docs/concept-art/NEX-C03_Portal_Sanctuary.png).
