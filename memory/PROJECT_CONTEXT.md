@@ -553,7 +553,14 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
   - **Proposals:** Gate ring 24 (Stage A about 57); dormant portals moved into the wing halls.
   - **Validation:** 26 / 26 route targets.
   - **Open:** depth decision, Gate size, portal position, plinth height and silhouette approval before detailing.
-  - **Status:** submitted on PR #108; not accepted. See `design/NEXUS_NEX-001.md` sections 9.7 and 9.8.
+  - **Status:** submitted on PR #108; not accepted; followed the same day by the full-footprint revision directive. See `design/NEXUS_NEX-001.md` sections 9.7 and 9.8.
+- **Stage B02 Revision 2 full-footprint revision submitted (2026-12-04):**
+  - **Direction:** the sanctuary uses the available district depth (facade y 226, depth 110.4, depth/width 0.80 like NEX-C03); wings are enclosed pedestrian walkways only, carrying a step-free GLD–CLS route through the narthex; the nave is dedicated to the Gate (ring 24 at y 313, 22.5 bypass).
+  - **Portals:** dormant portals kept at their Stage A positions in side portal courts.
+  - **Rear:** director chat authorisation (2026-12-04) to remove the stairs behind the building; closed rear gable; parapet closes the opening. Dependency to confirm: the outer-promenade link from this district is lost.
+  - **Validation:** 36 / 36 step-free route targets; 7,274 triangles.
+  - **Open:** profile (low body ridge 64 vs 82), narthex cross route, terrace L1/R1 removal, Gate, fast-travel node, width 137.2 (92 % of concept), silhouette approval before detailing.
+  - **Status:** submitted on PR #108; not accepted. See `design/NEXUS_NEX-001.md` section 9.9.
 
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.

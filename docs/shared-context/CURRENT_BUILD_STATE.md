@@ -245,7 +245,7 @@ Implementer-reported summary:
 
 **Conditional acceptance follow-ups:** (1) physical MMB lock-on targeting; (2) CHAR-01 appearance on actual R15 at partial armor and equip/unequip, with approved underarmour/fallback assets; (3) two-client disconnect riposte-cleanup retest; (4) independent audit, including server security and zero-offensive-stamina invariants. No P0/P1 accepted and no waived test marked as passed.
 
-## Environment development — NEX-001 Nexus (Stage B01 Revision 2 accepted; Revision 3 and B02 Revision 2 massing in review)
+## Environment development — NEX-001 Nexus (Stage B01 Revision 2 accepted; Revision 3 and B02 Revision 2 full-footprint massing in review)
 
 **NEX-001 Stage B01: Central Plaza and Aetherian Axis architecture. The director required revision of r1; Revision 2 accepted by the director on 2026-12-03 as the B01 architecture baseline (PR #108, not merged).** Stage A Revision 4 is the director-approved greybox baseline. NEX-D01–D10 are approved. The work is in Blender only, under the director's B01-only GOV-04 exception. It is not exported to Roblox, and Studio is unchanged.
 
@@ -287,8 +287,14 @@ Implementer-reported summary:
   - **Proposed Stage A changes (director approval required):** Gate ring about 57 → 24 (NEX-C03 interior proportion); dormant portals (±54, 288) → (±67, 295) into the wing halls.
   - **Validation (Blender only):** 26 / 26 route targets; mesh checks clean; mirror-exact.
   - **Decisions requested:** depth (concept implies about twice the 66–68 available), Gate size, portal position, plinth height, silhouette approval.
+  - **Status:** not accepted; no detailing. Followed the same day by the full-footprint revision directive.
+- **Stage B02 Revision 2 full-footprint revision submitted (2026-12-04; `design/NEXUS_NEX-001.md` section 9.9):**
+  - **Massing:** facade moved forward to y 226; depth 110.4 (depth/width 0.80, concept about 0.8); width 137.2 (92 % of the concept, limited by the platform wedge at the bridge line). Full-height front block (gable 84, spires 85) with a long arcaded body (ridge 64; decision D1); 3-bay nave with a chancel arch; rear corner turrets; closed rear gable with the great window.
+  - **Circulation:** wings are enclosed pedestrian walkways only (22 clear, bridge doors 18), carrying a straight step-free GLD–CLS route through the narthex. Dormant portals stay at Stage A positions in side portal courts. Gate ring 24 moved to y 313 for a 22.5 bypass. Rear stairs removed under director chat authorisation; a parapet closes the opening.
+  - **Validation (Blender only):** 36 / 36 route targets step-free; no reachable cell beyond the platform edge; headroom at least 7; mesh checks clean; mirror-exact; 7,274 triangles.
+  - **Decisions requested:** profile, narthex cross route, terraces L1/R1 removal, portal positions, Gate, rear-stair removal and promenade dependency, fast-travel node, width, silhouette approval.
   - **Status:** not accepted; no detailing.
-- **Next:** director review of Revision 3 and of the B02 Revision 2 massing (separate packages). The Arrival and Class sanctuaries are not authorized. No Stage C, export or Studio work.
+- **Next:** director review of Revision 3 and of the B02 Revision 2 full-footprint massing (separate packages). The Arrival and Class sanctuaries are not authorized. No Stage C, export or Studio work.
 
 ## Current development phase
 
