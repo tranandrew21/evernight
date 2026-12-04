@@ -1,6 +1,6 @@
 # Evernight Creative Production Bible: outline
 
-**Status: PROPOSED OUTLINE (CPI-001 design review).** The Bible itself is written at milestone M1, only after approval. It is a **supplement** to the existing design bibles: it explains *how* Evernight produces animation, VFX and SFX, never *what* the game's values are. It never silently overrides an approved director decision.
+**Status: PROPOSED OUTLINE (CPI-001 design review).** Per the director's scope reduction (2026-12-03), the shared rulebook is [`CREATIVE_PRODUCTION_STANDARDS.md`](CREATIVE_PRODUCTION_STANDARDS.md); a fuller Bible is written only if the director asks for it. The Bible itself is written at milestone M1, only after approval. It is a **supplement** to the existing design bibles: it explains *how* Evernight produces animation, VFX and SFX, never *what* the game's values are. It never silently overrides an approved director decision.
 
 ## Authority hierarchy
 

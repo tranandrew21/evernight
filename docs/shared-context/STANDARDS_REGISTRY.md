@@ -120,7 +120,7 @@ The single index of permanent production standards. **Every standard has one can
 | ID | Standard | Applies | Status | Canonical | Rev | Decision |
 |---|---|---|---|---|---|---|
 | COM-D10-B | Progressive anime presentation, layered VFX, **localized hitstop with no global freeze**; trails only in real swing windows; impact effects on confirmed hits; shake and flashes adjustable; other players' effects reduced; colour cues (gold = parry opportunity, crimson = unblockable, violet = hazard) with shape and sound | VFX, Anim, Dev | APPROVED | COMBAT-001 Ch12 | Rev 2.1 | Combat Design Bible |
-| VFX-D01-C | "Progressive Cinematic Fantasy": recognizable combat VFX from level 1, intensity rising with progression | VFX | CONFIRM: **no record found** on `main` or in open PRs; overlaps COM-D10-B | DEC-03 | — | Cited in EVN-STD-AI-001 §9 |
+| VFX-D01-C | "Progressive Cinematic Fantasy": recognizable combat VFX from level 1, intensity rising with progression (directions recovered in `design/creative-production/VFX_DECISION_REGISTER.md`) | VFX | APPROVED (director statement 2026-12-03: VFX-D01…D09 approved as Option C); original wording of VFX-D02…D09 not recovered (CPI-B13); PENDING MERGE (PR #121) | `design/creative-production/VFX_DECISION_REGISTER.md` | — | DEC-03; CPI-001 director review |
 | VFX-02 | No weapon-dependent effects without the weapon (see CMB-05); cosmetic effects never hide gameplay-critical information | VFX, Dev | APPROVED (CMB-05) / CONFIRM (second clause) | CMB-05; COMBAT-001 Ch12 | — | DEC-03 |
 
 ## 10. UI and UX

@@ -51,11 +51,11 @@ Legend: **A** = automated measurement · **S** = subjective review (director; ag
 
 | ID | Check | Type | Method | Pass (proposed; director to approve) |
 |---|---|---|---|---|
-| S-01 | Clipping | A | Sample peak and true peak (4× oversampling) | True peak ≤ −1 dBTP |
+| S-01 | Clipping | A | Sample peak and clipped-sample count (`evn_audio_report.py`); true peak with an approved implementation (CPI-B15) | No clipped samples; true-peak target set with S-05 |
 | S-02 | Frequency balance | A + S | Band energy (sub, low, mid, high-mid, air); spectral centroid | No unexplained band dominance; director listens |
 | S-03 | Harshness | A + S | Energy at 2–5 kHz relative to the total; spectrogram review | Flag above a proposed ratio; director decides |
 | S-04 | Transient clarity | A + S | Attack time and crest factor | Impacts: clear onset within the first 10 ms |
-| S-05 | Loudness consistency | A | Integrated and short-term LUFS (BS.1770) per category | Within ±1 LU of the category target (targets proposed at M1) |
+| S-05 | Loudness consistency | A | Integrated and short-term LUFS (BS.1770) per category, with an established implementation only | **Not measured until the director approves an implementation (CPI-B15)**; RMS reported meanwhile. Targets set by the director |
 | S-06 | Layer separation | A + S | Per-layer spectra overlap | Layers occupy distinct bands or times |
 | S-07 | Spatial playback | A + S | Runtime test at several distances; roll-off settings recorded | Audible at gameplay range; no cut-off pops |
 | S-08 | Repetition | A + S | Variant count; pitch and volume ranges; no-immediate-repeat | ≥ 3 variants for frequent sounds |

@@ -217,9 +217,9 @@
       "id": "CPI-001",
       "title": "Creative Production Intelligence (animation, VFX, SFX)",
       "status": "review",
-      "detail": "Proposed initiative submitted for director design review: environment audit, source register, five-skill architecture, quality framework, Creative Production Bible outline, capability matrix and Swordsman opening slash benchmark plan. Not implemented; no assets, skills, installs, Studio or Blender changes.",
-      "evidence": "design/creative-production/CPI-001_PROPOSAL.md",
-      "next": "Director decisions CPI-D1 to CPI-D8; benchmark not started."
+      "detail": "CPI-001 conditionally approved by the director 2026-12-03. CPI-002 skills implementation submitted at Gate A: evernight-animation v2.0 (artistic execution), evernight-vfx, evernight-sfx, evernight-creative-qa, evernight-ability; shared standards; recovered VFX decision register; third-party skill isolated per folder. Benchmark not started.",
+      "evidence": "PR #121; design/creative-production/CPI-002_GATE_A_SUBMISSION.md",
+      "next": "Gate A decisions A-1 to A-5; then benchmark steps 1-6 toward Gate B (integrated creative review)."
     },
     {
       "team": "Design & VFX",

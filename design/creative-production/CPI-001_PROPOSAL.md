@@ -11,6 +11,8 @@
 
 **Headline finding.** Evernight already has a strong animation pipeline: the `evernight-animation` skill v1.0, the EVN-CTRL-R15 control rig, the QA script and the lessons from AN-SWD-001 Stages A to C r3. VFX and audio have **no design bible, no production standard and no skill** of their own. CPI-001 should therefore **extend what exists for animation**, and **add the missing VFX, SFX and cross-discipline QA layers**. It should not build a second, parallel animation system.
 
+> **Director review 2026-12-03: conditionally approved.** The skills architecture, milestones (§8), benchmark plan (§9) and effort (§10) are **superseded** by [`CPI-002_GATE_A_SUBMISSION.md`](CPI-002_GATE_A_SUBMISSION.md). This file is kept as the CPI-001 record.
+
 **Deliverables map.** 1 Environment audit (§1) · 2 Research findings and sources ([source register](CPI-001_SOURCE_REGISTER.md)) · 3 Skills architecture ([skills](CPI-001_SKILLS_ARCHITECTURE.md)) · 4 Bible outline ([outline](CREATIVE_PRODUCTION_BIBLE_OUTLINE.md)) · 5 Quality framework ([framework](CPI-001_QUALITY_FRAMEWORK.md)) · 6 Capability matrix (§6) · 7 Blockers (§7) · 8 Milestones (§8) · 9 Benchmark plan (§9) · 10 Effort (§10).
 
 ---

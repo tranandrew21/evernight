@@ -1,5 +1,7 @@
 # CPI-001 proposed Claude Skills architecture
 
+**Superseded by the implemented skills ([`CPI-002_GATE_A_SUBMISSION.md`](CPI-002_GATE_A_SUBMISSION.md)):** the director chose to expand `evernight-animation` instead of creating `animation-production`; the new skills are `evernight-vfx`, `evernight-sfx`, `evernight-creative-qa` and `evernight-ability`.
+
 **Status: PROPOSED (CPI-001 design review).** No skill has been created, changed or enabled. Building them is milestone M2, after approval.
 
 ## 1. Format and compatibility

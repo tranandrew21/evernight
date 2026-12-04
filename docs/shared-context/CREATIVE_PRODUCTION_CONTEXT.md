@@ -1,22 +1,25 @@
 # Creative production context (compact brief)
 
-**Status: PROPOSED (CPI-001, pending director review).** Nothing here is approved or binding. Read this brief instead of the full CPI-001 package when a task only needs the current state.
+**Status: CPI-001 conditionally approved (2026-12-03); CPI-002 submitted at Gate A (pending).** Read this brief instead of the full package when a task only needs the current state.
 
-## Current state (2026-12-03)
+## Where things are
 
-- **Animation:** strong pipeline exists. The `evernight-animation` skill v1.0 (pending, PR #78), the EVN-CTRL-R15 control rig and QA script, AN-SWD-001 Stage C r3 as a conditional development baseline, AN-LOC locomotion accepted.
-- **VFX:** no VFX Design Bible. Authority: COMBAT-001 Ch12 and issue #20 (Arcane Crescent style). VFX-D01-C has no record (DEC-03).
-- **SFX:** no audio design standard. Runtime audio framework pending (CGA-04 r2, PR #117). Marker convention draft EVN-ANIM-EVT-001 (PR #116).
-- **Timing authority:** COMBAT-001 only. Opening slash: windup 0–0.140 s, active 0.140–0.240 s, recovery 0.240–0.450 s.
+- **Shared rules:** `design/creative-production/CREATIVE_PRODUCTION_STANDARDS.md` (authority, hard limits, perception, gates A/B/C, cue sheets, semantic markers, VFX and SFX rules).
+- **Checks:** `design/creative-production/CPI-001_QUALITY_FRAMEWORK.md`.
+- **VFX decisions:** `design/creative-production/VFX_DECISION_REGISTER.md` (VFX-D01-C directions recovered; D02…D09 wording missing).
+- **Skills (local project folders):** `evernight-animation` v2.0 (Animations), `evernight-vfx`, `evernight-sfx`, `evernight-creative-qa`, `evernight-ability` (project root). The third-party `roblox-vfx-animation` skill is user-invocable only in the Evernight folders.
 
-## CPI-001 proposal
+## Key rules
 
-- **Package:** `design/creative-production/` (proposal, source register, skills architecture, quality framework, Bible outline).
-- **Proposed skills:** animation-production (evolves `evernight-animation`), vfx-production, sfx-production, creative-quality-assurance, ability-production. None exist yet.
-- **Tools:** existing only (Blender 5.3 with numpy, EEVEE, FFmpeg and `aud`; the Roblox Studio MCP). No installs.
-- **Perception:** agents can view rendered stills and frame strips; agents cannot hear. The director reviews all audio.
-- **Benchmark:** Swordsman opening slash, plan only, stages B0–B7, each gated.
+- COMBAT-001 is the only timing authority (opening slash 0–0.140 / 0.140–0.240 / 0.240–0.450 s). Presentation never changes mechanics.
+- Runtime: existing `VFXController` and the CGA-04 r2 audio framework (#117). No new runtime systems.
+- Agents view stills but cannot hear; the director listens and scores (average ≥ 8, none below 7). No self-approval.
+- No Studio without the lock; no uploads, installs or publishing without approval.
 
-## Decisions pending
+## Benchmark
 
-CPI-D1…CPI-D8 (see `design/creative-production/CPI-001_PROPOSAL.md` → Decisions requested).
+Swordsman opening slash, authored from scratch; Stage C r3 stays unchanged as the comparison. Gates: A production readiness (submitted) → B integrated creative review → C runtime acceptance. Not started.
+
+## Open
+
+CPI-B13 (VFX-D02…D09 wording), B14 (#20 "horizontal" vs diagonal slash), B15 (LUFS implementation approval), B16 (model-level skill check in a new session), B17 (marker names with #116).

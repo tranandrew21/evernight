@@ -44,7 +44,7 @@ This file holds deliverables B and F to J. Deliverables A, C, D and E are separa
 | §6.10 Equipment QA | Approved: gates and approval language (local EVN-EQP-PROD §3), ENV-03. Defect taxonomy and "no auto-waive" need confirmation | EQP-10, DEC-12 |
 | §7 Animation | Approved: gates (ANI-01), no invented timing (CMB-01). Wording and root-motion rules need confirmation. Blender split conflicts | ANI-01 to ANI-04, DEC-04, DEC-13 |
 | §8 Combat | Approved: reference COMBAT-001 and GDB in full; never summarize | COMBAT-001, GDB, CMB-01 to CMB-06 |
-| §9 VFX-D01 Option C | **No record found.** COM-D10-B approved | VFX-D01-C, DEC-03 |
+| §9 VFX-D01 Option C | Director statement 2026-12-03: VFX-D01…D09 approved as Option C. Directions recovered; D02…D09 wording missing (`VFX_DECISION_REGISTER.md`, PR #121) | VFX-D01-C, DEC-03 |
 | §10 Environment | Approved, local-only kits and standards | ENV-01 to ENV-08, DEC-05 |
 | §11 UI | Approved | UI-01 to UI-05 |
 | §12 QA and audit | Approved | QA-01 to QA-05 |
@@ -169,7 +169,7 @@ All figures are **characters ÷ 4**. Startup figures are **measured** from the s
 |---|---|---|---|
 | DEC-01 | What does "Checkpoint 2" mean? | `CLAUDE.md`, `DEVELOPMENT_STANDARDS.md` and the UI-I spec say **Checkpoint 2 = Production Ready** (multiplayer, devices, release). CGA-03 used **Checkpoint 2 = L2 Visually Complete** (APS levels) | Define CP1 = L1 + L2 delivered for review and CP2 = Production Ready, or record per-workstream naming. Until then, cite the level (L1 / L2 / L3) with every checkpoint |
 | DEC-02 | Obsidian's authority wording | Merged `CLAUDE.md`: "Obsidian optional, never required, not authoritative". PR #85 and this assignment: Obsidian is the **primary readable interface**, mirrored one way from GitHub | Merge PR #85 (GitHub stays canonical; synchronized notes are copies). The registry already follows this |
-| DEC-03 | VFX-D01 Option C, "Progressive Cinematic Fantasy" | No record on `main` or in open PRs. COM-D10-B (approved) covers progressive presentation | Provide the source or confirm VFX-D01-C as new; state whether it equals COM-D10-B |
+| DEC-03 | VFX-D01 Option C, "Progressive Cinematic Fantasy" | **Partly resolved 2026-12-03:** director states VFX-D01…D09 were approved as Option C; directions recovered from the EVN-STD-AI-001 assignment (`design/creative-production/VFX_DECISION_REGISTER.md`, PR #121) | Provide the original wording of VFX-D02…D09 (CPI-B13) and confirm the recovered directions |
 | DEC-04 | Animation Blender ownership | `CLAUDE.md` and the local Animation role: Blender belongs to Asset Production. The animation PRs use a separate Animation Blender (port 9876); this assignment mandates separate ownership | Record the Animation Blender instance (owner, port) in the lock or `CLAUDE.md` |
 | DEC-05 | Local-only approved standards | EVN-EQP-PROD, EVN-EQP-ATT-r2, ENV-01 to ENV-04 and ENV-06 are approved but not in the public repository | Choose: migrate curated text (no IDs or evidence), keep local and indexed, or make the repository private and migrate |
 | DEC-06 | Duplicate technical asset standards | Two divergent `EVERNIGHT_ASSET_STANDARDS.md` copies (12,792 B and 11,064 B) | Name the canonical copy; archive the other |
