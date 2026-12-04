@@ -276,6 +276,7 @@ Still open:
 | 2026-12-04 | B02 detail revision d1r2 submitted (section 9.12.1), after director feedback: facade and rear gables raised into parapets standing 0.45 above the roof; roof and facade gold joined into one connected network (ridge caps into copings, wing-gable ridges and barges, pier caps, tower bands). 42/42 targets; 53,868 triangles. Not accepted |
 | 2026-12-04 | Director accepted detail revision d1r2 "for now" (provisional detail baseline; gable pitch and opening-rim bands left open; no further stage authorised) |
 | 2026-12-04 | NEX-G01 Portal District Gate r3 submitted (section 10) from the director-approved NEX-G01 concept (registered at `docs/concept-art/NEX-G01_Portal_District_Gate.webp`): two slender towers, layered two-centred pointed arch, apex crest, banners; clear width 60 (Stage A maximum, keeps the step-free ramp landing open), axis y 189.5; clipping, mesh, symmetry, circulation and coplanar checks clean; 2,710 triangles. Sanctuary banner stars and gold spire tips added at the director's request (section 9.12.2; 54,420 sanctuary triangles). Not accepted |
+| 2026-12-04 | NEX-G01 r3b submitted (section 10.1): gold arch rolls continue down the jambs to the ground (director feedback); 2,802 triangles. B02 detail batch d2 submitted (section 9.12.3): buttress pinnacles, rear corner piers, blind lancet arcading on the rear elevation, turret crown bands; 42/42 targets, no new coplanar or stacked pairs; 57,094 triangles. Not accepted |
 | 2026-12-03 | Stage B01 Revision 3 submitted (Workstream A, section 8.9): radial placement, merged inlays, layered arcades, unified obelisks, staircase classification, craftsmanship audit clean; triangles 264,609 → 248,937 by chord reductions; about 69,000 over the provisional 180,000 (director decision). Not accepted |
 | 2026-12-03 | Stage B01 Revision 2 submitted after director review (section 8.6): integrated buttresses replace pavilions, 8 stair-head lanterns, well braziers removed, continuous facades and stairs, blind arcades, profiled gold, well mechanism, profiled rings, elongated crystal; continuity audit clean. Not accepted; B02 not started |
 | 2026-12-04 | Stage A Revision 4 submitted (Axis only): platform 110, pedestal 85 × 20 with monumental stairs, buttresses and an energy well; visual-only energy beam restored as a separate VFX object; Axis 180 / crystal 60 / rings 200 kept. Not approved; Stage B not started |
@@ -1041,6 +1042,40 @@ The director asked for the banner star emblem on the sanctuary's banners, inside
 - **Gold spire tips:** the top 28 % of every sanctuary spire is now a gold cap that sits over the stone spire. This covers the facade pinnacles, the main and corner tower spires, the aisle rear turret spires and the wing turret spires (10 gold objects, kind trim).
 - **Validation:** the d1 validator re-run gives 42/42 targets, mesh clean and symmetry exact. The coplanar scan shows no new pairs against d1r2. The stacked-surface scan shows no new pairs either; the existing lancet-head and window recesses are by design. Every new star and tip touches its support. The sanctuary now has 54,420 triangles (massing 26,634, trim 14,788, detail 12,998).
 
+#### 9.12.3 Detail batch d2: rear elevation, buttress pinnacles, turret crowns (director chat instruction, 2026-12-04; submitted, not accepted)
+
+The director instructed "after this is completed continue with the second detail batch" (after NEX-G01). The scope is the remaining NEX-C03 differences listed for d1. d1r2 stays the baseline; the only massing-adjacent change is that the plinth course ends inside the new rear corner piers.
+
+- **Aisle buttress pinnacles (6):**
+  - Each buttress head is corbelled out past the aisle eave (cornice face x 43.0), so the roof is untouched.
+  - A shaft rises to z 48.6, then a stone pinnacle from z 48.5 to 54.0 with a gold tip.
+- **Rear corner piers (2):**
+  - Stand at the chamber and rear-gable corners (x ±25.6–28.45, y 333.3–337.1).
+  - Each rises above the gable eave to a pinnacle at z 64.5, with two gold collars and a gold tip.
+  - Rear parapet clearance is kept.
+- **Blind lancet arcading (6):**
+  - Each is a violet glow panel inside a gold rim.
+  - Two flank the rear great window on the rear gable; four sit on the exposed rear faces of the aisle end walls.
+  - All stand on the plinth course.
+- **Turret crown bands (4):** gold rings on the aisle rear turret crowns and the wing turret crowns.
+- **Not done:**
+  - Portal-ring studs: the ring is already gold, and studs at this scale suit Stage C decals.
+  - The broad central front stair: the step and side ramps are accepted circulation.
+- **Validation (Blender only):**
+  - Circulation: 42/42 targets; the through route is step-free; parapet 0 overlaps (minimum gap 0.34).
+  - Mesh: clean, symmetry exact.
+  - Surfaces: no new coplanar or stacked-surface pairs against d1r2. Five near-stacks found during the batch were fixed.
+  - Every d2 part bears on its support.
+- **Triangles:** massing 26,634, trim 14,788, detail 15,672; total **57,094** (+2,674; the d2 objects are 2,288).
+- **Evidence (local only):**
+  - d2 checkpoint; it also contains the NEX-G01 gate r3b.
+  - All 35 renders re-made, plus close-ups D10–D14.
+  - Concept / d1r2 / d2 comparison sheets for the rear, left, right and three-quarter views, and a close-up sheet.
+- **Director decisions requested:**
+  1. Accept d2, or list corrections.
+  2. Pinnacle form: corbelled past the eave (as built) or through a notched eave (a massing change).
+  3. Confirm that the studs and the front stair stay out of scope.
+
 ## 10. NEX-G01 Portal District Gate (submitted for director review, 2026-12-04; not accepted)
 
 **Brief (director, 2026-12-04):**
@@ -1109,3 +1144,15 @@ The director asked for the banner star emblem on the sanctuary's banners, inside
 3. **Height:** the springing at 27 is below the Stage A placeholder range of 30–34. It keeps the concept's pointed head at a 60-wide span without the gate overtopping the sanctuary. Alternatively, raise the whole gate.
 4. **Position:** the axis moves from y 186 to 189.5 to clear the front parapet.
 5. Retire the hidden Stage A stand-in arch (`NEX_POR_EntryArch`).
+
+### 10.1 Revision r3b: gold continues down (director chat feedback, 2026-12-04; submitted, not accepted)
+
+The director's feedback was "the gold should continue down": the arch gold rolls stopped at the springing, where the plinths hid them.
+- **Change:**
+  - The gold rolls on both faces now run down the jambs to the ground, with gold jamb strips on the inner plinth faces.
+  - The arch legs were narrowed so the gold reads all the way down.
+- **Checks:** 0 defects; symmetry exact; no unexpected clipping or coplanar faces.
+- **Clearances unchanged:** clear width 60, headroom 52.4, agent span 58–61, lamp clearance ≥ 10.29.
+- **Gold:** one network.
+- **Triangles:** **2,802**.
+- **Checkpoint:** `NEX001_Nexus_G01_Gate_SubmissionCheckpoint_r3b.blend` (local only).

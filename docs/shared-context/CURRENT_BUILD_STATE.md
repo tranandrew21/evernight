@@ -309,7 +309,9 @@ Implementer-reported summary:
 - **B02 detail revision d1r2 submitted (2026-12-04; section 9.12.1):** after director feedback, the facade and rear gables are parapets standing above the roof, and the roof and facade gold forms one connected network. 42/42 targets; mesh clean; 53,868 triangles. **Director accepted it "for now" (2026-12-04)** as the provisional detail baseline; gable pitch and opening-rim bands left open.
 - **NEX-G01 Portal District Gate r3 submitted (2026-12-04; `design/NEXUS_NEX-001.md` section 10):** built in Blender from the director-approved NEX-G01 concept. It has two slender towers, a layered two-centred pointed arch, a violet crest crystal and banners, and no windows, lanterns, doors or effects. Clear width 60 (the Stage A maximum), which keeps the step-free ramp landing open; axis y 189.5. Clipping, mesh, symmetry, circulation and coplanar checks are clean; 2,710 triangles. Director decisions are open on width, springing height, position and retiring the stand-in. Not accepted.
 - **B02 banner stars and gold spire tips submitted with G01 (section 9.12.2):** at the director's request. 42/42 targets; no new coplanar or stacked pairs; 54,420 sanctuary triangles. Not accepted.
-- **Next:** director review of B01 Revision 3 and of NEX-G01 r3; the d2 sanctuary detail batch follows the director's chat instruction (no Stage C, export or Studio authorised). The Arrival and Class sanctuaries are not authorized. No Stage C, export or Studio work.
+- **NEX-G01 r3b submitted (section 10.1):** following director feedback, the gold arch rolls now continue down the jambs to the ground. Checks are clean; 2,802 triangles. Not accepted.
+- **B02 detail batch d2 submitted (section 9.12.3):** buttress pinnacles, rear corner piers, blind lancet arcading on the rear elevation and turret crown bands. 42/42 targets; no new coplanar or stacked pairs; 57,094 triangles. Not accepted.
+- **Next:** director review of B01 Revision 3, NEX-G01 r3b and B02 d2 (no Stage C, export or Studio authorised). The Arrival and Class sanctuaries are not authorized. No Stage C, export or Studio work.
 
 ## Current development phase
 
