@@ -268,6 +268,30 @@ All 55 story marker IDs, 32 construction reservations, correction logs, source c
 - **Outcome:** C1 r2.2 ([summary](MAP1_ENV_M0.md) §8): closed doors; curtains behind the windows; porch flagstones; healer station (counter, remedies, hanging herbs, medicine shelf, supply crates, emblem on the existing signboard); bench, planters, barrel and crate along the front. About 14.3k tris; every regression check passes. No accepted marker, NPC, hook or encounter record depends on the C1 interior; three quest references to the infirmary are flagged (none needs the interior). The healer station marker is proposed only: the healer NPC is not yet defined (gap).
 - **Gate:** placing C1 in the master (M1 construction) and adding the healer NPC to the export data each need a director decision. 4C stays paused; no Studio, publishing or merges.
 
+## 2n. Bellwyn Inn M1 construction in the master (2026-12-04)
+
+- **Decision (director):** build the Bellwyn Inn directly in the Map 1 Blender master, with the inn concept sheet as the primary visual reference. Geometry is new; textures are approved Evernight materials. The approved footprint, quest markers and player start are preserved. Two accessible floors: reception, common room, fireplace, staircase, player bedroom and guest rooms. Armoured R15 clearance and the optimisation standards apply. Concept inconsistencies are adapted to the approved map dimensions. A checkpoint of the master was taken before construction.
+- **Outcome:** r1 submitted for visual review ([summary](MAP1_ENV_M0.md) §9):
+  - two-storey half-timbered inn: stone plinth, slate roof with four dormers, stone chimney, recessed entrance porch, iron-bracket sign with a bed emblem;
+  - common room with a reception and bar counter, hearth, tables and a stair to a galleried landing;
+  - wing hall and player bedroom on the ground floor, at the accepted wake and belongings markers;
+  - seven guest rooms upstairs.
+  - About 43.8k visual tris (largest mesh about 2.5k; none over 12k). Every regression check passes. The greybox inn is hidden in place, not deleted.
+- **Adaptations from the concept:**
+  - the entrance is recessed into the gable at the lane end, instead of a projecting porch, so lane and route clearance are kept;
+  - the chimney is on the long wall that serves the hearth;
+  - 45° roof pitch;
+  - the player bedroom is in the wing, following the accepted markers.
+- **Decisions requested:**
+  - a budget class for large two-storey buildings (the cottage standard is 30k);
+  - guest-room and dormer counts;
+  - the sign design;
+  - the eave and sign projection allowances;
+  - the adaptations above;
+  - furniture-front worst-case armoured clearance.
+  - Gap: the HD02 discovery prop is undefined.
+- **Gate:** 4C stays paused; when it resumes, the export takes the new inn collection. No Studio, publishing or merges.
+
 ## 3. World structure
 
 | Region | Name | Role |

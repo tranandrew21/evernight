@@ -590,6 +590,15 @@ The director accepted ENV-M0 and approved the standards: cottage budget 30k tris
 - **r2.2** (`design/MAP1_ENV_M0.md` §8): closed doors, curtains, porch flagstones, healer counter with remedies, hanging herbs, medicine shelf, crates, emblem on the signboard, bench, planters, barrel; about 14.3k tris; regression all pass. No accepted marker or quest needs the interior; MQ06, "defend the infirmary" and "deliver medicine" flagged. Healer NPC undefined (gap); station marker proposed only.
 - **Next:** placing C1 in the master and adding the healer NPC need director decisions.
 
+## Bellwyn Inn M1 construction r1, submitted (2026-12-04)
+- **Director:** build the Bellwyn Inn directly in the Map 1 master from the inn concept sheet. Geometry is new, materials are approved, and footprint, markers and player start are preserved. Two accessible floors; armoured R15 clearance (`design/MAP1_WORLD_SPEC.md` §2n).
+- **r1** (`design/MAP1_ENV_M0.md` §9):
+  - half-timbered two-storey inn: recessed gable entrance at the lane end, slate roof with four dormers, chimney;
+  - common room with a reception and bar counter, hearth and stair to a gallery;
+  - wing hall and player bedroom at the accepted markers; seven guest rooms upstairs.
+  - About 43.8k tris; regression all pass; greybox hidden in place.
+- **Next:** director visual review and decisions: large-building budget class, room and dormer counts, sign, allowances, concept adaptations. The HD02 prop is a gap.
+
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.
 

@@ -164,3 +164,38 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 **Package (local):** design sheet r2.2, exterior render set (neutral and morning, including the porch station), marker proposal, interior archive.
 
 **Next:** placing C1 in the master and adding the healer NPC to the export data each need a director decision.
+
+## 9. Bellwyn Inn: M1 construction r1 in the master (submitted 2026-12-04)
+
+**Authority:** world spec §2n. Built directly in the master, from the inn concept sheet. A checkpoint of the master was taken first.
+
+| Item | r1 |
+|---|---|
+| Exterior | Two storeys, half-timbered with braced panels and lime-plaster infill, fieldstone plinth with quoins, slate roof (45°) with closed wall heads, ridge cap and four curtained dormers, fieldstone chimney with two pots, leaded diamond-pane casements with board shutters and window boxes. |
+| Entrance | Recessed porch in the lane-end gable: posts on stone piers, flagstone floor, double plank door; lanterns, barrels; iron-bracket sign with a bed emblem (no text). |
+| Ground floor | Common room: L-shaped reception and bar counter (innkeeper behind, MQ01c in front), back bar, hearth with mantel and fireside seating, two long tables, chandelier, stores. Stair (15 risers, 32°, 5.1 clear, one ramp collision, at least 9.19 headroom over the flight). Wing hall with the belongings chest (MQ01b), then the player bedroom (bed at the MQ01a wake marker, wardrobe, washstand). |
+| Upper floor | Corridor with a gallery railing round the stair well; seven guest rooms (bed, bedside table, rug, chest or table). Ceiling closes the roof void. |
+| Openings | Doorways 5 × 9 clear (6 × 9 at the wing and the front door); headroom 10.25 ground, 9.25 upper. |
+| Materials | Approved-material instances only, plus flat concept linen, herbs and preview flame. |
+
+**Clearance:**
+- Accepted hook and NPC positions are clear, except two exterior approach volumes that already touched the greybox wall.
+- Every room, the corridor, gallery, landing, wing hall and player bedroom pass the armoured flood fill.
+- Some furniture fronts (counter, hearth, tables, and two small guest rooms) pass only in the oriented test, not the worst case.
+
+**Measures:**
+- About 43.8k visual tris, largest mesh about 2.5k; 90 collision boxes; LOD1 72 tris.
+- Every regression check passes. The plot allowances for eaves and the sign need review.
+
+**Greybox:** hidden in place and tagged as superseded (it still carries the plot data and signatures).
+
+**Package (local):** design sheet, measurements, 32 renders (exterior neutral and morning, interior, orthographic, roof-off and floor-off).
+
+**Decisions requested:**
+- a budget class for large buildings;
+- guest-room and dormer counts;
+- the sign;
+- the eave and sign allowances;
+- the concept adaptations (recessed gable entrance, chimney position, pitch, player bedroom in the wing);
+- worst-case furniture-front clearance.
+- Gap: the HD02 discovery prop is undefined.
