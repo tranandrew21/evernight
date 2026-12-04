@@ -67,7 +67,7 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 ## Pending approval
 
-**AN-LOC-002 r2 default run redesign (Animation, 2026-12-03).** Submitted for director review. Pending.
+**AN-LOC-002 r2 default run redesign (Animation, 2026-12-03).** **Director-approved 2026-12-03 (RUN-1, as submitted).** Run export, marker export and integration still need separate authorization (RUN-3, RUN-4).
 - Director decision 2026-12-03: the accepted AN-LOC-002 jog is rejected as the final default running animation (it reads as a jog played faster). A newly designed run, `AN-LOC-002_r2_UnarmedRun`, replaces it for planned runtime integration once accepted; the jog's source, approval (PR #95) and history are kept.
 - Run: 14 studs/s (unchanged), 46 frames at 60 fps, in place, looping; measured 156.5 steps/min, 5.37-stud steps, 0.154 s contact, 0.229 s flight per step. Walk, idle, jog and sprint actions unchanged; speeds unchanged.
 - Measured footstep contacts for the run: `Footstep_R` frame 10, `Footstep_L` frame 33. The jog markers (9 / 30) are not reused.

@@ -156,16 +156,16 @@
       "status": "accepted",
       "detail": "14 studs/s jog baseline approved (PR #95). Director 2026-12-03: rejected as the final default run; superseded for planned runtime integration by AN-LOC-002-r2. Source and approval history retained.",
       "evidence": "PR #95 director comments",
-      "next": "Superseded; kept as a temporary runtime placeholder until AN-LOC-002-r2 is accepted and exported."
+      "next": "Superseded by the approved AN-LOC-002-r2 run; kept as a temporary runtime placeholder until the run is exported and integrated."
     },
     {
       "team": "Animation",
       "id": "AN-LOC-002-r2",
       "title": "Default run redesign (replaces jog)",
-      "status": "review",
+      "status": "accepted",
       "detail": "Newly authored running gait at 14 studs/s (unchanged): 156.5 steps/min, 5.37-stud steps, contact 0.154 s, flight 0.229 s per step; 0 envelope flags on EVN-RIG-R15-r2 with ARM-001 Rev 1.5. Footstep frames R 10 / L 33. Walk, jog and sprint actions unchanged.",
-      "evidence": "Director-review PR (this change)",
-      "next": "Director review (RUN-1..5). After acceptance: run export and markers (new package revision), then Main Development integration. Not exported or uploaded."
+      "evidence": "PR #120 director approval 2026-12-03",
+      "next": "Approved as the default 14 studs/s run (RUN-1). Next: run export with Footstep markers as a new package revision (RUN-3) and EVT-1 jog-file decision (RUN-4), both awaiting authorization; then Main Development integration. Not exported or uploaded."
     },
     {
       "team": "Animation",
