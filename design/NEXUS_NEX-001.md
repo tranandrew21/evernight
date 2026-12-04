@@ -1262,7 +1262,7 @@ The director's feedback was "the gold should continue down": the arch gold rolls
 2. Accept the Stage C reserve outlines (six areas, 11.3).
 3. **Rear corners:** keep the 1-stud base-apron step (landscaping only), or have Stage C add a short ramp.
 
-## 12. NEX-C04 Arrival Sanctuary r1 (submitted for director review, 2026-12-04; not accepted)
+## 12. NEX-C04 Arrival Sanctuary (r1 returned by the director; r2 submitted for review, 2026-12-04; not accepted)
 
 **Director instruction (2026-12-04):** begin the Arrival Sanctuary architecture in Blender from the NEX-C04 concept and the existing Nexus production standards: Gothic silhouette, central spire, open archways, curved colonnades and suspended crystal; one accessible arrival level with clear circulation toward the Central Plaza; approved district dimensions and routes preserved; no excess lanterns, filler buildings or portals. Vegetation, final materials, lighting and VFX are deferred. Concept dimensions and gameplay labels are illustrative; this Bible governs. **Director feedback during the build (implemented):** gold arch ornaments on both faces of the curved colonnade walls, and the NEX-G01 gate reused as the Arrival gate to the Central Axis.
 
@@ -1308,3 +1308,35 @@ Checkpoint `NEX001_Nexus_ArrivalC04_SubmissionCheckpoint_r1.blend`. Renders A01�
 6. NEX-G01 reuse as the Arrival gate.
 7. The ramp-head fix (proposal copy).
 8. Floor star inlay and final materials deferred to Stage C.
+
+### 12.8 Revision r2 (submitted 2026-12-04; not accepted)
+**Director review of r1:** "it does not match the concept". r1 was a broad, low hall with boxy flat-crowned towers, a small spire and two short C-shaped colonnades standing apart in the approach. r2 rebuilds the composition from the NEX-C04 hero, orthographic, plan and exploded views. Sections 12.1–12.7 describe r1; where they differ, this section governs.
+
+**Composition (heights above the Arrival ground, z −8):**
+- **Hall:** the Stage A footprint is unchanged (x ±22.5, y −281 to −309). Steeper gable roof: eave 32, ridge 68. Rear gable coping, rear corner pinnacles.
+- **Frontispiece:** a steep gabled portal screen (39 wide, apex 66) projecting in front of the hall, with **three receding pointed orders** and gold rolls (door 24 clear, outer order 33; the concept marks the entrance at about 24) and the violet diamond crystal on a gold plate in the gable.
+- **Banner piers** flank the portal; **main towers** are slender (8 × 8) with banners, gold crowns, a lantern stage with violet lancets, corner pinnacles and a spire to 54.
+- **Crossing spire:** a steep pyramid with gold hips rising from the ridge to 82, crystal finial to 96.5 (the concept's main height is about 96); four needle pinnacles to 71 round its base; the **gold halo ring r 35 at 62** on four slim struts (the concept's ring spans the whole central block).
+- **Interior:** pointed vault (springing 22, apex 48) on wall shafts with gold capitals and ribs; banners on the front wall; the arrival dais (spawn unchanged); the large suspended crystal (underside 11.6 above the dais) with a small gold halo above it.
+- **Arrival court (concept plan):** an oval court between the NEX-G01 gate and the cross street (centre y −228, colonnade semi-axes 56 × 41.8). Deep curved colonnades (5 thick) with tall pointed arches (clear 7.4–7.5), gold rolls on both faces and a gold cornice; banner towers at each end and midway. The colonnades meet the gate towers at the front and stop at the cross street, which stays open.
+- **Wings (concept exploded view):** straight two-arch arcades with gold rolls on both faces run from each main tower to an end tower at x ±56.5.
+- **Superseded (hidden, not deleted), in addition to 12.2:** terraces `NEX_ARR_Terrace_L2` and `NEX_ARR_Terrace_R2` (their pavilions are filler and their area is taken by the wings).
+
+**Validation:**
+- 0 defects in own geometry; symmetry worst 0.05 (halo struts).
+- No unexpected clipping; the colonnade end towers clear the gate towers.
+- Coplanar scan: no real same-facing overlaps. One small pair per colonnade (1.35 sq) is a scan artifact: the nearest gold roll is 1.2–1.9 from the flagged wall face.
+- Accessibility (floor probe now cast from z 1.9 so overhead geometry such as the interior halo is not read as floor): 30,389 walkable cells, 28,497 step-free. All 20 destinations are reachable, step-free except the gate centre on the Stage A stairs (ramp alternative). The new destinations behind the wings and the colonnades are step-free.
+- Clearances: door 24.0 (headroom 49.3); rear 36.0; side archways 15.0; interior width 42.0.
+- **Triangles: 21,248** (colonnades and wings 10,420; gate 2,802; hall and frontispiece 2,834; spire and halo 2,428; interior 1,932; towers and piers 832).
+
+**Deviations from the concept, kept on purpose:** the concept raises the sanctuary on a stepped podium; r2 keeps one accessible level as instructed. Vegetation, the floor star inlay, lighting and the glow are deferred.
+
+**Director decisions requested (replacing 12.7):**
+1. Accept r2, or list corrections.
+2. Front entrance: 24 clear inside three orders (concept) instead of the Stage A 40 × 26 arch.
+3. Hide terraces L2/R2 for the wings.
+4. The oval court and colonnades between the gate and the cross street.
+5. The steeper hall roof and crossing spire (crystal tip at h 96.5; the Portal district stays the tallest).
+6. The ramp-head fix (12.3) and the deferrals above.
+
