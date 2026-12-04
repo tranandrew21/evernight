@@ -350,7 +350,7 @@ All 55 story marker IDs, 32 construction reservations, correction logs, source c
   - The upper floor is decorative and closed. No upstairs rooms, furniture or staircase.
   - No Aether Assessment chamber and no training equipment (§2p: the class trial takes place at the practice range).
   - The plot, surrounding routes and gameplay markers are preserved. Armoured R15 clearance and the optimisation standards apply.
-- **Outcome:** r1 submitted for visual review ([summary](MAP1_ENV_M0.md) §10).
+- **Outcome:** r1 submitted for visual review ([summary](MAP1_ENV_M0.md) §10); **accepted 2026-12-04** (§2r).
   - Fieldstone ground storey with quoins.
   - Half-timbered upper storey with leaded, curtained windows.
   - Slate roof at 45° with a central cross gable over the entrance, two dormers and a fieldstone chimney.
@@ -375,6 +375,60 @@ All 55 story marker IDs, 32 construction reservations, correction logs, source c
   - Gap: the concept's blue banner fabric has no approved Evernight material, so a flat concept blue is used.
   - Worst-case armoured clearance at two accepted stand points and at the furniture fronts passes only in the oriented test, as for the inn.
 - **Gate:** 4C stays paused. No Studio, publishing or merges.
+
+## 2r. Hunter Association acceptance and next building (2026-12-04)
+
+- **Decisions (director):**
+  1. Hunter Association M1 r1 **accepted as submitted**. Further visual revisions are cancelled.
+  2. **Budget:** 35,000 visual triangles approved for the Association (r1 uses about 32.0k). The 12k per-mesh limit is unchanged.
+  3. The entrance hood and sign overhangs are approved.
+  4. The west doorway and the existing interior are kept.
+  5. The reported interaction clearances are accepted, including the stand points and furniture fronts that pass only in the oriented test.
+  6. The Lantern Tower greybox keeps its **provisional** relocated position.
+  7. The accepted master is saved as a local checkpoint.
+  8. **Next building: Garrick's Blacksmith** (plot SMITH). Prepare the plot, quest, interior and architectural requirements for concept art. Reuse the approved textures and materials. Keep the village's architectural identity while giving the forge a distinct silhouette. **No construction** until the concept art is supplied and approved.
+- **Gate:** Studio and 4C stay paused. No publishing or merges.
+
+## 2s. Garrick's Blacksmith: concept-art brief r1 (2026-12-04)
+
+Prepared from the accepted master and the approved documents; no new gameplay values ([summary](MAP1_ENV_M0.md) §11).
+
+- **Plot:** 25 × 21, flat. The greybox is a 24 × 20 open-fronted hall facing its yard; the yard faces the merchant stall and the square. Only a village lane arrives, at the yard front; no other route or plot is close.
+- **Markers to preserve** (accepted 4A r3 and 4B):
+  - Garrick's reservation inside the open front, facing the yard;
+  - the MQ04 stand point in front of the service counter;
+  - SQ03b (crafting interaction) beside the anvil;
+  - SQ03a (iron) in the rear store;
+  - SQ02b (Tavin's package) in the yard;
+  - six class displays in a row in the yard: three active (longsword, bow, staff), three reserved and covered.
+  - The display row stands just beyond the plot line.
+- **Quests:**
+  - MQ04: Garrick issues the permanent starter equipment of the class chosen in the trial (§2p).
+  - SQ03, Honest Work: retrieve iron, prepare the forge, controlled crafting interaction.
+  - SQ02: one package at the forge.
+  - Garrick Holt is a former Guardian.
+- **Interior:** accessible ground-floor working hall (SQ03 needs it):
+  - service front with the counter;
+  - anvil;
+  - hearth with bellows and quench trough;
+  - iron store;
+  - display yard.
+  - Doorways or the open front are at least 5 × 9; swept armoured clearance applies. Any loft is decorative, with no stairs.
+- **Identity:** the village materials (fieldstone, half-timber, plaster, slate). Proposed distinct silhouette:
+  - low and broad (against the two-storey inn and Association);
+  - a massive fieldstone hearth and chimney as the dominant vertical;
+  - a wide open front;
+  - a lean-to over the displays;
+  - a ridge smoke vent.
+  - The environment plan direction is "open timber forge hall with a massive hearth and chimney, and a lean-to over the displays".
+- **Materials:** approved Evernight instances only.
+- **Open:**
+  - a lean-to over the displays would project beyond the plot (allowance or freestanding canopy);
+  - the forge budget class (35k or less proposed);
+  - U-20 crafting scope;
+  - no approved hot-metal, ember or leather material;
+  - Ranger and Mage starter weapons are gated;
+  - a decorative loft (yes or no).
 
 ## 3. World structure
 

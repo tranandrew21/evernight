@@ -208,7 +208,7 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 - The accepted master is checkpointed locally.
 - Next building: the Hunter Association, awaiting concept art.
 
-## 10. Hunter Association: M1 construction r1 in the master (submitted 2026-12-04)
+## 10. Hunter Association: M1 construction r1 in the master (accepted 2026-12-04)
 
 **Authority:** world spec §2q, built on the accepted inn master. The class trial is at the practice range (§2p), so the Association has no assessment chamber or training equipment.
 
@@ -232,4 +232,27 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 - Every regression check passes. The Lantern Tower move is the single allowed signature change.
 
 **Package (local):** design sheet, measurements and 29 renders (exterior neutral and morning, interior, orthographic, roof-off).
+
+**Acceptance (director, 2026-12-04; world spec §2r):**
+- accepted as submitted; 35k budget;
+- hood and sign overhangs approved;
+- west doorway and interior kept;
+- clearances accepted;
+- the Lantern Tower position is provisional;
+- the accepted master is checkpointed locally.
+
+## 11. Garrick's Blacksmith: concept-art brief r1 (2026-12-04)
+
+**Authority:** world spec §2r–§2s. Construction waits for approved concept art.
+
+| Item | Brief |
+|---|---|
+| Plot | 25 × 21, flat; open-fronted greybox hall 24 × 20 facing its yard; a lane arrives at the yard front |
+| Markers | Garrick behind the service counter facing the yard; MQ04 in front of the counter; SQ03b at the anvil; SQ03a in the rear store; SQ02b in the yard; six displays (three active, three covered) in the yard, just beyond the plot line |
+| Interior | Accessible ground-floor working hall: service front, anvil, hearth with bellows and quench trough, iron store; doorways at least 5 × 9; swept armoured clearance |
+| Identity | Village materials; distinct low, broad silhouette with a massive fieldstone hearth and chimney, a wide open front, a lean-to over the displays and a ridge smoke vent (proposal) |
+| Materials | Approved Evernight instances only; hot metal, ember and leather are gaps |
+| Open | Lean-to allowance beyond the plot; budget class; U-20 crafting scope; gated Ranger and Mage weapons; decorative loft |
+
+**Package (local):** brief and survey data.
 
