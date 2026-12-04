@@ -154,4 +154,32 @@ The previews are re-rendered if h6b or o24 change. No agent watched the videos i
 
 Hits 1–2 and all v2.0 assets are unchanged. Hit 3 costs 10 Beams, 1 Trail and 4 emitters per play. It still dissipates inside the recovery. No hitstop, shake or global bloom was used, because those need director or CombatDefs values. The director chose v2.1, so the current set is hits 1–2 from v2.0 and hit 3 from v2.1, and the finisher release glint is accepted for the light-finisher tier. The v2.0 open decisions are still open. Not integrated or uploaded.
 
+**SFX v3.0: anime sword slash, Foley-first (2026-12-04, awaiting director listening).** The director approved the "Anime SFX Skill Overhaul v3.0" for implementation: artistic quality over procedural complexity; royalty-free Foley and sample transformation where appropriate (earlier sword sounds were judged clunky, synthetic and lacking fluidity); one polished Opening Slash first, which becomes the permanent Swordsman audio reference, before the Reverse Slash, the Overhead Cleave or impacts.
+
+- **Sources:** four CC0 Foley packs (real katana, dagger, seax and sabre swings, draws and sheaths; wooden-stick swishes), downloaded with the director's explicit approval. Provenance, licences and hashes are recorded locally; the files stay local.
+- **Method (`evernight-sfx` v3.0):** decode and catalogue the takes; score them (SNR, envelope shape, clicks, resonances); check triage spectrograms; then transform each layer: spectral-gate denoise, filtering, varispeed, envelope reshaping, deflutter, per-layer level normalization, and each layer's peak placed on the blade's raw peak-speed time. A short synthetic diffusion tail follows. Nothing is used as recorded.
+- **Unchanged:** the approved B3 procedural whoosh (v2.1) stays as the fallback.
+- **Candidates on the Opening Slash r24b** (three variants each, original designs; "inspired" means character only):
+
+  | | Character | Build |
+  |---|---|---|
+  | A | Clean, fluid | Katana core with air and a soft sheen |
+  | B | Sharp, energetic, SAO-inspired | Fast dagger cut with a bright draw "shing" and a glint |
+  | C | Powerful, smooth, Solo Leveling-inspired | Katana slowed to about 0.76× with a second take, weight and dark diffusion; C v3 tames the falling blade whistle for comparison |
+
+- **Measurements:**
+  - every level peak −0.7 to +5.9 ms from the blade peak (inside one 60 fps frame);
+  - 0 clipped samples; sub-bass ≤ 1.2 %;
+  - brightness centre A 1.2–1.7 kHz, B 3.2–3.3 kHz, C 0.75–0.85 kHz (B3: 2.2 kHz).
+  - Auditions and videos are level-matched with the K-weighted estimate; LUFS is unmeasured (CPI-B15).
+- **Internal refinement:** three rounds, fixing stick-body dominance and flutter, a layer-edge click, source-level mismatch, a double hump and a whistle smeared into a hum.
+- **Review package:** a level-matched audition with B3 as reference; gameplay-camera videos with VFX v2.0 hit 1; three-quarter animation videos.
+- **Perception:** no agent listened to these files.
+- **Decisions requested:**
+  - A, B or C (or a combination) as the permanent reference;
+  - C's whistle;
+  - whether the Foley route replaces B3 as default;
+  - the CC0 source policy.
+- Not integrated or uploaded.
+
 Stop: Gate B.
