@@ -207,3 +207,29 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 - HD02 is left unresolved.
 - The accepted master is checkpointed locally.
 - Next building: the Hunter Association, awaiting concept art.
+
+## 10. Hunter Association: M1 construction r1 in the master (submitted 2026-12-04)
+
+**Authority:** world spec §2q, built on the accepted inn master. The class trial is at the practice range (§2p), so the Association has no assessment chamber or training equipment.
+
+| Item | r1 |
+|---|---|
+| Exterior | Fieldstone ground storey with dressed quoins, base course, oak lintels and stone sills. Half-timbered upper storey with braced panels and plaster infill. Leaded casements: open on the ground floor, curtained upstairs. Slate roof at 45° with closed wall heads, a central cross gable over the entrance, two curtained dormers and a fieldstone chimney with pots. |
+| Entrance | Front doorway 8 × 10.25 with double plank leaves folded against the facade. Gabled slate hood on braces, lanterns. West doorway 6 × 9.5 at the practice-range lane. |
+| Signage | Three Association banners (crossed-sword emblem) on the front; an iron-bracket shield sign with crossed swords; an interior banner behind the counter. No text. |
+| Ground floor | Registration counter between the MQ03 stand point and Seren's reservation, with ledger, forms and seal. Behind it: a writing desk, record cabinet and the hall fireplace. Quest noticeboard at the accepted noticeboard point. Three waiting benches, a conversation table, bookcases, and supply crates by the pickup point. Oak hall posts with arch braces, chandeliers and sconces. |
+| Upper floor | Decorative and closed: a boarded ceiling on joists, with curtains behind the windows. |
+| Materials | Approved-material instances, plus flat concept linen, herbs, preview flame and a concept blue for the banners (gap: no approved blue fabric). |
+
+**Clearance:**
+- The MQ03 approach is clear.
+- Seren's reservation touches only the floor.
+- Two accepted approach volumes, 1.7 from a wall, reach into it as they did into the greybox.
+- The armoured flood fill passes every target in the oriented test and the main route (front door, registration, west door) in the worst case.
+
+**Measures:**
+- About 32k visual tris, largest mesh about 6.4k; 38 collision boxes; LOD1 48 tris.
+- Every regression check passes. The Lantern Tower move is the single allowed signature change.
+
+**Package (local):** design sheet, measurements and 29 renders (exterior neutral and morning, interior, orthographic, roof-off).
+

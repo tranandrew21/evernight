@@ -603,6 +603,11 @@ The director accepted ENV-M0 and approved the standards: cottage budget 30k tris
 - **Director:** inn r1 accepted as submitted; the refinement pass is cancelled. Architecture, furnishings, seven guest rooms, four dormers, signage, overhangs, concept adaptations and clearances accepted. 45k-tri inn budget approved. HD02 left unresolved. Accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2o).
 - **Next:** the Hunter Association (Association outpost, MQ03). Construction waits for its concept art. 4C paused; no Studio.
 
+## Chapter 1 class trial revision; Hunter Association M1 r1 submitted (2026-12-04)
+- **Director:** the Aether Assessment becomes a practical class trial at the existing practice range under Aldren. Register with Seren, try Swordsman, Ranger and Mage, select a class; Garrick then issues the permanent starter equipment. No assessment chamber or machinery; map not expanded; marker IDs preserved (assignments proposed, pending director); quest mechanics not implemented (`design/MAP1_WORLD_SPEC.md` §2p).
+- **Main Development facts:** the class grant is permanent, so the trial needs a new session-only trial-class state (not built, needs authorization); only the Swordsman exists (Ranger and Mage, CGA-05, not started).
+- **Hunter Association M1 r1** submitted for review (§2q): built in the master from the concept sheet; ground floor accessible (registration counter, noticeboard, benches); upper floor decorative; west doorway to the practice-range lane; about 32k tris; regression all pass. Lantern Tower greybox moved clear at the director's request. Decisions: budget class, allowances, west doorway, tower move; gap: blue banner fabric.
+
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.
 

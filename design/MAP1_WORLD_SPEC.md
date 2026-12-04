@@ -33,7 +33,7 @@ Coordinates, internal place and asset IDs and local paths are kept out of this p
 | LD-6 | Launch class stations | **A.** Three active (Swordsman, Ranger, Mage) and three reserved |
 | LD-7 | MQ12 staging | **A.** Static fracture spaces built; mechanics deferred |
 | LD-8 | Story marker identity | **A.** All 55 existing R3 reservation IDs preserved |
-| U-01 | Class acquisition form | **B.** An immersive Aether assessment, then the player picks the class. The assessment must not randomly assign or restrict the choice among the three launch classes |
+| U-01 | Class acquisition form | **B.** An immersive Aether assessment, then the player picks the class (*assessment form superseded by §2p: practical class trial at the practice range*). The assessment must not randomly assign or restrict the choice among the three launch classes |
 | U-03 | MQ12 spaces | **A.** The existing R3 fracture spaces are built with documented placeholder dependencies |
 | U-04 | Nexus transfer | **A.** Departure and arrival contracts are reserved now; the transfer itself is implemented later |
 
@@ -309,6 +309,73 @@ All 55 story marker IDs, 32 construction reservations, correction logs, source c
   6. **Next building:** the **Hunter Association** (the Association outpost, MQ03 registration and Aether assessment). Construction waits for its concept art.
 - **Gate:** 4C stays paused. No Studio, publishing or merges.
 
+## 2p. Chapter 1 class progression revision: practical class trial (2026-12-04)
+
+- **Decision (director):** the Aether Assessment becomes a **practical class trial** at the existing outdoor practice range, supervised by Aldren.
+  - The player registers with Seren at the Hunter Association, goes to the practice range, temporarily tries Swordsman, Ranger and Mage combat, and selects a class.
+  - Garrick then issues the permanent starter equipment.
+  - No Aether Assessment chamber or magical assessment machinery is built in the Hunter Association.
+  - The existing training range and the approved combat design are reused. The map is not expanded.
+  - Existing quest marker IDs are preserved wherever possible, and their assignments are reconciled with Main Development.
+  - Quest mechanics are **not** implemented yet.
+- **Supersedes in part:** U-01 B (the assessment form) and GBX3-D06 (the assessment placeholder inside the outpost). LD-5 stays: class acquisition still belongs to MQ03, which now spans registration, trial and selection. U-01's rule stands: the trial never assigns or restricts the choice.
+- **Marker reconciliation** (**proposed, pending director**; no new IDs, no quest renumbering). Main Development reviewed it on 2026-12-04: no code objection to keeping the IDs and the trial inside MQ03; the engineering notes are below; no decision recorded by Main Development.
+
+| Step | Location | Existing IDs used | Change |
+|---|---|---|---|
+| MQ03 registration | Hunter Association ground hall | `MQ03`, `C1_HOOK_MQ03`, `C1_NPC_Seren_A1_Outpost` | Unchanged |
+| MQ03 class trial | Practice range | `C1_NPC_Aldren`; the Swordsman, Ranger and Mage station reservations; the evaluation ring | Aldren's quest list gains CH01-MQ03 in a later 4B data revision (not applied) |
+| MQ03 class selection | Practice range, with Aldren | As above | The one-time server class grant fires at selection |
+| MQ04 permanent equipment | Forge | `MQ04`, `C1_HOOK_MQ04`, `C1_NPC_Garrick`, the three active displays | Unchanged; Garrick issues the chosen class's starter equipment |
+| MQ05 practice | Practice range | `MQ05`, `C1_HOOK_MQ05`, `C1_NPC_Aldren`, the same stations | Unchanged; practice with the chosen class |
+| Retired | Hunter Association | GBX-03 greybox placeholder `MQ03_AetherInstrument` (never in the 4B export) | Hidden in place and tagged as superseded |
+
+- **Main Development engineering notes (2026-12-04, facts only):**
+  - The existing one-time server class grant is permanent and persisted. It refuses a second class, so it **cannot** carry the trial.
+  - The trial needs a separate **session-only trial-class state**: server-held, never persisted, cleared on leaving the trial or disconnecting. Ability gating would read it, and the trial weapon would be a temporary loan outside the inventory. The class grant then fires once, at the selection step.
+  - This trial state is **new engineering work, not built**, and needs director authorization.
+  - Only the Swordsman is implemented. Ranger and Mage (CGA-05) are not started, so a three-class trial cannot run until they exist.
+  - No code references an assessment, the instrument, Seren, Aldren or Garrick. Chapter 1 marker records in the build carry positions only, with no behaviour.
+- **Open (director):**
+  - authorization of the trial-class state;
+  - confirmation of the marker assignments;
+  - final objective and dialogue wording (narrative revision).
+
+## 2q. Hunter Association M1 construction in the master (2026-12-04)
+
+- **Decision (director):** build the Hunter Association directly in the Map 1 Blender master, with the Association concept sheet as the architectural reference.
+  - Keep the two-storey exterior, a prominent entrance, the stone foundation, timber framing, slate roof and Association banners.
+  - New geometry only; approved Evernight textures.
+  - Only the ground floor is accessible: Seren's registration counter, the quest noticeboard, waiting benches and furnishings.
+  - The upper floor is decorative and closed. No upstairs rooms, furniture or staircase.
+  - No Aether Assessment chamber and no training equipment (§2p: the class trial takes place at the practice range).
+  - The plot, surrounding routes and gameplay markers are preserved. Armoured R15 clearance and the optimisation standards apply.
+- **Outcome:** r1 submitted for visual review ([summary](MAP1_ENV_M0.md) §10).
+  - Fieldstone ground storey with quoins.
+  - Half-timbered upper storey with leaded, curtained windows.
+  - Slate roof at 45° with a central cross gable over the entrance, two dormers and a fieldstone chimney.
+  - Gabled entrance hood on braces; double plank doors.
+  - Association banners and an iron-bracket shield sign with crossed swords.
+  - A second doorway on the west gable, where the lane from the practice range ends.
+  - About 32.0k visual tris (largest mesh about 6.4k; none over 12k). Every regression check passes. The greybox outpost and its GBX-03 interior placeholders are hidden in place, not deleted; the assessment placeholder is retired.
+- **Director review corrections before submission (2026-12-04):**
+  - The Lantern Tower greybox massing is moved away from the Association's east wall onto clear ground, clear of routes, plots, markers and structures. It is still greybox; its final position belongs to the tower's own building pass.
+  - The shield sign's emblem is redrawn as crossed swords centred on the shield.
+  - The central banner is shortened so that it clears the cross-gable roof and the entrance hood.
+- **Adaptations from the concept:**
+  - an entrance hood on braces replaces the projecting porch on posts, because the street lane ends at the facade;
+  - no side verandas (the plot leaves no room);
+  - the noticeboard is inside, at the accepted quest-noticeboard point;
+  - an added west doorway faces the practice-range lane.
+- **Decisions requested:**
+  - a budget class for this building (about 32k used; the inn's 45k was approved for the inn only);
+  - the entrance hood and sign projection allowances;
+  - the west doorway;
+  - the Lantern Tower relocation.
+  - Gap: the concept's blue banner fabric has no approved Evernight material, so a flat concept blue is used.
+  - Worst-case armoured clearance at two accepted stand points and at the furniture fronts passes only in the oriented test, as for the inn.
+- **Gate:** 4C stays paused. No Studio, publishing or merges.
+
 ## 3. World structure
 
 | Region | Name | Role |
@@ -332,13 +399,13 @@ All 55 story marker IDs, 32 construction reservations, correction logs, source c
 
 ## 4. Chapter 1 quest-world requirements (revision for the approved direction)
 
-The narrative baseline v1.0 (`index.html` → `section#story`) is **preserved unchanged**. This section records how the approved direction changes the *spatial* requirements only.
+The narrative baseline v1.0 (`index.html` → `section#story`) is preserved, except for the MQ03–MQ05 class progression the director revised on 2026-12-04 (§2p). This section records the *spatial* requirements.
 
 | Quest | Original objective (v1.0) | Approved spatial direction | Pending |
 |---|---|---|---|
-| MQ03 The Hunter's Oath | Register, confirm existing class, verify Aether signature, receive credentials | **Class acquisition at registration:** an immersive Aether assessment at the instrument, then the player **chooses** Swordsman, Ranger or Mage. The assessment never assigns or restricts the choice. Space: registration desk, assessment instrument, player interaction area, Seren's position, cinematic and camera clearance | **Detailed quest contract: pending Main Development** (quest framework #57; class grant). Final objective wording is a narrative revision for the director |
-| MQ04 A Hunter's First Weapon | Collect and equip the approved class weapon | The forge provides **three active weapon displays** (longsword, bow, staff) and three inactive reservations. The player collects the weapon of the class chosen in MQ03 | Ranger and Mage starter weapons follow their own asset gates |
-| MQ05 The Weight of a Weapon | Practice class attacks, defence, movement and recovery | Training grounds provide **melee, ranged and magic** practice spaces. Reserved stations stay simple placeholders that need no new equipment | Space dimensions checked against COMBAT-001 Rev 2.1 |
+| MQ03 The Hunter's Oath | Register, confirm existing class, verify Aether signature, receive credentials | **Revised (§2p):** register with Seren at the Hunter Association (registration counter, noticeboard, waiting area; no assessment chamber or machinery). Then a **practical class trial** at the existing practice range under Aldren: the player temporarily tries Swordsman, Ranger and Mage and **chooses** a class. The trial never assigns or restricts the choice | Quest contract and trial loadouts: Main Development; marker assignments proposed, pending director; session-only trial-class state (new, not built) needs director authorization; Ranger and Mage not yet implemented; objective and dialogue wording: director |
+| MQ04 A Hunter's First Weapon | Collect and equip the approved class weapon | The forge provides **three active weapon displays** (longsword, bow, staff) and three inactive reservations. Garrick issues the **permanent** starter equipment of the class chosen in the MQ03 trial | Ranger and Mage starter weapons follow their own asset gates |
+| MQ05 The Weight of a Weapon | Practice class attacks, defence, movement and recovery | The same training range (melee, ranged and magic stations) also hosts the MQ03 class trial; MQ05 practises the chosen class. Reserved stations stay simple placeholders that need no new equipment | Space dimensions checked against COMBAT-001 Rev 2.1 |
 | MQ12 The Unwritten | Navigate Remembrance, Erasure and Displacement; enter the emergency passage; confirm Nexus arrival | Static spaces: crisis arena, echo and hazard reservations, emergency passage, **Nexus departure point**. The arrival point is reserved through a contract with Nexus Development | Mechanics, System manifestation and transfer: documented placeholder dependencies |
 
 All other quests keep the R3 quest-world mapping summarized in the GBX-01 audit.
