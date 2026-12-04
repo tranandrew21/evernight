@@ -113,7 +113,7 @@ Defects found and fixed while testing: occupancy used bounding boxes (a walkable
 2. **The client may move its own character horizontally out of an enemy's replicated body** (never up). This is the owner-side half of body blocking now that physics no longer blocks; the server never moves the player.
 3. **Latency compensation:** the dash watch's expected timeline is shifted by the player's measured RTT, capped at 0.3 s (engineering margin; above that, a fast client is corrected conservatively).
 4. **BR-09 not run** (second client). **#86 stays open** until the director reviews; the fix is not independently verified.
-5. Blade Rush remains blocked; activation needs a director decision.
+5. Blade Rush remains blocked in r6. **Superseded:** the director approved activation on 2026-12-04 (review of PR #127); implemented in r7 v343 / `f7c3ffd0` (`design/CGA04_BLADE_RUSH_ACTIVATION.md`).
 
 ## 8. Script manifest (EVN-CGA04-b01 r6, v340)
 
