@@ -103,7 +103,7 @@ Rev 1.4 stays locked as the blocky-head checkpoint. Export, the UV clean-up pass
     - The revised handoff adds the two replaced MeshParts, the Rev 1.6 texture maps, and the Chest-owned lower-torso belt band, which Development must implement for the 360° belt in game.
     - Import, upload and registration are not authorized.
 ## Director decision — UI development hold (2026-12-03)
-- **ARM-001 Rev 1.7 Valorbound Helmet: Stage A Director-approved 2026-12-04; Stage B geometry submitted for Director review 2026-12-04 (implementer-reported).**
+- **ARM-001 Rev 1.7 Valorbound Helmet: Stage A Director-approved 2026-12-04; Stage B geometry Director-approved as is 2026-12-04.** The concept differences are kept; D-R17-01 / D-R17-02 are deferred to production animation; Stage C (materials) is not yet authorized.
   - **Stage A decisions** (all as recommended):
     - D1 hybrid crown;
     - D2 rim 4.50 with a flare of at most 0.06;
@@ -117,7 +117,7 @@ Rev 1.4 stays locked as the blocky-head checkpoint. Export, the UV clean-up pass
     - clearance 0.031 (r2 head) and 0.029 (live head); eyes and mouth 100 % visible in five views;
     - core poses clean; head motion equal to Rev 1.6 or better (look-up +0.005);
     - set total 5,364 triangles.
-  - **Proposed deferrals:** D-R17-01 (overhead arms vs fins and band) and D-R17-02.
+  - **Deferred (Director):** D-R17-01 (overhead arms vs fins and band) and D-R17-02.
   - No UVs, materials, export, Studio, upload or integration.
 - **Stage A record (2026-12-04):** A Director-directed helmet redesign from a concept sheet (the concept is kept locally, not in this public repository).
   - Separate revision; Rev 1.6 and its package stay approved and current, hash-baselined.

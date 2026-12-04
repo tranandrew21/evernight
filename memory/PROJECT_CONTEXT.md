@@ -710,6 +710,13 @@ Director directive (2026-12-04): begin production of the Valorbound Helmet (an A
   - flat fins.
 - Stages C and D need authorization.
 
+**Director decision (2026-12-04): "Approve as is."**
+- The Stage B geometry is approved.
+- The concept differences are kept.
+- D-R17-01 and D-R17-02 are deferred to production animation.
+- Stage C (UVs, materials, atlas) is not yet authorized.
+- The Rev 1.6 helmet stays the approved, shipping-ready helmet until a Rev 1.7 package is approved.
+
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.
 
