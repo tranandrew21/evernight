@@ -17,7 +17,7 @@ Coordinates, internal place and asset IDs and local paths are kept out of this p
 | GBX-01 documentation audit | **Accepted** by the director 2026-12-03 as a completed documentation audit. Not an independent technical validation of the existing Studio world |
 | GBX-02 layout decisions | **Approved** 2026-12-03 (§2). Technical preflight complete: read-only extraction of the existing Studio world data, no live-world change |
 | GBX-03 master world greybox | Stage A r2 **accepted** by the director 2026-12-03 as the **functional Blender greybox baseline**, subject to downstream technical validation gates (§2b). Not a Roblox runtime pass. Nexus arrival stays provisional ([summary](MAP1_GBX03_STAGE_A.md)) |
-| GBX-04 gameplay-marker integration | **Planning only** authorized 2026-12-03. Plan submitted for director review ([plan](MAP1_GBX04_PLAN.md)); implementation not authorized |
+| GBX-04 gameplay-marker integration | Plan reviewed. **Stage 4A** (Blender and data) authorized 2026-12-03 (§2c). **Stage 4A r1 submitted** for director review ([summary](MAP1_GBX04_STAGE_4A.md)); not accepted. Stages 4B and 4C not authorized |
 | GBX-05 runtime validation | Not authorized |
 
 ## 2. Director decisions (2026-12-03)
@@ -66,6 +66,20 @@ r2 is accepted as the functional Blender greybox baseline, subject to downstream
 | GBX3-A7 | The Nexus arrival marker, position and facing stay **provisional** until Nexus Development supplies a separately approved arrival contract |
 
 GBX-04 is authorized for **planning only**: no Blender or Studio change, quest logic, production asset import or export, Nexus change or GBX-05 work.
+
+## 2c. Director decisions on the GBX-04 plan (2026-12-03)
+
+| ID | Decision |
+|---|---|
+| G4-D01 | Stage 4A is authorized for Blender and data only |
+| G4-D02 | Bounded hidden-chest and merchant-interaction corrections are approved, with immutable IDs and change logs |
+| G4-D03 | Indoor floor seating on the approved floor reference is approved, with minimal horizontal movement where required |
+| G4-D04 | NPC reservations are approved conditionally. The existing MQ05 Instructor marker represents Aldren Vale. Seren's locations are state-specific appearances of one NPC. The noticeboard is an interactable object |
+| G4-D05 | Placeholder encounter reservations are approved. Sourced Thornwolf values are used, and territory placement is validated against approach routes, overlaps and chokepoints. Unsourced Mossling, E4 and composition fields stay null |
+| G4-D06 | The existing availability rules are approved. MQ11b closes physical access to Map 1 side content. Discoveries and rewards are not permanently deleted or forfeited. The hidden chest follows Map 1 accessibility; repeat-loot behaviour is unresolved |
+| G4-D07 | The village export unit owns the training lane. The distant target's seat area is levelled |
+
+Stage 4A r1 was submitted 2026-12-03 ([summary](MAP1_GBX04_STAGE_4A.md)). Stages 4B and 4C, Studio and Nexus changes, quest implementation, production export and final environment production are not authorized.
 
 ## 3. World structure
 

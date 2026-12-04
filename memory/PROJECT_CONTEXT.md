@@ -506,3 +506,11 @@ The director accepted Map 1 GBX-03 Stage A r2 as the functional Blender greybox 
 - the Nexus arrival stays provisional.
 
 GBX-04 was authorized for planning only. The plan (`design/MAP1_GBX04_PLAN.md`) is submitted for director review (G4-D01–D07). PRs #110, #111 and #113 remain unmerged.
+
+## GBX-04 Stage 4A r1 submitted (2026-12-03)
+The director decided the GBX-04 plan (G4-D01–D07, `design/MAP1_WORLD_SPEC.md` §2c) and authorized Stage 4A for Blender and data only. Stage 4A r1 is submitted for review, **not accepted** (`design/MAP1_GBX04_STAGE_4A.md`):
+- marker registry v2: 55 IDs preserved, 13 logged corrections (hidden chest, merchant point, 11 indoor floor seats);
+- 32 construction reservations preserved; region, export-unit, lighting and availability metadata;
+- NPC reservations, hook records without logic, and placeholder encounters; unsourced values null;
+- the coordinate-transform contract MAP1-XFORM-1.0.
+Findings DR-14–DR-18: the E3 clearing fits Cleric reach only, correcting the r2 claim; the SQ02b correction needs authorization. Blender and data validation only. Stages 4B and 4C, Studio and Nexus are not authorized. The Stage 4A PR is stacked on #113; nothing is merged.

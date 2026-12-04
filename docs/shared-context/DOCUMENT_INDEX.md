@@ -94,7 +94,8 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Map 1 GBX-01 audit summary | `design/MAP1_GBX01_AUDIT.md` | **Accepted** 2026-12-03 as a documentation audit (full technical report local) |
 | Map 1 GBX-02 layout decision package | `design/MAP1_GBX02_DECISION_PACKAGE.md` | Options record; decisions **approved** (see world specification) |
 | Map 1 GBX-03 Stage A master greybox summary | `design/MAP1_GBX03_STAGE_A.md` | **r2 accepted** 2026-12-03 as the functional greybox baseline (GBX3-A1–A7; Blender project, renders and full report local) |
-| Map 1 GBX-04 gameplay-marker integration plan | `design/MAP1_GBX04_PLAN.md` | **Plan submitted for director review** 2026-12-03; planning only (full plan local) |
+| Map 1 GBX-04 gameplay-marker integration plan | `design/MAP1_GBX04_PLAN.md` | Plan **decided** 2026-12-03 (G4-D01–D07, world spec §2c; full plan local) |
+| Map 1 GBX-04 Stage 4A summary | `design/MAP1_GBX04_STAGE_4A.md` | **Stage 4A r1 submitted** for director review 2026-12-03; not accepted (full report, data and renders local) |
 | Asset Design Studio and asset bible | `index.html` → `section#gallery` | Draft specifications |
 | Animation Design Studio | `index.html` → `section#animations` | Draft |
 | Village Batch 001 modular contract and asset IDs | Local only (`MISSING_DOCUMENTATION.md` §C) | Released and approved; not in GitHub |
