@@ -676,3 +676,6 @@ Director: approve CGA-04 r8 (v350 / `c5f76440`) as the **conditional** Swordsman
 
 ## CGA-06 design approved (2026-12-04)
 Director: "Approve as proposed" for EVN-ECO-001 r1, i.e. decisions D1–D11 as recommended. Implementation is authorized in stages E1–E4, each ending in a saved checkpoint and a review PR. Gathering nodes stay out (D8, CGA-09). **Christmas scope (D10): Dec 23–24 is a private Swordsman-only Alpha target; the three-class public Alpha moves to January** after CGA-05 is authorized. Approved values moved into `docs/game-balance-studio/evernight-balance.json` v0.2.0 (`directorAuthorizedDevelopmentBaselines.economy`, D11), with invariants checked by `automation/check-economy-dataset.js`.
+
+## CGA-06 E1 checkpoint (2026-12-04)
+EVN-CGA06-b01 e1, Studio v355, fingerprint `de864070`, 170 scripts: composite transactions (`Lib.Transaction`), seeded loot rules (`Lib.LootOps`, `Lib.EconomyData`, `Shared.EconomyConfig`), `Services.LootService` (personal kill rewards; F1 fixed, EnemyService no longer pays gold directly), Reclaim pouch, CON-HP-001 / CON-MP-001 / MAT-001..006. EconomyTests 36/36, EconomyLiveTests 18/18, regression 754/754 (implementer-reported). Record: `design/CGA06_E1_CHECKPOINT.md`. Next: E2 merchants.
