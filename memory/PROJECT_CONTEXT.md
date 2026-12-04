@@ -594,3 +594,12 @@ Main Development submitted **EVN-CGA04-b01 r3 / v312 / `8fe2b460`** (156 scripts
 - **Tests:** SwordsmanTests 30 / 30; regression 552 / 553 (C2-07b, #86 open).
 - **Records:** `design/CGA04_SWORDSMAN_REFERENCE_CLASS.md` (decisions SWD-D1–D10, placeholder registry, handoffs) and `design/CHAPTER1_DEPENDENCY_INVENTORY.md` (planning only).
 - **Pending; implementer-reported.** No uploads, merges or publishing. Ranger and Mage not started.
+
+## CGA-04 r3 director decision and Swordsman design reconciliation (2026-12-04)
+Director decision: r3 **EVN-CGA04-b01 r3 / v312 / `8fe2b460` is conditionally accepted as the working Swordsman ability-system development checkpoint**. It is not class completion, ability approval, production readiness or merge authorization. r2 v308 / `05f17ea0` stays the recovery checkpoint.
+
+Assignment: design reconciliation only (no Studio edits, uploads, merges, publishing or Chapter 1 implementation).
+- Main Development submitted **EVN-SWD-ABL-001 r1, the proposed Swordsman Ability Design Specification** (`design/SWD_ABILITY_DESIGN_SPEC_PROPOSAL.md`) for director review. Every value in it is tagged approved [A], development assumption [DA], proposal [P] or unresolved [U]; **no proposal is approved**.
+- Covers SWD-D1–D10: the five abilities, passive pool, branches and tree, Resolve generation, learn order, cooldown persistence, Awakening deferral, and starter equipment against MQ03 / MQ04.
+- Sequencing conflicts flagged, no item grants changed (C1–C7; notably C3, level 3 versus the MQ05 training, and C4, ultimate at level 15).
+- VFX: the itemized decisions D01–D09 were not located; the located VFX records are applied and the director is asked for the source (VFX-R1). This is not a claim that the VFX design was never completed.

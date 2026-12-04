@@ -67,7 +67,10 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 ## Pending approval
 
-**EVN-CGA04-b01 r3: CGA-04 Swordsman reference class.** **Submitted for director review (2026-12-04). Pending.** Implementer-reported, not independently verified. v312 / `8fe2b460` (156 scripts; switches off; not published; **no uploads**). Recovery: r2 v308 / `05f17ea0`. Record: `design/CGA04_SWORDSMAN_REFERENCE_CLASS.md`.
+**EVN-CGA04-b01 r3: CGA-04 Swordsman reference class.** **Conditionally director-accepted (2026-12-04) as the working Swordsman ability-system development checkpoint; not class completion, ability approval, production readiness or merge authorization.** r2 v308 / `05f17ea0` is preserved as the recovery checkpoint.
+- **Design reconciliation (no Studio edits):** the proposed Swordsman Ability Design Specification EVN-SWD-ABL-001 r1 (`design/SWD_ABILITY_DESIGN_SPEC_PROPOSAL.md`) covers SWD-D1–D10 and is **submitted for director review; nothing in it is approved**. It records that the itemized VFX decisions D01–D09 were not located in the repository, issues, branches or vault and asks the director for the source (VFX-R1); the located VFX records (COM-D10-B, VFX-D01-C, issue #20 Arcane Crescent style) are applied.
+
+r3 as submitted: Implementer-reported, not independently verified. v312 / `8fe2b460` (156 scripts; switches off; not published; **no uploads**). Recovery: r2 v308 / `05f17ea0`. Record: `design/CGA04_SWORDSMAN_REFERENCE_CLASS.md`.
 - **Ability system on the shared engine:** `Combat.AbilityDefs` (data), `Services.AbilityService` (rules), CombatService intent `"Ability"` (same validate → commit → phases → swept strike → replicate pipeline), live HUD Abilities provider (keys 1–4, R), placeholder VFX, `Ability.Cast` placeholder audio.
 - **Bible values only:** Swordsman kit ids (Piercing Fang, Crescent Edge, Blade Rush, Swordmaster's Focus, Astral Severance), unlocks 3 / 5 / 8 / 12 / ultimate 15, Astral Severance 75 s + full Resolve, Resolve 5, longsword only, zero offensive stamina.
 - **Signature-ability and ultimate effects are unspecified:** the server refuses them (`unspecified`) and the HUD shows "specification pending". The pipeline is proven with Studio-only fixtures. Assumption: class level = character level.
