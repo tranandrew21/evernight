@@ -640,6 +640,40 @@ Director authorization (2026-12-03): run the final package verification and writ
 
 **Director approval (2026-12-03):** the final verification and the revised CGA-04 handoff are approved. ARM-001 Rev 1.6 (Stage D Rev 1.6 package) is asset-ready and not integrated; import, upload, registration and integration each still need authorization.
 
+## ARM-001 Rev 1.7 Valorbound Helmet — Stage A plan submitted for Director approval (2026-12-04)
+
+Director directive (2026-12-04): begin production of the Valorbound Helmet (an ARM-001 helmet redesign) from the Director's concept sheet.
+- Official rounded-head R15 rig.
+- Match the concept's geometry, curvature, proportions and materials.
+- Complete side, rear and interior coverage, with no floating geometry or excessive gaps.
+- Preserve facial visibility and neck articulation.
+- At most 1,200 triangles.
+- Preserve approved assets in a separate revision.
+- Helmet only. Stage A planning, then stop before modelling.
+
+**Stage A (implementer-reported):**
+- **Revision:** Rev 1.7 folder created. The concept is kept locally (public repository: not copied). Rev 1.6 sources and the Rev 1.6 package are hash-baselined and unchanged. Stage A measurements used a read-only background Blender process; another workstream's open Blender file was not touched.
+- **Concept components:**
+  - dome with a broad crest ridge;
+  - raised brow band with gold trim;
+  - gold V crest whose point descends between the eyes and whose arms become forward temple fins;
+  - rectangular cheek guards to about chin level;
+  - continuous side and rear wall;
+  - flared rear neck guard;
+  - leather interior.
+  The sheet's cloth neck interface is the existing Chest scarf.
+- **Decisions requested:**
+  - **D1:** the r2 head leaves only about 0.26 studs from the eye top to the head top, where the concept's band + dome need about 0.6. Recommended hybrid: front, sides and back hug at 0.03; only the crown is lifted about 0.12.
+  - **D2:** the chest pieces reach z 4.45–4.49 around the neck, so the rear neck guard stays at or above 4.50 with a limited flare. True below-head neck coverage would collide at rest.
+  - **D3:** gold trim (concept) vs the approved silver set trim on a Common starter item (EQP-09 restraint awaiting confirmation).
+  - **D4:** the "Valorbound" name is not in the canonical documents; the item id stays ARM-001_HELMET.
+  - **D5:** material IDs as separate face regions in one atlas, under one SurfaceAppearance.
+  - **D6:** keep the approved set steel tone or use the concept's darker steel.
+  - **D7:** about 1,000 triangles planned (the concept notes 600–900; cap 1,200).
+- **Construction rule:** every plate seated on the shell, with no offset gap (EVN-EQP-STD-002).
+- **Gates:** clearance ≥ 0.020 (target 0.030), 0 inside; eyes and mouth 100 % visible; manifold; core poses with no helmet contact; head motion no worse than Rev 1.6, or reported; concept-view and T-pose renders.
+- **Stopped for Director approval** before modelling. No Studio, upload or integration.
+
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.
 

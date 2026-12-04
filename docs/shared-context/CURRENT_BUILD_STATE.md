@@ -103,6 +103,19 @@ Rev 1.4 stays locked as the blocky-head checkpoint. Export, the UV clean-up pass
     - The revised handoff adds the two replaced MeshParts, the Rev 1.6 texture maps, and the Chest-owned lower-torso belt band, which Development must implement for the 360° belt in game.
     - Import, upload and registration are not authorized.
 ## Director decision — UI development hold (2026-12-03)
+- **ARM-001 Rev 1.7 Valorbound Helmet (2026-12-04; implementer-reported): Stage A plan submitted for Director approval.** A Director-directed helmet redesign from a concept sheet (the concept is kept locally, not in this public repository).
+  - Separate revision; Rev 1.6 and its package stay approved and current, hash-baselined.
+  - The runtime is reported to use Rev 1.5 (CGA-04 r1, conditionally accepted).
+  - Findings that need Director decisions:
+    - only about 0.26 studs between the eye top and the head top, against about 0.6 for the concept's brow band and dome (recommended: front, sides and back hug the head; only the crown is lifted);
+    - the chest pieces reach z 4.45–4.49 around the neck, so the rear neck guard stays at or above 4.50 with a limited flare;
+    - gold vs the set's silver trim on a Common item;
+    - the "Valorbound" name;
+    - material regions in one atlas;
+    - the steel tone;
+    - about 1,000 triangles (cap 1,200).
+  - No modelling, Studio, upload or integration.
+
 
 The director accepted **EVN-UID2-b01 r3 / v296 / `9d5eba38`** as the **working System Menu development baseline** and paused further UI development to prioritize core gameplay. This is **not** UI-D Rev 2.0 Checkpoint 1 and **not** Production Ready.
 
