@@ -272,3 +272,16 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 
 **Acceptance (director, 2026-12-04; world spec §2u):** accepted with two corrections, applied: platform foundation edges in the fieldstone wall material (paving on top only); forge roof, trim and tie beam cut around the chimney (no overlap). About 10.3k triangles; regression passes; accepted master checkpointed locally.
 
+## 13. Merchant Stall and Watchtower: M1 construction r1 in the master (submitted 2026-12-04)
+
+**Authority:** world spec §2v. Both built together from the accepted Garrick's Blacksmith master, with the supplied concept sheets as production references.
+
+| Item | Merchant Stall r1 | Watchtower r1 |
+|---|---|---|
+| Layout | Covered wagon at the rear of the plot; open stall bay under a blue canopy in front, with the counter facing the customer | Octagonal stone base, timber-framed section, open lookout platform, octagonal slate roof; lean-to on one side |
+| Interaction | Tavin, SQ02c, MQ02b and MQ02c2 volumes clear; swept armoured reach to all three hooks | Inaccessible interior; no markers nearby; ground-level elements more than 3 from the routes |
+| Budget | About 6.2k visual triangles in 28 objects; largest mesh under 1k; box collision; LOD1 | About 7.0k visual triangles in 30 objects; largest mesh about 3k; octagonal collision; LOD1 |
+| Materials | Existing Map 1 material instances (no new instance set or texture); canvas, rope, leather and brass are gaps | Same |
+| Regression | All checks pass | All checks pass |
+
+**Package (local):** design sheet, measurements and review renders (all sides, aerial, orthographic elevations and plans, R15-scale views, close-ups).

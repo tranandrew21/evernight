@@ -456,6 +456,26 @@ Prepared from the accepted master and the approved documents; no new gameplay va
 
 Result: about 10.3k triangles; full regression passes; accepted master checkpointed locally. The next building awaits director direction. Studio and 4C remain paused.
 
+## 2v. Merchant Stall and Watchtower: M1 construction r1 submitted (2026-12-04)
+
+**Director, 2026-12-04:** build the Merchant Stall and the Watchtower directly into the Map 1 Blender master with the supplied concept sheets as production references. **Merchant Stall:** compact open-air timber construction with a covered canopy, counter, shelving, crates, barrels and displays; Tavin's placement and the quest interactions preserved; the customer approach clear; simple geometry and minimal triangles. **Watchtower:** octagonal stone foundation, timber-framed upper section, covered lookout platform, railings, slate roof, banners and side awning; interior inaccessible, with no stairs or concealed geometry; the approved placement and surrounding paths preserved. Reuse approved materials and assets; match the completed buildings. **Both submitted together for visual approval.** Studio integration and 4C are not started.
+
+| Item | Merchant Stall r1 | Watchtower r1 |
+|---|---|---|
+| Form | Covered merchant wagon (plank body on an oak frame, curved slate roof, four spoked wheels, shafts) with an open stall bay under a blue scalloped canopy on oak posts | Octagonal fieldstone base with a closed arched door and arrow slits; half-timbered octagonal upper section; open lookout platform with railings under a 45° octagonal slate roof with an iron finial; slate lean-to on one side |
+| Dressing | Counter with a crossed-swords cloth, wall shelves and a standing unit of goods, side table, crates, barrels, sacks, two lanterns, hanging crossed-swords banner (no text) | Tower-emblem banner (no text), two lanterns, barrels, a crate and a spear rack under the lean-to, boulders at the foot |
+| Gameplay | Tavin's NPC reservation, the SQ02c customer volume and the MQ02b and MQ02c2 hooks unchanged and clear of geometry; customer approach open across the counter (no post in front); SQ02c, MQ02b and MQ02c2 reachable with swept armoured clearance | Interior inaccessible (closed door, solid shell, no stairs); no marker or hook nearby; the nearest ground-level element is more than 3 from the lanes; the roof eave overhangs high above |
+| Budget | About 6.2k visual triangles (concept 7–10k; kept low per the brief); box collision; LOD1 | About 7.0k visual triangles (concept 12–16k; no stairs, interior or hidden geometry); octagonal collision; LOD1 |
+| Placement | Inside the MERCHANT plot | The Lantern Tower greybox's current position, which remains provisional (§2r) |
+
+**Shared:**
+- **Materials:** existing Map 1 instances of approved Evernight materials and existing concept materials; no new textures. Gaps: awning canvas (the concept-banner blue is a placeholder), rope, leather, brass.
+- **Greyboxes:** both shells are hidden in place, not deleted.
+- **Review:** checked from all sides before submission. Fixed: a canopy post in front of the counter; beams through the canvas; valances above the canopy; broken slate rows on the curved roof; mixed plank direction on the deck edge.
+- **Regression:** full Blender regression passes.
+
+**Open:** visual approval of both; the watchtower position stays provisional; both are below the concept-sheet triangle targets by design; material gaps. Studio and 4C remain paused. Design sheet, measurements and renders are local.
+
 ## 3. World structure
 
 | Region | Name | Role |
