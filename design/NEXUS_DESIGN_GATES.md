@@ -207,3 +207,7 @@ D01–D10 approved. D10 reconciled baseline at 27e7082 accepted; operational ele
 ## Director decision — D10
 
 Director approves reconciled NEX-D10 and defers operational elevators until after initial release. Preserve step-free routes and all production dependencies, including NEX-C01 recovery or approved replacement, camera validation, provisional performance budgets and GOV-04. NEX-C02 Central Plaza concept development only is authorized. No merge, Stage B, export or Studio authorization.
+
+## Director authorization — B01 scoped GOV-04 exception
+
+NEX-C02 Central Plaza visual reference approved (PR #108 comment 7399871292). Sequential area-by-area concept and implementation review replaces advance approval of all district concepts. Director grants conditional GOV-04 exception solely for NEX-001 Stage B01 Central Plaza and Axis Blender architecture. Before geometry edits, recover and verify original NEX-C01 or obtain explicit Director approval of a replacement; if unavailable stop at reference recovery and report. Preserve Stage A r4 checkpoint, approved dimensions, step-free network, deferred elevators, 49 runtime camera checks, provisional budgets, unresolved lore and all other dependencies. No other districts, Stage C, export, Studio, merge or publication. Submit B01 evidence and stop for Director acceptance. All earlier blanket Stage B holds remain in effect outside this exception.
