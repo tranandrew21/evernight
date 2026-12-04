@@ -1,7 +1,7 @@
 # EVN-SWD-ABL-001: Swordsman Ability Design Specification (r2)
 
 **Status:** **r2, director-accepted (2026-12-04) as the development implementation baseline**, with every numerical value treated as an initial PvE tuning value subject to later balancing. Approved requirements and deferred items are preserved as written. Implementation: CGA-04 Batch 1 (EVN-CGA04-b01 r4, `design/CGA04_BATCH1_SWORDSMAN_ABILITIES.md`, pending director review). Blade Rush stays blocked until #86 is resolved and BR-01–BR-13 pass. History: r1 direction accepted for refinement; r2 applied the twelve Director Review r1 amendments.
-> **Director decision 2026-12-04: universal Mana Points (MP) replace Resolve.** The resource rules in this r2 baseline are **superseded in direction** by the Universal Mana System. Its specification, EVN-MP-001 r1 (`design/UNIVERSAL_MANA_SYSTEM_SPEC_PROPOSAL.md`), is **pending director review**. Until it is approved and implemented, the build (v319) still runs Resolve. Affected here: §3 cost rows, §3.1 Fang's posture-break Resolve, §5 Astral Resonance, §7 (whole), §8 U-MANA, §12 SWD-D7 / SWD-U1 / U-MANA. Damage, timings, cooldowns, geometry and unlocks are unchanged.
+> **Director decision 2026-12-04: universal Mana Points (MP) replace Resolve.** The resource rules in this r2 baseline are **superseded in direction** by the Universal Mana System. Its specification, EVN-MP-001 r1 (`design/UNIVERSAL_MANA_SYSTEM_SPEC_PROPOSAL.md`), was **approved by the director (2026-12-04, review of PR #125)** and is **implemented** in EVN-CGA04-b01 r5 (Studio v328, `8ee8abe0`; report `design/EVN_MP_001_IMPLEMENTATION.md`, pending director review). v319 / `90549568` (Resolve) is the original recovery checkpoint. Affected here: §3 cost rows, §3.1 Fang's posture-break Resolve, §5 Astral Resonance, §7 (whole), §8 U-MANA, §12 SWD-D7 / SWD-U1 / U-MANA. Damage, timings, cooldowns, geometry and unlocks are unchanged.
 
 **Date:** 2026-12-04. **Author:** Main Development (Claude).
 **Assignments:**
@@ -115,7 +115,7 @@ Only VFX-D01 Option C is referenced. If the director supplies the original recor
 | Range and hit geometry | Forward box 10 studs × 3 studs, melee height band; first valid target along the line only |
 | Windup / active / recovery | 0.00–0.22 / 0.22–0.30 / 0.30–0.60 s |
 | Cooldown | 8 s |
-| Resolve | Costs 0. **+1** if this strike causes a posture break (§7). **Superseded (EVN-MP-001, pending):** 10 MP [DP]; no posture-break grant (MP-D10) |
+| Resolve | Costs 0. **+1** if this strike causes a posture break (§7). **Superseded (EVN-MP-001, director-approved and implemented in r5 v328):** 10 MP [DIR]; posture-break bonus deleted (MP-D10) |
 | Posture | +25 |
 | Movement | Advance 1.5 studs. Uses the shared resolver of §4.3, not the current advance path |
 | Cancellation | Shared rules (early-windup defensive cancel; active committed; late-recovery cancel) |
@@ -131,7 +131,7 @@ Only VFX-D01 Option C is referenced. If the director supplies the original recor
 | Range and hit geometry | 240° frontal arc, radius 9 studs, melee height band |
 | Windup / active / recovery | 0.00–0.30 / 0.30–0.45 / 0.45–0.85 s |
 | Cooldown | 10 s |
-| Resolve | Costs 0; generates none. **Superseded (EVN-MP-001, pending):** 15 MP [DP] |
+| Resolve | Costs 0; generates none. **Superseded (EVN-MP-001, director-approved and implemented in r5 v328):** 15 MP [DIR] |
 | Posture | +12 per target |
 | Movement | None |
 | Cancellation | Shared rules |
@@ -147,7 +147,7 @@ Only VFX-D01 Option C is referenced. If the director supplies the original recor
 | Range and hit geometry | Dash up to 10 studs (§4), then three strikes with the standard melee volume **from the server-validated end position**. The dash deals no damage |
 | Phases | Windup 0.00–0.20; dash 0.20–0.50; strikes 0.50–0.56, 0.65–0.71, 0.80–0.86; recovery 0.86–1.20 s |
 | Cooldown | 14 s |
-| Resolve | Costs 0; generates none. **Superseded (EVN-MP-001, pending):** 20 MP [DP]; Blade Rush still blocked (#86) |
+| Resolve | Costs 0; generates none. **Superseded (EVN-MP-001, director-approved and implemented in r5 v328):** 20 MP [DIR]; Blade Rush still blocked (#86) |
 | Posture | +6 per strike |
 | Movement | **§4: a dedicated server-planned, collision-resolved dash. Not the existing attack advance** |
 | Cancellation | Defensive cancel in the windup only. Dash and strikes committed; late-recovery cancel. Death or stun ends the action at once |
@@ -162,7 +162,7 @@ Only VFX-D01 Option C is referenced. If the director supplies the original recor
 | Effect | For 8 s: +15 percentage points crit chance (75 % cap [A]) and +20 % posture damage from basic and heavy attacks. **No shared defence timing changes** |
 | Activation | 0.40 s, non-damaging; a stagger before 0.25 s interrupts it |
 | Cooldown | 20 s from activation |
-| Resolve | Costs 2 (needs 2 or more). **Superseded (EVN-MP-001, pending):** 25 MP [DP] |
+| Resolve | Costs 2 (needs 2 or more). **Superseded (EVN-MP-001, director-approved and implemented in r5 v328):** 25 MP [DIR] |
 | Movement | None |
 | Ends | Expiry, death, class change, disconnect. Does not stack |
 | Hit confirmation | Not applicable. It is a server status shown in the HUD status row (needs the status scheduler, §11) |
@@ -173,7 +173,7 @@ Only VFX-D01 Option C is referenced. If the director supplies the original recor
 
 | Field | Value | Tag |
 |---|---|---|
-| Cost / cooldown | All 5 Resolve; 75 s. **Superseded (EVN-MP-001, pending):** 50 MP [DP], no full-resource requirement [DIR]; 75 s unchanged | **[A]** (preserved, amendment 2); cost to be amended in Bible Ch08 |
+| Cost / cooldown | All 5 Resolve; 75 s. **Superseded (EVN-MP-001, director-approved and implemented in r5 v328):** 50 MP [DIR], castable at 50 MP (MP-D8), no full-resource requirement [DIR]; 75 s unchanged | **[A]** (preserved, amendment 2); cost to be amended in Bible Ch08 |
 | Combat identity | Cinematic finishing strike; execute window after a posture break | **[DD]** |
 | Damage model | 400 % physical ATK per target hit; +50 % against posture-broken targets | **[DD]** baseline |
 | Hit geometry | Forward box 14 studs × 8 studs, melee height band | **[DD]** baseline |
@@ -315,7 +315,7 @@ r1's example ranks and modifiers are withdrawn and should not be read as baselin
 | Duelist's Poise | Duelist | +15 % posture damage against the locked target | Lock-on never extends reach [A] |
 | **Riposte Instinct (revised)** | Duelist | **[P] +15 % damage on riposte hits** (multiplies the approved 180 %, giving 207 %) | **The approved shared riposte window (0.8 s) and parry window (50–170 ms) are unchanged** [A] |
 | Arcane Temper | Spellblade | Piercing Fang and Crescent Edge add a neutral-arcane magical component equal to 20 % of their physical coefficient | Neutral arcane is not an element [A] |
-| Astral Resonance | Spellblade | +5 percentage points crit chance while at 5 / 5 Resolve. **Needs redesign: Resolve retired (EVN-MP-001 MP-D12)** | 75 % cap [A] |
+| Astral Resonance | Spellblade | +5 percentage points crit chance while at 5 / 5 Resolve. **Deferred: Resolve retired (EVN-MP-001 MP-D12, director-deferred)** | 75 % cap [A] |
 
 ## 6. Unlocks, slots and level
 
@@ -375,7 +375,7 @@ r1's example ranks and modifiers are withdrawn and should not be read as baselin
 **[DD]:**
 - Cooldowns are stored **per character**.
 - They are **never reset** by respawn, reconnect, loadout or slot changes, preset swaps or equipment swaps.
-- **Swordsman abilities have no mana cost** (resolves r1's U-MANA). **Superseded by director decision 2026-12-04:** abilities cost MP (EVN-MP-001, values pending).
+- **Swordsman abilities have no mana cost** (resolves r1's U-MANA). **Superseded by director decision 2026-12-04:** abilities cost MP (EVN-MP-001; director-approved values Fang 10, Crescent 15, Blade Rush 20, Focus 25, Astral 50; implemented in EVN-CGA04-b01 r5).
 
 **[P] persistence model:**
 - **Key:** each cooldown is keyed by character id plus ability id. It is not keyed by slot, so moving an ability between slots keeps it.
@@ -493,7 +493,7 @@ Each item lists what must exist before that part can be built. **Batch 1 status 
 | SWD-U5 | Out-of-combat decay | **Closed by [DD]:** removed | None |
 | SWD-U6 | Default ultimate camera mode | [U] | Recommended: Full, with reduced motion forcing Reduced or Off |
 | SWD-U7 | Chapter 1 XP reaching level 3 | [U] | Approved quest XP values |
-| U-MANA | Swordsman mana | **Reversed by director (2026-12-04):** abilities cost MP | Values in EVN-MP-001 |
+| U-MANA | Swordsman mana | **Reversed by director (2026-12-04):** abilities cost MP | Values approved in EVN-MP-001 (director review of PR #125); implemented in r5 |
 | AG-VFX-01 | VFX D01–D09 records | Archival gap; no record manufactured | Optional: the director supplies the original for archiving |
 | VFX-R2 | VFX-D01-C and VFX-02 second clause (DEC-03) | CONFIRM | Director confirmation |
 

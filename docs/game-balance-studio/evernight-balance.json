@@ -1,7 +1,7 @@
 {
   "$schema_note": "Canonical machine-readable Game Balance Studio dataset. Values extracted verbatim from the Command Center (index.html, const defaults) at commit c3e8d1e. Do not edit values without director approval; record every change in history.",
   "dataset": "evernight-balance",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "status": "draft",
   "approval": "DRAFT - not approved for implementation (Command Center: \"Design draft only; not approved for implementation\")",
   "source": {
@@ -137,7 +137,15 @@
     "Loot Tables": "Design pending - no numeric values approved",
     "Economy": "Design pending - no numeric values approved"
   },
-  "history": [],
+  "history": [
+    {
+      "at": "2026-12-04",
+      "field": "directorAuthorizedDevelopmentBaselines.mana",
+      "old": null,
+      "value": "added (MP-D1 3 % / 8 %, Swordsman base 100, potion 25 % / 45 s, Swordsman costs 10 / 15 / 20 / 25 / 50)",
+      "approval": "director review of PR #125 (EVN-MP-001)"
+    }
+  ],
   "implementedDevelopmentValues": {
     "status": "IMPLEMENTED DEVELOPMENT VALUES - in the Roblox build, NOT finalized or approved balance (director decision 2026-12-02)",
     "source": {
@@ -187,6 +195,52 @@
         }
       },
       "note": "Used by the UI-I experience bar (HUD-10). Replace with an approved curve via the Level Progression dataset when one is approved."
+    }
+  },
+  "directorAuthorizedDevelopmentBaselines": {
+    "status": "DIRECTOR-AUTHORIZED DEVELOPMENT BASELINES - initial PvE tuning values for implementation; not final balance (EVN-MP-001, director review of PR #125, 2026-12-04)",
+    "source": {
+      "decision": "EVN-MP-001 MP-D1, MP-D6, MP-D7, MP-D8 and the Swordsman cost table",
+      "spec": "design/UNIVERSAL_MANA_SYSTEM_SPEC_PROPOSAL.md",
+      "build": "EVN-CGA04-b01 r5 (Studio v328, fingerprint 8ee8abe0)"
+    },
+    "mana": {
+      "regenInCombatFractionPerSecond": 0.03,
+      "regenOutOfCombatFractionPerSecond": 0.08,
+      "regenWhileDead": 0,
+      "regenSuppression": "none",
+      "postSpendDelaySeconds": 0,
+      "scaling": "flat class base; no INT or level scaling",
+      "classBase": {
+        "swordsman": 100
+      },
+      "classBasePending": [
+        "guardian",
+        "assassin",
+        "mage",
+        "ranger",
+        "cleric"
+      ],
+      "potionFixture": {
+        "restoreFractionOfMax": 0.25,
+        "cooldownSeconds": 45,
+        "cooldownScope": "per character, server-enforced",
+        "stacking": false,
+        "item": "DEV-CON-003 (DevOnly Studio fixture; no live item or monetization)"
+      },
+      "swordsmanAbilityCosts": {
+        "SWD_PIERCING_FANG": 10,
+        "SWD_CRESCENT_EDGE": 15,
+        "SWD_BLADE_RUSH": 20,
+        "SWD_SWORDMASTERS_FOCUS": 25,
+        "SWD_ASTRAL_SEVERANCE": 50
+      },
+      "notes": [
+        "Blade Rush cost is data only; the ability stays blocked on issue #86.",
+        "Astral Severance is castable at 50 MP or more, including at fight start; 75 s cooldown unchanged.",
+        "Equipment keys MaxMana, ManaRegenPct and ManaCostPct exist; no item values or caps are authorized.",
+        "Cooldowns, damage, timing, hitboxes and unlock levels are unchanged (EVN-SWD-ABL-001 r2)."
+      ]
     }
   }
 }
