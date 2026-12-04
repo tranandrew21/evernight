@@ -1608,7 +1608,7 @@ No Stage C, export or Studio work is authorised.
 
 **Director decision (2026-12-04, "Yes, accept r2c"): ACCEPTED.** r2c is the Arrival District baseline. The same treatment is extended to every other district staircase (section 14).
 
-## 14. Nexus-wide staircase finalization r1 (submitted 2026-12-04; not accepted)
+## 14. Nexus-wide staircase finalization r1 (ACCEPTED by the director, 2026-12-04)
 
 **Director instruction (2026-12-04):** "okay make the staircase changes with every staircase". Asked whether the ramps go too, the director answered "Remove ramps too".
 
@@ -1649,8 +1649,8 @@ No Stage C, export or Studio work is authorised.
 - **Portal District (section 11):** the accepted ramp-head fix there is moot, because Portal has no ramp now. The 11.4 open stair-side question is resolved by the cheeks and piers.
 - **Kept locally:** before and after renders (head-junction close-ups from each platform and an aerial per flight), the scripts and the checkpoint.
 
-**Decisions requested:**
-1. Accept the staircase finalization r1, or list corrections.
-2. Should the CLS/GLD ground slit get a separate Stage A pass?
+**Director decision (2026-12-04, "Accept r1"): ACCEPTED.** r1 is the Nexus staircase baseline: every district is linked to the commons and the promenade by stairs only.
+
+**Still open:** whether the CLS/GLD ground slit gets a separate Stage A pass.
 
 No Stage C, export or Studio work is authorised.
