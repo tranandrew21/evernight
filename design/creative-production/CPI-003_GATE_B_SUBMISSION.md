@@ -154,7 +154,7 @@ The previews are re-rendered if h6b or o24 change. No agent watched the videos i
 
 Hits 1–2 and all v2.0 assets are unchanged. Hit 3 costs 10 Beams, 1 Trail and 4 emitters per play. It still dissipates inside the recovery. No hitstop, shake or global bloom was used, because those need director or CombatDefs values. The director chose v2.1, so the current set is hits 1–2 from v2.0 and hit 3 from v2.1, and the finisher release glint is accepted for the light-finisher tier. The v2.0 open decisions are still open. Not integrated or uploaded.
 
-**SFX v3.0: anime sword slash, Foley-first (2026-12-04, awaiting director listening).** The director approved the "Anime SFX Skill Overhaul v3.0" for implementation: artistic quality over procedural complexity; royalty-free Foley and sample transformation where appropriate (earlier sword sounds were judged clunky, synthetic and lacking fluidity); one polished Opening Slash first, which becomes the permanent Swordsman audio reference, before the Reverse Slash, the Overhead Cleave or impacts.
+**SFX v3.0: anime sword slash, Foley-first (2026-12-04; director: "Use A").** The director approved the "Anime SFX Skill Overhaul v3.0" for implementation: artistic quality over procedural complexity; royalty-free Foley and sample transformation where appropriate (earlier sword sounds were judged clunky, synthetic and lacking fluidity); one polished Opening Slash first, which becomes the permanent Swordsman audio reference, before the Reverse Slash, the Overhead Cleave or impacts.
 
 - **Sources:** four CC0 Foley packs (real katana, dagger, seax and sabre swings, draws and sheaths; wooden-stick swishes), downloaded with the director's explicit approval. Provenance, licences and hashes are recorded locally; the files stay local.
 - **Method (`evernight-sfx` v3.0):** decode and catalogue the takes; score them (SNR, envelope shape, clicks, resonances); check triage spectrograms; then transform each layer: spectral-gate denoise, filtering, varispeed, envelope reshaping, deflutter, per-layer level normalization, and each layer's peak placed on the blade's raw peak-speed time. A short synthetic diffusion tail follows. Nothing is used as recorded.
@@ -180,6 +180,7 @@ Hits 1–2 and all v2.0 assets are unchanged. Hit 3 costs 10 Beams, 1 Trail and 
   - C's whistle;
   - whether the Foley route replaces B3 as default;
   - the CC0 source policy.
+- **Director decision (2026-12-04): "Use A".** Candidate A (clean, fluid) is the Opening Slash sound and the permanent Swordsman audio quality reference; B and C stay as unchosen alternatives; B3 stays the procedural fallback. The Reverse Slash, Overhead Cleave and impacts follow, matched to A, once the director starts them.
 - Not integrated or uploaded.
 
 Stop: Gate B.
