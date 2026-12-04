@@ -15,9 +15,10 @@ Coordinates, internal place and asset IDs and local paths are kept out of this p
 | Gate | Status |
 |---|---|
 | GBX-01 documentation audit | **Accepted** by the director 2026-12-03 as a completed documentation audit. Not an independent technical validation of the existing Studio world |
-| GBX-02 layout decisions | **Approved** 2026-12-03 (§2). Technical preflight outstanding: the read-only extraction of the existing Studio world data |
-| GBX-03 master world greybox | **Authorized**: Stage A Revision 1, Blender greybox only. Stops at director review |
-| GBX-04 gameplay markers / GBX-05 runtime validation | Not authorized |
+| GBX-02 layout decisions | **Approved** 2026-12-03 (§2). Technical preflight complete: read-only extraction of the existing Studio world data, no live-world change |
+| GBX-03 master world greybox | Stage A r2 **accepted** by the director 2026-12-03 as the **functional Blender greybox baseline**, subject to downstream technical validation gates (§2b). Not a Roblox runtime pass. Nexus arrival stays provisional ([summary](MAP1_GBX03_STAGE_A.md)) |
+| GBX-04 gameplay-marker integration | **Planning only** authorized 2026-12-03. Plan submitted for director review ([plan](MAP1_GBX04_PLAN.md)); implementation not authorized |
+| GBX-05 runtime validation | Not authorized |
 
 ## 2. Director decisions (2026-12-03)
 
@@ -36,6 +37,35 @@ Coordinates, internal place and asset IDs and local paths are kept out of this p
 | U-04 | Nexus transfer | **A.** Departure and arrival contracts are reserved now; the transfer itself is implemented later |
 
 U-01, U-03 and U-04 are resolved **for spatial planning and greybox construction only**. Their detailed gameplay contracts remain outstanding.
+
+## 2a. Director decisions on GBX-03 Stage A r1 (2026-12-03)
+
+| ID | Decision |
+|---|---|
+| GBX3-D01 | Proposed regional boundaries approved **provisionally**; ten logical regions plus the scenery ring kept. Runtime streaming acceptance remains GBX-05 |
+| GBX3-D02 | The six approved training station reservations are preserved (Swordsman, Ranger, Mage active). The ranged training lane is reconfigured in GBX-03 r2 so it does not intersect the Swordsman station, validated for line of sight, basic attack range, player clearance and station separation |
+| GBX3-D03 | Cottage door openings are corrected in the greybox for the full armoured R15 envelope (EVN-RIG-R15-r1) and reasonable camera clearance, without inventing final domestic asset dimensions. Changes affecting approved architecture or future asset revisions are documented |
+| GBX3-D04 | Corrections to the hidden chest and one merchant interaction marker are authorized **for GBX-04**, preserving immutable IDs, original positions, source revision and relocation reasons. The production marker registry is not moved during Stage A |
+| GBX3-D05 | Default lighting-state inheritance is defined for the 18 previously unassigned village markers, derived from the approved scripted time progression; ambiguous markers are flagged, not assigned invented story states |
+| GBX3-D06 | MQ03 Aether assessment placeholder positions **provisionally accepted**; the layout stays compatible with player-selected Swordsman, Ranger and Mage. Final UI, camera and VFX validation outstanding |
+| GBX3-D07 | The optional E4 clearing is improved by adjusting procedural placeholder vegetation only; boundary and quest reservations preserved; no terrain enlargement without further approval |
+| GBX3-D08 | The Map 1 master Blender file is designated the **official working Map 1 Blender source**, with r1 and future revision checkpoints preserved. This does not approve r1 geometry as production-ready |
+
+## 2b. Director acceptance of GBX-03 Stage A r2 (2026-12-03)
+
+r2 is accepted as the functional Blender greybox baseline, subject to downstream technical validation gates.
+
+| ID | Decision |
+|---|---|
+| GBX3-A1 | The Ranger training lane extending north beyond the courtyard into the natural earth-bank backstop is **approved**. The approved stations and target reservations are preserved |
+| GBX3-A2 | The widened cottage door openings are approved **for greybox clearance only**, not as the permanent doorway design. A future **DOM-009 revision** for an appropriately sized single-door module is registered. The approved DOM-009 is preserved until its separate asset-production authorization |
+| GBX3-A3 | The lighting inheritance rules are **approved**. Main-quest markers follow the scripted Chapter 1 lighting progression. Village side quests and discoveries are available across ordinary pre-departure Chapter 1 states, subject to their existing prerequisites, until the established point of no return. No new time-limited quests |
+| GBX3-A4 | Procedural vegetation appearance, organic canopy transitions, the Great Oak silhouette and the square's vegetation composition are **deferred to environment production**. Forest route readability and gameplay clearance remain functional requirements |
+| GBX3-A5 | Remaining visual defects, including the tight MQ03 camera clearance, are retained for runtime validation or targeted correction. Untested runtime behaviour is not marked as passed |
+| GBX3-A6 | All 55 story marker IDs and all source checkpoints are preserved. The hidden chest and merchant marker seating corrections remain assigned to GBX-04 |
+| GBX3-A7 | The Nexus arrival marker, position and facing stay **provisional** until Nexus Development supplies a separately approved arrival contract |
+
+GBX-04 is authorized for **planning only**: no Blender or Studio change, quest logic, production asset import or export, Nexus change or GBX-05 work.
 
 ## 3. World structure
 
@@ -75,7 +105,7 @@ All other quests keep the R3 quest-world mapping summarized in the GBX-01 audit.
 
 | Field | Chapter 1 side | Nexus side |
 |---|---|---|
-| Marker | `C1_S_NexusDeparture` (stable ID, at the emergency passage) | Arrival marker named by Nexus Development; NEX-001 D06–D10 pending |
+| Marker | `C1_S_NexusDeparture` (stable ID, at the emergency passage) | **Provisional** placeholder `NEX_ARR_Chapter1`. No arrival ID is reserved; the only candidate is a NEX-001 Stage A validation marker in the south district (Stage A unmerged). Neither its position nor the orientation correction it needs is an approved implementation value. Final marker, orientation and transfer contract: director and Nexus Development |
 | Direction | One-way, per character, no normal return (`design/TUTORIAL_AND_SYSTEM.md`) | Receives the displaced player; the attendant notices the unscheduled transfer |
 | Saves | After escape, and after successful Nexus arrival (narrative v1.0) | — |
 | Implementation | **Not implemented.** No teleport, no transfer script | No change to the Nexus project |

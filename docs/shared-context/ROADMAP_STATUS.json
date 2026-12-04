@@ -210,16 +210,25 @@
       "status": "accepted",
       "detail": "Director approved 2026-12-03: LD-1 A, LD-2 C (hybrid: Blender layout authority, Roblox native runtime terrain), LD-3 A, LD-4 A, LD-5 A, LD-6 A, LD-7 A, LD-8 A; U-01 B (Aether assessment then player-selected class), U-03 A, U-04 A for spatial planning and greybox only.",
       "evidence": "design/MAP1_WORLD_SPEC.md; design/MAP1_GBX02_DECISION_PACKAGE.md; PR #111",
-      "next": "Technical preflight outstanding (read-only Studio data extraction). Detailed MQ03, MQ12 and Nexus transfer gameplay contracts pending."
+      "next": "Technical preflight complete (read-only extraction, no live-world change). Detailed MQ03, MQ12 and Nexus transfer gameplay contracts pending."
     },
     {
       "team": "Environment & Assets",
       "id": "GBX-03",
       "title": "Map 1 master world greybox",
-      "status": "active",
-      "detail": "Authorized 2026-12-03: Stage A Revision 1, unified Chapter 1 master Blender greybox (ten regions plus scenery ring, terrain-data contract, 55 preserved story markers, static fracture spaces). Blender only; no Studio changes, Roblox import/export, final art, quest mechanics or Nexus transfer.",
-      "evidence": "design/MAP1_WORLD_SPEC.md",
-      "next": "Preflight: coordinated read-only extraction with the Studio lock owner, then Stage A r1 submission for director review."
+      "status": "conditional",
+      "detail": "Stage A r2 accepted 2026-12-03 as the functional Blender greybox baseline, subject to downstream technical validation gates (GBX3-A1-A7): north Ranger lane approved; widened cottage doors for greybox clearance only, DOM-009 revision registered; lighting inheritance and pre-departure side-content availability approved; vegetation appearance, canopy transitions, Great Oak silhouette and square vegetation deferred to environment production; remaining defects retained for runtime validation; 55 marker IDs and checkpoints preserved; Nexus arrival provisional. Not a Roblox runtime pass.",
+      "evidence": "design/MAP1_GBX03_STAGE_A.md; design/MAP1_WORLD_SPEC.md; PR #113 (stacked on #111, #110); full report, renders and Blender project local",
+      "next": "GBX-04 gameplay-marker integration (planning authorized). Runtime collision, streaming, camera, lighting and performance at GBX-05. PRs #110, #111, #113 unmerged."
+    },
+    {
+      "team": "Environment & Assets",
+      "id": "GBX-04",
+      "title": "Map 1 gameplay-marker integration",
+      "status": "design",
+      "detail": "Planning only, authorized 2026-12-03. Plan submitted for director review: marker corrections (hidden chest, merchant point, indoor floor seating) with immutable IDs and a correction log; region, export-unit, lighting and availability metadata; NPC placement reservations; quest-hook data schema; encounter spawn, chase-boundary and ranged-clearance reservations. Unsourced values left null and reported as gaps.",
+      "evidence": "design/MAP1_GBX04_PLAN.md; design/MAP1_WORLD_SPEC.md; PR #113; full plan local",
+      "next": "Director review of the GBX-04 plan (G4-D01-D07). Implementation, Studio work and GBX-05 not authorized."
     },
     {
       "team": "Design & VFX",
