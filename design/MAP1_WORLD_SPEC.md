@@ -250,6 +250,15 @@ All 55 story marker IDs, 32 construction reservations, correction logs, source c
 - **Gate:** M1 final building construction remains on hold until the revised C1 design is reviewed. No mass building production, Studio access, Nexus changes, publishing or PR merges. GBX-04 Stage 4C remains paused.
 - **Outcome:** C1 design Revision 2 submitted 2026-12-04 ([summary](MAP1_ENV_M0.md) §6). Clearances verified with no overlaps; no village sightline newly blocked; camera occlusion unchanged; paired-door envelopes clear; workroom 47.2 stud² with an armoured turning circle; estimated budget about 29k of 30k; all regression checks pass.
 
+## 2l. C1 visual corrections and environment material direction (2026-12-04)
+
+- **Decisions:**
+  1. C1 targeted visual corrections: close the wall-to-roof gaps; refine the porch and main roof junction; finish exposed partition edges; correct stretched and repetitive timber textures; refine the foundation seams; resolve the workroom overhead frame. Design, dimensions, plan and clearances preserved; no new planning cycle.
+  2. Material direction: the reuse restriction applies to **geometry**, not textures or materials. Approved Evernight texture and material sets (timber, stone, plaster, roofing, metal) are reused with their original appearance, texel density and scale, through Map 1 material instances; originals are never modified; new materials only where the library has a gap. All buildings keep newly authored geometry. R-LIB distinguishes prohibited geometry reuse from permitted texture and material reuse.
+  3. Inspection of the corrected model: remove the porch-roof z-fighting; the roof must wrap around and read as complete; remove the right-most rear window (W4); fix the chimney texture.
+- **Outcome:** C1 r2.1 submitted 2026-12-04 ([summary](MAP1_ENV_M0.md) §7). The roof is now a **full hip** (approved 60° hip pitch, ridge height unchanged, end eaves inside the plot); W4 removed; every C1 surface uses an instance of an approved material; R-LIB v2 and its self-test pass; all regression checks pass.
+- **Gate:** unchanged from §2k. M1 construction stays on hold until the director reviews C1 r2.1.
+
 ## 3. World structure
 
 | Region | Name | Role |

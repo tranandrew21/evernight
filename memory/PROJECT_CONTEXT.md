@@ -579,3 +579,8 @@ The director accepted ENV-M0 and approved the standards: cottage budget 30k tris
 - **C1 decisions:** P-EAVE and P-PORCH conditionally approved (clearances to verify); H-RIDGE approved subject to sightline and camera checks; paired doors with both leaves opening fully; workroom to be revised; interior plinth plastered.
 - **C1 r2 submitted** (`design/MAP1_ENV_M0.md` §6): two leaves folding 180° to the front wall; workroom 47.2 stud² with an armoured turning circle; no overlaps with plots, routes, markers or encounters; no sightline newly blocked; camera occlusion unchanged; budget about 29k of 30k; regression all pass.
 - **Gate:** M1 construction on hold until r2 is reviewed. 4C stays paused; no Studio, publishing, Nexus or merges.
+
+## C1 r2.1: visual corrections and material direction (2026-12-04)
+- **Director:** targeted C1 visual corrections; textures and materials from approved Evernight sets may be reused through Map 1 instances (the no-reuse rule covers geometry only); R-LIB to separate the two (`design/MAP1_WORLD_SPEC.md` §2l). At inspection: fix porch z-fighting, roof to wrap around, remove rear window W4, fix the chimney texture.
+- **r2.1 submitted** (`design/MAP1_ENV_M0.md` §7): full hip roof (60° ends, ridge height unchanged); closed wall heads (no light leak); porch valley, flashings and barge; finished partitions; per-member texture frames; quoined plinth; supported workroom rack; W4 removed; all surfaces on approved-material instances; R-LIB v2 with self-test; about 16.2k tris; regression all pass.
+- **Gate:** M1 construction on hold until r2.1 is reviewed.

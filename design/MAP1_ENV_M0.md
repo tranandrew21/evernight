@@ -116,3 +116,29 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 **Regression:** every check passes on the study copy and the master checkpoints (signatures, namespace, markers, reservations, NPCs, encounters, routes, plots with documented eave and porch allowances, transforms, R-LIB).
 
 **Gate:** M1 construction stays on hold until the director reviews C1 r2. No mass production, Studio access, Nexus changes, publishing or merges.
+
+## 7. C1 Revision 2.1: visual corrections and material direction (2026-12-04)
+
+**Authority:** world spec §2l. Concept study only; plan, rooms, openings (except W4), door, porch, ridge height and clearances unchanged.
+
+| Item | r2.1 response |
+|---|---|
+| Wall–roof gaps | Sarking under the slates, rafters bearing on the wall plates, plaster wall-head closures on all four walls. No light escapes the roof void (0 of 174 test rays). |
+| Roof wraps around | Full hip replaces the half-hip: the ends keep the approved 60° pitch and meet the plate like the long slopes; end eaves 0.5 (inside the plot); ridge height unchanged, ridge shorter. Hip caps, end fascias, rafter tails, jack and hip rafters. |
+| Porch junction | Porch roof trimmed to the true valley; valley flashings, apron, ridge cap, barge boards; gable carried up to the roof. Near-coplanar faces removed (no z-fighting). |
+| Partitions | Bevelled edges, oak head rail and end posts. |
+| Timber textures | Grain, boards, slates and glass follow each member or roof plane at the approved scale. |
+| Foundation | Continuous plinth runs, dressed quoins, dressed-slab threshold. |
+| Workroom rack | Rails bear on the wall, partition and tie beams. |
+| Window W4 | Removed (director); the ward keeps its other rear and end-wall windows. |
+| Chimney | Fieldstone stack, dressed-slab cap, round pots. |
+
+**Materials:** every C1 surface is a Map 1 instance of an approved Evernight material (DOM material library: oak, lime plaster, fieldstone, dressed quoin and slab, forged iron; approved slate, ridge and sarking; door boards; window glass; floor deck; chimney pot and soot). Instances change only coordinate plumbing (per-member pattern frames, object-space projection) and, in two cases, an exposed parameter; appearance, texel density and scale are as approved; sources are opened read-only. Not covered by the library: fabric (approved palette colour) and herbs (concept). Seven of the eight M0 materials are superseded; the M0 oak shingle stays in the M0 library because no approved shingle exists.
+
+**R-LIB v2:** fails on geometry linked, appended, named after or traced to DOM/ARC, geometry node trees, untraced environment meshes, instances from unapproved sources, raw protected materials, orphan protected shader groups and prohibited images; permits tagged instances of approved materials and unmodified images from approved texture folders. Self-test: 7 cases, all as expected.
+
+**Measures:** about 16.2k visual tris against 30k (largest object about 3.2k against 12k); roof void light leak 0; ridge height unchanged; plots, routes and all other regression checks pass on the study copy and the master.
+
+**Package (local):** design sheet r2.1, full neutral and morning render set, r2 / r2.1 comparison sheets, inspection-fix renders, regenerated drawings.
+
+**Gate:** M1 construction stays on hold until the director reviews C1 r2.1.

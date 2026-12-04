@@ -21,6 +21,7 @@
 
 - **Original world.** Every building, ruin, landmark and environmental structure is authored specifically for Chapter 1 in Blender.
 - **No DOM or ARC assets.** DOM Village Batch 001 and ARC-001–009 assets are not imported, linked, instanced or used, and their dimensions do not constrain the new buildings. Both libraries are preserved unchanged.
+- **Textures and materials may be reused (director, 2026-12-04).** The restriction covers geometry only. Approved Evernight texture and material sets are reused through Map 1 material instances (world spec §2l).
 - **Original local components.** New modular components may be built for modelling efficiency, provided they are original to this Map 1 production.
 - **Dependencies removed:** DOM-009-REV, the ARC backlog variants and the U-09 allocation.
 - **Replacement milestone.** The old "Gothic ruins re-assembly" milestone is replaced by an **original-building proof of quality**.
@@ -51,8 +52,8 @@ Changes to footprints, gameplay clearances or routes need documented review firs
    - Greybox shells are archived, never deleted.
 4. **Geometry budgets.** Calibrated at M0 per asset class and tested on the first building, using limits taken from current Roblox documentation. **No figures are adopted before calibration.**
 5. **Materials.**
-   - A new Map 1 PBR material set, Roblox-compatible (colour, normal, roughness, metallic).
-   - Texel density target from the project texturing standard, confirmed at M1.
+   - **Approved Evernight texture and material sets first** (timber, stone, plaster, roofing, metal), as Map 1 material instances: original appearance, texel density and scale kept; originals never modified; only coordinate plumbing changes so patterns follow the new geometry. New materials only where the library has a gap. (Director, 2026-12-04; supersedes the earlier "new Map 1 material set".)
+   - Roblox-compatible output (colour, normal, roughness, metallic); texel density 54 px/stud, equal to the approved bake density.
    - Shared-atlas and bake-isolation standards apply.
 6. **Collision.** Simple box and wedge collision per building; visual meshes do not collide.
 7. **Optimisation.** Silhouette detail in geometry, surface detail in normal maps, instancing of repeated elements, separate interior and exterior meshes, LOD for distant buildings and trees.
@@ -141,7 +142,7 @@ Checks run at every milestone and before and after each building or site:
 - transform round trips;
 - export data reproducing from the accepted snapshot;
 - the 4C preserved hash list still verifying.
-- **New check R-LIB:** no DOM or ARC data in the Map 1 master or library, and the library files unchanged.
+- **New check R-LIB (v2, 2026-12-04):** no DOM or ARC geometry in the Map 1 master or library (linked, appended, named or traced), and the library files unchanged. Tagged instances of approved materials and unmodified approved texture images are permitted.
 
 ## 10. Decisions requested
 
