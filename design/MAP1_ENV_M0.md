@@ -1,7 +1,7 @@
 # Map 1 Chapter 1: ENV-M0 custom-world production foundations (summary)
 
-**Status:** submitted 2026-12-04 for director review.
-- Work has **stopped before M1 geometry**. No building geometry has been added to the Map 1 master.
+**Status:** M0 **accepted** 2026-12-04 (`MAP1_WORLD_SPEC.md` §2k). C1 design **Revision 2 submitted** 2026-12-04 for director review (§6 below).
+- Work has **stopped before M1 geometry**. No building geometry has been added to the Map 1 master; M1 construction stays on hold until C1 r2 is reviewed.
 
 **Authority:**
 - Director, "Environment production M0 authorization" (2026-12-04; `MAP1_WORLD_SPEC.md` §2j).
@@ -30,7 +30,7 @@
 | R-LIB audit | The protected DOM, ARC, Village Batch and library folders are baselined and unchanged. No DOM/ARC data or libraries appear in Map 1 files. |
 | Review rig | Fixed, building-relative cameras (front, sides, rear, top, eye, context, plus per-building extras) with neutral and morning preview lighting. These are previews, not Roblox lighting. |
 
-## 2. Proposed budgets (calibrated; confirmed on C1 at M1)
+## 2. Budgets (cottage budget and per-mesh ceiling approved 2026-12-04; medium and large remain proposals)
 
 | Class | Total | Per mesh | LOD1 | Collision | Unique textures |
 |---|---|---|---|---|---|
@@ -83,9 +83,36 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 - The note was moved, unchanged, to a separate pause-notes file.
 - The check now passes, and no other preserved file was affected.
 
-## 5. Decisions requested
+## 5. Decisions requested at M0 (decided 2026-12-04; see §6 and world spec §2k)
 
 1. Accept M0: standards, budgets, tests, regression kit, R-LIB audit and review rig.
 2. Review the C1 design sheet and floor plan, and decide the six review items.
 3. Confirm the interior doorway rule (≥ 5 × 9) and the cottage budget.
 4. Authorize M1 construction of C1.
+
+## 6. M0 acceptance and C1 design Revision 2 (2026-12-04)
+
+**Director decisions:**
+- ENV-M0 accepted as complete.
+- Standards approved: cottage budget 30,000 tris; per-mesh ceiling 12,000; minimum clear interior doorway 5 × 9; swept armoured R15 clearance mandatory; the Map-1-only component library and R-LIB checks preserved.
+- C1: P-EAVE and P-PORCH conditionally approved (verify clearances); H-RIDGE approved subject to sightline and camera checks; D-LEAF paired doors, both leaves opening fully; W-ROOM revise; I-PLINTH plaster the interior face, fieldstone outside.
+
+**C1 Revision 2 (concept; only the C1 design package changed):**
+
+| Item | r2 response | Verified |
+|---|---|---|
+| P-EAVE, P-PORCH | Eave and 2.5-stud porch kept | No overlap with any plot, route, story marker, reservation or encounter area. The nearest lane is about 7.6 studs from the porch (r1 estimate about 7.0). |
+| H-RIDGE | Taller roof kept | Village sightlines: none newly blocked (the lines C1 blocks are exactly those the greybox already blocks). Third-person camera occlusion unchanged versus the greybox. |
+| D-LEAF | Two 3.0-stud leaves hung at the inner wall face; each opens 180° and folds flat to the front wall | No swing-envelope clashes; folded leaves outside every path and clear of the windows (front windows moved outboard). Both leaves give 6.0 clear (armoured swept 4.99); one leaf passes collision only, so the interaction opens both leaves. |
+| W-ROOM | Workroom moved to the rear corner, entered from the ward aisle: 5.9 × 8.0 = 47.2 stud² (r1 27.5) | Clear floor 5.2 × 6.4 holds the armoured turning circle (Ø5.15); about 10.6 stud² of preparation surface; tall shelves and a medicine cupboard |
+| I-PLINTH | Plaster lining on the interior face up to the plinth top | Fieldstone visible outside only |
+
+**Plan:** treatment room and entry 99.0 stud², ward 92.8 (two cots, 8.8 × 5.2 armoured aisle), workroom 47.2. All interior doorways are 5 × 9; every circulation, furniture, doorway, hearth and window check passes.
+
+**Package (local):** revised roof-off plan with furniture, circulation and R15 overlays; a new paired-door swing diagram; section; roof-off and exterior study renders showing the porch and roof silhouette.
+
+**Budget:** estimated final building about 29.0k tris (r1 about 27.1k) against 30k; largest mesh group about 7.6k against the 12k ceiling. M1 furniture should be built to per-item caps to keep the margin.
+
+**Regression:** every check passes on the study copy and the master checkpoints (signatures, namespace, markers, reservations, NPCs, encounters, routes, plots with documented eave and porch allowances, transforms, R-LIB).
+
+**Gate:** M1 construction stays on hold until the director reviews C1 r2. No mass production, Studio access, Nexus changes, publishing or merges.

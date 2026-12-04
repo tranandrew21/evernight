@@ -573,3 +573,9 @@ The director accepted plan r2, authorized M0, and selected Cottage C1 (infirmary
   - C1 design sheet with six review items (P-EAVE, P-PORCH, H-RIDGE, D-LEAF, W-ROOM, I-PLINTH).
 - **Disclosure:** a 4C preflight file was restored to its preserved bytes, and the paused note was moved to a separate file.
 - **Gate:** stopped before M1 geometry. 4C stays paused; no Studio, publishing, Nexus or merges.
+
+## Map 1 ENV-M0 acceptance and C1 design r2 (2026-12-04)
+The director accepted ENV-M0 and approved the standards: cottage budget 30k tris, 12k per mesh, interior doorway ≥ 5 × 9, swept armoured R15 clearance mandatory, Map-1-only library and R-LIB checks preserved (`design/MAP1_WORLD_SPEC.md` §2k).
+- **C1 decisions:** P-EAVE and P-PORCH conditionally approved (clearances to verify); H-RIDGE approved subject to sightline and camera checks; paired doors with both leaves opening fully; workroom to be revised; interior plinth plastered.
+- **C1 r2 submitted** (`design/MAP1_ENV_M0.md` §6): two leaves folding 180° to the front wall; workroom 47.2 stud² with an armoured turning circle; no overlaps with plots, routes, markers or encounters; no sightline newly blocked; camera occlusion unchanged; budget about 29k of 30k; regression all pass.
+- **Gate:** M1 construction on hold until r2 is reviewed. 4C stays paused; no Studio, publishing, Nexus or merges.

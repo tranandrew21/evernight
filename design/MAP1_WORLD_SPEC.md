@@ -18,7 +18,7 @@ Coordinates, internal place and asset IDs and local paths are kept out of this p
 | GBX-02 layout decisions | **Approved** 2026-12-03 (§2). Technical preflight complete: read-only extraction of the existing Studio world data, no live-world change |
 | GBX-03 master world greybox | Stage A r2 **accepted** by the director 2026-12-03 as the **functional Blender greybox baseline**, subject to downstream technical validation gates (§2b). Not a Roblox runtime pass. Nexus arrival stays provisional ([summary](MAP1_GBX03_STAGE_A.md)) |
 | GBX-04 gameplay-marker integration | Plan decided (§2c). **Stage 4A accepted** 2026-12-03 (r3; §2d–§2e, [summary](MAP1_GBX04_STAGE_4A.md)). **Stage 4B r1 accepted** 2026-12-04 (§2f, [summary](MAP1_GBX04_STAGE_4B.md)). **Stage 4C paused** 2026-12-04 by the Blender-first priority change (§2h); decisions and tooling preserved ([summary](MAP1_GBX04_STAGE_4C_PREFLIGHT.md)) |
-| Environment production (Blender-first) | Custom Blender-built world (§2i; DOM/ARC assets not used). Plan r2 **accepted** 2026-12-04 and M0 authorized (§2j). **M0 submitted** 2026-12-04 for review ([summary](MAP1_ENV_M0.md)), including the C1 infirmary concept design; stopped before M1 geometry |
+| Environment production (Blender-first) | Custom Blender-built world (§2i; DOM/ARC assets not used). Plan r2 **accepted** 2026-12-04 and M0 authorized (§2j). **M0 accepted** 2026-12-04 (§2k); **C1 design r2 submitted** 2026-12-04 for review ([summary](MAP1_ENV_M0.md) §6); M1 construction on hold |
 | GBX-05 runtime validation | Not authorized |
 
 ## 2. Director decisions (2026-12-03)
@@ -234,6 +234,21 @@ All 55 story marker IDs, 32 construction reservations, correction logs, source c
   - M0 was submitted 2026-12-04 ([summary](MAP1_ENV_M0.md)), and every regression check passes.
   - The C1 design sheet requests decisions on P-EAVE, P-PORCH, H-RIDGE, D-LEAF, W-ROOM and I-PLINTH.
   - Disclosure: a 4C preflight file had drifted after preservation (the paused note). It was restored to its preserved bytes, and the note was moved to a separate file.
+
+## 2k. ENV-M0 acceptance and C1 design refinement (2026-12-04)
+
+- **Decisions:**
+  1. ENV-M0 accepted as complete.
+  2. Approved standards: cottage budget 30,000 tris; per-mesh ceiling 12,000; minimum clear interior doorway 5 × 9 studs; swept armoured R15 clearance remains mandatory; the original Map-1-only component library and R-LIB checks are preserved.
+  3. P-EAVE: the 0.75-stud roof overhang beyond the plot is conditionally approved, subject to plot and surrounding-clearance verification.
+  4. P-PORCH: the 2.5-stud porch projection is conditionally approved; the approved route and lane clearance must be preserved.
+  5. H-RIDGE: the taller roof silhouette is approved, subject to village sightline and camera checks.
+  6. D-LEAF: paired entrance doors, both leaves able to open fully; the complete swing envelopes must be validated.
+  7. W-ROOM: revise; the healer's workroom is to be enlarged or reorganized for shelves, medicines, preparation surfaces and R15 circulation.
+  8. I-PLINTH: plaster the interior-facing foundation; keep the exterior fieldstone.
+- **Scope:** update only the C1 design package; do not repeat the environment production plan.
+- **Gate:** M1 final building construction remains on hold until the revised C1 design is reviewed. No mass building production, Studio access, Nexus changes, publishing or PR merges. GBX-04 Stage 4C remains paused.
+- **Outcome:** C1 design Revision 2 submitted 2026-12-04 ([summary](MAP1_ENV_M0.md) §6). Clearances verified with no overlaps; no village sightline newly blocked; camera occlusion unchanged; paired-door envelopes clear; workroom 47.2 stud² with an armoured turning circle; estimated budget about 29k of 30k; all regression checks pass.
 
 ## 3. World structure
 
