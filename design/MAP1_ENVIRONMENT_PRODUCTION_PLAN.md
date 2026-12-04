@@ -64,6 +64,8 @@ Changes to footprints, gameplay clearances or routes need documented review firs
 
 Lumen's Rest is a festival village "built around that light". It is younger and warmer than the ruins: timber, plaster, fieldstone, slate and shingle. Each plot gets its own design sheet, and a variation card records its plan shape, roof form, entrance, chimney and material mix.
 
+**Interiors (director, 2026-12-04):** accessible interiors are built only for buildings with a meaningful gameplay or narrative purpose. Other buildings are non-enterable: closed doors, windows closed by curtains or shutters, and any service delivered from an exterior station (C1, world spec §2m).
+
 | Plot(s) | Design direction (proposal) |
 |---|---|
 | Bellwyn Inn and bedroom wing | Common-room hall with a great hearth and gallery; a wing joined by an internal passage; a porch toward the square |

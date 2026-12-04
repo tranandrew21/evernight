@@ -142,3 +142,25 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 **Package (local):** design sheet r2.1, full neutral and morning render set, r2 / r2.1 comparison sheets, inspection-fix renders, regenerated drawings.
 
 **Gate:** M1 construction stays on hold until the director reviews C1 r2.1.
+
+## 8. C1 Revision 2.2: scope reduction (accepted 2026-12-04)
+
+**Authority:** world spec §2m. C1 is non-enterable, with an exterior healing station; accepted on completion.
+
+| Item | r2.2 |
+|---|---|
+| Exterior | r2.1 architecture and approved-material instances unchanged (full hip roof, porch, chimney, frame, plinth, windows). |
+| Entrance | Paired plank doors closed in the opening; decorative, no interaction; collision closes the gap. |
+| Interior | Archived locally with the complete r2.1 package (rooms, paired 180° doors, furniture, racks, hearth, renders, drawings, scripts). Excluded from the production model. |
+| Windows | Drawn linen curtains behind every window. |
+| Porch | Flagstone floor over the existing porch footprint. |
+| Healer station | Healer position in front of the doors, facing the approach; counter with remedies, tinctures, mortar, bandages and stoneware; herbs hung from a pole over the counter (clear of the approach); medicine shelf; supply crates and baskets; herb-leaf emblem on the existing signboard. |
+| Exterior furnishings | Waiting bench, window planters, rain barrel, supply crate. |
+
+**Dependencies:** no accepted marker, NPC, hook or encounter record lies in plot C1 or needs its interior. Flagged quest references (none needs the interior): MQ06 (infirmary supplies), the Lumen's Rest assault chain ("defend the infirmary") and the recovery chain ("deliver medicine"). The healer station marker is a local proposal; the healer NPC (identity, dialogue, healing service) is not defined in the Game Design Bible, so nothing was invented.
+
+**Measures:** about 14.3k tris against 30k; 17 collision boxes; every regression check passes on the study copy and the master.
+
+**Package (local):** design sheet r2.2, exterior render set (neutral and morning, including the porch station), marker proposal, interior archive.
+
+**Next:** placing C1 in the master and adding the healer NPC to the export data each need a director decision.

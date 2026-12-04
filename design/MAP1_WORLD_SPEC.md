@@ -259,6 +259,15 @@ All 55 story marker IDs, 32 construction reservations, correction logs, source c
 - **Outcome:** C1 r2.1 submitted 2026-12-04 ([summary](MAP1_ENV_M0.md) §7). The roof is now a **full hip** (approved 60° hip pitch, ridge height unchanged, end eaves inside the plot); W4 removed; every C1 surface uses an instance of an approved material; R-LIB v2 and its self-test pass; all regression checks pass.
 - **Gate:** unchanged from §2k. M1 construction stays on hold until the director reviews C1 r2.1.
 
+## 2m. C1 scope reduction and acceptance (2026-12-04)
+
+- **Decisions:**
+  1. C1 becomes a **non-enterable** building with an exterior healing NPC station under the covered porch. The r2.1 exterior architecture and approved textures are preserved; the operable entrance is replaced by closed decorative doors; the interior design is archived (not deleted) and excluded from the production model; footprint and village layout unchanged.
+  2. **Standard:** accessible interiors are built only for buildings with a meaningful gameplay or narrative purpose.
+  3. C1 r2.2 **accepted** on completion.
+- **Outcome:** C1 r2.2 ([summary](MAP1_ENV_M0.md) §8): closed doors; curtains behind the windows; porch flagstones; healer station (counter, remedies, hanging herbs, medicine shelf, supply crates, emblem on the existing signboard); bench, planters, barrel and crate along the front. About 14.3k tris; every regression check passes. No accepted marker, NPC, hook or encounter record depends on the C1 interior; three quest references to the infirmary are flagged (none needs the interior). The healer station marker is proposed only: the healer NPC is not yet defined (gap).
+- **Gate:** placing C1 in the master (M1 construction) and adding the healer NPC to the export data each need a director decision. 4C stays paused; no Studio, publishing or merges.
+
 ## 3. World structure
 
 | Region | Name | Role |
