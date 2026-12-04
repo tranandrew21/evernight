@@ -566,6 +566,11 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
   - **g1:** quadripartite ribbed vault; Gate aedicule with clasped monuments and mounting screen; coped rear gable for the roof transition.
   - **D6:** no connection lost; detour +836 studs to the promenade behind the Portal; options D6-A / D6-B. Gate open.
   - **Status:** submitted on PR #108; not accepted. See `design/NEXUS_NEX-001.md` section 9.10.
+- **Stage B02 g1 accepted with corrections; g2 submitted (2026-12-04):**
+  - **Director:** accepted g1; asked for wing clearance to the wall, wing roofs combined with the main roof, and a symmetrical rear wall.
+  - **g2:** wings shortened 2.0 per side (width 133.2); cross-gable wing roofs fused with the nave roof; symmetrical rear parapet.
+  - **D6:** gate open pending confirmation of D6-B (rear kept closed).
+  - **Status:** submitted on PR #108; not accepted. See `design/NEXUS_NEX-001.md` section 9.11.
 
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.

@@ -245,7 +245,7 @@ Implementer-reported summary:
 
 **Conditional acceptance follow-ups:** (1) physical MMB lock-on targeting; (2) CHAR-01 appearance on actual R15 at partial armor and equip/unequip, with approved underarmour/fallback assets; (3) two-client disconnect riposte-cleanup retest; (4) independent audit, including server security and zero-offensive-stamina invariants. No P0/P1 accepted and no waived test marked as passed.
 
-## Environment development — NEX-001 Nexus (Stage B01 Revision 2 accepted; Revision 3 and B02 Revision 2 g1 refinement in review)
+## Environment development — NEX-001 Nexus (Stage B01 Revision 2 accepted; Revision 3 and B02 g2 corrections in review)
 
 **NEX-001 Stage B01: Central Plaza and Aetherian Axis architecture. The director required revision of r1; Revision 2 accepted by the director on 2026-12-03 as the B01 architecture baseline (PR #108, not merged).** Stage A Revision 4 is the director-approved greybox baseline. NEX-D01–D10 are approved. The work is in Blender only, under the director's B01-only GOV-04 exception. It is not exported to Roblox, and Studio is unchanged.
 
@@ -300,7 +300,11 @@ Implementer-reported summary:
   - **Validation (Blender only):** 42 / 42 route targets; mesh clean; mirror-exact; 41,022 triangles. Fast travel (0, 214) fits (provisional).
   - **D6 audit:** no connection or step-free connection lost; no reserved expansion access dependent; detour +836 studs (about 60 s) from the Portal to the promenade behind it. Options D6-A (corner-court descents) / D6-B (accept). **D6 gate open.**
   - **Status:** not accepted; no detailing.
-- **Next:** director review of Revision 3 and of the B02 Revision 2 g1 refinement (separate packages; decisions G1–G5). The Arrival and Class sanctuaries are not authorized. No Stage C, export or Studio work.
+- **Stage B02 g1 accepted with corrections; g2 submitted (2026-12-04; `design/NEXUS_NEX-001.md` section 9.11):**
+  - **Corrections:** wings shortened 2.0 per side so the outer turrets clear the platform parapet (width 137.2 → 133.2; 0 overlaps); wing roofs continue as cross gables fused with the nave roof; rear parapet rebuilt symmetrical (15 mirrored bays) in place of the g1 infill.
+  - **Validation (Blender only):** 42 / 42 route targets; mesh clean; mirror-exact; 41,126 triangles. D6 re-run unchanged; D6 gate open pending confirmation of D6-B.
+  - **Status:** not accepted; no detailing.
+- **Next:** director review of Revision 3 and of the B02 g2 corrections (separate packages); D6-B confirmation; D9 detailing permission. The Arrival and Class sanctuaries are not authorized. No Stage C, export or Studio work.
 
 ## Current development phase
 
