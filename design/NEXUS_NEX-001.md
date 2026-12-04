@@ -1179,3 +1179,85 @@ The director's feedback was "the gold should continue down": the arch gold rolls
 - **Gold:** one network.
 - **Triangles:** **2,802**.
 - **Checkpoint:** `NEX001_Nexus_G01_Gate_SubmissionCheckpoint_r3b.blend` (local only).
+
+## 11. Portal District finalization (submitted for director review, 2026-12-04; not accepted)
+
+**Director instruction (2026-12-04):** remove all dormant regional portals and unnecessary placeholder buildings from the Portal District; preserve the completed sanctuary, entrance gate and connecting routes; reserve vacant areas for Stage C landscaping; finalize pathways, stairs, ramps and perimeter protection; audit geometry and accessibility. **Stage C is not started.**
+
+### 11.1 Removed (deleted from the working model, not hidden)
+- **Dormant regional portals:** `NEX_POR_RegionalPortal_1`, `NEX_POR_RegionalPortal_2` (the two side-court portal frames and their court routes).
+- **Stage A placeholder buildings:** `NEX_POR_Bldg_01`, `NEX_POR_Bldg_02` and their turrets; `NEX_POR_SanctuaryTower_1`/`_2`; `NEX_POR_CathedralScreen`; `NEX_POR_Forecourt`; the side terraces `NEX_POR_Terrace_L1`/`R1`.
+- **Superseded stand-ins:** `NEX_POR_EntryArch` (replaced by NEX-G01 r3b) and `NEX_LMK_ConvergenceGate` (the placeholder behind the gate).
+- **Placeholder lamps** inside the district: `NEX_PROP_Lamp_017`–`022` and `027`–`034`. Lamps 023–026 (the gate approach) stay.
+- **Generator sources** `NEX_CIR_POR_Approach` and `NEX_POR_Parapets` stay hidden; the B02 proposal copies are the live geometry.
+- The audit finds no placeholder object left in the district (x ±100, y 170–345).
+
+### 11.2 Preserved
+- The sanctuary at the accepted d2c baseline (section 9.12.3) and NEX-G01 r3b (section 10.1), unchanged.
+- **Routes:**
+  - the avenue (|x| < 18);
+  - the cross street (y 252–272);
+  - the GLD and CLS bridges to the wing doors;
+  - the front approach (stairs and the step-free ramp);
+  - the symmetric rear parapet;
+  - the platform.
+- **Annotations:** the portal-court routes are replaced by the court-door routes (aisle door to side court, x ±47–60, y 272); the portal, court and terrace labels are replaced by "Court door" labels.
+- **Status tags:** the six district objects carry the tag "final – Portal District finalization": the approach, the parapets, the avenue, both bridges and the platform.
+
+### 11.3 Stage C landscaping reserves (empty, annotation outlines only; z 16.4, never rendered)
+
+| Reserve | Area (sq studs) | Outline (W side; E mirrored) |
+|---|---|---|
+| FrontGarden W / E | 706 each | between the avenue and the front towers, y 203–234 |
+| SideCourt W / E | 1,997 each | the former portal courts, x 46–89, y 272–332 |
+| RearCorner W / E | 75 each | the base apron behind the aisles, x 30–41.5, y 326.5–333.5 |
+
+- **Empty check:** no geometry was found at any of 4 sample heights (G + 0.7, 3, 8 and 20), at 1-stud spacing inside every reserve.
+
+### 11.4 Pathways, stairs, ramps and perimeter
+- **Ramp head fix:**
+  - **Problem:** the Stage A ramp top (x 20–28) ran 1.1–2.1 under the curved platform edge (r 180), leaving a **0.4–0.7 lip** at the ramp head.
+  - **Fix:** the two top vertices move onto r 180.05, so the ramp now meets the platform flush. The slope is 0.416–0.427 per stud (about 23°); it was 0.404.
+  - **Scope:** the change is in the B02 proposal copy of the approach only; the Stage A source is untouched.
+- **Perimeter:**
+  - 469 walkable edge cells were checked. Each was protected if a wall or parapet stood within 2.5 at knee height; otherwise the drop beyond the edge was measured.
+  - **0 unprotected drops** greater than 1.6.
+  - Ramp sides and the 1-stud base apron edges are steps, not falls.
+- **Remaining step:** the RearCorner reserves sit on the sanctuary base apron (z 17), one stud above the side-court platform (z 16). They are reachable, but not step-free.
+
+### 11.5 Accessibility audit (Blender ray grid at 1 stud, x ±100, y 140–345)
+- **Method:**
+  - Floor test: ceiling clearance 5.64 (R15), and a 0.6 body radius at heights 2.2, 3.5 and 5.0.
+  - Flood fill from the commons at the foot of the approach (y 145).
+  - Step-free means a rise of no more than 0.45 per stud; the approach ramp at 0.42 passes, and stair risers do not. Any route means a rise of no more than 1.05.
+- **Cells:** 29,096 walkable; 23,834 reachable by any route; 22,642 step-free.
+- **16 named destinations, all reachable:**
+  - Step-free: the gate centre, the fast-travel marker (0, 214), the entrance landing, the narthex, the gate dais front, the ambulatory, both bridge exits, both front gardens, both court doors and both side-court centres.
+  - Reachable by a 1-stud step: the rear corners (11.4).
+- **Sanctuary validator:**
+  - 42/42 targets; 0 geometry defects; symmetry worst 0.3 (unchanged).
+  - Coplanar pairs: 42, identical to d2c, none new.
+  - The stacked-surface scan is identical to d2c.
+  - Clear widths are unchanged except the former forecourt and portal-court measures, which now read the open district (forecourt 120; court door 8.0; aisle wall to parapet 41.35).
+
+### 11.6 Triangles and files
+- **District total:** **67,226** triangles:
+  - B02 massing and trim: 47,218;
+  - d2c detail: 15,792;
+  - G01 gate: 2,802;
+  - Stage A platform, avenue, bridges and lamps: 1,414.
+- **Checkpoint:** `NEX001_Nexus_PortalDistrict_Final_SubmissionCheckpoint_r1.blend` (local only).
+- **Renders (local, actual Blender renders):**
+  - F01: aerial, front-left;
+  - F02: plan with the reserves;
+  - F03: player-level approach through the gate;
+  - F04, F05: the side courts;
+  - F06: rear aerial;
+  - F07: front garden at player level;
+  - F08: the ramp head.
+- **Before/after sheets:** F01–F06 against the accepted d2c checkpoint, with the same cameras.
+
+### 11.7 Director decisions requested
+1. Accept the Portal District finalization, or list corrections.
+2. Accept the Stage C reserve outlines (six areas, 11.3).
+3. **Rear corners:** keep the 1-stud base-apron step (landscaping only), or have Stage C add a short ramp.
