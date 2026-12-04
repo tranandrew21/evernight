@@ -263,10 +263,10 @@
       "team": "Main Development",
       "id": "CGA-06",
       "title": "Loot, economy and crafting",
-      "status": "design",
-      "detail": "PRIORITIZED by the director (2026-12-04) ahead of CGA-05. Audit of the existing item, inventory, equipment, gold, loot and merchant systems plus design proposal EVN-ECO-001 r1 (loot tables, rarity, currency, merchants, crafting, equipment progression, economic balancing, security, reusable architecture) submitted for director review; proposed numbers in the Game Balance Studio proposals folder. No implementation until approved.",
-      "evidence": "design/CORE_GAMEPLAY_ALPHA.md; design/CORE_GAMEPLAY_SYSTEMS.md; design/CGA06_LOOT_ECONOMY_CRAFTING_PROPOSAL.md; docs/game-balance-studio/proposals/EVN-ECO-001-r1.json",
-      "next": "Director review of EVN-ECO-001 r1 (decisions D1-D11, incl. D10 Christmas Alpha scope by Dec 8); then E1-E4 implementation (about 5 working days).",
+      "status": "active",
+      "detail": "PRIORITIZED by the director (2026-12-04) ahead of CGA-05. Design EVN-ECO-001 r1 APPROVED as proposed (D1-D11, 2026-12-04): loot tables, rarity weights, gold, merchants, crafting and salvage, equipment progression, security and reusable architecture. Approved values in evernight-balance.json v0.2.0. Implementation authorized in stages E1-E4, each ending in a checkpoint and review PR.",
+      "evidence": "design/CGA06_LOOT_ECONOMY_CRAFTING_PROPOSAL.md; docs/game-balance-studio/evernight-balance.json (directorAuthorizedDevelopmentBaselines.economy); automation/check-economy-dataset.js",
+      "next": "E1 transactions, loot and the F1 gold fix; E2 merchants; E3 crafting and salvage; E4 chests, bad-luck protection, Swordsman B1-B3 equipment, inventory expansion, playtest tools.",
       "targetDue": "2026-12-14"
     },
     {
@@ -342,17 +342,17 @@
       "id": "ALPHA-XMAS",
       "title": "Christmas PC Alpha release gate",
       "status": "planned",
-      "detail": "Director authorizes PC-first three-class Alpha planning, targeting December 23–24, 2026 conditionally. Mobile and controller support and physical validation are deferred until their supported-platform release; desktop responsiveness, live multiplayer/persistence, security, performance, regression and final director approval remain mandatory. Swordsman, Ranger and Mage only at initial release; quest-based class acquisition unchanged. No publication, spending, live persistence activation or Studio ownership transfer authorized. Main Development waits for UI handoff. Dates are targets, not commitments.",
+      "detail": "SCOPE CHANGED by the director (2026-12-04, EVN-ECO-001 D10): Dec 23-24 target is a PRIVATE Swordsman-only Alpha / vertical slice; the three-class public Alpha moves to January, after CGA-05 is authorized. Director authorizes PC-first three-class Alpha planning, targeting December 23–24, 2026 conditionally. Mobile and controller support and physical validation are deferred until their supported-platform release; desktop responsiveness, live multiplayer/persistence, security, performance, regression and final director approval remain mandatory. Swordsman, Ranger and Mage only at initial release; quest-based class acquisition unchanged. No publication, spending, live persistence activation or Studio ownership transfer authorized. Main Development waits for UI handoff. Dates are targets, not commitments.",
       "evidence": "Director continuation decision 2026-12-03",
-      "next": "Confirm release content and balance contracts; complete UI handoff, three classes, playable content and production QA.",
+      "next": "Swordsman-only private Alpha gates: CGA-06, CGA-07-09 and Chapter 1 scope, CGA-10 (BR-09, network-authority gate), independent QA. Three-class public Alpha: January (CGA-05 authorization first).",
       "targetDue": "2026-12-24"
     }
   ],
   "releaseSchedule": {
-    "title": "Christmas PC Alpha",
+    "title": "Christmas PC Alpha (private, Swordsman-only)",
     "targetStart": "2026-12-23",
     "targetEnd": "2026-12-24",
-    "note": "Director-approved planning deadlines, not guaranteed completion or publication authorization. Release requires all supported-platform production gates. Studio work remains sequential. Reassessed 2026-12-04 after the director deferred CGA-05 and prioritized CGA-06 (milestone ids unchanged): three-class scope no longer fits before Dec 23 without CGA-05 authorization; Dec 23-24 public Alpha high risk (CGA-10 gates, independent QA, production assets); recommendation = Swordsman-only private Alpha target Dec 23-24, three-class public Alpha later (director decision D10 in design/CGA06_LOOT_ECONOMY_CRAFTING_PROPOSAL.md).",
+    "note": "Director-approved planning deadlines, not guaranteed completion or publication authorization. Release requires all supported-platform production gates. Studio work remains sequential. Reassessed 2026-12-04 after the director deferred CGA-05 and prioritized CGA-06 (milestone ids unchanged): three-class scope no longer fits before Dec 23 without CGA-05 authorization; Dec 23-24 public Alpha high risk (CGA-10 gates, independent QA, production assets); recommendation = Swordsman-only private Alpha target Dec 23-24, three-class public Alpha later (director decision D10 in design/CGA06_LOOT_ECONOMY_CRAFTING_PROPOSAL.md). Director decision 2026-12-04 (D10, EVN-ECO-001 approved): Dec 23-24 = private Swordsman-only Alpha target; three-class public Alpha in January.",
     "milestones": [
       {
         "start": "2026-12-03",
@@ -410,7 +410,7 @@
       {
         "start": "2026-12-23",
         "due": "2026-12-24",
-        "title": "Conditional public Alpha",
+        "title": "Private Swordsman-only Alpha (three-class public Alpha moved to January, D10)",
         "ids": [
           "ALPHA-XMAS"
         ]
@@ -420,9 +420,9 @@
   "currentMilestone": {
     "phase": "2",
     "title": "Christmas Gameplay Alpha",
-    "assignmentId": "CGA-04",
-    "nextId": "CGA-06",
-    "summary": "CGA-04 Swordsman: r8 v350 / c5f76440 conditionally approved (2026-12-04) as the Swordsman functional development baseline (playtest-ready checkpoint; CGA-10 network-authority gate incl. 400 ms issue, BR-09 hard release gate, #86 open). Sequencing: CGA-05 deferred, CGA-06 Loot, Economy and Crafting prioritized; design proposal EVN-ECO-001 r1 submitted for director review. Swordsman the only class authorized. Main Development holds Studio; no uploads, merges, publishing, live persistence or Chapter 1.",
+    "assignmentId": "CGA-06",
+    "nextId": "CGA-07",
+    "summary": "CGA-06 Loot, Economy and Crafting: EVN-ECO-001 r1 approved as proposed (D1-D11, 2026-12-04); implementation E1-E4 authorized, values in evernight-balance.json v0.2.0. CGA-04 r8 v350 / c5f76440 is the conditional Swordsman functional baseline (CGA-10 network-authority gate incl. 400 ms issue, BR-09 hard release gate, #86 open). CGA-05 deferred; Swordsman the only class authorized. Dec 23-24 target = private Swordsman-only Alpha; three-class public Alpha in January. Main Development holds Studio; no uploads, merges, publishing, live persistence or Chapter 1.",
     "target": "2026-12-24"
   }
 }

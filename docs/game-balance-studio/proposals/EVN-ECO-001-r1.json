@@ -1,7 +1,7 @@
 {
   "$schema_note": "PROPOSAL ONLY. Not part of the canonical dataset (evernight-balance.json) and not approved for implementation. Every number here is tagged [P] (proposed by Main Development for director review) unless it cites an existing source. Specification: design/CGA06_LOOT_ECONOMY_CRAFTING_PROPOSAL.md (EVN-ECO-001 r1).",
   "proposal": "EVN-ECO-001-r1",
-  "status": "PROPOSED - pending director review",
+  "status": "APPROVED as proposed by the director (D1-D11, 2026-12-04, PR #130); values moved to evernight-balance.json directorAuthorizedDevelopmentBaselines.economy (v0.2.0). This file is the historical proposal record.",
   "date": "2026-12-04",
   "fillsPendingDatasets": [
     "Loot Tables",

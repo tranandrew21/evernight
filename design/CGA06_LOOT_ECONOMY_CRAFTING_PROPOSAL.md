@@ -1,6 +1,6 @@
 # CGA-06: Loot, economy and crafting design proposal (EVN-ECO-001 r1)
 
-**Status:** **proposed, for director review.** No implementation has started; none begins until the director approves this design.
+**Status:** **APPROVED as proposed by the director (2026-12-04, PR #130): decisions D1–D11 all as recommended.** Implementation authorized in stages E1–E4 (§10), each ending in a saved checkpoint and a review PR. D8: gathering nodes stay out (CGA-09). D10: **Swordsman-only private Alpha target Dec 23–24; three-class public Alpha moves to January**, after CGA-05 is authorized. D11: approved values are in `evernight-balance.json` v0.2.0 (`directorAuthorizedDevelopmentBaselines.economy`), checked by `automation/check-economy-dataset.js`.
 **Date:** 2026-12-04. **Author:** Main Development.
 
 **Authorization:** director instruction of 2026-12-04:
@@ -18,7 +18,7 @@
 - **[E]** existing implemented or approved value;
 - **[DIR]** director decision.
 
-Nothing in the canonical dataset `evernight-balance.json` changes until the director approves.
+Approved 2026-12-04: the values now live in the canonical dataset `evernight-balance.json` v0.2.0 (`directorAuthorizedDevelopmentBaselines.economy`); the proposal file is kept as the historical record.
 
 **Approved framework this proposal builds on:**
 - Phase 2.4.1 batches #53 loot and rewards, #54 currency and economy, #55 merchants and #56 gathering (`design/CORE_GAMEPLAY_SYSTEMS.md`): an approved milestone, not implementation authority.
