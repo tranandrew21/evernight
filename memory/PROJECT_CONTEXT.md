@@ -717,6 +717,44 @@ Director directive (2026-12-04): begin production of the Valorbound Helmet (an A
 - Stage C (UVs, materials, atlas) is not yet authorized.
 - The Rev 1.6 helmet stays the approved, shipping-ready helmet until a Rev 1.7 package is approved.
 
+## ARM-001 Rev 1.7 Valorbound Chestplate — Stage A plan submitted for Director approval (2026-12-04)
+
+Director directive (2026-12-04): begin production of the Valorbound Chestplate (an ARM-001 redesign) from the Director's concept sheet.
+- Official R15 rig in strict T-pose; match the approved Valorbound style.
+- The Chest slot includes the chestplate, backplate, pauldrons, bracers, glove appearance and belt.
+- Continuous 360° belt; fitted shoulder armour; independent meshes; clean joint clearance.
+- No hanging waist cloth or tabards. Target 2,200 triangles.
+- Preserve approved assets. Start from scratch (no existing chest assets reused).
+- Stage A, then stop.
+
+**Stage A (implementer-reported):**
+- **Preservation:** the concept is kept locally (public repository: not copied). The approved helmet Stage B is hash-baselined (14 files) and its working file frozen; the chest gets its own working file.
+- **Measurement:** the R15 rig at rest and in strict T-pose, measured read-only in a separate Blender instance.
+  - At rest, the arms hang flush against the torso sides, down to the hands beside the LowerTorso.
+  - In T-pose, the upper arms' inner ends come to |x| 0.80 beside the head.
+- **Concept components:**
+  - breastplate with a raised gold emblem;
+  - backplate with leather Y-straps;
+  - navy collar;
+  - three-lame gold-edged pauldrons;
+  - upper-arm bands;
+  - bracers;
+  - leather belt with a steel buckle;
+  - navy undersuit.
+  The tassets and lower tunic are excluded by the directive, although the sheet lists tassets.
+- **Plan:** 9 MeshParts, about 2,000 triangles; set about 4,470–4,670.
+- **Decisions requested (C1–C9):**
+  - **C1:** revision placement.
+  - **C2:** belt geometry front, back and corners, plus a Chest-owned leather side band in the body appearance (zero-clearance rule).
+  - **C3:** the plates end at the torso corners; the sides are appearance.
+  - **C4:** a low collar at or below about 4.47.
+  - **C5:** upper-arm bands as pauldron mounts (EVN-EQP-STD-002).
+  - **C6:** new leather glove and navy sleeve appearance.
+  - **C7:** the helmet palette plus navy and slate cloth, with gold extended to the chest.
+  - **C8:** "Valorbound Chestplate" (the id stays ARM-001_CHEST).
+  - **C9:** pauldrons inside the T-pose envelope, at least 0.02 from the helmet.
+- **Stopped for Director approval** before modelling. No Studio, upload or integration.
+
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.
 

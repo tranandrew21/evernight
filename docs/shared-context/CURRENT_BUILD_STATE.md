@@ -103,6 +103,22 @@ Rev 1.4 stays locked as the blocky-head checkpoint. Export, the UV clean-up pass
     - The revised handoff adds the two replaced MeshParts, the Rev 1.6 texture maps, and the Chest-owned lower-torso belt band, which Development must implement for the 360° belt in game.
     - Import, upload and registration are not authorized.
 ## Director decision — UI development hold (2026-12-03)
+- **ARM-001 Rev 1.7 Valorbound Chestplate (2026-12-04; implementer-reported): Stage A plan submitted for Director approval.** A Director-directed Chest redesign from a concept sheet, built from scratch (the concept is kept locally).
+  - **In scope:** breastplate, backplate, pauldrons, bracers, belt; glove and undersuit appearance.
+  - **Excluded:** waist cloth and tabards (the sheet's tassets are excluded by the directive).
+  - **Planned:** about 2,000 triangles (target 2,200).
+  - **Preservation:** the approved helmet Stage B is hash-baselined; the current Chest item stays approved and current.
+  - **Decisions requested (C1–C9):**
+    - revision placement;
+    - the 360° belt as geometry plus a Chest-owned side band, because the arms rest flush against the torso;
+    - plate sides as body appearance;
+    - a low collar at or below about 4.47, to keep the helmet's head-motion clearance;
+    - upper-arm bands as pauldron mounts;
+    - new glove and sleeve appearance;
+    - the palette, with gold extended to the chest;
+    - the name;
+    - pauldrons inside the strict T-pose envelope.
+  - No modelling, Studio, upload or integration.
 - **ARM-001 Rev 1.7 Valorbound Helmet: Stage A Director-approved 2026-12-04; Stage B geometry Director-approved as is 2026-12-04.** The concept differences are kept; D-R17-01 / D-R17-02 are deferred to production animation; Stage C (materials) is not yet authorized.
   - **Stage A decisions** (all as recommended):
     - D1 hybrid crown;
