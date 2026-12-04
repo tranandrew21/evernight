@@ -264,9 +264,9 @@
       "id": "CGA-06",
       "title": "Loot, economy and crafting",
       "status": "active",
-      "detail": "PRIORITIZED by the director (2026-12-04) ahead of CGA-05. Design EVN-ECO-001 r1 APPROVED as proposed (D1-D11, 2026-12-04): loot tables, rarity weights, gold, merchants, crafting and salvage, equipment progression, security and reusable architecture. Approved values in evernight-balance.json v0.2.0. Implementation authorized in stages E1-E4, each ending in a checkpoint and review PR. E1 checkpoint EVN-CGA06-b01 e1 / v355 / de864070 (170 scripts): composite transactions, LootService (F1 fix), Reclaim pouch, potions and materials; EconomyTests 36/36, EconomyLiveTests 18/18, regression 754/754 (implementer-reported); submitted for review.",
-      "evidence": "design/CGA06_LOOT_ECONOMY_CRAFTING_PROPOSAL.md; docs/game-balance-studio/evernight-balance.json (directorAuthorizedDevelopmentBaselines.economy); automation/check-economy-dataset.js; design/CGA06_E1_CHECKPOINT.md",
-      "next": "Director review of E1; then E2 merchants, E3 crafting and salvage, E4 chests, bad-luck protection, Swordsman B1-B3 equipment, inventory expansion, playtest tools.",
+      "detail": "PRIORITIZED by the director (2026-12-04) ahead of CGA-05. Design EVN-ECO-001 r1 APPROVED as proposed (D1-D11, 2026-12-04): loot tables, rarity weights, gold, merchants, crafting and salvage, equipment progression, security and reusable architecture. Approved values in evernight-balance.json v0.2.0. Implementation authorized in stages E1-E4, each ending in a checkpoint and review PR. E1 checkpoint EVN-CGA06-b01 e1 / v355 / de864070 (170 scripts): composite transactions, LootService (F1 fix), Reclaim pouch, potions and materials; EconomyTests 36/36, EconomyLiveTests 18/18, regression 754/754 (implementer-reported); APPROVED by the director (2026-12-04). E2 checkpoint EVN-CGA06-b01 e2 / v359 / f95eafc8 (173 scripts): MerchantService (server-opened sessions, reach and line of sight, server prices, Buy / Sell / Buyback as single transactions, request ids, Rare sell confirmation, buyback 10), merchant panel, Merchant and Blacksmith dialogue; MerchantTests 26/26, regression 780/780 (implementer-reported); submitted for review.",
+      "evidence": "design/CGA06_LOOT_ECONOMY_CRAFTING_PROPOSAL.md; docs/game-balance-studio/evernight-balance.json (directorAuthorizedDevelopmentBaselines.economy); automation/check-economy-dataset.js; design/CGA06_E1_CHECKPOINT.md; design/CGA06_E2_CHECKPOINT.md",
+      "next": "Director review of E2; then E3 crafting and salvage, E4 chests, bad-luck protection, Swordsman B1-B3 equipment, inventory expansion, playtest tools.",
       "targetDue": "2026-12-14"
     },
     {
@@ -422,7 +422,7 @@
     "title": "Christmas Gameplay Alpha",
     "assignmentId": "CGA-06",
     "nextId": "CGA-07",
-    "summary": "CGA-06 Loot, Economy and Crafting: EVN-ECO-001 r1 approved as proposed (D1-D11, 2026-12-04); implementation E1-E4 authorized; E1 checkpoint v355 / de864070 submitted (regression 754/754), values in evernight-balance.json v0.2.0. CGA-04 r8 v350 / c5f76440 is the conditional Swordsman functional baseline (CGA-10 network-authority gate incl. 400 ms issue, BR-09 hard release gate, #86 open). CGA-05 deferred; Swordsman the only class authorized. Dec 23-24 target = private Swordsman-only Alpha; three-class public Alpha in January. Main Development holds Studio; no uploads, merges, publishing, live persistence or Chapter 1.",
+    "summary": "CGA-06 Loot, Economy and Crafting: EVN-ECO-001 r1 approved as proposed (D1-D11, 2026-12-04); implementation E1-E4 authorized; E1 checkpoint v355 / de864070 approved; E2 merchants checkpoint v359 / f95eafc8 submitted (regression 780/780), values in evernight-balance.json v0.2.0. CGA-04 r8 v350 / c5f76440 is the conditional Swordsman functional baseline (CGA-10 network-authority gate incl. 400 ms issue, BR-09 hard release gate, #86 open). CGA-05 deferred; Swordsman the only class authorized. Dec 23-24 target = private Swordsman-only Alpha; three-class public Alpha in January. Main Development holds Studio; no uploads, merges, publishing, live persistence or Chapter 1.",
     "target": "2026-12-24"
   }
 }
