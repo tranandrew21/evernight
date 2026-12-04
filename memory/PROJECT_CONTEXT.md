@@ -603,6 +603,9 @@ The director accepted ENV-M0 and approved the standards: cottage budget 30k tris
 - **Director:** inn r1 accepted as submitted; the refinement pass is cancelled. Architecture, furnishings, seven guest rooms, four dormers, signage, overhangs, concept adaptations and clearances accepted. 45k-tri inn budget approved. HD02 left unresolved. Accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2o).
 - **Next:** the Hunter Association (Association outpost, MQ03). Construction waits for its concept art. 4C paused; no Studio.
 
+## Merchant Stall and Watchtower accepted (2026-12-04)
+- **Director:** both r1 buildings accepted as submitted (`design/MAP1_WORLD_SPEC.md` §2w). Accepted master checkpointed locally. Watchtower position stays provisional. Next building awaits director direction; Studio and 4C paused.
+
 ## Merchant Stall and Watchtower M1 r1 submitted (2026-12-04)
 - **Director:** build both directly into the Map 1 master from the supplied concept sheets. Merchant: compact open-air timber stall with canopy, counter, shelving and displays; Tavin and the quest interactions preserved; customer approach clear; minimal triangles. Watchtower: octagonal stone base, timber-framed section, covered lookout, railings, slate roof, banners, side awning; inaccessible interior, no stairs or concealed geometry; placement and paths preserved.
 - **r1** (`design/MAP1_WORLD_SPEC.md` §2v): merchant wagon with an open canopied stall, about 6.2k triangles, Tavin/SQ02c/MQ02b/MQ02c2 volumes clear with armoured reach; watchtower at the provisional Lantern Tower position, about 7.0k triangles; existing material instances only; full regression passes; reviewed from all sides with five fixes before submission. Awaiting visual approval. Studio and 4C paused.

@@ -272,7 +272,7 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 
 **Acceptance (director, 2026-12-04; world spec §2u):** accepted with two corrections, applied: platform foundation edges in the fieldstone wall material (paving on top only); forge roof, trim and tie beam cut around the chimney (no overlap). About 10.3k triangles; regression passes; accepted master checkpointed locally.
 
-## 13. Merchant Stall and Watchtower: M1 construction r1 in the master (submitted 2026-12-04)
+## 13. Merchant Stall and Watchtower: M1 construction r1 in the master (accepted 2026-12-04)
 
 **Authority:** world spec §2v. Both built together from the accepted Garrick's Blacksmith master, with the supplied concept sheets as production references.
 
@@ -285,3 +285,5 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 | Regression | All checks pass | All checks pass |
 
 **Package (local):** design sheet, measurements and review renders (all sides, aerial, orthographic elevations and plans, R15-scale views, close-ups).
+
+**Acceptance (director, 2026-12-04; world spec §2w):** both buildings accepted as submitted; accepted master checkpointed locally.

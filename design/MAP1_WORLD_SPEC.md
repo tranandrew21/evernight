@@ -476,6 +476,10 @@ Result: about 10.3k triangles; full regression passes; accepted master checkpoin
 
 **Open:** visual approval of both; the watchtower position stays provisional; both are below the concept-sheet triangle targets by design; material gaps. Studio and 4C remain paused. Design sheet, measurements and renders are local.
 
+## 2w. Merchant Stall and Watchtower acceptance (2026-12-04)
+
+**Director, 2026-12-04:** both r1 buildings are accepted as submitted (§2v). Result: Merchant Stall about 6.2k triangles, Watchtower about 7.0k; full regression passes; accepted master checkpointed locally. The watchtower position stays provisional (§2r). The next building awaits director direction. Studio and 4C remain paused.
+
 ## 3. World structure
 
 | Region | Name | Role |
