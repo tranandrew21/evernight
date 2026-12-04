@@ -557,3 +557,10 @@ The director accepted EVN-UID2-b01 r3 / Studio v296 / fingerprint 9d5eba38 (147 
 
 ## Combat Bible Rev 2.1 — director reconciliation (2026-12-03)
 Director approved COM-D01-A (Z/C consumables, no dedicated target switching), COM-D05-B (six-class design roster, Mage staff/cloth magical DPS, Cleric scepter), and Rev 2.1 design across 15 chapters. Ranged attack and ability distances authorized as provisional development baselines; balancing deferred. Canonical full text: `docs/game-design-bible/COMBAT_DESIGN_BIBLE.md`; master index updated. Evidence: `05f49b0`, `8613b7d`, `d337e37`, `f2a2b8e`. Initial Alpha remains Swordsman/Ranger/Mage only; other three deferred. No new Studio assignment or publication authorized. Game Balance Studio final dataset reconciliation and local Obsidian verification pending.
+
+## AN-LOC CGA-04 unarmed locomotion export submitted (2026-12-03)
+Director instruction (2026-12-03): prepare and export the four approved unarmed locomotion clips for CGA-04 runtime integration, validate them on EVN-RIG-R15-r2 and ARM-001 Rev 1.5, and submit a consolidated Development handoff. Upload, Studio edits, new authoring and motion changes are not authorized.
+- **Delivered locally (Animation):** FBX (clean 16-bone R15 armature, one baked action, 60 fps) and KeyframeSequence `.rbxmx` (Loop true; Core priority recommended) for AN-LOC-001A, 001B, 002 and 003.
+- **Validation:** r2 skeleton identical to r1, so the motion transfers exactly; sweep on r2 + Rev 1.5 showed 0 envelope flags and no contact worse by more than 0.002 studs; the rounded head halves Head ↔ UpperTorso contact. FBX round trip and independent KeyframeSequence rebuild matched within 4e-6 studs and 0.001°; loops are seamless; all clips are in place.
+- **Handoff contents:** identifiers and paths; playback contract `AdjustSpeed(actual / authored)` with authored speeds 0 / 2.8 / 14 / 24 studs/s; recommended blends (jog ↔ sprint 0.15–0.25 s phase-matched, others 0.2–0.4 s); deferred defects unresolved.
+- **Held:** AN-SWD-001 Stage C r3 export. **Pending director decisions:** accept the package; priority and layering (A-6); import route and upload timing.

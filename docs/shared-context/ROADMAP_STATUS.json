@@ -45,7 +45,7 @@
       "status": "blocked",
       "detail": "Next gameplay assignment; production weapon, armor, animations and class mechanics.",
       "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Studio released to Main Development 2026-12-03 (UI hold); still needs rig fit, asset/animation integration authorization and provisional values.",
+      "next": "Studio released to Main Development 2026-12-03 (UI hold). Unarmed locomotion export package submitted for director review (AN-LOC-CGA04); still needs asset/animation integration authorization and provisional values.",
       "targetDue": "2026-12-10"
     },
     {
@@ -166,6 +166,15 @@
       "detail": "24 studs/s authored baseline approved; core unarmed authoring complete.",
       "evidence": "PR #103 director comments; #105",
       "next": "LOC3-01/02, rear-camera distinction, runtime transitions; no new animation authorized."
+    },
+    {
+      "team": "Animation",
+      "id": "AN-LOC-CGA04",
+      "title": "Unarmed locomotion export and CGA-04 handoff",
+      "status": "review",
+      "detail": "Idle, walk, jog (14) and sprint (24) exported as FBX and KeyframeSequence; validated on EVN-RIG-R15-r2 with ARM-001 Rev 1.5 (0 envelope flags, round trip within 4e-6 studs). Approved motion unchanged; not uploaded or imported.",
+      "evidence": "Director-review PR (this change); local handoff AN-LOC-CGA04",
+      "next": "Director review, then delivery to Main Development; import route, priority layering (A-6) and upload need separate approval. AN-SWD-001 Stage C r3 export held."
     },
     {
       "team": "Environment & Assets",
