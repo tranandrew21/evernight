@@ -550,3 +550,14 @@ Director authorized the helmet UV clean-up pass and the three-slot export. Both 
 
 **Still not authorized:** final icons, upload, Studio import, registration, integration. Development still owns the schema / catalogue / persistence mapping under #52.
 
+## ARM-001 Rev 1.5 final three-slot icons — completed for Director review (2026-12-03)
+
+Director authorized the final three-slot icons. Completed (implementer-reported).
+- Helmet / Chest / Legs, one icon per approved inventory item, to EVN-ICON-r1 with no settings changed.
+- Rendered from the approved meshes on the Rev 1.5 atlas through object-linked material slots; no mesh, UV or material edited. Mannequin-supported presentation; the helmet is shown on the EVN-RIG-R15-r2 rounded head.
+- The Chest icon now carries the bracers and the Legs icon the boots, following the approved grouping.
+- Highlight clipping is measured with the same metric as the approved five icons (which it reproduces) and is within the range the Director accepted for them; the light rig was not tuned.
+- Locked files and the approved Rev 1.5 sources were hashed before and after: unchanged.
+- Added to the three-slot Stage D Rev 1.5 package for Director review.
+
+**Still not authorized:** icon upload, registration, Studio import, integration. Development still owns the schema / catalogue / icon / persistence mapping under #52.
