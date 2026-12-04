@@ -603,6 +603,9 @@ The director accepted ENV-M0 and approved the standards: cottage budget 30k tris
 - **Director:** inn r1 accepted as submitted; the refinement pass is cancelled. Architecture, furnishings, seven guest rooms, four dormers, signage, overhangs, concept adaptations and clearances accepted. 45k-tri inn budget approved. HD02 left unresolved. Accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2o).
 - **Next:** the Hunter Association (Association outpost, MQ03). Construction waits for its concept art. 4C paused; no Studio.
 
+## COT-001 Hearthwood Cottage accepted (2026-12-04)
+- **Director:** r1.1 accepted (`design/MAP1_WORLD_SPEC.md` §2y) as the reusable residential building on C2–C7. Accepted master checkpointed locally. Open: window emissive style, awning and vines variants, required props, final budget. Next building awaits director direction; Studio and 4C paused.
+
 ## COT-001 Hearthwood Cottage M1 r1 submitted (2026-12-04)
 - **Director brief:** reusable residential cottage for Lumen's Rest from the concept sheet (`design/MAP1_WORLD_SPEC.md` §2x).
 - **Built:** one master cottage (about 5.5k triangles) instanced on residential plots C2–C7 (C1 is the infirmary), 6.0k–6.9k placed with removable props; variation by orientation, shutter finish and prop sets; existing materials only. All validation and regression checks pass (`design/MAP1_ENV_M0.md` §14).

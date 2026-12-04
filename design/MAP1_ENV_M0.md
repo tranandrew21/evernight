@@ -288,7 +288,7 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 
 **Acceptance (director, 2026-12-04; world spec §2w):** both buildings accepted as submitted; accepted master checkpointed locally.
 
-## 14. COT-001 Hearthwood Cottage: M1 construction r1 in the master (submitted 2026-12-04)
+## 14. COT-001 Hearthwood Cottage: M1 construction r1 in the master (r1.1 accepted 2026-12-04)
 
 **Brief:** world spec §2x. Reusable single-storey residential cottage for Lumen's Rest, built from the concept sheet.
 
@@ -319,3 +319,5 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 **Not built in r1:** the concept's awning and vines variants. **Open:** visual approval, window emissive style, variation set, required props, final budget.
 
 **Package (local):** design sheet, measurements and 31 review renders (all sides, aerial, orthographic elevations and plan, R15-scale views, close-ups of door, window, eaves, chimney, porch valley and foundation, and every placement).
+
+**Acceptance (director, 2026-12-04; world spec §2y):** COT-001 r1.1 accepted; accepted master checkpointed locally.

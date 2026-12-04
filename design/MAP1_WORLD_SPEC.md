@@ -494,6 +494,10 @@ Result: about 10.3k triangles; full regression passes; accepted master checkpoin
 
 Studio and 4C remain paused.
 
+## 2y. COT-001 Hearthwood Cottage acceptance (2026-12-04)
+
+**Director, 2026-12-04:** COT-001 Hearthwood Cottage r1.1 accepted (§2x), as the reusable residential building on plots C2–C7. Result: one master of about 5.5k triangles, 6.0k–6.9k placed with props; z-fighting corrected; full regression passes; accepted master checkpointed locally. Still open: window emissive style, the awning and vines variants, required props and the final budget. The next building awaits director direction. Studio and 4C remain paused.
+
 ## 3. World structure
 
 | Region | Name | Role |
