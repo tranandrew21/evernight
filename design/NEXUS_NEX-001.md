@@ -1261,3 +1261,50 @@ The director's feedback was "the gold should continue down": the arch gold rolls
 1. Accept the Portal District finalization, or list corrections.
 2. Accept the Stage C reserve outlines (six areas, 11.3).
 3. **Rear corners:** keep the 1-stud base-apron step (landscaping only), or have Stage C add a short ramp.
+
+## 12. NEX-C04 Arrival Sanctuary r1 (submitted for director review, 2026-12-04; not accepted)
+
+**Director instruction (2026-12-04):** begin the Arrival Sanctuary architecture in Blender from the NEX-C04 concept and the existing Nexus production standards: Gothic silhouette, central spire, open archways, curved colonnades and suspended crystal; one accessible arrival level with clear circulation toward the Central Plaza; approved district dimensions and routes preserved; no excess lanterns, filler buildings or portals. Vegetation, final materials, lighting and VFX are deferred. Concept dimensions and gameplay labels are illustrative; this Bible governs. **Director feedback during the build (implemented):** gold arch ornaments on both faces of the curved colonnade walls, and the NEX-G01 gate reused as the Arrival gate to the Central Axis.
+
+**Concept:** [`docs/concept-art/NEX-C04_Arrival_Sanctuary.webp`](../docs/concept-art/NEX-C04_Arrival_Sanctuary.webp) (registered as the brief's reference; written dimensions override artwork).
+
+### 12.1 Layout (Arrival platform z −8; the district is the Stage A rotation of the Portal district)
+- **Hall** (Stage A footprint kept): x ±22.5, y −281 to −309, centre r 295; eave 30, ridge 62. Gothic rib vault (half-width 21, springing 22, apex 46).
+- **Front portal:** two-centred pointed arch, **40 clear** with a gold roll (Stage A envelope 40 × 26 kept as the minimum; the arch rises to a 45.85 headroom on the axis).
+- **Rear opening:** pointed, **36 clear** (Stage A 36 × 24 kept), headroom 39.85, toward the rear court, stairs and ramp.
+- **Side archways:** one per side, 15 clear, headroom 29.95.
+- **Front towers:** x 22–33, y −277 to −287, top 72 with gold crowns, lancets and banners.
+- **Central spire:** lantern stage with lancets from 54, spire to 81, crystal finial to 88.2, gold halo ring (r about 18) on struts.
+- **Interior:** wall shafts, gold capitals and ribs, the arrival dais (top z −7.1, r 7, foot r 10, rim slope 0.367) and the **suspended crystal** on a gold hanger, underside 11.1 above the dais top. The spawn marker (0, −295, −7.1) is unchanged.
+- **Arrival plaza and curved colonnades:** an elliptical plaza (centre y −222, semi-axes 46 × 30) between the cross street and the gate. Each side has a curved open arcade (5 pointed bays, clear widths 4.63–9.13, height 19) with a mid tower (top 50) and banner. Gold arch rolls and copings on **both faces** of each arcade. The arcade ends stop at x ±32 so the step-free ramp landing stays open.
+- **Gate to the Central Axis: NEX-G01 r3b reused** (copied mesh, rotated 180° and lowered 24 to the Arrival level), axis y −189.5, 60 clear. It replaces `NEX_ARR_EntryArch`.
+
+### 12.2 Stage A objects superseded (hidden, not deleted)
+`NEX_ARR_SanctuaryHall`, `NEX_ARR_ArrivalDais`, `NEX_ARR_ApproachPylons`, `NEX_ARR_EntryArch`, `NEX_CIR_ARR_Approach` (replaced by a proposal copy, 12.3) and lamps `NEX_PROP_Lamp_071`–`080`. The terraces L2/R2, platform, avenue, parapets, cross street and bridges are unchanged.
+
+### 12.3 Ramp head (Stage A defect, proposal copy)
+The Arrival approach ramp top (x −28 to −20, y −180) left a **1.6-stud gap** against the platform arc (r 180), the same defect fixed for the Portal (section 11.4). In the proposal copy `NEX_ARRS_PROPOSED_Approach_RampHeadFlush` the two top vertices move onto r 179.97, so the ramp meets the platform flush. The Stage A source is untouched. The copy keeps the original's 8 non-manifold edges and 2 coplanar contacts (inherited, not new).
+
+### 12.4 Validation (Blender, working model)
+- **Mesh:** 0 defects in the sanctuary, colonnades and gate.
+- **Symmetry:** worst 0.03 (mirrored vertices against the partner surface).
+- **Clipping:** bases embed only into the Arrival platform and avenue (intended). No unexpected contacts.
+- **Coplanar same-facing overlaps:** no new pairs from NEX-C04 geometry (8 in the region, all Stage A or inherited).
+- **Accessibility** (R15 ray grid at 1 stud; ceiling 5.64; body radius 0.6): 29,509 walkable cells, 26,637 step-free (rise ≤ 0.45 per stud). All 18 destinations are reachable. Step-free: spawn dais, hall front, both side archways, rear court, fast-travel node (0, −262), plaza centre and sides, behind both colonnades, the north opening, both bridge landings, the ramp landing, the ramp head and the Central Plaza commons. The gate centre stands on the Stage A stairs (reachable by stairs; the ramp is the step-free route).
+- **Clearances:** portal 40.0; rear 36.0; side archways 15.0; interior width 42.0; vault headroom 53.9.
+
+### 12.5 Triangles
+**17,028** in total (scale reference and proposal copy excluded): colonnades 9,420; gate (G01 reuse) 2,802; hall 1,852; spire 1,470; interior 908; towers 576.
+
+### 12.6 Evidence (local only)
+Checkpoint `NEX001_Nexus_ArrivalC04_SubmissionCheckpoint_r1.blend`. Renders A01–A17: exterior (front three-quarter, front and side elevations, rear, towers), aerial, plan, player level (plaza, through the G01 gate, ramp landing), interior (from the portal, crystal vault), spire and halo, colonnade outer face. Concept comparison sheets: hero, front, side, plan, approach, interior, aerial.
+
+### 12.7 Director decisions requested
+1. Accept r1, or list corrections.
+2. Arrival plaza and colonnades between the cross street and the gate (not in Stage A).
+3. Hiding the Stage A pylons and lamps 071–080.
+4. The front portal as a 40-clear pointed arch inside the Stage A envelope.
+5. Terraces L2/R2 kept as they are.
+6. NEX-G01 reuse as the Arrival gate.
+7. The ramp-head fix (proposal copy).
+8. Floor star inlay and final materials deferred to Stage C.
