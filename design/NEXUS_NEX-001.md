@@ -6,9 +6,9 @@
 |---|---|
 | Workstream | Environment and Assets (Blender) |
 | Assignment | NEX-001, director assignment of 2026-12-03 |
-| Current stage | **Stage A Revision 4: Master Greybox (Axis proportion correction). Submitted for director review; pending, not approved.** Rev 2 was conditionally accepted as the architectural and navigation foundation |
+| Current stage | **Stage A Revision 4: Master Greybox (Axis proportion correction). Director-approved final greybox baseline; camera validation deferred to Roblox integration.** Rev 2 was conditionally accepted as the architectural and navigation foundation |
 | Next stage | Stage B. Needs director approval; not started |
-| Design gates | NEX-D01 to NEX-D05 approved, with narrative elements subject to lore reconciliation. NEX-D06 under review (pending). NEX-D07 to NEX-D10 pending. See [`NEXUS_DESIGN_GATES.md`](NEXUS_DESIGN_GATES.md) |
+| Design gates | NEX-D01 to NEX-D05 approved, with narrative elements subject to lore reconciliation. NEX-D06–D09 approved; D10 in review. See [`NEXUS_DESIGN_GATES.md`](NEXUS_DESIGN_GATES.md) |
 | Source | Editable `.blend`, procedural generator, renders and validation data. They stay in the local project folder (`Assets/NEX-001_Nexus/StageA/`), as other asset sources do. Evidence is not copied into this public repository without director approval |
 
 ## 1. Director decisions recorded with this assignment
@@ -228,7 +228,7 @@ Still open:
 1. **Axis pedestal camera occlusion** (new in Rev 4). 44 probe blocks: descending the pedestal stairs, and standing within 12 studs of the pedestal facing away. This is inherent to a 20-stud solid landmark, so log it for Roblox camera validation (the default camera zooms in on occlusion). Possible later fixes, if needed:
    - let the cheek walls and tiers pass the camera through;
    - reduce the pedestal height.
-2. **Pedestal proportions** (110 / 85 / 20) are proposed targets for director review, not final.
+2. **Pedestal proportions** (110 / 85 / 20) are Director-approved final greybox dimensions.
 3. **Camera behind the Convergence Gate.** The 5 boom samples behind the gate need validation against the real Roblox camera (occlusion zoom or transparency). Options for later stages:
    - make the gate ring non-occluding for the camera;
    - push the gate to r ≥ 330 so the strip behind it is shorter than the boom.
@@ -238,7 +238,7 @@ Still open:
 5. **Elevators** listed in NEX-D04 are not modelled.
 6. **Axis pedestal top** is stairs only (ceremonial). Decide whether it needs a ramp.
 7. **NEX-C01 source.** It is not in the repository; the Rev 3 targets are taken from the director's review text.
-8. **NEX-D06 to NEX-D10 are pending.** See [`NEXUS_DESIGN_GATES.md`](NEXUS_DESIGN_GATES.md).
+8. **NEX-D06–D09 approved; D10 in review.** See [`NEXUS_DESIGN_GATES.md`](NEXUS_DESIGN_GATES.md).
 
 ## 6. Preliminary optimization concerns (for Stage B and integration)
 
@@ -261,3 +261,7 @@ Still open:
 | 2026-12-03 | Stage A Revision 2 resubmitted after director review: composition and silhouettes revised, ramps, bridges, Portal forecourt and Arrival rear connection added, revalidated. Design gate register added. Not approved; Stage B not started |
 | 2026-12-04 | Stage A Revision 3 submitted. Rev 2 conditionally accepted as the foundation. Axis foundation reconciled with NEX-C01 targets (platform 100, tiered base 70 × 12, column removed, outer ring exactly 200); Arrival–Forge bridge 21.0°; camera-boom blocks 19 → 5; step-free network verified. Not approved; Stage B not started |
 | 2026-12-04 | Stage A Revision 4 submitted (Axis only): platform 110, pedestal 85 × 20 with monumental stairs, buttresses and an energy well; visual-only energy beam restored as a separate VFX object; Axis 180 / crystal 60 / rings 200 kept. Not approved; Stage B not started |
+
+## Director acceptance and D10 reconciliation
+
+Stage A r4 approved; 49 camera probe blocks deferred to Roblox integration (24 descending pedestal stairs, 20 nearby facing away, five behind Gate). Historical submission entries above remain historical. No Stage B, export, Studio or merge authorization. See [consolidated Nexus Bible](NEXUS_DESIGN_BIBLE.md) for release and narrative boundaries.
