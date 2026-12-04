@@ -1,0 +1,92 @@
+# Map 1 (Chapter 1) world specification
+
+**Canonical Map 1 record.** It holds the director decisions, the world structure and the quest-world requirements for the Chapter 1 master world (Lumen's Rest, Whisperwood, Forgotten Sanctuary).
+**Revision:** 1.0, 2026-12-03, recorded from the director's GBX-02 approval and GBX-03 authorization.
+**Related:**
+- [GBX-01 audit](MAP1_GBX01_AUDIT.md) (accepted)
+- [GBX-02 decision package](MAP1_GBX02_DECISION_PACKAGE.md) (decisions approved)
+- `docs/shared-context/MAP1_CONTEXT.md` (brief, PR #110, unmerged)
+- `design/PHASE_2_2_1_R3_DECISIONS.md` (D-01–D-22)
+
+Coordinates, internal place and asset IDs and local paths are kept out of this public document. The detailed technical references are local.
+
+## 1. Status
+
+| Gate | Status |
+|---|---|
+| GBX-01 documentation audit | **Accepted** by the director 2026-12-03 as a completed documentation audit. Not an independent technical validation of the existing Studio world |
+| GBX-02 layout decisions | **Approved** 2026-12-03 (§2). Technical preflight outstanding: the read-only extraction of the existing Studio world data |
+| GBX-03 master world greybox | **Authorized**: Stage A Revision 1, Blender greybox only. Stops at director review |
+| GBX-04 gameplay markers / GBX-05 runtime validation | Not authorized |
+
+## 2. Director decisions (2026-12-03)
+
+| ID | Decision | Approved option |
+|---|---|---|
+| LD-1 | Layout baseline | **A.** R3 kept as the functional layout foundation |
+| LD-2 | Authoring source | **C. Hybrid.** Blender is the authoritative world-layout source (spatial relationships, elevations, placed meshes, composition). Roblox native terrain is used for runtime ground and water. Studio stays authoritative for gameplay implementation and native runtime terrain |
+| LD-3 | Coordinate contract | **A. NEX-001 convention:** 1 Blender unit = 1 stud; Z up in Blender; +Y north (Roblox −Z); Map 1 origin = the R3 plan origin |
+| LD-4 | Regions | **A.** Ten logical regions plus a scenery ring (§3) |
+| LD-5 | Class acquisition placement | **A.** During MQ03, Association registration |
+| LD-6 | Launch class stations | **A.** Three active (Swordsman, Ranger, Mage) and three reserved |
+| LD-7 | MQ12 staging | **A.** Static fracture spaces built; mechanics deferred |
+| LD-8 | Story marker identity | **A.** All 55 existing R3 reservation IDs preserved |
+| U-01 | Class acquisition form | **B.** An immersive Aether assessment, then the player picks the class. The assessment must not randomly assign or restrict the choice among the three launch classes |
+| U-03 | MQ12 spaces | **A.** The existing R3 fracture spaces are built with documented placeholder dependencies |
+| U-04 | Nexus transfer | **A.** Departure and arrival contracts are reserved now; the transfer itself is implemented later |
+
+U-01, U-03 and U-04 are resolved **for spatial planning and greybox construction only**. Their detailed gameplay contracts remain outstanding.
+
+## 3. World structure
+
+| Region | Name | Role |
+|---|---|---|
+| V | Lumen's Rest | Village: 12 structures, square, training grounds; MQ01–MQ05, SQ01–SQ04, HD01–HD02 |
+| V-G | Old Ward Gate | Village exit; MQ06 departure |
+| W-A | Lower Whisperwood | MQ06 investigation and gathering; E1 (MQ07) |
+| W-B | Mossling Grove | E2 (MQ08) |
+| W-C | Great Oak | MQ08 voice and cinematic |
+| W-D | Collapsed Lookout | Optional; HD04 |
+| W-E | Hidden Stream | Optional; SQ05 and E4 |
+| W-R | Ravine crossings | Main and optional crossings |
+| W-F | Upper Whisperwood and Forgotten Watchpost | E3 and Rowan (MQ09) |
+| S | Forgotten Sanctuary | MQ10–MQ12: forecourt, inner court, open-sky fracture chamber, crisis arena, emergency passage, Nexus departure point |
+| Ring | Scenery ring | Non-playable silhouettes and natural boundaries |
+
+**Rules:**
+- Each region is a separate collection and is independently exportable. A region may hold several meshes and export subdivisions.
+- The whole map is never combined into one runtime mesh.
+- Supporting collections: terrain reference, gameplay markers, collision proxies, cinematic reservations, export preparation and archived references.
+
+## 4. Chapter 1 quest-world requirements (revision for the approved direction)
+
+The narrative baseline v1.0 (`index.html` → `section#story`) is **preserved unchanged**. This section records how the approved direction changes the *spatial* requirements only.
+
+| Quest | Original objective (v1.0) | Approved spatial direction | Pending |
+|---|---|---|---|
+| MQ03 The Hunter's Oath | Register, confirm existing class, verify Aether signature, receive credentials | **Class acquisition at registration:** an immersive Aether assessment at the instrument, then the player **chooses** Swordsman, Ranger or Mage. The assessment never assigns or restricts the choice. Space: registration desk, assessment instrument, player interaction area, Seren's position, cinematic and camera clearance | **Detailed quest contract: pending Main Development** (quest framework #57; class grant). Final objective wording is a narrative revision for the director |
+| MQ04 A Hunter's First Weapon | Collect and equip the approved class weapon | The forge provides **three active weapon displays** (longsword, bow, staff) and three inactive reservations. The player collects the weapon of the class chosen in MQ03 | Ranger and Mage starter weapons follow their own asset gates |
+| MQ05 The Weight of a Weapon | Practice class attacks, defence, movement and recovery | Training grounds provide **melee, ranged and magic** practice spaces. Reserved stations stay simple placeholders that need no new equipment | Space dimensions checked against COMBAT-001 Rev 2.1 |
+| MQ12 The Unwritten | Navigate Remembrance, Erasure and Displacement; enter the emergency passage; confirm Nexus arrival | Static spaces: crisis arena, echo and hazard reservations, emergency passage, **Nexus departure point**. The arrival point is reserved through a contract with Nexus Development | Mechanics, System manifestation and transfer: documented placeholder dependencies |
+
+All other quests keep the R3 quest-world mapping summarized in the GBX-01 audit.
+
+## 5. Departure and arrival contract (reserved, not implemented)
+
+| Field | Chapter 1 side | Nexus side |
+|---|---|---|
+| Marker | `C1_S_NexusDeparture` (stable ID, at the emergency passage) | Arrival marker named by Nexus Development; NEX-001 D06–D10 pending |
+| Direction | One-way, per character, no normal return (`design/TUTORIAL_AND_SYSTEM.md`) | Receives the displaced player; the attendant notices the unscheduled transfer |
+| Saves | After escape, and after successful Nexus arrival (narrative v1.0) | — |
+| Implementation | **Not implemented.** No teleport, no transfer script | No change to the Nexus project |
+
+## 6. Constraints
+
+- No narrative redesign.
+- No arbitrary map enlargement. The historical 2–3 minute traversal target alone does not justify enlarging the map.
+- Approved world decisions are not reopened.
+- Boundary enlargements or significant route changes go to the director before implementation.
+- No final textures, vegetation assets, baked lighting or decorative art in GBX-03.
+- No Roblox import or export of production geometry.
+- No changes to the active Studio world.
+- Blender inspection never stands in for Roblox runtime validation of collision, streaming, camera or performance. Those belong to GBX-05.

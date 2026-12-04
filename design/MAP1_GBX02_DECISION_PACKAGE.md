@@ -1,6 +1,6 @@
 # Map 1 GBX-02: layout decision package
 
-**Status:** submitted for director review, 2026-12-03. **Not approved.** This package prepares GBX-02 (layout approval). It authorizes no construction, Blender or Studio edits, asset exports or GBX-03 work.
+**Status:** submitted 2026-12-03; **director decisions recorded 2026-12-03:** LD-1–LD-8 option A except LD-2 C; U-01 B, U-03 A, U-04 A (spatial planning and greybox only). The canonical record is [`MAP1_WORLD_SPEC.md`](MAP1_WORLD_SPEC.md). This file stays as the options record.
 **Audited source:** `main` `8305e906`. **Basis:** [GBX-01 audit summary](MAP1_GBX01_AUDIT.md), the Map 1 brief (`docs/shared-context/MAP1_CONTEXT.md`, PR #110, unmerged) and the R3 working layout (`design/PHASE_2_2_1_R3_DECISIONS.md`).
 **Starting reference:** the R3 layout, used unchanged. There is no narrative redesign, no map enlargement and no new asset commission. Coordinates, internal place paths and the annotated top-down layout stay in the local technical reference and the private review page.
 

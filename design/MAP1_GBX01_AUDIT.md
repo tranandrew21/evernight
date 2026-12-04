@@ -1,6 +1,6 @@
 # Map 1 GBX-01: documentation and spatial requirements audit (summary)
 
-**Status:** audit submitted 2026-12-03, **awaiting director acceptance**. Planning only. No Studio, Blender, asset or gameplay changes.
+**Status:** **accepted** by the director 2026-12-03 as a completed documentation audit. This acceptance is not independent technical validation of the existing Studio world. Planning only. No Studio, Blender, asset or gameplay changes.
 **Audited commit:** `main` **`8305e906`**.
 **Brief:** `docs/shared-context/MAP1_CONTEXT.md` (PR #110, unmerged).
 **Next:** [GBX-02 decision package](MAP1_GBX02_DECISION_PACKAGE.md).
