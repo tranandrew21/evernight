@@ -203,4 +203,30 @@ Hits 1–2 and all v2.0 assets are unchanged. Hit 3 costs 10 Beams, 1 Trail and 
 - **Perception:** no agent listened.
 - **Approved by the director (2026-12-04).** Not integrated or uploaded. If h6b changes, the sound is rebuilt from the new kinematics with the same recipe.
 
+**SFX v3.0: Overhead Cleave, very anime (2026-12-04, awaiting director listening).** Director: "start it however I want a very anime feel to the sound effect".
+- **Animation:** the draft o24 (awaiting its own review). Kinematics exported read-only: Swing 0.18 s; tip-speed peak 0.246 s at 201 studs/s, slower and heavier than hits 1–2.
+- **Build:** reference A's katana family made heavier:
+  - the blade at 0.86× with a second take, and a reverse swell rising 60 ms into the cut;
+  - a prominent **double metallic "shing"** on the cut, from transformed blade-draw and sheath recordings;
+  - a pitched-up **glint "ting"** at the release, matching the VFX v2.1 release glint;
+  - a bright shimmer tail;
+  - 0.56 s long.
+- **Optional:** a separate **charge** cue, a rising blade-draw "shiiing" over the windup, triggered by WindupStart and ending at the Swing marker.
+- **Variants:** three, with different recordings from the A and Reverse variants.
+- **Refinement:** three internal rounds. The anime layers were first 12–20 dB too quiet; air flutter, an early whistle and a stuttering charge were also fixed.
+- **Measurements:**
+  - level peaks +0.1 to +3.3 ms from the blade peak;
+  - brightness centre 2.0–2.5 kHz with 11–22 % air: clearly brighter than hits 1–2;
+  - 0 clipped samples.
+  - In the muxed videos the sound peaks exactly at the blade peak.
+- **Review package:**
+  - videos with VFX v2.1 hit 3, without and with the charge;
+  - the full three-hit combo (A → Reverse → Overhead) with the chosen VFX;
+  - a level-matched audition.
+  The combo render shows the illustrative confirmed-hit flash, but there is no impact sound (impacts are confirmed-only and not built yet).
+- **Pitched ringing:** the shing and glint ring by design for the anime brief. The earlier B3 brief excluded pitched tones.
+- **Decisions requested:** approval or notes on the anime level; keep or drop the charge; keep or drop the glint ting.
+- **Perception:** no agent listened.
+- Not integrated or uploaded.
+
 Stop: Gate B.
