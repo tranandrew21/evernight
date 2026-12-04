@@ -563,3 +563,16 @@ Director authorized the final three-slot icons. Completed (implementer-reported)
 **Still not authorized:** icon upload, registration, Studio import, integration. Development still owns the schema / catalogue / icon / persistence mapping under #52.
 
 **Director approval (2026-12-03):** the three final icons are approved as delivered, including their highlight clipping. Upload and registration still need authorization.
+
+## ARM-001 Stage D Rev 1.5 final verification and CGA-04 handoff — submitted for Director approval (2026-12-03)
+
+Director assignment: verify the complete three-slot package and prepare the Development handoff; verification only.
+- **Result: PASS with findings** (implementer-reported).
+- **Package, checked from the delivered files:** FBX reimport identical to the approved sources; 33 meshes and 5,502 tris; mounts on their body-part centres and matching the manifest; sizes, 1024 maps, the three approved icons and all package hashes consistent; all locked files unchanged. WPN-001 stays in its approved package, unchanged and compatible.
+- **Rounded head:** minimum clearance met; eyes and mouth fully visible; hair hidden by metadata; core poses unchanged; the delivered helmet behaves identically to the approved source in every pose case.
+- **Findings:**
+  - Extreme overhead arm raises (150–170°) press the lower-arm pieces into the taller cheek guards more than the submission evidence showed. Recorded as a new deferred animation item alongside the head-nod / turn contacts. No geometry change.
+  - The live rig still reports r1; Development must reconcile it.
+- **Manifest:** the approved three-slot manifest's outdated icon statement is superseded by a status addendum; the manifest itself is unchanged.
+- **Handoff:** one consolidated Development handoff covers paths, files, icons, ownership, mounts, the rounded-head dependency, hair, the three-slot architecture, WPN-001, underarmour ownership under three slots, defects, #52 dependencies and an import / runtime validation sequence.
+- **Readiness:** asset-ready only. Upload, Studio import, registration and integration are not authorized; registration stays blocked on #52.

@@ -60,6 +60,18 @@ Rev 1.4 stays locked as the blocky-head checkpoint. Export, the UV clean-up pass
   - Helmet, Chest and Legs icons to the existing icon standard, rendered from the approved models on the Rev 1.5 atlas, mannequin-supported; the helmet sits on the rounded head.
   - Highlight clipping is within the range the Director accepted for the earlier five icons. Locked files and the approved Rev 1.5 sources are unchanged.
   - Director-approved as delivered, in the Rev 1.5 package. Not uploaded or registered.
+- **Final package verification and CGA-04 handoff (2026-12-03; implementer-reported): PASS with findings.**
+  - Checked from the delivered files:
+    - the three FBX files reimport identical to the approved sources (33 meshes, 5,502 tris);
+    - mounts, sizes, maps, icons and package hashes are consistent;
+    - locked files are unchanged;
+    - WPN-001 is unchanged in its approved package.
+  - Helmet on the rounded head: clearance at the approved minimum, eyes and mouth fully visible, hair-hide metadata present, core poses unchanged.
+  - Findings:
+    - extreme overhead arm raises press the lower-arm pieces into the cheek guards more than recorded at submission. Deferred to production animation with the head-nod items; no geometry change.
+    - The live rig still reports r1; Development reconciles it during Studio integration.
+  - A consolidated Development handoff is prepared. The outdated icon line in the approved manifest is superseded by a status addendum, not edited.
+  - **Asset-ready, not integrated.** Awaiting Director approval of the complete package. Nothing imported, uploaded or registered.
 
 ## Latest approved build
 
