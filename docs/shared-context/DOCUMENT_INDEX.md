@@ -85,6 +85,8 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 
 ## World and assets
 
+Map 1 planning entry point: [`MAP1_CONTEXT.md`](MAP1_CONTEXT.md) — compact director-direction record; roadmap reconciliation and construction gates pending.
+
 | Document | Path | Status |
 |---|---|---|
 | Tutorial and System direction | `design/TUTORIAL_AND_SYSTEM.md` | **Approved** |
