@@ -85,4 +85,9 @@ Still open: CPI-B13 (VFX-D02…D09 wording), B14, B15, B17 (marker names, with #
 
 **VFX and SFX rebuilt on r24b** with the same designs (VFX v5, SFX v1): sampled palette 0 % off-palette over bright, dark and busy backgrounds; all three swing variants peak 4–13 ms before the tip's peak speed (within one frame at 60 fps). No agent listened to the audio. Awaiting the director's review (B-4, B-5).
 
+**Director review of the VFX and SFX (2026-12-04), both on hold:**
+- **VFX (B-4):** the effect should not follow the exact direction of the authored slash; the VFX will be built mainly in Roblox (runtime effects through the existing VFX controller) rather than as an offline crescent laid on the blade path.
+- **SFX (B-5):** the synthesized swing does not sound like a sword slash.
+- Next: the following attack in COMBAT-001, the Swordsman **Reverse slash** (0.42 s, 100 % ATK, reference advance 0.45 stud). COMBAT-001 gives its total duration only, not its windup, active and recovery windows (gap, put to the director).
+
 Stop: Gate B.

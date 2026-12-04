@@ -1,6 +1,6 @@
 # Creative production context (compact brief)
 
-**Status: Gate A approved with conditions (2026-12-04); CPI-003 at Gate B: Swordsman opening-slash animation approved by the director after notes (r24b, 2026-12-04); VFX and SFX rebuilt on it, awaiting review; Guardian slash on hold.** Read this brief instead of the full package when a task only needs the current state.
+**Status: Gate A approved with conditions (2026-12-04); CPI-003 at Gate B: Swordsman opening-slash animation approved by the director after notes (r24b, 2026-12-04); VFX and SFX on hold after director review (VFX to be built mainly in Roblox, not on the exact slash path; SFX does not read as a sword slash); next attack the Swordsman Reverse slash, whose phase windows are a COMBAT-001 gap; Guardian slash on hold.** Read this brief instead of the full package when a task only needs the current state.
 
 ## Where things are
 
