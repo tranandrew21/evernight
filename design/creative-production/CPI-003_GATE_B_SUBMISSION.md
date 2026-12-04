@@ -183,4 +183,24 @@ Hits 1–2 and all v2.0 assets are unchanged. Hit 3 costs 10 Beams, 1 Trail and 
 - **Director decision (2026-12-04): "Use A".** Candidate A (clean, fluid) is the Opening Slash sound and the permanent Swordsman audio quality reference; B and C stay as unchosen alternatives; B3 stays the procedural fallback. The Reverse Slash, Overhead Cleave and impacts follow, matched to A, once the director starts them.
 - Not integrated or uploaded.
 
+**SFX v3.0: Reverse Slash, matched to reference A (2026-12-04, awaiting director listening).** The director started the Reverse Slash after choosing A.
+- **Animation:** the horizontal draft h6b, still awaiting its own review. Its kinematics were exported read-only: Swing 0.12 s, tip-speed peak 0.164 s at about 18 % faster than the Opening Slash. A second speed bump in the recovery gets no whoosh.
+- **Build:** A's recipe and source family:
+  - katana blade core at 1.03× (A 0.95×), slightly quicker and brighter for the faster, flatter cut;
+  - stick-swish air; a soft sheen; the same light diffusion;
+  - 0.31 s (A 0.34 s).
+  Each of the three variants uses different recordings from the matching A variant, so the Opening → Reverse chain never repeats a recording.
+- **Refinement:** two internal rounds; a choppy take was replaced and an early whistle shaped.
+- **Measurements:**
+  - level peaks −0.5 to +1.4 ms from the blade peak;
+  - brightness centre 1.1–1.7 kHz (A 1.2 kHz);
+  - 0 clipped samples; sub-bass 0 %.
+  - In the muxed videos the sound peaks at 0.165 s against the 0.164 s blade peak, and at 0.465 s in the chain against an expected 0.464 s.
+- **Review package:**
+  - a level-matched audition: A then Reverse, per variant pair;
+  - the gameplay camera with VFX v2.0 hit 2;
+  - the Opening (A) → Reverse chain preview (the 0.30 s chain start is preview-only).
+- **Perception:** no agent listened.
+- Not integrated or uploaded. If h6b changes, the sound is rebuilt from the new kinematics with the same recipe.
+
 Stop: Gate B.
