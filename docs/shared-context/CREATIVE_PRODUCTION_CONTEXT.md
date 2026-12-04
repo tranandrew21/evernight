@@ -1,6 +1,6 @@
 # Creative production context (compact brief)
 
-**Status: Gate A approved with conditions (2026-12-04); CPI-003 at Gate B: Swordsman opening-slash animation approved by the director after notes (r24b, 2026-12-04); VFX and SFX on hold after director review (VFX to be built mainly in Roblox, not on the exact slash path; SFX does not read as a sword slash); next attack the Swordsman Reverse slash, whose phase windows are a COMBAT-001 gap; Guardian slash on hold.** Read this brief instead of the full package when a task only needs the current state.
+**Status: Gate A approved with conditions (2026-12-04); CPI-003 at Gate B: Swordsman opening-slash animation approved by the director after notes (r24b, 2026-12-04); VFX and SFX on hold after director review (VFX to be built mainly in Roblox, not on the exact slash path; SFX does not read as a sword slash); second attack restarted by the director as a horizontal right-to-left swing (same timing; draft h6b stored); `evernight-sfx` refined to v2.0 with a physical whoosh benchmark (A/B/C) awaiting director listening; Guardian slash on hold.** Read this brief instead of the full package when a task only needs the current state.
 
 ## Where things are
 
@@ -8,7 +8,7 @@
 - **Checks:** `design/creative-production/CPI-001_QUALITY_FRAMEWORK.md`.
 - **VFX decisions:** `design/creative-production/VFX_DECISION_REGISTER.md` (VFX-D01-C directions recovered; D02…D09 wording missing).
 - **Gate A decision:** `design/creative-production/CPI-002_GATE_A_SUBMISSION.md` §9. **Gate B submission:** `design/creative-production/CPI-003_GATE_B_SUBMISSION.md`.
-- **Skills (local project folders, baseline accepted at Gate A):** `evernight-animation` v2.0 (Animations), `evernight-vfx`, `evernight-sfx`, `evernight-creative-qa`, `evernight-ability` (project root). The third-party `roblox-vfx-animation` skill is user-invocable only in the Evernight folders (model-level check: invoked in 0 of 7 tests).
+- **Skills (local project folders, baseline accepted at Gate A):** `evernight-animation` v2.0 (Animations), `evernight-vfx`, `evernight-sfx` (v2.0 2026-12-04, pending review: design brief, physical models, references for whooshes, metal, magic and reference analysis), `evernight-creative-qa`, `evernight-ability` (project root). The third-party `roblox-vfx-animation` skill is user-invocable only in the Evernight folders (model-level check: invoked in 0 of 7 tests).
 
 ## Key rules
 
