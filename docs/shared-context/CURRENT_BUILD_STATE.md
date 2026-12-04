@@ -23,6 +23,10 @@ The director accepted **EVN-UID2-b01 r3 / v296 / `9d5eba38`** as the **working S
 
 All implemented UI functionality, artwork, animations, source and recovery checkpoints are preserved. The approved gameplay HUD baseline (UI-I Checkpoint 1, below) is unchanged.
 
+## Current Swordsman development baseline (conditional)
+
+**EVN-CGA04-b01 r7 / v343 / `f7c3ffd0`** was **conditionally accepted by the director on 2026-12-04** as the current Swordsman development baseline (not independent verification, release readiness or class completion). Always-on enemy separation, server-validated horizontal push-out and the provisional 0.3 s rtt cap accepted (director 2026-12-04). **#86 stays open** pending multiplayer and independent QA. Blade Rush: conditional development activation, multiplayer BR-09 pending. Recovery checkpoints: r6 v340 / `88fcf068`, r5 v328 / `8ee8abe0`, **original r4 v319 / `90549568`** (historical; Resolve not to return to gameplay).
+
 ## Latest approved build
 
 | Item | Value |
@@ -67,10 +71,16 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 ## Pending approval
 
-**EVN-CGA04-b01 r7 / v343 / `f7c3ffd0`: Blade Rush activation.** **Director approved activation (2026-12-04, review of PR #127); implementation submitted for director review. Pending.** Implementer-reported, not independently verified. Studio **v343 / `f7c3ffd0`** (162 scripts; switches saved off; not published; no uploads; no live DataStore writes). Separate from r6 v340 / `88fcf068` and r5 v328 / `8ee8abe0`; **original recovery checkpoint r4 v319 / `90549568`**. Record: `design/CGA04_BLADE_RUSH_ACTIVATION.md`.
+**EVN-CGA04-b01 r8 / v350 / `c5f76440`: Swordsman playtest build.** **Ready for the director's real-input playtest (2026-12-04).** Implementer-reported, not independently verified. Studio **v350 / `c5f76440`** (163 scripts: + `Tests.PushGuardTests`; switches saved off; not published; no uploads; no live DataStore writes). Record and playtest checklist: `design/CGA04_R8_SWORDSMAN_PLAYTEST.md`.
+- **Push-out server check** (director condition): a client displacement over a 0.5 s window beyond the locomotion envelope + 2 studs (no latency carry), a wall skip or a wall crossing, an enemy body crossing, or staying inside an enemy body core > 0.35 s is corrected at once. Limit: displacement inside the locomotion envelope equals walking (input-level checks are CGA-10).
+- **Blade Rush development-only gate:** `DevOnly`; refused (`devonly`) and shown Unavailable on any non-Studio server.
+- **Playtest tooling (F8, Studio + mock persistence only):** one-click level 15 Swordsman with WPN-001 and ARM-001, level 1 / 3 / 5 / 8 / 12 / 15, MP refill, cooldown reset, Thornwolf / pack of 3 / Mossling spawns, arena and production-world teleports.
+- **Tests:** PushGuardTests 12 / 12; regression 700 / 700; latency matrix 0 / 80 / 150 / 300 / 400 ms RTT with jitter and loss: zero corrections in legitimate play at every level; all checks pass up to 300 ms; at 400 ms (beyond the 0.3 s cap) BR-11's forged dash over-move was not flagged as a dash correction in 2 of 3 runs (final position stayed on the plan). BR-09 not run.
+
+**EVN-CGA04-b01 r7 / v343 / `f7c3ffd0`: Blade Rush activation.** **Conditionally accepted by the director (2026-12-04) as the current Swordsman development baseline** (see above). Implementer-reported, not independently verified. Studio **v343 / `f7c3ffd0`** (162 scripts; switches saved off; not published; no uploads; no live DataStore writes). Separate from r6 v340 / `88fcf068` and r5 v328 / `8ee8abe0`; **original recovery checkpoint r4 v319 / `90549568`**. Record: `design/CGA04_BLADE_RUSH_ACTIVATION.md`.
 - **Blade Rush:** BASELINE for normal gameplay. r2 §3.3: level 8, 20 MP, 14 s cooldown, 3 × 70 % at 0.50 / 0.65 / 0.80 s, dash up to 10 studs (0.20–0.50 s) through the r6 server path plan, standard melee volume; placeholder animation. HUD data provider: Available at level 8, cost 20.
 - **Tests:** regression **688 / 688**; MovementSafetyTests 35 / 35 with no override (BR-14 real client input: 9.12 studs, 3 hits, rise 0.00); latency pass 150 ms RTT **18 / 18**. **BR-09 not run** (second client).
-- **Still pending:** r6 decisions 1–3 (always-on separation, owner-side horizontal push-out, RTT cap 0.3 s); **#86 stays open** until the director closes it; production animation / VFX / audio need separate authorization.
+- **Decided 2026-12-04:** r6 decisions 1–3 accepted (push-out server check added in r8). **#86 stays open** pending multiplayer and independent QA; production animation / VFX / audio need separate authorization.
 
 **EVN-CGA04-b01 r6 / v340 / `88fcf068`: #86 movement safety (Stage 2 of the CGA-04 Execution Continuation).** **Submitted for director review (2026-12-04). Pending.** Implementer-reported, not independently verified. Studio **v340 / `88fcf068`** (162 scripts: + `Shared.MovementResolver`, + `Tests.MovementSafetyTests`; switches saved off; not published; no uploads; no live DataStore writes). Separate from the MP checkpoint r5 v328 / `8ee8abe0`; **original recovery checkpoint r4 v319 / `90549568`**. Record: `design/CGA04_86_MOVEMENT_SAFETY_IMPLEMENTATION.md`.
 - **Root cause (measured):** in lifting C2-07b trials the charging Thornwolf's root (its only colliding part) ended 0.47–0.8 studs inside the player's capsule; physics contact resolution ejected the player upward (≈ 46.5 studs/s) onto the wolf (rise 3.7–3.8).
