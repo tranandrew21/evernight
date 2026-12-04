@@ -96,7 +96,12 @@ Rev 1.4 stays locked as the blocky-head checkpoint. Export, the UV clean-up pass
   - Helmet icon re-rendered with the unchanged icon standard (the setup reproduces the approved Rev 1.5 icon). Chest and Legs icons kept: the belt change alters 0.07 % of the Chest icon's pixels.
   - Three FBX files, 33 MeshParts, 5,424 / 6,000 triangles. Reimport is exact. Legs identical to Rev 1.5; Chest identical except the belt; helmet replaced. Mount positions unchanged.
   - Texture maps differ from Rev 1.5 only inside the new helmet's atlas area.
-  - Final verification, the CGA-04 handoff revision, import, upload and registration are not authorized.
+  - **Final verification and CGA-04 handoff revision (2026-12-03; implementer-reported): submitted for Director review.**
+    - Result: PASS with findings. The delivered files reproduce the approved sources exactly, and the helmet clearance and face visibility hold on both heads.
+    - The pose suite on the delivered helmet matches the source; core poses have no helmet contact; the weapon-to-helmet contact in the Swordsman diagonal improves.
+    - Findings carried as deferred: overhead arm extremes and small head-motion contacts (D-R16-06), and the live rig version (r1).
+    - The revised handoff adds the two replaced MeshParts, the Rev 1.6 texture maps, and the Chest-owned lower-torso belt band, which Development must implement for the 360° belt in game.
+    - Import, upload and registration are not authorized.
 ## Director decision — UI development hold (2026-12-03)
 
 The director accepted **EVN-UID2-b01 r3 / v296 / `9d5eba38`** as the **working System Menu development baseline** and paused further UI development to prioritize core gameplay. This is **not** UI-D Rev 2.0 Checkpoint 1 and **not** Production Ready.

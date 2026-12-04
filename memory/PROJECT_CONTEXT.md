@@ -626,6 +626,18 @@ After approving the Rev 1.6 helmet, the Director authorized the Helmet icon re-r
 
 **Director approval (2026-12-03):** the Rev 1.6 Helmet icon and the Stage D Rev 1.6 package are approved. The Rev 1.6 package is now the current ARM-001 package; Rev 1.5 is kept as an archived checkpoint. Final verification, the CGA-04 handoff revision, import, upload and registration still need authorization.
 
+## ARM-001 Stage D Rev 1.6 final verification and CGA-04 handoff revision — submitted for Director review (2026-12-03)
+
+Director authorization (2026-12-03): run the final package verification and write the updated Development handoff.
+- **Result (implementer-reported): PASS with findings.**
+  - Delivered FBX match the manifest and approved sources exactly (33 MeshParts, 5,424 triangles; vertices, mounts and sizes).
+  - Helmet clearance and full eye / mouth visibility on the rounded and live heads; hair-hide metadata present.
+  - Pose suite on the delivered helmet identical to the source; core poses have no helmet contact; weapon-to-helmet contact in the Swordsman diagonal improves.
+- **Findings, deferred:** overhead arm extremes and small head-motion contacts (D-R16-06); live rig version still r1.
+- **Handoff revision:** supersedes the Rev 1.5 handoff. It adds the replaced helmet and belt MeshParts, the Rev 1.6 texture maps, the straight skirt, mandatory hair hiding, and the Chest-owned lower-torso belt band, which is required for the 360° belt in game.
+- Protected files, Rev 1.5 sources and the archived Rev 1.5 package unchanged.
+- **Stopped for Director review.** Import, upload, registration and integration not authorized.
+
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.
 
