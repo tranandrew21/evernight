@@ -1587,3 +1587,23 @@ The ramp-head corner pier is not built.
 **Checkpoint:** the accepted checkpoint is saved locally.
 
 No Stage C, export or Studio work is authorised.
+
+### 13.11 r2c: clean stair-head junctions (submitted 2026-12-04; not accepted)
+**Director instruction:** "i want the part where it touches the wall at the top of the stairs to have a clean intersection so it doesnt look jank. Do this for all of them."
+
+- **Problem:** at all four stair heads (front, onto the commons-edge parapet; rear, onto the promenade-edge parapet; west and east), the stair cheek coping (h ~2.6 front, ~3.4 rear) butted into the parapet end and its coping (h 3.5–3.9) at a different height.
+- **Fix:** a newel pier closes each junction.
+  - wall stone, centred on the cheek wall (x ±19.25);
+  - 3.6 × 3.6, 0.45 proud of both cheek faces, straddling the parapet line;
+  - to h 4.6, with a gold cap 0.25 proud (h 4.6–5.2);
+  - the cheek coping and the parapet wall and coping both stop inside the pier.
+  - 8 new objects, 96 triangles, all manifold.
+- **Checks:**
+  - perimeter: 0 unprotected drops;
+  - C04 validator: 0 defects, no unexpected clipping, no new coplanar pairs;
+  - reserves: empty;
+  - accessibility: unchanged (stairs only to the commons and the promenade; step-free inside the district).
+- **Triangles:** 19,988 in the district.
+- **Renders:** close-ups of each junction before and after, plus D01–D10, are kept locally.
+
+**Decision requested:** accept r2c (the stair-head piers) on top of the accepted r2b.
