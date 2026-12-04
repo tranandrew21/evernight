@@ -256,3 +256,17 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 
 **Package (local):** brief and survey data.
 
+## 12. Garrick's Blacksmith: M1 construction r1 in the master (submitted 2026-12-04)
+
+**Authority:** world spec §2t. Built from the accepted Hunter Association master with the supplied concept sheet as the visual reference.
+
+| Item | r1 |
+|---|---|
+| Layout | Closed single-storey building (rear right) with a front porch under its roof; covered open forge pavilion on the left; furnace and chimney at the rear of the forge |
+| Interaction | Hook and NPC volumes clear; swept armoured reach to MQ04, SQ03a, SQ03b and SQ02b; the point directly in front of Garrick is minimum width only |
+| Budget | About 10.2k visual triangles in 52 objects (target 9–12k); largest mesh about 2.5k; box collision; LOD1 |
+| Materials | Reuses the existing Map 1 material instances (no new instance set or texture); leather, hot metal, bronze and furnace brick are gaps |
+| Regression | All checks pass |
+
+**Package (local):** design sheet, measurements, 23 review renders (elevations, perspectives, R15-scale forge view).
+

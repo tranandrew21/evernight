@@ -430,6 +430,24 @@ Prepared from the accepted master and the approved documents; no new gameplay va
   - Ranger and Mage starter weapons are gated;
   - a decorative loft (yes or no).
 
+## 2t. Garrick's Blacksmith: M1 construction r1 submitted (2026-12-04)
+
+**Director, 2026-12-04:** build Garrick's Blacksmith in Blender from the supplied concept sheet, as a compact single-storey building with no interior and an accessible covered outdoor forge; preserve the plot, routes and gameplay requirements; concept-sheet dimensions disregarded; fire and smoke are VFX placeholders. **Submitted for visual approval; the next building is not started.**
+
+| Item | r1 |
+|---|---|
+| Main building | Closed, exterior-only: fieldstone base, half-timbered plaster walls, 45° slate gable running forward over a front porch; one permanently shut plank door; curtained leaded casements; banner with crossed hammers on the front gable; iron-bracket sign (crossed hammers, no text) |
+| Covered forge | Open-sided timber pavilion beside the building with a lower 30° slate roof: arched fieldstone furnace with soot-lined mouth and fire preview, chimney rising above both ridges, anvil, quench trough, bellows, tool rack, workbench with vice, iron stock rack, coal bin, log pile, barrels |
+| Gameplay | Garrick's reservation at the porch/forge boundary facing the yard, with a short counter and weapon stand beside him; MQ04 stand point on the porch in front; SQ03b beside the anvil; SQ03a at the iron store; SQ02b and the six class displays unchanged in the yard. No geometry in any hook or NPC volume; MQ04, SQ03a, SQ03b and SQ02b reachable with swept armoured clearance |
+| Budget | About 10.2k visual triangles (target 9–12k); no mesh over 12k; box collision; LOD1 |
+| Materials | Existing Map 1 instances of approved Evernight materials and existing concept materials; no new textures. Gaps: leather, hot metal and embers, bronze, furnace brick |
+| Overhangs | Eaves, verges and the sign within the approved 1.05 allowance |
+| VFX | Furnace fire and chimney smoke are placeholder anchors for future Roblox VFX |
+| Greybox | The blacksmith greybox shell and its R3 forge fixtures are hidden in place, not deleted |
+| Regression | Full Blender regression passes |
+
+**Open:** visual approval; the spot directly in front of Garrick has minimum-width clearance only (MQ04 uses its own fully clear stand point); material gaps; display canopy not built. Studio and 4C remain paused. Design sheet, measurements and renders are local.
+
 ## 3. World structure
 
 | Region | Name | Role |

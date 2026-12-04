@@ -603,6 +603,10 @@ The director accepted ENV-M0 and approved the standards: cottage budget 30k tris
 - **Director:** inn r1 accepted as submitted; the refinement pass is cancelled. Architecture, furnishings, seven guest rooms, four dormers, signage, overhangs, concept adaptations and clearances accepted. 45k-tri inn budget approved. HD02 left unresolved. Accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2o).
 - **Next:** the Hunter Association (Association outpost, MQ03). Construction waits for its concept art. 4C paused; no Studio.
 
+## Garrick's Blacksmith M1 r1 submitted (2026-12-04)
+- **Director:** build the blacksmith from the supplied concept sheet: compact, single storey, exterior-only main building, accessible covered outdoor forge holding Garrick and MQ04; reuse approved materials; 9–12k triangles; fire and smoke as VFX placeholders.
+- **r1** (`design/MAP1_WORLD_SPEC.md` §2t): built in the master; about 10.2k triangles; hooks and NPC volume clear; swept armoured reach to MQ04, SQ03a/b and SQ02b; existing material instances only; full regression passes. Awaiting visual approval; the next building is not started. Studio and 4C paused.
+
 ## Hunter Association accepted; Garrick's Blacksmith next (2026-12-04)
 - **Director:** Association r1 accepted as submitted; visual revisions cancelled. 35k-tri budget approved; hood and sign overhangs approved; west doorway and interior kept; clearances accepted; Lantern Tower greybox keeps its provisional relocated position. Accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2r).
 - **Next:** Garrick's Blacksmith (plot SMITH). Concept-art brief r1 prepared (§2s): plot, markers, MQ04/SQ02/SQ03 needs, accessible working hall, distinct low-and-broad silhouette with a massive hearth. No construction until concept art is supplied and approved. Studio and 4C paused.
