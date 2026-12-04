@@ -67,6 +67,14 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 ## Pending approval
 
+**AN-LOC CGA-04 unarmed locomotion export package (Animation, 2026-12-03).** **Director-accepted 2026-12-03 (CGA-L1)** and delivered to Main Development for CGA-04 integration. Priority: **Core** for all four clips (CGA-L2, director 2026-12-03). Import route: the `.rbxmx` KeyframeSequence files (CGA-L3, director 2026-12-03); the FBX files are kept as a fallback. Upload and publishing still need separate approval.
+- AN-LOC-001A idle, AN-LOC-001B walk, AN-LOC-002 jog (14 studs/s) and AN-LOC-003 sprint (24 studs/s), exported as FBX and as Roblox KeyframeSequence (`.rbxmx`; Loop true; Core priority).
+- Validated on EVN-RIG-R15-r2 with ARM-001 Rev 1.5: skeleton identical to r1; 0 joint-envelope flags; round trip and independent KeyframeSequence rebuild within 4e-6 studs.
+- Approved motion and checkpoints unchanged; deferred defects (LOC2/LOC3 series, LOC3-VIS, D-R15-03/04/11) unresolved and listed in the handoff.
+- Playback contract: `AdjustSpeed(actual speed / authored speed)` with authored speeds 0 / 2.8 / 14 / 24.
+- Not uploaded, not imported, no Studio change. Main Development keeps Studio; the import route, priority layering (A-6) and upload need separate approval.
+- AN-SWD-001 Stage C r3 stays the conditional development baseline; its export is held.
+
 **EVN-UID2-b01 r3: UI-D Rev 2.0 arcane visual refinement + proportion & arcane effect refinement** (System Menu framework + Character page; issue #100). Submitted for director visual review on 2026-12-03, then **director-accepted the same day as the working System Menu development baseline under the UI development hold** (see the decision above). **Not Checkpoint 1; not Production Ready.** Implementer-reported, not independently verified.
 
 | Item | Value |
