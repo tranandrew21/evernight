@@ -6,8 +6,8 @@
 |---|---|
 | Workstream | Environment and Assets (Blender) |
 | Assignment | NEX-001, director assignment of 2026-12-03 |
-| Current stage | **Stage B01: Central Plaza and Aetherian Axis architecture. Submitted for director review; not accepted.** Stage A Revision 4 is the director-approved greybox baseline (camera validation deferred to Roblox integration) |
-| Next stage | B02 (Arrival, Portal, Class). Needs director acceptance of B01 and a separate scoped authorization; not started |
+| Current stage | **Stage B01: Central Plaza and Aetherian Axis architecture. Revision 2 accepted as the baseline (2026-12-03); Revision 3 in progress, with the critical geometry distortion correction submitted for director review (section 8.8); not accepted.** Stage A Revision 4 is the director-approved greybox baseline (camera validation deferred to Roblox integration) |
+| Next stage | B02 (Arrival, Portal, Class). Needs director review of the B01 distortion correction and Revision 3, and a separate scoped authorization; not started |
 | Design gates | NEX-D01 to NEX-D10 approved; narrative elements remain subject to lore reconciliation. See [`NEXUS_DESIGN_GATES.md`](NEXUS_DESIGN_GATES.md) |
 | Source | Editable `.blend`, procedural generator, renders and validation data. They stay in the local project folder (`Assets/NEX-001_Nexus/StageA/`, `Assets/NEX-001_Nexus/StageB01/`), as other asset sources do. Evidence is not copied into this public repository without director approval |
 | Visual references | NEX-C01 Aetherian Axis replacement concept, director-approved: [`docs/concept-art/NEX-C01_Aetherian_Axis.png`](../docs/concept-art/NEX-C01_Aetherian_Axis.png). NEX-C02 Central Plaza, director-approved (PR #108). Written dimensions override artwork |
@@ -263,6 +263,7 @@ Still open:
 | 2026-12-04 | Stage A Revision 3 submitted. Rev 2 conditionally accepted as the foundation. Axis foundation reconciled with NEX-C01 targets (platform 100, tiered base 70 × 12, column removed, outer ring exactly 200); Arrival–Forge bridge 21.0°; camera-boom blocks 19 → 5; step-free network verified. Not approved; Stage B not started |
 | 2026-12-04 | Stage B01 submitted (Central Plaza and Aetherian Axis architecture, section 8). NEX-C01 replacement registered. Not accepted; B02 not started |
 | 2026-12-03 | Stage B01 Revision 2 accepted by the director as submitted (section 8.7). B02 not started and not authorized |
+| 2026-12-03 | Stage B01 critical geometry distortion correction (Revision 3 in progress, section 8.8): root cause stacked solids with hidden faces 0.02–0.3 behind visible ones; layers integrated by exact boolean union; buried-surface scan B01 hits about 193,000 → 0; audit clean. Submitted for review; not accepted; B02 not started |
 | 2026-12-03 | Stage B01 Revision 2 submitted after director review (section 8.6): integrated buttresses replace pavilions, 8 stair-head lanterns, well braziers removed, continuous facades and stairs, blind arcades, profiled gold, well mechanism, profiled rings, elongated crystal; continuity audit clean. Not accepted; B02 not started |
 | 2026-12-04 | Stage A Revision 4 submitted (Axis only): platform 110, pedestal 85 × 20 with monumental stairs, buttresses and an energy well; visual-only energy beam restored as a separate VFX object; Axis 180 / crystal 60 / rings 200 kept. Not approved; Stage B not started |
 
@@ -408,6 +409,40 @@ The director accepted B01 Revision 2 as submitted. It is the Central Plaza and A
   - ring density, to review again at Stage E;
   - temporary materials and VFX;
   - the provisional Map 1 arrival contract.
+
+### 8.8 Revision 3 in progress: critical geometry distortion correction (2026-12-03)
+
+**Status: corrected and submitted for director review; not accepted.** Revision 3 (targeted architectural quality pass B01-R3-01 to R3-06) is in progress on a separate working file. The Revision 2 checkpoint and all earlier checkpoints are preserved unchanged.
+
+The director reported widespread visual distortion consistent with severe z-fighting across the plaza paving, gold floor inlays, pedestal tier mouldings, stair nosings and circular perimeter geometry.
+
+**Root-cause investigation:**
+- **No duplicate objects.** No stale earlier-revision geometry and no duplicating modifiers; normals consistent.
+- **Root cause: stacked solids.** Since r1, decorative and structural layers were built as separate closed solids stacked on, or sunk into, their supports. Examples: paving tiles on a joint bed, runner slabs and gold inlays on tiles, mouldings and gold trim on tier walls, nosings on treads. Each overlap left a hidden face 0.02–0.3 studs behind a visible face.
+- **Amplifier: viewport depth range.** The default Blender viewport clip range (0.01–1000) resolves only about 0.06 studs at 100 studs and 0.24 at 200, so those hidden faces showed through as blotches. This amplifies the defect; it is not the cause.
+- **Why earlier audits passed.** They flagged only near-coplanar pairs within 0.012 studs, so these stacks went undetected.
+- **Measured.** A new buried-surface scan (1.07 million vertical rays over the plaza and Axis) found about 18 % of the B01 area affected in the accepted R2 baseline. It is not an R3 regression.
+
+**Correction (geometry, not lighting, materials or camera settings):**
+- **Exact boolean union.** Overlapping solids are merged into one manifold surface per group: plaza floor; Axis platform; pedestal with mouldings, stairs, buttresses, well and inscriptions; rings; arcades; and the obelisk, pylon and lantern meshes. No face survives inside another solid. Inlays and mouldings become true flush or raised features of the surface that carries them; nothing was raised as a workaround. Object names, materials and dimensions are unchanged.
+- **Touching parts embedded.** Parts that only touched their support (pylon and obelisk panels, die sills, floor runes, runner lozenges) are now embedded, with their visible faces unchanged.
+- **Lantern plinths.** Where a lantern plinth stands on the gold ring, the inlay now stops at the plinth.
+- **Stage A overlaps near the plaza.** The Stage A inner ring, Lower Seal and district-approach placeholders seen from the plaza had their self-overlaps merged in place, with no shape change.
+- **Viewport clip range unchanged.** The after-evidence uses the same views as the before-evidence.
+
+**Validation (Blender only):**
+- **Buried-surface scan:** B01 hits fell from about 193,000 to 0 vertical. The only horizontal residuals are 0.0-gap edge ties.
+- **Continuity audit:** 0 floating parts, 0 z-fighting, 0 unseated bases, 0 stair holes, 0 wall gaps, 0 flipped normals, 0 zero-area faces; all 34 arcade lantern mounts.
+- **Circulation, sightline and void validation:** unchanged from R2.
+- **Layout and dimensions:** radial layout and locked dimensions unchanged.
+- **Visual check:** ten identical viewpoints (aerial, mid, close, orbit, zoomed-out and player level) in solid, material preview and rendered modes show the distortion removed.
+
+**Director decisions:**
+- **Triangle budget.** B01 render triangles are now about 265,000, against the provisional 180,000 (R2 about 149,000), because the boolean splits faces along every former overlap. Optimization is possible.
+- **Viewport clip start (recommended, not applied).** A clip start of 0.1–0.5 suits this 1-stud scale.
+- **Out of scope.** Faint far-distance viewport striping on Stage A district geometry, outside B01, was not modified.
+
+**Still to come:** the remaining Revision 3 evidence package. Portal Sanctuary (B02) has not started and awaits review of this correction.
 
 ## Director approval — NEX-C03 Portal Sanctuary
 Director accepts latest single-level production concept sheet. Open Gothic entrance, unobstructed central hall, rear interior Convergence Gate, no upper floor or balcony, sparse lanterns. Dark front elevation must not be interpreted as a wall. Illustrative floor plan and exploded view are not validated geometry; approved Stage A dimensions, accessibility and D06 palette govern. Concept approval only; B01 R3 acceptance and separate scoped B02 Portal Sanctuary authorization remain required. PNG placement/upload pending. No merge, export or Studio changes.

@@ -245,7 +245,7 @@ Implementer-reported summary:
 
 **Conditional acceptance follow-ups:** (1) physical MMB lock-on targeting; (2) CHAR-01 appearance on actual R15 at partial armor and equip/unequip, with approved underarmour/fallback assets; (3) two-client disconnect riposte-cleanup retest; (4) independent audit, including server security and zero-offensive-stamina invariants. No P0/P1 accepted and no waived test marked as passed.
 
-## Environment development — NEX-001 Nexus (Stage B01 Revision 2 accepted)
+## Environment development — NEX-001 Nexus (Stage B01 Revision 2 accepted; R3 distortion correction in review)
 
 **NEX-001 Stage B01: Central Plaza and Aetherian Axis architecture. The director required revision of r1; Revision 2 accepted by the director on 2026-12-03 as the B01 architecture baseline (PR #108, not merged).** Stage A Revision 4 is the director-approved greybox baseline. NEX-D01–D10 are approved. The work is in Blender only, under the director's B01-only GOV-04 exception. It is not exported to Roblox, and Studio is unchanged.
 
@@ -256,7 +256,11 @@ Implementer-reported summary:
 - **Locked dimensions:** all 11 verified from the geometry (plaza 200, platform 110, pedestal 85 × 20, Axis 180, crystal 60, outer ring 200, well 18, stairs 16 × 4, rings 3).
 - **Validation (Blender only):** 4,642 path samples, same 18 Convergence Gate obstructions as r4; no overhead clearance under 7; 1,065 of 1,065 void edges protected; 31 of 38 sightlines; step-free network unchanged. Blender camera-probe blocks 17 (r1 25, r4 49). All 49 r4 samples remain mandatory Roblox integration tests.
 - **Performance:** plaza and Axis about 148,800 triangles (r1 128,200) against the provisional 180,000 allocation.
-- **Next:** B02 needs separate director authorization; none has been given. No Stage C, export or Studio work.
+- **Distortion correction (Revision 3, in review; section 8.8):**
+  - **Root cause:** the widespread z-fighting the director reported came from stacked solids that left hidden faces 0.02–0.3 behind visible surfaces, amplified by the default 0.01 viewport near clip.
+  - **Fix:** layers integrated by exact boolean union; the buried-surface scan's B01 hits fell from about 193,000 to 0; continuity audit clean; validation unchanged.
+  - **Open:** triangle count about 265,000 against the provisional 180,000 (director decision). Not accepted.
+- **Next:** director review of the distortion correction and the rest of Revision 3. B02 (Portal Sanctuary) is not started and needs separate director authorization. No Stage C, export or Studio work.
 
 ## Current development phase
 

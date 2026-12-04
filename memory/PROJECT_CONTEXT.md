@@ -530,6 +530,13 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
   - **Audit:** new Blender continuity audit, 0 floating parts, 0 z-fighting, 0 stair holes or deviations, 0 wall gaps; locked dimensions unchanged.
   - **Status:** B01 R2 submitted on PR #108.
 - **Stage B01 Revision 2 accepted (2026-12-03):** the director accepted R2 as submitted (8 stair-head lanterns, lantern-free foot newels) as the B01 architecture baseline. PR #108 not merged; B02–B04 not authorized; no Stage C, export or Studio work.
+- **Stage B01 critical geometry distortion correction (2026-12-03, within Revision 3):**
+  - **Director report:** widespread z-fighting on paving, inlays, tier mouldings, nosings and the perimeter.
+  - **Root cause:** layers built as stacked closed solids left hidden faces 0.02–0.3 behind visible faces, present since r1 and in the accepted R2. The default 0.01 viewport near clip amplified it. The earlier audit (0.012 tolerance) could not detect it.
+  - **Fix:** exact boolean integration per group; touching panels embedded; inlay stopped at lantern plinths. No offsets, lighting, material or camera workaround. Dimensions and names unchanged.
+  - **Result:** buried-surface scan B01 hits about 193,000 → 0; audit clean.
+  - **Open:** triangles about 265,000 against the provisional 180,000 (director decision).
+  - **Status:** submitted on PR #108; not accepted; Portal Sanctuary not started.
 
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.

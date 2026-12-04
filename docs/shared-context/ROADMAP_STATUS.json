@@ -198,10 +198,10 @@
       "team": "Environment & Assets",
       "id": "NEX-001",
       "title": "Nexus master environment",
-      "status": "active",
-      "detail": "Stage B01 Revision 2 Central Plaza and Aetherian Axis architecture (Blender only) accepted by the director 2026-12-03 on Stage A r4 approved baseline: paving, platform, pedestal ornament, stairs, buttresses, energy well, crystal, three rings, visual-only beam, arcades, obelisks, lanterns, entrance framing. R2: integrated buttresses, 8 stair-head lanterns, braziers removed, continuous facades and stairs, blind arcades, well mechanism; continuity audit clean. Locked dimensions verified; about 149k plaza/Axis triangles of 180k provisional. NEX-C01 replacement approved. B01-only GOV-04 exception; ARC hold (ENV-09).",
+      "status": "review",
+      "detail": "Stage B01 Revision 2 Central Plaza and Aetherian Axis architecture (Blender only) accepted by the director 2026-12-03 as the baseline. Revision 3 in progress: critical geometry distortion correction submitted for review (stacked solids with hidden faces integrated by exact boolean union; buried-surface scan B01 hits about 193k to 0; continuity audit clean; dimensions unchanged). About 265k B01 triangles of 180k provisional (director decision). B01-only GOV-04 exception; ARC hold (ENV-09).",
       "evidence": "design/NEXUS_NEX-001.md; design/NEXUS_DESIGN_GATES.md; review PR",
-      "next": "B02 needs separate director authorization; 49 camera samples deferred to Roblox integration."
+      "next": "Director review of the distortion correction and the remaining R3 package; B02 (Portal Sanctuary) not started, needs separate authorization; 49 camera samples deferred to Roblox integration."
     },
     {
       "team": "Design & VFX",
