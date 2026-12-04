@@ -1,6 +1,6 @@
 # CGA-06 E1: transactions, loot and the kill-gold fix (checkpoint record)
 
-**Status:** **E1 checkpoint submitted for director review.** Implementer-reported; not independently verified. Not merged, published or uploaded. No live persistence.
+**Status:** **E1 checkpoint APPROVED by the director (2026-12-04); E2 merchants authorized.** Implementer-reported; not independently verified. Not merged, published or uploaded. No live persistence.
 **Date:** 2026-12-04. **Author:** Main Development.
 **Authority:** EVN-ECO-001 r1 approved as proposed (D1–D11, director 2026-12-04; `design/CGA06_LOOT_ECONOMY_CRAFTING_PROPOSAL.md`). Values: `docs/game-balance-studio/evernight-balance.json` v0.2.0, `directorAuthorizedDevelopmentBaselines.economy`.
 
