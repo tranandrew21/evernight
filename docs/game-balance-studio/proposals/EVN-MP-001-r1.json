@@ -1,0 +1,42 @@
+{
+  "$schema_note": "PROPOSAL ONLY. Not part of the canonical dataset (evernight-balance.json) and not approved for implementation. Source: director assignment 'Universal Mana System Design Change' (2026-12-04), which gave these Swordsman numbers as proposals for review. Specification: design/UNIVERSAL_MANA_SYSTEM_SPEC_PROPOSAL.md (EVN-MP-001 r1).",
+  "proposal": "EVN-MP-001-r1",
+  "status": "PROPOSED - pending director review",
+  "date": "2026-12-04",
+  "directorDirection": "APPROVED DIRECTION: universal MP replaces Resolve; all six classes use MP as the primary ability resource. Numbers below are NOT approved.",
+  "existingBaselines": {
+    "source": "Combat Design Bible Rev 2.1 Ch06 (approved design, provisional tuning)",
+    "manaRegenBasePerSecond": { "inCombat": 0.03, "outOfCombat": 0.08, "unit": "fraction of MaxMana" },
+    "manaPotion": { "text": "MP 25% / 45s", "openQuestion": "MP-D6: whether 45 s is a cooldown or a duration" },
+    "combatExitGraceSeconds": 8
+  },
+  "classProfiles": {
+    "swordsman": {
+      "tag": "DP (director-proposed, for review)",
+      "baseMana": 100,
+      "regenPerSecond": { "inCombat": 0.01, "outOfCombat": 0.05, "unit": "fraction of MaxMana", "conflict": "MP-D1: differs from the Bible base 3% / 8%" },
+      "abilityCosts": {
+        "SWD_PIERCING_FANG": 10,
+        "SWD_CRESCENT_EDGE": 15,
+        "SWD_BLADE_RUSH": 20,
+        "SWD_SWORDMASTERS_FOCUS": 25,
+        "SWD_ASTRAL_SEVERANCE": 50
+      },
+      "unchanged": "Cooldowns 8 / 10 / 14 / 20 / 75 s, damage, timings, geometry and unlocks per EVN-SWD-ABL-001 r2"
+    },
+    "mage": { "tag": "Bible Ch06 'Arcane Energy (proposed)'", "baseMana": 100, "note": "Flame Burst 15, Frost Nova 20, Arcane Ward 20 mana in the Bible; Arcane Lance and Astral Cataclysm MP costs pending MP-D2 and the Mage specification" },
+    "ranger": null,
+    "guardian": null,
+    "assassin": null,
+    "cleric": null
+  },
+  "basicAndHeavyAttackCost": { "mana": 0, "stamina": 0, "tag": "DIR (approved direction)" },
+  "analysis": {
+    "note": "Arithmetic on the proposed numbers, MaxMana 100. See spec section 3.2.",
+    "onCooldownSpendPerSecond": { "withBladeRush": 6.10, "withoutBladeRush": 4.67 },
+    "sustainedShareAt1Percent": { "withBladeRush": 0.16, "withoutBladeRush": 0.21 },
+    "sustainedShareAt3Percent": { "withBladeRush": 0.49, "withoutBladeRush": 0.64 },
+    "secondsFromFullToEmptyOnCooldown": { "at1Percent": 19.6, "at3Percent": 32.3 },
+    "outOfCombatSecondsEmptyToFull": { "at5Percent": 20, "at8Percent": 12.5 }
+  }
+}
