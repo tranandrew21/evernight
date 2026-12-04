@@ -8,6 +8,21 @@ Every implementer report below is *implementer-reported*. Director acceptance is
 ## Director clarification — rounded R15 head (2026-12-03)
 The Director confirms the character head changed from blocky to rounded. The rounded classic R15 head is the authoritative target for future asset fitting, not the obsolete blocky head proxy. This is a geometry change as well as the previously reported CGA-03B face/hair correction (r3 v267, fingerprint 43aead40). Development reports unchanged head dimensions, attachments, wrap cage, body proportions, joints and animation contracts; exact rounded mesh and Blender parity are not independently verified. Development must supply the current authoritative head/rig reference to Asset and Animation Production, with revision identification and fit evidence. Revalidate ARM-001 and ARM-002 helmets on non-destructive copies; use the rounded reference for ARM-003–006 hoods, masks and helmets. Hold new headwear fitting until reference synchronization; no automatic remodelling, source unlock, Guardian hold release, Studio edits or export authorized. Preserve prior checkpoints and record fit defects separately. CGA-03B r3 acceptance is separately recorded in PROJECT_CONTEXT and merged PR #96.
 
+## Director decision — UI development hold (2026-12-03)
+
+The director accepted **EVN-UID2-b01 r3 / v296 / `9d5eba38`** as the **working System Menu development baseline** and paused further UI development to prioritize core gameplay. This is **not** UI-D Rev 2.0 Checkpoint 1 and **not** Production Ready.
+
+| Item | Value |
+|---|---|
+| Latest saved Studio build | **v296** (Team Create save), EVN-UID2-b01 r3 |
+| Script fingerprint | **`9d5eba38`** (147 scripts; 149 authored source containers) |
+| Asset manifest | Local `UID-R2-ASSETS-r3` (asset IDs kept local, not in this public repository). No uploads in r3's final pass; floor-circle and aura artwork removed from the interface but kept registered |
+| Recovery points | r2 v285 / `a5018bb0`; r1 v273 / `3cc51772`; CGA-03B r3 v267 / `43aead40` (director-accepted) |
+| State | Development switches saved off. Not published |
+| Studio | **Released by UI Development to Main Development** (see `ACTIVE_DEVELOPMENT_LOCK.md`) |
+
+All implemented UI functionality, artwork, animations, source and recovery checkpoints are preserved. The approved gameplay HUD baseline (UI-I Checkpoint 1, below) is unchanged.
+
 ## Latest approved build
 
 | Item | Value |
@@ -52,7 +67,7 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 ## Pending approval
 
-**EVN-UID2-b01 r3: UI-D Rev 2.0 arcane visual refinement + proportion & arcane effect refinement** (System Menu framework + Character page; issue #100). **Submitted for director visual review on 2026-12-03. Not approved; not Checkpoint 1.** Implementer-reported, not independently verified.
+**EVN-UID2-b01 r3: UI-D Rev 2.0 arcane visual refinement + proportion & arcane effect refinement** (System Menu framework + Character page; issue #100). Submitted for director visual review on 2026-12-03, then **director-accepted the same day as the working System Menu development baseline under the UI development hold** (see the decision above). **Not Checkpoint 1; not Production Ready.** Implementer-reported, not independently verified.
 
 | Item | Value |
 |---|---|
@@ -242,10 +257,10 @@ Director authorized CGA-03B Character Creation & Selection (2026-12-02) on the C
 
 Director authorized 2026-12-02: Main Development owns Studio for the consolidated batch, from v204 / `fac50648`. **Checkpoint 1 (L1 Functional) received conditional director acceptance** as EVN-CGA03-b01 r1 / v216 / `ffc907c0`; **Checkpoint 2 (L2) was submitted for director review on 2026-12-02** as EVN-CGA03-b02 r1 / v239 / `7d0a1c70` (see "Pending approval"); director conditionally accepted the working checkpoint; no further Studio edits authorized. Final CGA-03 signoff requires real-input MMB targeting, real visual clothing coverage and approved fallback/underarmour, two-client riposte-disconnect retest (deferred by director instruction until multiplayer functionality is implemented), resolution of the #86 moving-enemy residual, and independent validation; no skipped test counts as passed. No production class animation, finished equipment import, publication or live persistence.
 
-## Active UI development
+## UI development (on hold)
 
-**UI-D Rev 2.0: Arcane Manifestation** (System Menu redesign; issue #100). The director authorized the initial implementation on 2026-12-03, subject to Studio ownership and the lock.
-- **Status:** Studio transferred to UI Development on 2026-12-03. Initial visual review r1 (v273 / `3cc51772`) superseded. Consolidated visual correction r2 (v285 / `a5018bb0`) superseded. **Arcane visual refinement + proportion & arcane effect refinement submitted** (EVN-UID2-b01 r3 / v296 / `9d5eba38`; see Pending approval). Development stopped until the director reviews the shared framework.
+**UI-D Rev 2.0: Arcane Manifestation** (System Menu redesign; issue #100). The director authorized the initial implementation on 2026-12-03, subject to Studio ownership and the lock. **On hold since 2026-12-03** (director decision above): r3 is the working baseline and Studio is released to Main Development.
+- **Status:** Studio transferred to UI Development on 2026-12-03. Initial visual review r1 (v273 / `3cc51772`) superseded. Consolidated visual correction r2 (v285 / `a5018bb0`) superseded. **Arcane visual refinement + proportion & arcane effect refinement submitted** (EVN-UID2-b01 r3 / v296 / `9d5eba38`; see Pending approval). Director-accepted as the working baseline; further UI development paused. No UI assignment is active.
 - **Specification and plan:** [`../ui-ux/UI-D_REV2_ARCANE_MANIFESTATION.md`](../ui-ux/UI-D_REV2_ARCANE_MANIFESTATION.md).
 - **First milestone:** initial visual review of the shared framework plus the Character page. This is not Checkpoint 1.
 - **Open before implementation:**
@@ -281,6 +296,19 @@ These are preserved for a future director-scheduled UI-I Checkpoint 2; none has 
 
 - **System Menu QoL and responsive layout pass** (issue #36: QOL-UI-001–005, BUG-UI-001, BUG-UI-002). **Folded into UI-D Rev 2.0 (#100):** QOL-UI-001 to 003, BUG-UI-001 and BUG-UI-002 are in the first milestone; QOL-UI-004 and 005 are in later Rev 2.0 phases. #83 (minimap) is tracked separately. Deferred by the director's priority correction; not started, and no Studio changes were made for it. It still covers the CGA-02 inventory responsive gaps (untested desktop sizes, live resizing, label truncation at ≤ 800 px). It needs a new director instruction to schedule.
 - **BUG-UI-002: Character page level / XP out of sync** (deferred System Menu bug; observed during UI-I r2 testing, 2026-12-02). After server-granted XP, the server and HUD showed level 3 while the System Menu Character page showed level 1, XP 0 / 80. Not investigated or fixed. It belongs to the deferred System Menu pass (issue #36).
+
+- **UI-D Rev 2.0 (on hold, #100).** Deferred UI-D Rev 2.0 work (preserved for resumption; each item needs a new director instruction):
+  - **Remaining page redesigns:** Inventory (seven sub-pages; QOL-UI-004 sidebar and button sizing, QOL-UI-005 grid icon and slot sizes), Map (including the mouse-wheel camera-zoom bug), Quests, Social, Settings. These currently show the UI-D v1 content inside the Rev 2.0 framework.
+  - **Aesthetic refinements:** any further frame, orbit, summoning-system, typography or animation polish; the D9 equipment-slot positions (still provisional); possible reuse of the registered but unused floor-circle and aura artwork.
+  - **Mobile and device development:** touch layout, controller navigation, real-device performance and memory, phone and tablet aspect ratios.
+  - **Outstanding defects and validation:**
+    - Inventory text renders at 8.25 px at 1280 × 720 (pre-existing; fixed only with the Inventory redesign);
+    - the Character list scrolls at 1280 × 720 (Gold below the fold; scrolling by design, to revisit with the page pass);
+    - physical controller, mobile and real-device validation not done;
+    - independent verification of r3 not established;
+    - remaining #36 items not folded into the first milestone (UI-B title-screen subtitle);
+    - known test residuals outside UI: ItemSystemLiveTests P3 (order-dependent; passes alone) and CombatCP2Tests C2-07b (#86).
+  - **Resume point:** open Studio only after the lock records a transfer to UI Development; verify fingerprint `9d5eba38` (or a later recorded baseline) first; local evidence and the asset manifest (UID-R2-ASSETS-r3) are in the local project folder `Development/Phase Reports/UI-D Rev 2.0 Arcane Manifestation/` and `Assets/UI/SystemMenu_R2/`.
 
 ## Outstanding dependencies
 

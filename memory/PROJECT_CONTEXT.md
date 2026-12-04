@@ -546,3 +546,11 @@ UI Development submitted r3 of UI-D Rev 2.0 (#100) as EVN-UID2-b01 r3 / Studio v
 - Regression 478/480 (two known failures: ItemSystemLiveTests P3, order-dependent; C2-07b, #86 residual).
 
 This is a visual review milestone, not Checkpoint 1. UI Development holds Studio and has stopped pending director review.
+
+## Director decision: UI development hold (2026-12-03)
+The director accepted EVN-UID2-b01 r3 / Studio v296 / fingerprint 9d5eba38 (147 scripts) as the working System Menu development baseline and paused further UI development to prioritize core gameplay.
+- Not UI-D Rev 2.0 Checkpoint 1 and not Production Ready.
+- All implemented UI functionality, artwork, animations, source files and recovery checkpoints are preserved (r2 v285 / a5018bb0, r1 v273 / 3cc51772, CGA-03B r3 v267 / 43aead40). The asset manifest UID-R2-ASSETS-r3 stays local.
+- Deferred: the remaining page redesigns (Inventory, Map, Quests, Social, Settings), aesthetic refinements and mobile development. Outstanding defects and validation requirements are preserved in the CURRENT_BUILD_STATE backlog and spec §12 (issue #100).
+- Studio ownership was released by UI Development to Main Development to resume core gameplay; the handoff is recorded in ACTIVE_DEVELOPMENT_LOCK. No new UI assignment, gameplay change or publication was authorized by this decision.
+- PR #104 (UI-D Rev 2.0 review records) merged as the documentation checkpoint.
