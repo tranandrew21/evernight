@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Status | **Submitted for director review at Gate A (production readiness).** Not approved; benchmark production not started |
+| Status | **Gate A approved by the director with conditions (2026-12-04), §9.** Benchmark CPI-003 authorized and in production toward Gate B |
 | Authority | Director review of CPI-001 (2026-12-03): conditional approval and CPI-002 assignment |
 | Read against | `main` @ `508531d` (no later `main` commit at submission) |
 | Scope | Skills, shared standards, reconciled records. No Studio, no Blender production, no assets, uploads or installs |
@@ -113,7 +113,7 @@ Findings:
 | CPI-B17 | Marker lists differ: CGA-04 r3 handoff (`Windup_End`, `Active_Start`, `Trail_On` / `Trail_Off`…) versus EVN-ANIM-EVT-001 (`HitStart`, `HitEnd`, `RecoveryEnd`…) | Director with #116 (standards §5 proposes the EVT-001 names) |
 | CPI-B5 | Audio framework PR #117 pending | Director |
 | CPI-B6 | Presentation values (hitstop, shake, effect scale, budgets) are prototype fixtures | Director values, or use fixtures labelled as such |
-| CPI-B7 | Animation Blender ownership (DEC-04) | Director confirmation |
+| CPI-B7 | ~~Animation Blender ownership (DEC-04)~~ **Resolved for CPI-003** 2026-12-04: Animation Blender confirmed (§9) | — |
 | CPI-B8 / B9 | Studio lock and upload approval for Gate C | Director at Gate C |
 | CPI-B10 | Agents cannot hear | Permanent: director listens |
 
@@ -153,3 +153,17 @@ Runs offline beside CGA-04 / CGA-05 without Studio; Gate C waits for a Studio sl
 5. **A-5:** Authorize benchmark steps 1–6 toward Gate B, and confirm the Animation Blender (DEC-04) for authoring.
 
 Stop: Gate A. The new opening slash is not started.
+
+## 9. Director decision at Gate A (2026-12-04)
+
+The director approved the conditional Gate A decisions recorded in this PR and authorized CPI-003 (offline creative production benchmark). Recorded as applied:
+
+| # | Decision | Recorded effect |
+|---|---|---|
+| A-1 | Approved | The five local skills (hash manifest, §2) and the shared standards are the production baseline. Versioned backups of all five skills were taken before CPI-003 began |
+| A-2 | Not provided | VFX-D02…D09 wording still missing (CPI-B13 open). CPI-B14 (issue #20 "horizontal" versus diagonal) stays open and is put to the director at Gate B with the authored result |
+| A-3 | Not approved (no installations) | No `pyloudnorm`; LUFS and true peak stay unmeasured (CPI-B15 open) |
+| A-4 | Approved | Third-party skill stays `user-invocable-only` in the working folders |
+| A-5 | Approved | Benchmark steps 1–6 authorized; Animation Blender confirmed for authoring (CPI-B7 / DEC-04 resolved for this work) |
+
+Conditions on CPI-003: animation quality first (opening slash from scratch: body mechanics, weight transfer, anticipation, sword momentum, recovery); no VFX or SFX to compensate for weak animation; VFX and synchronized SFX only after the animation passes internal technical and visual checks; internal iterations before the Gate B package; no new plugins, purchases, installations, Studio modifications, uploads, merges or publishing; stop at Gate B for the director's artistic review.

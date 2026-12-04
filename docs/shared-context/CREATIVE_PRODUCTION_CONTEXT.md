@@ -1,13 +1,14 @@
 # Creative production context (compact brief)
 
-**Status: CPI-001 conditionally approved (2026-12-03); CPI-002 submitted at Gate A (pending).** Read this brief instead of the full package when a task only needs the current state.
+**Status: Gate A approved with conditions (2026-12-04); CPI-003 benchmark submitted at Gate B (pending director artistic review).** Read this brief instead of the full package when a task only needs the current state.
 
 ## Where things are
 
 - **Shared rules:** `design/creative-production/CREATIVE_PRODUCTION_STANDARDS.md` (authority, hard limits, perception, gates A/B/C, cue sheets, semantic markers, VFX and SFX rules).
 - **Checks:** `design/creative-production/CPI-001_QUALITY_FRAMEWORK.md`.
 - **VFX decisions:** `design/creative-production/VFX_DECISION_REGISTER.md` (VFX-D01-C directions recovered; D02…D09 wording missing).
-- **Skills (local project folders):** `evernight-animation` v2.0 (Animations), `evernight-vfx`, `evernight-sfx`, `evernight-creative-qa`, `evernight-ability` (project root). The third-party `roblox-vfx-animation` skill is user-invocable only in the Evernight folders (model-level check: invoked in 0 of 7 tests).
+- **Gate A decision:** `design/creative-production/CPI-002_GATE_A_SUBMISSION.md` §9. **Gate B submission:** `design/creative-production/CPI-003_GATE_B_SUBMISSION.md`.
+- **Skills (local project folders, baseline accepted at Gate A):** `evernight-animation` v2.0 (Animations), `evernight-vfx`, `evernight-sfx`, `evernight-creative-qa`, `evernight-ability` (project root). The third-party `roblox-vfx-animation` skill is user-invocable only in the Evernight folders (model-level check: invoked in 0 of 7 tests).
 
 ## Key rules
 
@@ -18,8 +19,8 @@
 
 ## Benchmark
 
-Swordsman opening slash, authored from scratch; Stage C r3 stays unchanged as the comparison. Gates: A production readiness (submitted) → B integrated creative review → C runtime acceptance. Not started.
+Swordsman opening slash, authored from scratch; Stage C r3 stays unchanged as the comparison. Gates: A production readiness (**approved with conditions 2026-12-04**) → B integrated creative review (**CPI-003 submitted 2026-12-04**: animation r19, VFX v5, SFX v1, offline only) → C runtime acceptance (not started). Known defects D-1…D-5 and decisions B-1…B-6 are in the Gate B submission. Animation Blender confirmed for this work but holds unsaved edits from another task; it was left untouched.
 
 ## Open
 
-CPI-B13 (VFX-D02…D09 wording), B14 (#20 "horizontal" vs diagonal slash), B15 (LUFS implementation approval), B17 (marker names with #116).
+CPI-B13 (VFX-D02…D09 wording), B14 (#20 "horizontal" vs diagonal slash; authored result is diagonal, put to the director at Gate B), B15 (LUFS: installation not approved at Gate A, so unmeasured), B17 (marker names with #116). CPI-B7 resolved for CPI-003.
