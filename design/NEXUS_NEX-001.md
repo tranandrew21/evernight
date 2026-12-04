@@ -1527,3 +1527,26 @@ The audit finds no placeholder object left in the district.
 5. **Portal District:** the section 11.4 audit did not test falls onto a lower floor, so its approach probably has the same open stair sides. Should the same fix be applied there?
 
 No Stage C, export or Studio work is authorised.
+
+### 13.9 r2: ramps removed (director 2026-12-04; submitted, not accepted)
+**Director instruction:** "also get rid of the ramps next to the stairs."
+
+- **Removed:**
+  - the Stage A step-free ramps beside the front stairs (commons to platform) and the rear stairs (platform to outer promenade), with their outer walls;
+  - the ramp-head corner pier (13.4), which is no longer needed.
+- **Approach:** the live approach is the two stair flights only, unchanged, with the stair cheek walls (13.4). The previous approach copy is kept hidden, so the change can be undone.
+- **Edge walls:** the ramp-head openings in the commons-edge parapet (r 180) and the promenade-edge parapet (r 340) are closed with parapet infills in the Stage A section, plus one junction post. The approach and its parapets are now symmetric about x = 0.
+- **Perimeter:** **0 unprotected drops** across 676 edge cells.
+- **Accessibility:**
+  - All destinations are reachable by any route.
+  - **There is no longer a step-free route between the Arrival District and the Central Plaza commons or the outer promenade**; the stairs are the only links.
+  - Inside the district, every destination is step-free from the fast-travel node: the spawn, pavilion, courts, gardens, side courts, both bridges and the stair foot.
+- **C04 validator:**
+  - 0 defects;
+  - symmetry 0.047;
+  - no unexpected clipping;
+  - 8 coplanar pairs, all inherited, none new.
+- **Triangles:** 19,980 in the district.
+- **Renders:** D01–D10 rendered again. The before/after sheets compare against r3b.
+
+**Decision 13.8.3 now covers the stair cheek walls and the parapet infills.** Please also confirm that the loss of a step-free link to the commons and the promenade is intended.
