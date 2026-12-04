@@ -480,6 +480,19 @@ Result: about 10.3k triangles; full regression passes; accepted master checkpoin
 
 **Director, 2026-12-04:** both r1 buildings are accepted as submitted (§2v). Result: Merchant Stall about 6.2k triangles, Watchtower about 7.0k; full regression passes; accepted master checkpointed locally. The watchtower position stays provisional (§2r). The next building awaits director direction. Studio and 4C remain paused.
 
+## 2x. COT-001 Hearthwood Cottage: M1 construction r1 submitted (2026-12-04)
+
+**Director, 2026-12-04:** build COT-001 Hearthwood Cottage as the reusable residential building for Lumen's Rest from the supplied concept sheet. Single-storey rectangular cottage with a pitched slate roof, stone foundation, chimney, timber framing and a covered entrance; exterior-only with a closed door; existing materials only; shutters, entrance lantern, flower boxes and optional props; proposed 5,000–8,000 triangles; one master with independently removable props, village variation through rotation, prop placement and restrained material variation.
+
+**Result (r1, submitted; full detail in `design/MAP1_ENV_M0.md` §14):**
+- One master cottage (about 5.5k triangles) built once and instanced on the six residential plots C2–C7 (C1 is the accepted infirmary). Every placement shares the master meshes; no unique building meshes.
+- Placed totals with props 6.0k–6.9k triangles, inside the proposed range.
+- Variation: plot orientation, shutter finish (oak, boards or banner blue) and per-plot prop sets (flower boxes, lantern, barrels, crate, shrubs, fence), each removable under its own pivot.
+- Validation: no roof gaps, no chimney clash, consistent UVs, foundations seated on every plot, no floating props, no hook or NPC intersections; door clear height matches the armoured R15. Full regression passes.
+- Open for the director: visual approval, window emissive style, whether to add the concept's awning and vines variants, required props, final budget.
+
+Studio and 4C remain paused.
+
 ## 3. World structure
 
 | Region | Name | Role |

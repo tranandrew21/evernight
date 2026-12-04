@@ -287,3 +287,33 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 **Package (local):** design sheet, measurements and review renders (all sides, aerial, orthographic elevations and plans, R15-scale views, close-ups).
 
 **Acceptance (director, 2026-12-04; world spec §2w):** both buildings accepted as submitted; accepted master checkpointed locally.
+
+## 14. COT-001 Hearthwood Cottage: M1 construction r1 in the master (submitted 2026-12-04)
+
+**Brief:** world spec §2x. Reusable single-storey residential cottage for Lumen's Rest, built from the concept sheet.
+
+**Form:** rectangular half-timbered body on a fieldstone base; 45° slate gable roof with fascia, barge boards, ridge tiles and verge brackets; fieldstone chimney through the rear slope with two pots; gabled entrance porch on two oak posts with knee braces, meeting the main roof in two valleys, over a raised stone platform with two steps. Arched plank door with iron straps, closed permanently. Leaded windows with shutters on the front and both side walls. Rear wall with X-braced panels. Exterior-only: a closed shell with no interior geometry.
+
+**Reuse:** one master built once; each residential plot has a root pivot at the plot centre and plot yaw whose children share the master meshes. Props are separate groups under their own pivots and can be removed independently. Material variation is limited to the shutters (oak, boards or banner blue) through object-level overrides.
+
+| Measure | Result |
+|---|---|
+| Master building | About 5.5k triangles |
+| Placed with props (C2–C7) | 6.0k–6.9k triangles (proposed 5k–8k) |
+| Door clear height | Matches the armoured R15 height |
+| Roof connections | No gaps (main roof, porch roof, valleys) |
+| Chimney | No clash with the slate or sarking |
+| UVs | None missing; frame grain attribute present; shared meshes stay consistent |
+| Foundations | Seated on all six plots |
+| Props | None floating |
+| Hooks, NPC reservations | No intersections |
+| Collision | Simplified boxes: closed body, walkable porch and steps, posts, chimney; roof not walk-blocking |
+| Regression | All checks pass |
+
+**Materials:** existing approved instances only (oak, plaster, fieldstone, dressed stone, slab, slate, ridge, sarking, boards, leaded glass, iron, clay pot) plus the flat concept materials already used on accepted buildings (linen, banner blue, herbs, candle flame). No new textures.
+
+**Superseded greyboxes:** the C2–C7 residential greyboxes and their collision are hidden in place and tagged, never deleted.
+
+**Not built in r1:** the concept's awning and vines variants. **Open:** visual approval, window emissive style, variation set, required props, final budget.
+
+**Package (local):** design sheet, measurements and 31 review renders (all sides, aerial, orthographic elevations and plan, R15-scale views, close-ups of door, window, eaves, chimney, porch valley and foundation, and every placement).
