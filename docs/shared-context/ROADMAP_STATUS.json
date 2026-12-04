@@ -225,10 +225,10 @@
       "team": "Environment & Assets",
       "id": "GBX-04",
       "title": "Map 1 gameplay-marker integration",
-      "status": "review",
-      "detail": "Stage 4A accepted 2026-12-03 as the functional Blender and gameplay-marker data baseline (r3). Stage 4B r1 accepted 2026-12-04 as the export-ready data baseline; MAP1-EXPORT-1.0 approved as the Stage 4C input schema, subject to Studio compatibility and runtime validation (data contract only; 52-check validation implementer-reported). Stage 4C preflight submitted for director review: 11-part integration plan, 17-item compatibility checklist (9 pass offline, 8 pending a Studio window), rollback procedure, dependency list; offline preflight 15/15. Main Development (lock owner): no window until its CGA-04 Batch 1 checkpoint; local-file staging copy preferred; the architecture build tool rebuilds the reservations folder, so the namespace sits beside it. No Studio access or import.",
-      "evidence": "design/MAP1_GBX04_STAGE_4C_PREFLIGHT.md; design/MAP1_GBX04_STAGE_4B.md; design/MAP1_GBX04_STAGE_4A.md; design/MAP1_WORLD_SPEC.md §2c-2f; PR #118 (stacked on #113); full plan, data and Blender project local",
-      "next": "Director review of the 4C preflight (4C-D01-D05). 4C execution needs director authorization plus a Studio lock entry after Main Development's CGA-04 Batch 1 checkpoint. Open: VR-4A-01-06, origin alignment, GAP-01-16. Nexus, quest implementation, environment production and GBX-05 not authorized. PRs #110, #111, #113, #118 unmerged."
+      "status": "active",
+      "detail": "Stage 4A accepted 2026-12-03 (r3). Stage 4B r1 accepted 2026-12-04 as the export-ready data baseline; MAP1-EXPORT-1.0 approved as the 4C input schema (data contract only). Stage 4C authorized 2026-12-04: D01-D04 approved, D05 conditionally approved for an isolated local-file Studio staging copy only. Execution waits for the coordination gate: Main Development's CGA-04 Batch 1 checkpoint, exact version and fingerprint, and a documented integration window. Import, snapshot, rollback and evaluation tooling prepared and self-tested offline (138 inert records). No Studio instance accessed yet.",
+      "evidence": "design/MAP1_GBX04_STAGE_4C_PREFLIGHT.md; design/MAP1_WORLD_SPEC.md §2f-2g; design/MAP1_GBX04_STAGE_4B.md; PR #118 (stacked on #113); full plan, tooling and data local",
+      "next": "Main Development coordination gate, then read-only staging preflight, staging import, verification, idempotency and rollback rehearsal; submit Stage 4C r1 and stop. Live place, Team Create, publishing, quests, GBX-05, merges and Nexus excluded."
     },
     {
       "team": "Design & VFX",

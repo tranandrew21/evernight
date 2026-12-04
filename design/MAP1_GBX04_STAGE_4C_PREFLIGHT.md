@@ -1,6 +1,10 @@
 # Map 1 GBX-04 Stage 4C — preflight and integration plan (summary)
 
-**Status:** preflight submitted for director review on 2026-12-04. **No import has been performed. Roblox Studio has not been accessed.**
+**Status:**
+- Preflight reviewed on 2026-12-04. Decisions 4C-D01 to D04 are **approved**, and D05 is **conditionally approved** for an isolated staging copy only (`MAP1_WORLD_SPEC.md` §2g).
+- **Execution is waiting for the coordination gate:** Main Development's CGA-04 Batch 1 checkpoint, its version and fingerprint, and a documented integration window.
+- The tooling is prepared and self-tested offline.
+- **No import has been performed. Roblox Studio has not been accessed.**
 **Authority:** director, Stage 4B acceptance and 4C handoff (2026-12-04, `MAP1_WORLD_SPEC.md` §2f). Stage 4C is limited to preflight and implementation preparation.
 **Execution gate:** both conditions are required.
 - The director explicitly authorizes 4C execution.

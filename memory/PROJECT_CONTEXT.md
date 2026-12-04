@@ -537,3 +537,10 @@ The director accepted Stage 4B r1 as the export-ready data baseline and approved
 - Main Development (lock owner) has no window until its CGA-04 Batch 1 checkpoint. It prefers a local-file staging copy, and the target build is that checkpoint.
 - The architecture build tool rebuilds the reservations folder, so the proposed namespace sits beside it, keyed by `EvnId`; existing story-marker parts stay untouched.
 - No Studio access, import, merge, Nexus change, quest mechanics or environment production. Decisions 4C-D01–D05 are requested.
+
+## GBX-04 Stage 4C authorized (staging only); waiting for the coordination gate (2026-12-04)
+The director approved 4C-D01–D04 and conditionally approved D05 for an isolated Studio staging copy only (`design/MAP1_WORLD_SPEC.md` §2g).
+- **Gate:** Main Development saves its CGA-04 Batch 1 checkpoint, gives the version and fingerprint, and grants a documented window. Until then, no Studio instance is listed, opened, read or modified. Main Development then creates the local-file staging copy; the Map 1 agent uses only that.
+- **Prepared offline:** a payload of 138 inert records (55 markers, 9 NPCs, 1 noticeboard, 4 encounters, 12 encounter volumes, 2 safe respawns, 55 hooks); read-only snapshot, guarded idempotent import and namespace-only rollback scripts; an evaluator self-tested with fault injection.
+- **Next:** read-only preflight, then staging import, verification, idempotency and rollback rehearsal; Stage 4C r1 report.
+- **Excluded:** live place, Team Create, publishing, quests, GBX-05, merges and Nexus.
