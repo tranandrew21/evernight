@@ -321,3 +321,39 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 **Package (local):** design sheet, measurements and 31 review renders (all sides, aerial, orthographic elevations and plan, R15-scale views, close-ups of door, window, eaves, chimney, porch valley and foundation, and every placement).
 
 **Acceptance (director, 2026-12-04; world spec §2y):** COT-001 r1.1 accepted; accepted master checkpointed locally.
+
+## 15. Old Ward Gate: M2 construction r1 in the master (submitted 2026-12-04)
+
+**Brief:** world spec §2z. The gate between Lumen's Rest and Whisperwood, built from the concept sheet.
+
+**Form:** rubble gatehouse with a round arch, dressed voussoirs and keystone, long-and-short jambs, impost bands and a cornice. Timber-framed gallery bridge across the top with a gabled slate roof. Two towers on battered plinths with quoined rubble shafts, string courses and jettied timber lookout stages (open front and back, closed sides) under pyramidal slate roofs with hip caps and iron finials. Curtain walls with coping and merlons next to the towers, breaking down in jagged steps toward the outer ends, propped by raking timber shores. Two plank gate leaves cut to the arch, with iron straps, hinges, battens and Z braces. Hunter-blue tower banners and four wall lanterns. Exterior-only: closed shells, no stairs or interiors.
+
+**Reuse:** tower and wall modules built once and placed twice (the second rotated 180°, sharing mesh data); banners shared; lanterns reuse the accepted COT-001 lantern meshes. Each module has its own pivot under one root at the plot centre.
+
+**Gate leaves:** separate objects under hinge pivots on the pintle axis; open at 115° toward the village by default, closed state stored on the pivot; per-leaf collision follows the pivot; no animation.
+
+| Measure | Result |
+|---|---|
+| Placed triangles | About 14.7k (proposed 18k–25k; below range, see open decisions) |
+| Arch | 13.4 clear (13.1 at the impost course), springing 10.0, crown 16.7 |
+| Passage | Clear volume over the road width empty; minimum headroom 12.6 |
+| Roof connections | No gaps; the bridge roof runs under the tower eaves into the closed tower sides |
+| Foundations | Seated; footings buried |
+| Floating parts | None |
+| Z-fighting | No visible coplanar overlaps (audit) |
+| UVs | None missing; frame grain attribute present; consistent density across modules |
+| Markers, NPC reservations, neighbours | No intersections; Whisperwood trail untouched |
+| Collision | Simplified boxes: piers, tower shells, stepped wall runs, shore feet; overhead blocks not walk-blocking; one box per leaf |
+| Regression | All checks pass |
+
+**Condition:** archway, bridge and towers intact; the outer walls carry the deterioration (about a fifth of their elevation lost, shored breaches). Rubble, moss and ivy are left for the dressing pass.
+
+**Materials:** existing approved instances only (rubble, dressed stone, oak, plaster, deck, slate, sarking, ridge, iron, boards, glass) plus the flat concept materials already used on accepted buildings (banner blue, linen, candle flame). The ARC library palette was not used because it clashes with the concept's warm stone and the village.
+
+**Review fixes before submission:** leaves opened to 115° so they stay off the widened village road; banners lowered clear of the jetty brackets; tower-roof plot allowance set to the measured overhang.
+
+**Superseded greyboxes:** the gate greybox, the inherited ARC proxy and their collision are hidden in place and tagged, never deleted.
+
+**Open:** visual approval, budget, dimensions and arch clearance, gate angle and strap face, wall extent and ruin percentage, dressing and signage, placement, tower-roof plot allowance.
+
+**Package (local):** design sheet, measurements and 30 review renders (perspectives from both sides, aerial, village context, R15-scale views, orthographic elevations and plan, close-ups of the arch, gate leaves and hinges, tower jetty, roof junctions, ruined wall and shore, banner and lantern, passage impost).

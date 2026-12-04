@@ -498,6 +498,21 @@ Studio and 4C remain paused.
 
 **Director, 2026-12-04:** COT-001 Hearthwood Cottage r1.1 accepted (§2x), as the reusable residential building on plots C2–C7. Result: one master of about 5.5k triangles, 6.0k–6.9k placed with props; z-fighting corrected; full regression passes; accepted master checkpointed locally. Still open: window emissive style, the awning and vines variants, required props and the final budget. The next building awaits director direction. Studio and 4C remain paused.
 
+## 2z. Old Ward Gate: M2 construction r1 submitted (2026-12-04)
+
+**Director, 2026-12-04:** build the Old Ward Gate from the supplied concept sheet as the production reference. Two compact stone-and-timber watchtowers, a central stone archway, a connecting slate roof, open iron-reinforced wooden gates and partly deteriorated defensive walls. About 75% intact and 25% weathered, with the archway kept functional and deterioration concentrated on the outer walls. Reuse approved stone, timber, slate and iron materials. Exterior-only towers with no accessible interiors or stairs. Reuse existing lanterns, supports and modular components; rubble, moss and vegetation stay for the dressing pass. Proposed 18,000–25,000 triangles with reusable geometry and simplified collision. Keep the central passage clear and preserve quest markers, patrol routes and the Whisperwood transition. Separate gate leaves with hinge-aligned pivots, open by default, no animation. Build within the existing footprint.
+
+**Result (r1, submitted; full detail in `design/MAP1_ENV_M0.md` §15):**
+- Built on the GATE plot: gatehouse with a round arch (13.4 clear, crown 16.7), a timber gallery bridge with a slate roof, two jettied timber-stage towers with pyramidal slate roofs, and ruined curtain walls stepping down to 7.6 at the outer ends, propped by timber shores. Banners and lanterns either side of the arch.
+- Reuse: tower B and wall B share tower A's and wall A's meshes; the four lanterns reuse the accepted COT-001 lantern meshes.
+- Gate leaves are separate objects under hinge pivots, open at 115° toward the village by default, each with its own collision. No animation.
+- **About 14.7k triangles placed, below the proposed range.** Raising it is a director option, not a requirement.
+- Validation: passage volume empty (minimum headroom over the road 12.6); no roof gaps; no intersection with markers, NPC reservations or neighbouring buildings; foundations seated; no floating parts; no visible z-fighting; consistent UVs. Full regression passes.
+- Existing approved material instances only. The ARC library palette was not used because it clashes with the concept and the village.
+- Open for the director: visual approval, budget, dimensions and arch clearance, gate angle and strap face, wall extent and ruin percentage, dressing and signage, placement, the tower-roof plot allowance.
+
+Studio and 4C remain paused.
+
 ## 3. World structure
 
 | Region | Name | Role |
