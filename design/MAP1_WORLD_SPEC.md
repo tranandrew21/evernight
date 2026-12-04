@@ -16,8 +16,9 @@ Coordinates, internal place and asset IDs and local paths are kept out of this p
 |---|---|
 | GBX-01 documentation audit | **Accepted** by the director 2026-12-03 as a completed documentation audit. Not an independent technical validation of the existing Studio world |
 | GBX-02 layout decisions | **Approved** 2026-12-03 (§2). Technical preflight complete: read-only extraction of the existing Studio world data, no live-world change |
-| GBX-03 master world greybox | Stage A r1 reviewed by the director 2026-12-03 (§2a decisions). Targeted Revision 2 **submitted for director review** 2026-12-03 ([summary](MAP1_GBX03_STAGE_A.md)). Blender greybox only; not final Stage A approval. Nexus arrival stays provisional |
-| GBX-04 gameplay markers / GBX-05 runtime validation | Not authorized |
+| GBX-03 master world greybox | Stage A r2 **accepted** by the director 2026-12-03 as the **functional Blender greybox baseline**, subject to downstream technical validation gates (§2b). Not a Roblox runtime pass. Nexus arrival stays provisional ([summary](MAP1_GBX03_STAGE_A.md)) |
+| GBX-04 gameplay-marker integration | **Planning only** authorized 2026-12-03. Plan submitted for director review ([plan](MAP1_GBX04_PLAN.md)); implementation not authorized |
+| GBX-05 runtime validation | Not authorized |
 
 ## 2. Director decisions (2026-12-03)
 
@@ -49,6 +50,22 @@ U-01, U-03 and U-04 are resolved **for spatial planning and greybox construction
 | GBX3-D06 | MQ03 Aether assessment placeholder positions **provisionally accepted**; the layout stays compatible with player-selected Swordsman, Ranger and Mage. Final UI, camera and VFX validation outstanding |
 | GBX3-D07 | The optional E4 clearing is improved by adjusting procedural placeholder vegetation only; boundary and quest reservations preserved; no terrain enlargement without further approval |
 | GBX3-D08 | The Map 1 master Blender file is designated the **official working Map 1 Blender source**, with r1 and future revision checkpoints preserved. This does not approve r1 geometry as production-ready |
+
+## 2b. Director acceptance of GBX-03 Stage A r2 (2026-12-03)
+
+r2 is accepted as the functional Blender greybox baseline, subject to downstream technical validation gates.
+
+| ID | Decision |
+|---|---|
+| GBX3-A1 | The Ranger training lane extending north beyond the courtyard into the natural earth-bank backstop is **approved**. The approved stations and target reservations are preserved |
+| GBX3-A2 | The widened cottage door openings are approved **for greybox clearance only**, not as the permanent doorway design. A future **DOM-009 revision** for an appropriately sized single-door module is registered. The approved DOM-009 is preserved until its separate asset-production authorization |
+| GBX3-A3 | The lighting inheritance rules are **approved**. Main-quest markers follow the scripted Chapter 1 lighting progression. Village side quests and discoveries are available across ordinary pre-departure Chapter 1 states, subject to their existing prerequisites, until the established point of no return. No new time-limited quests |
+| GBX3-A4 | Procedural vegetation appearance, organic canopy transitions, the Great Oak silhouette and the square's vegetation composition are **deferred to environment production**. Forest route readability and gameplay clearance remain functional requirements |
+| GBX3-A5 | Remaining visual defects, including the tight MQ03 camera clearance, are retained for runtime validation or targeted correction. Untested runtime behaviour is not marked as passed |
+| GBX3-A6 | All 55 story marker IDs and all source checkpoints are preserved. The hidden chest and merchant marker seating corrections remain assigned to GBX-04 |
+| GBX3-A7 | The Nexus arrival marker, position and facing stay **provisional** until Nexus Development supplies a separately approved arrival contract |
+
+GBX-04 is authorized for **planning only**: no Blender or Studio change, quest logic, production asset import or export, Nexus change or GBX-05 work.
 
 ## 3. World structure
 

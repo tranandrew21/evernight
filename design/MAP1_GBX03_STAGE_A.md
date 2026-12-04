@@ -1,6 +1,6 @@
 # Map 1 GBX-03 Stage A Revision 1: master world greybox (summary)
 
-**Status:** r1 reviewed by the director 2026-12-03 (decisions GBX3-D01–D08 in `MAP1_WORLD_SPEC.md` §2a). **Revision 2 submitted for director review** 2026-12-03. Not final Stage A approval.
+**Status:** r2 **accepted** by the director 2026-12-03 as the **functional Blender greybox baseline**, subject to downstream technical validation gates (GBX3-A1–A7 in `MAP1_WORLD_SPEC.md` §2b). r1 decisions: GBX3-D01–D08 (§2a). Not a Roblox runtime pass.
 **Scope:** the Chapter 1 master Blender greybox authorized by the director's GBX-02 approval (`MAP1_WORLD_SPEC.md`). Blender only.
 **Not done (stop conditions):** no Studio change, no Roblox import or export, no final textures, vegetation assets or lighting, no quest mechanics, no Nexus transfer, no GBX-04.
 
@@ -111,3 +111,16 @@ None of these changes the approved layout.
 **Nexus:** `NEX_ARR_Chapter1` stays explicitly provisional. The candidate Nexus spawn and its orientation correction are not approved implementation values. Nexus is unmodified and no transfer is implemented.
 
 **Not claimed:** Roblox collision, streaming, camera or performance behaviour (GBX-05).
+
+## Director acceptance of r2 (2026-12-03)
+
+Accepted as the functional greybox baseline (`MAP1_WORLD_SPEC.md` §2b):
+- **A1:** the north Ranger lane is approved.
+- **A2:** the widened cottage doors are for greybox clearance only. A DOM-009 single-door revision is registered, and DOM-009 is preserved until its own asset authorization.
+- **A3:** the lighting inheritance and pre-departure availability rules are approved.
+- **A4:** the vegetation appearance, canopy transitions, Great Oak silhouette and square vegetation are deferred to environment production. Route readability and clearance stay functional requirements.
+- **A5:** the remaining defects, including the tight MQ03 camera, are retained for runtime validation or targeted correction.
+- **A6:** marker IDs and checkpoints are preserved. The chest and merchant corrections stay with GBX-04.
+- **A7:** the Nexus arrival stays provisional.
+
+GBX-04 is authorized for planning only ([plan](MAP1_GBX04_PLAN.md)).

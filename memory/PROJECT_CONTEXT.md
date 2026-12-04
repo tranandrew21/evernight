@@ -495,3 +495,14 @@ Technical preflight completed by coordinated read-only extraction (no live-world
 
 ## Director review of GBX-03 Stage A r1 and Revision 2 submitted (2026-12-03)
 Director decisions: GBX3-D01 regions approved provisionally (streaming acceptance GBX-05); D02 six training stations preserved, ranged lane to be reconfigured clear of the Swordsman station in r2; D03 cottage doors corrected for the full armoured R15 envelope (EVN-RIG-R15-r1) without inventing final DOM dimensions; D04 hidden-chest and merchant marker corrections authorized for GBX-04 with immutable IDs, original positions and reasons, production registry not moved in Stage A; D05 default lighting inheritance from approved schedules, ambiguous markers flagged; D06 MQ03 placeholders provisionally accepted; D07 E4 improved by placeholder vegetation only; D08 master Blender file designated the official working Map 1 source (r1 not production-ready). NEX_ARR_Chapter1 stays provisional; the candidate south-district spawn and its 180-degree correction are not approved values. r2 result: lane re-laid north of the courtyard into a berm backstop (targets 16/28/40, nearest station >12 studs from the line of fire, line of sight clear, within provisional Ranger reach); cottage doors use the existing inn-door size and pass a swept armoured-envelope check; the greybox rig corrected from an obsolete 5.2 proxy to EVN-RIG-R15-r1; the approved domestic doorway module is narrower than the armoured envelope (asset revision needed before final cottages); E4 engagement area +27% with a 60-stud clear disc; lighting hold rule plus inherit-current for village side content (18 flagged); markers and terrain regression-identical. Visual defect register recorded locally (canopy grid readability, Great Oak legibility, door proportion, outpost camera, region edges). Status: r2 review. No Studio, export, final art, quest implementation, Nexus transfer, merge or GBX-04. PR order #110, #111, #113.
+
+## Director acceptance of GBX-03 r2 and GBX-04 plan submitted (2026-12-03)
+The director accepted Map 1 GBX-03 Stage A r2 as the functional Blender greybox baseline, subject to downstream technical validation gates (GBX3-A1–A7 in `design/MAP1_WORLD_SPEC.md` §2b):
+- the north Ranger lane is approved;
+- the widened cottage doors are for greybox clearance only, with a DOM-009 single-door revision registered;
+- lighting inheritance and pre-departure side-content availability, until the point of no return, are approved, with no new time-limited quests;
+- vegetation appearance and landmark silhouette are deferred to environment production;
+- remaining defects are retained, untested runtime behaviour is not passed, and marker IDs and checkpoints are preserved;
+- the Nexus arrival stays provisional.
+
+GBX-04 was authorized for planning only. The plan (`design/MAP1_GBX04_PLAN.md`) is submitted for director review (G4-D01–D07). PRs #110, #111 and #113 remain unmerged.
