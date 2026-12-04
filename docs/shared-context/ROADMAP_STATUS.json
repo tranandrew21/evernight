@@ -195,6 +195,33 @@
       "next": "Resume only after CGA-11 and director authorization."
     },
     {
+      "team": "Environment & Assets",
+      "id": "GBX-01",
+      "title": "Map 1 documentation and spatial audit",
+      "status": "accepted",
+      "detail": "Director accepted 2026-12-03 as a completed documentation audit (audited main 8305e906); not independent technical validation of the existing Studio world.",
+      "evidence": "design/MAP1_GBX01_AUDIT.md; PR #111; brief PR #110 (unmerged); full technical report local",
+      "next": ""
+    },
+    {
+      "team": "Environment & Assets",
+      "id": "GBX-02",
+      "title": "Map 1 layout decisions",
+      "status": "accepted",
+      "detail": "Director approved 2026-12-03: LD-1 A, LD-2 C (hybrid: Blender layout authority, Roblox native runtime terrain), LD-3 A, LD-4 A, LD-5 A, LD-6 A, LD-7 A, LD-8 A; U-01 B (Aether assessment then player-selected class), U-03 A, U-04 A for spatial planning and greybox only.",
+      "evidence": "design/MAP1_WORLD_SPEC.md; design/MAP1_GBX02_DECISION_PACKAGE.md; PR #111",
+      "next": "Technical preflight outstanding (read-only Studio data extraction). Detailed MQ03, MQ12 and Nexus transfer gameplay contracts pending."
+    },
+    {
+      "team": "Environment & Assets",
+      "id": "GBX-03",
+      "title": "Map 1 master world greybox",
+      "status": "active",
+      "detail": "Authorized 2026-12-03: Stage A Revision 1, unified Chapter 1 master Blender greybox (ten regions plus scenery ring, terrain-data contract, 55 preserved story markers, static fracture spaces). Blender only; no Studio changes, Roblox import/export, final art, quest mechanics or Nexus transfer.",
+      "evidence": "design/MAP1_WORLD_SPEC.md",
+      "next": "Preflight: coordinated read-only extraction with the Studio lock owner, then Stage A r1 submission for director review."
+    },
+    {
       "team": "Design & VFX",
       "id": "COMBAT-001",
       "title": "Combat Design Bible Rev 2.1",
@@ -228,7 +255,7 @@
       "status": "design",
       "detail": "Working narrative baseline; private tutorial and quest-based class acquisition.",
       "evidence": "design/TUTORIAL_AND_SYSTEM.md; project context",
-      "next": "Exact class quest contract and implementation pending.",
+      "next": "MQ03 class acquisition direction approved for spatial planning (Aether assessment then player choice, GBX-02 U-01 B); detailed quest contract pending Main Development.",
       "targetDue": "2026-12-18"
     },
     {

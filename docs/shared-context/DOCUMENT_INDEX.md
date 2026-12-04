@@ -90,6 +90,9 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Tutorial and System direction | `design/TUTORIAL_AND_SYSTEM.md` | **Approved** |
 | Phase 2.2.1-R2 world and experience | `design/PHASE_2_2_1_R2.md` | **Approved** |
 | R3 decision register | `design/PHASE_2_2_1_R3_DECISIONS.md` | **Approved** (D-01–D-17) |
+| Map 1 world specification (decisions, regions, quest-world requirements) | `design/MAP1_WORLD_SPEC.md` | **Canonical Map 1 record**; GBX-02 decisions director-approved 2026-12-03 |
+| Map 1 GBX-01 audit summary | `design/MAP1_GBX01_AUDIT.md` | **Accepted** 2026-12-03 as a documentation audit (full technical report local) |
+| Map 1 GBX-02 layout decision package | `design/MAP1_GBX02_DECISION_PACKAGE.md` | Options record; decisions **approved** (see world specification) |
 | Asset Design Studio and asset bible | `index.html` → `section#gallery` | Draft specifications |
 | Animation Design Studio | `index.html` → `section#animations` | Draft |
 | Village Batch 001 modular contract and asset IDs | Local only (`MISSING_DOCUMENTATION.md` §C) | Released and approved; not in GitHub |
