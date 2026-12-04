@@ -269,7 +269,7 @@ Still open:
 | 2026-12-04 | Stage B02 r1 rejected by the director (section 9.7): NEX-C03 now governs the sanctuary's architecture, Stage A its placement and circulation. Revision 2 simplified massing submitted (section 9.8): concept front proportions within 2 %; proposed Gate resize, dormant portal relocation, rear towers removed; 26 / 26 route targets. Not accepted; no detailing |
 | 2026-12-04 | Stage B02 Revision 2 full-footprint revision submitted (section 9.9): sanctuary extended into the available district depth (facade y 226, depth 110.4, depth/width 0.80 vs concept about 0.8); wings rebuilt as enclosed step-free walkways carrying the GLD–CLS route; dormant portals kept at Stage A positions; rear stairs removed under director chat authorisation, parapet closes the opening; 36 / 36 route targets; 7,274 triangles. Not accepted; no detailing |
 | 2026-12-04 | Stage B02 Revision 2 refinement g1 submitted (section 9.10) under the director's conditional massing approval (D1–D9) and interior corrections directive: Gothic quadripartite ribbed vault replaces the rejected double-lobed ceiling; purpose-built Gate aedicule (clasped monuments, mounting screen, ambulatory) replaces the capped blocks; coped rear gable for the D1 transition; fast travel (0, 214) validated; D6 audit: no connection or step-free connection lost, no reserved access dependent, +836-stud detour to the promenade behind the Portal, options D6-A/B; 42 / 42 route targets; 41,022 triangles. Not accepted; D6 gate open; no detailing |
-| 2026-12-04 | Stage B02 g1 accepted by the director with three corrections; correction pass g2 submitted (section 9.11): wings shortened 2.0 per side to clear the platform parapet (width 137.2 → 133.2), wing roofs as cross gables fused with the nave roof, symmetrical rear parapet (15 mirrored bays) replacing the g1 infill; 42 / 42 route targets; 41,126 triangles; D6 unchanged, gate open pending D6-B confirmation. Not accepted; no detailing |
+| 2026-12-04 | Stage B02 g1 accepted by the director with three corrections; correction pass g2 submitted (section 9.11): wings shortened 2.0 per side to clear the platform parapet (width 137.2 → 133.2), wing roofs as cross gables fused with the nave roof, symmetrical rear parapet (15 mirrored bays) replacing the g1 infill, L-junction eaves and cornice at the aisle/wing corner; 42 / 42 route targets; 41,190 triangles; D6 unchanged, gate open pending D6-B confirmation. Not accepted; no detailing |
 | 2026-12-03 | Stage B01 Revision 3 submitted (Workstream A, section 8.9): radial placement, merged inlays, layered arcades, unified obelisks, staircase classification, craftsmanship audit clean; triangles 264,609 → 248,937 by chord reductions; about 69,000 over the provisional 180,000 (director decision). Not accepted |
 | 2026-12-03 | Stage B01 Revision 2 submitted after director review (section 8.6): integrated buttresses replace pavilions, 8 stair-head lanterns, well braziers removed, continuous facades and stairs, blind arcades, profiled gold, well mechanism, profiled rings, elongated crystal; continuity audit clean. Not accepted; B02 not started |
 | 2026-12-04 | Stage A Revision 4 submitted (Axis only): platform 110, pedestal 85 × 20 with monumental stairs, buttresses and an energy well; visual-only energy beam restored as a separate VFX object; Axis 180 / crystal 60 / rings 200 kept. Not approved; Stage B not started |
@@ -530,7 +530,7 @@ Repository placement (recorded 2026-12-03, not part of the director's text above
 
 ## 9. Stage B02 — Portal Sanctuary architecture (r1 rejected; Revision 2 conditionally approved as massing; g1 accepted with corrections; g2 submitted)
 
-**Status: r1 rejected by the director on 2026-12-04 (section 9.7). Revision 2 simplified massing (section 9.8) was followed the same day by the director's full-footprint revision directive. The Revision 2 full-footprint massing (section 9.9) received conditional massing approval (D1–D9); the g1 refinement (section 9.10) was accepted with corrections; g2 is submitted (section 9.11); not accepted.** PR #108 is not merged. Sections 9.1 to 9.6 record r1.
+**Status: r1 rejected by the director on 2026-12-04 (section 9.7). Revision 2 simplified massing (section 9.8) was followed the same day by the director's full-footprint revision directive. The Revision 2 full-footprint massing (section 9.9) received conditional massing approval (D1–D9); the g1 refinement (section 9.10) was accepted with corrections; g2 is submitted (section 9.11, including an L-junction eave fix); not accepted.** PR #108 is not merged. Sections 9.1 to 9.6 record r1.
 
 **Authorization:** director directive "Nexus Parallel Architectural Production" (2026-12-03). It extends the GOV-04 exception to the Portal Sanctuary architecture only, in parallel with completing B01 Revision 3 (Workstream A). The two are separate submissions.
 
@@ -904,19 +904,20 @@ Then permission for detailed construction (D9).
 2. The wing roofs should combine geometrically with the main roof.
 3. The rear wall should be symmetrical.
 
-**g2 corrections** (no other change; still massing level):
+**g2 corrections** (no other change; still massing level). Correction 4 was raised by the director during the pass:
 
 | | Correction | g2 |
 |---|---|---|
 | 1 | Wing edge clip | Measured: both outer wing turrets intersected the Stage A platform parapet. Wings shortened by 2.0 per side (outer face 68.6 → 66.6; **overall width 137.2 → 133.2**). The turrets keep their width, the front windows are re-spaced, and the bridge ramp stays 1:12.6. Floor-slab rear corners follow the platform arc. Result: 0 parapet overlaps; turret clearance 1.68; wing clear width 22.0 and bridge door 18.0 unchanged (D2) |
 | 2 | Wing roofs combine with the main roof | Each wing roof continues as a **cross gable** (ridge 55) whose ridge dies into the nave roof slope with true valleys. The nave roof, aisle lean-tos and cross gables are one solid. The front aisle lean-to and the wing inner gables are removed |
 | 3 | Symmetrical rear wall | The Stage A rear parapet was split around the old off-centre stair opening, and g1 closed the gap with a plain infill. The rear arc between the corner posts is now a **mirrored run**: 15 equal bays, no post on the axis, the Stage A section (wall, gold coping, posts). It is a proposal copy; the Stage A original is hidden in the working file only |
+| 4 | Clipping roof intersection at the aisle/wing corner (raised during the pass; director suggested an L intersection) | **L junction:** the aisle lean-to and the wing cross gable now share one eave detail (fascia 46.4–47.2 at 0.6 overhang) and meet at a mitred re-entrant corner. One L-shaped cornice wraps both walls at the same level; the aisle wall is raised to the shared eave. The lean-to runs under the cross gable into a valley instead of ending in an exposed face. The cross gable has a barge overhang at the wing ends |
 
 **Validation (Blender only):**
 - 42 / 42 route targets, step-free where required. GLD–CLS route 168, step-free.
 - No reachable cell beyond the platform edge.
 - Mesh clean; mirror-exact.
-- 41,126 triangles.
+- 41,190 triangles.
 - Fast travel (0, 214) unchanged.
 - **D6 re-run unchanged:** no connection or step-free connection lost; +836-stud detour to the promenade behind the Portal.
 
