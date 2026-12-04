@@ -157,6 +157,11 @@ The existing spaces are reused without new structures or assets. Nothing here ch
 
 ## 8. Coordination and stop
 
-- **Studio extraction:** a coordination request for a future read-only data pull was sent to UI Development, which holds the Studio lock (UI-D Rev 2.0). No Studio access has taken place. The pull waits for UI Development's agreement and GBX-03 authorization.
+- **Studio extraction:** UI Development, which holds the Studio lock, has **no objection in principle**. Its conditions:
+  1. read-only Edit-mode Luau only: no instance edits, saves, play mode or publishing;
+  2. the user is told before it runs, so it doesn't overlap a UI Development playtest;
+  3. if the lock transfers first, the new owner's terms apply.
+
+  No Studio access has taken place. The pull still waits for GBX-03 authorization.
 - **Requested from the director:** decisions on LD-1–LD-8 and U-01–U-07; priorities for U-08–U-25.
 - **Stop:** no merge, geometry, Blender or Studio changes, exports or GBX-03.
