@@ -262,6 +262,7 @@ Still open:
 | 2026-12-03 | Stage A Revision 2 resubmitted after director review: composition and silhouettes revised, ramps, bridges, Portal forecourt and Arrival rear connection added, revalidated. Design gate register added. Not approved; Stage B not started |
 | 2026-12-04 | Stage A Revision 3 submitted. Rev 2 conditionally accepted as the foundation. Axis foundation reconciled with NEX-C01 targets (platform 100, tiered base 70 × 12, column removed, outer ring exactly 200); Arrival–Forge bridge 21.0°; camera-boom blocks 19 → 5; step-free network verified. Not approved; Stage B not started |
 | 2026-12-04 | Stage B01 submitted (Central Plaza and Aetherian Axis architecture, section 8). NEX-C01 replacement registered. Not accepted; B02 not started |
+| 2026-12-03 | Stage B01 Revision 2 submitted after director review (section 8.6): integrated buttresses replace pavilions, 8 stair-head lanterns, well braziers removed, continuous facades and stairs, blind arcades, profiled gold, well mechanism, profiled rings, elongated crystal; continuity audit clean. Not accepted; B02 not started |
 | 2026-12-04 | Stage A Revision 4 submitted (Axis only): platform 110, pedestal 85 × 20 with monumental stairs, buttresses and an energy well; visual-only energy beam restored as a separate VFX object; Axis 180 / crystal 60 / rings 200 kept. Not approved; Stage B not started |
 
 ## Director acceptance and D10 reconciliation
@@ -275,9 +276,9 @@ NEX-C02 Central Plaza visual reference approved (PR #108 comment 7399871292). Se
 ## Director approval — NEX-C01 replacement
 Director approves the latest replacement Aetherian Axis concept as a visual reference. The original reference is unavailable; the replacement satisfies the B01 reference dependency. Written approved dimensions, lore and rig standards override illustrative labels and unapproved narrative in the artwork. B01-only Blender architectural production may proceed under the scoped GOV-04 exception. PNG pending local placement and repository upload by Claude; proposed filename NEX-C01_Aetherian_Axis.png. No other districts, later stages, export, Studio, merge or publication authorized.
 
-## 8. Stage B01 — Central Plaza and Aetherian Axis architecture (submitted for director review)
+## 8. Stage B01 — Central Plaza and Aetherian Axis architecture (Revision 2 submitted for director review)
 
-**Status:** submitted on PR #108; not accepted. Scope is the director's B01-only GOV-04 exception. No other district, no B02–B04, no Stage C materials, no export, no Studio change, no merge.
+**Status:** r1 reviewed by the director (revision required); Revision 2 submitted on PR #108 (section 8.6); not accepted. Scope is the director's B01-only GOV-04 exception. No other district, no B02–B04, no Stage C materials, no export, no Studio change, no merge.
 
 **References:**
 - **NEX-C01:** the original could not be recovered from local project folders, the vault, archived concepts or earlier session records. The director approved a replacement; it is stored at [`docs/concept-art/NEX-C01_Aetherian_Axis.png`](../docs/concept-art/NEX-C01_Aetherian_Axis.png). Its status label and specification table are illustrative; the approved dimensions, lore and rig standards override them.
@@ -363,3 +364,31 @@ No Roblox effects, animation or gameplay are implemented. The Axis has no assign
    - provisional performance budgets;
    - GOV-04 outside this exception.
 4. Authorize the next area (B02) after acceptance.
+
+### 8.6 Revision 2 (2026-12-03)
+
+The director reviewed B01 r1 and required revision (B01-R2-01 to R2-11). The plaza composition, approved dimensions, floor patterns, circulation and arcades are preserved. The r1 review file was kept unchanged as a checkpoint; R2 was built on a copy.
+
+| ID | Change |
+|---|---|
+| R2-01 | The four diagonal pavilions (roofs, gables, niches, banners, braziers) are removed. Each is replaced by one integrated stepped Gothic buttress that follows the tiers, with weathering caps, recessed lancet panels and a slender pinnacle pier on the upper parapet |
+| R2-02 | Exactly 8 upper-pedestal lanterns, on head piers framing the 4 stair entrances (r1: 24). Foot newels end in stone finials; intermediate cheek posts removed |
+| R2-03 | The 8 well braziers are removed with no replacement |
+| R2-04 | Each tier facade is one continuous profile (plinth, frieze, cornice, layered gold coping) ending exactly on the cheek-wall planes; upper parapet flush with the tier wall; cheek walls are full-height solids with one continuous coping; arcade parapets and copings are continuous mitred sweeps |
+| R2-05 | Each flight is one stepped solid (riser 1, tread 1.5, width 16) with a closed landing slab under the upper platform (r1 had a gap of up to 1.7 between the curved platform edge and the top tread) and a tiled apron at the foot |
+| R2-06 | Lancet "windows" replaced by recessed blind Gothic arcades with roll mouldings, ribs and capitals |
+| R2-07 | Flat gold bands replaced by bevelled copings, half-round astragals, flush chamfered nosings and inlays |
+| R2-08 | Energy well rebuilt as a mechanism: housing ring, profiled curb (diameter 18, height unchanged), three concentric stepped rings and a recessed chamber; the beam rises from the chamber floor |
+| R2-09 | Rings have a profiled section (chamfered rims, sunken channel), curved clamps and channel ornament; radii, pivots, tilts and diameter unchanged; no animation |
+| R2-10 | Crystal elongated and sharply faceted per NEX-C01 at 60 studs; beam remains a separate visual-only proxy |
+| R2-11 | New geometry continuity audit (below) |
+
+**Continuity audit (Blender geometry only):** floating parts 0 (r1 16), z-fighting faces 0 (r1 608, a coincident face inherited from the r4 massing, now fixed), stair holes and profile deviations 0, wall gaps 0, flipped normals and zero-area faces 0. Intentional embedded joints (mouldings into walls, stair solids under the platform, copings into piers, nested well rings) are documented separately and are not defects. Independent components (rings, crystal, finial, beam, inscriptions, gold-trim objects) stay separate.
+
+**Validation:** all 11 locked dimensions unchanged; 4,642 path samples with the same 18 Convergence Gate obstructions; no overhead clearance under 7; 1,065 of 1,065 void edges protected; 31 of 38 sightlines; Blender camera-probe blocks 17 (r1 25, r4 49). The 49 r4 camera samples remain mandatory Roblox integration tests.
+
+**Performance:** plaza and Axis about 148,800 triangles against the provisional 180,000 allocation (r1 about 128,200). The increase is the pedestal facade and well; the rings are about 17,000 lighter.
+
+**Evidence (local, not in this repository):** r1 vs R2 comparison at identical cameras, plaza aerial, pedestal, upper platform and well, stair upper and lower connections, parapet and pillar junctions, rings and crystal, player-level approaches, neutral-lighting geometry renders, audit and validation records, and the R2 review checkpoint.
+
+**Director decisions:** accept or revise B01 R2; confirm lantern-free foot newels; authorize B02 after acceptance. Items carried from 8.5 are unchanged.

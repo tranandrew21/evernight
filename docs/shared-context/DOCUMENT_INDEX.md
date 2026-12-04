@@ -70,7 +70,8 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Character creation and six classes | GitHub issue #14 | Task |
 | Combat stamina rebalance | GitHub issue #19 | Proposed values |
 | Combat Design Bible (CGA-03A), COMBAT-001 **Rev 2.1** | `index.html` → `section#combatBible` | **Director-approved** 2026-12-02 (`memory/PROJECT_CONTEXT.md` → Combat Design Bible (CGA-03A); approval recorded in `d337e37`): 15 chapters, 13/13 decisions, six-class roster. Approved directions binding; numerical examples are provisional baselines; implementation on hold |
-| Class ability specifications | — | **Missing** |
+| Combat Bible Markdown (agent retrieval) | `docs/game-design-bible/COMBAT_DESIGN_BIBLE.md` | **Canonical approved design**; mirrors Rev 2.1 plus authorized ranged baselines; final balancing deferred; Alpha three-class scope preserved |
+| Class ability specifications | Combat Bible chapters 03–08 | Partial baseline; complete numerical specifications pending |
 
 ## Weapons and armor
 
@@ -93,7 +94,7 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Asset Design Studio and asset bible | `index.html` → `section#gallery` | Draft specifications |
 | Animation Design Studio | `index.html` → `section#animations` | Draft |
 | Village Batch 001 modular contract and asset IDs | Local only (`MISSING_DOCUMENTATION.md` §C) | Released and approved; not in GitHub |
-| Nexus environment record (NEX-001): conventions, master layout, Stage A validation | `design/NEXUS_NEX-001.md` | **Stage B01 (Central Plaza and Axis) submitted for director review**; Stage A Revision 4 approved as the greybox baseline |
+| Nexus environment record (NEX-001): conventions, master layout, Stage A validation | `design/NEXUS_NEX-001.md` | **Stage B01 Revision 2 (Central Plaza and Axis) submitted for director review**; Stage A Revision 4 approved as the greybox baseline |
 | Nexus design gates NEX-D01 to NEX-D10: titles, status, recorded content | `design/NEXUS_DESIGN_GATES.md` | **D01–D05 approved (narrative subject to lore reconciliation); D06–D10 pending.** On the review branch |
 
 ## Lore and storyline

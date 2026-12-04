@@ -45,7 +45,7 @@
       "status": "blocked",
       "detail": "Next gameplay assignment; production weapon, armor, animations and class mechanics.",
       "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "UI owns Studio; rig fit, asset/animation integration authorization and provisional values.",
+      "next": "Studio released to Main Development 2026-12-03 (UI hold); still needs rig fit, asset/animation integration authorization and provisional values.",
       "targetDue": "2026-12-10"
     },
     {
@@ -71,10 +71,10 @@
       "team": "UI Development",
       "id": "UI-D Rev 2.0",
       "title": "Arcane Manifestation System Menu",
-      "status": "review",
-      "detail": "Studio owner; initial visual review v273 / 3cc51772 submitted; framework + Character page, not CP1.",
+      "status": "deferred",
+      "detail": "Director-accepted 2026-12-03 as the working System Menu development baseline (r3 v296 / 9d5eba38); not CP1, not Production Ready. UI development on hold; Studio released to Main Development.",
       "evidence": "PR #104; #100; lock",
-      "next": "Director review, UIA assets, D9 positions, remaining pages. Latest local edits not verified.",
+      "next": "Deferred: remaining page redesigns (Inventory, Map, Quests, Social, Settings), aesthetic refinements, mobile/device work; outstanding defects and validation in CURRENT_BUILD_STATE backlog. Resumes only by director instruction and lock transfer.",
       "targetDue": "2026-12-06"
     },
     {
@@ -199,9 +199,9 @@
       "id": "NEX-001",
       "title": "Nexus master environment",
       "status": "review",
-      "detail": "Stage B01 Central Plaza and Aetherian Axis architecture (Blender only) submitted on Stage A r4 approved baseline: paving, platform, pedestal ornament, stairs, buttresses, energy well, crystal, three rings, visual-only beam, arcades, obelisks, lanterns, entrance framing. Locked dimensions verified; about 128k plaza/Axis triangles of 180k provisional. NEX-C01 replacement approved. B01-only GOV-04 exception; ARC hold (ENV-09).",
+      "detail": "Stage B01 Revision 2 (after director review of r1) Central Plaza and Aetherian Axis architecture (Blender only) submitted on Stage A r4 approved baseline: paving, platform, pedestal ornament, stairs, buttresses, energy well, crystal, three rings, visual-only beam, arcades, obelisks, lanterns, entrance framing. R2: integrated buttresses, 8 stair-head lanterns, braziers removed, continuous facades and stairs, blind arcades, well mechanism; continuity audit clean. Locked dimensions verified; about 149k plaza/Axis triangles of 180k provisional. NEX-C01 replacement approved. B01-only GOV-04 exception; ARC hold (ENV-09).",
       "evidence": "design/NEXUS_NEX-001.md; design/NEXUS_DESIGN_GATES.md; review PR",
-      "next": "Director review of B01. B02 needs B01 acceptance and separate authorization; 49 camera samples deferred to Roblox integration."
+      "next": "Director review of B01 Revision 2. B02 needs B01 acceptance and separate authorization; 49 camera samples deferred to Roblox integration."
     },
     {
       "team": "Design & VFX",
@@ -431,9 +431,9 @@
   "currentMilestone": {
     "phase": "2",
     "title": "Christmas Gameplay Alpha",
-    "assignmentId": "UI-D Rev 2.0",
-    "nextId": "CGA-04",
-    "summary": "UI Development owns Studio for Arcane Manifestation; Main Development waits for handoff before Swordsman integration.",
+    "assignmentId": "CGA-04",
+    "nextId": "CGA-05",
+    "summary": "UI development on hold (UI-D Rev 2.0 r3 accepted as working baseline); Main Development owns Studio and resumes core gameplay, CGA-04 Swordsman next subject to its gates.",
     "target": "2026-12-24"
   }
 }
