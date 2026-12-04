@@ -428,6 +428,15 @@
       "detail": "CPI-001 conditionally approved by the director 2026-12-03. CPI-002 skills implementation submitted at Gate A: evernight-animation v2.0 (artistic execution), evernight-vfx, evernight-sfx, evernight-creative-qa, evernight-ability; shared standards; recovered VFX decision register; third-party skill isolated per folder. Benchmark not started.",
       "evidence": "PR #121; design/creative-production/CPI-002_GATE_A_SUBMISSION.md",
       "next": "Gate A decisions A-1 to A-5; then benchmark steps 1-6 toward Gate B (integrated creative review)."
+    },
+    {
+      "team": "Environment & Assets",
+      "id": "NEX-001",
+      "title": "Nexus master environment",
+      "status": "review",
+      "detail": "Stage B01 Revision 2 Central Plaza and Aetherian Axis architecture (Blender only) accepted by the director 2026-12-03 as the baseline. Revision 3 submitted for review (Workstream A): distortion correction (buried-surface scan B01 about 193k to 0), radial placement, merged inlays, layered arcades, unified obelisks, staircase classification, plaza-wide radial alignment correction, craftsmanship audit clean; 248,621 B01 triangles against 180k provisional (director decision). B02 Portal Sanctuary r1 submitted for review (Workstream B, extended GOV-04 exception): forecourt layout per director decision, Stage A pathways preserved, buried-surface scan B02 = 0, 22/22 route targets, 37,572 triangles; four concept vs Stage A conflicts for director decision. ARC hold (ENV-09).",
+      "evidence": "design/NEXUS_NEX-001.md; design/NEXUS_DESIGN_GATES.md; review PR #108",
+      "next": "Director review of B01 Revision 3 (including the triangle overage decision) and of B02 Portal Sanctuary r1 (proportion, Gate size, rear towers, side wings); 49 camera samples deferred to Roblox integration."
     }
   ],
   "releaseSchedule": {
