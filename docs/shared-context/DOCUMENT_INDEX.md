@@ -81,7 +81,7 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Creative Production Bible outline | `design/creative-production/CREATIVE_PRODUCTION_BIBLE_OUTLINE.md` | **Proposed outline**; supplement to the design bibles, never overrides director decisions |
 | Creative production compact brief (Brain) | `docs/shared-context/CREATIVE_PRODUCTION_CONTEXT.md` | **Pending** (Gate A) |
 | CPI-002 Gate A submission (skills, evidence, benchmark plan) | `design/creative-production/CPI-002_GATE_A_SUBMISSION.md` | **Approved with conditions** at Gate A (2026-12-04, §9) |
-| CPI-003 Gate B submission (offline opening-slash benchmark) | `design/creative-production/CPI-003_GATE_B_SUBMISSION.md` | **Submitted** for director artistic review at Gate B |
+| CPI-003 Gate B submission (offline opening-slash benchmark) | `design/creative-production/CPI-003_GATE_B_SUBMISSION.md` | At Gate B: animation **approved** (r24b, 2026-12-04); VFX/SFX awaiting review |
 | Creative production standards (shared by the five creative skills) | `design/creative-production/CREATIVE_PRODUCTION_STANDARDS.md` | **Proposed** (Gate A) |
 | VFX decision register (VFX-D01…D09, Option C) | `design/creative-production/VFX_DECISION_REGISTER.md` | **Reconciliation record**; VFX-D01-C directions recovered, D02…D09 wording missing (CPI-B13) |
 

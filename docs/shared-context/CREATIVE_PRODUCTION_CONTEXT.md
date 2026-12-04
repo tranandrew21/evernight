@@ -1,6 +1,6 @@
 # Creative production context (compact brief)
 
-**Status: Gate A approved with conditions (2026-12-04); CPI-003 benchmark submitted at Gate B (pending director artistic review).** Read this brief instead of the full package when a task only needs the current state.
+**Status: Gate A approved with conditions (2026-12-04); CPI-003 at Gate B: Swordsman opening-slash animation approved by the director after notes (r24b, 2026-12-04); VFX and SFX rebuilt on it, awaiting review; Guardian slash on hold.** Read this brief instead of the full package when a task only needs the current state.
 
 ## Where things are
 
@@ -19,7 +19,7 @@
 
 ## Benchmark
 
-Swordsman opening slash, authored from scratch; Stage C r3 stays unchanged as the comparison. Gates: A production readiness (**approved with conditions 2026-12-04**) → B integrated creative review (**CPI-003 submitted 2026-12-04**: animation r19, VFX v5, SFX v1, offline only) → C runtime acceptance (not started). Known defects D-1…D-5 and decisions B-1…B-6 are in the Gate B submission. Animation Blender confirmed for this work but holds unsaved edits from another task; it was left untouched.
+Swordsman opening slash, authored from scratch; Stage C r3 stays unchanged as the comparison. Gates: A production readiness (**approved with conditions 2026-12-04**) → B integrated creative review (**CPI-003 submitted 2026-12-04**: animation r19, VFX v5, SFX v1, offline only; after director notes the animation is approved at r24b with a locked cutting plane, in-plane recovery and a raised, inward-leaning guard, see the submission §6) → C runtime acceptance (not started). Known defects D-1…D-5 and decisions B-1…B-6 are in the Gate B submission. Animation Blender confirmed for this work but holds unsaved edits from another task; it was left untouched.
 
 ## Open
 

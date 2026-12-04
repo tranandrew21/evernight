@@ -217,9 +217,9 @@
       "id": "CPI-001",
       "title": "Creative Production Intelligence (animation, VFX, SFX)",
       "status": "review",
-      "detail": "Gate A approved by the director with conditions 2026-12-04 (skills and standards baseline accepted; LUFS install not approved; VFX-D02-D09 wording still missing; Animation Blender confirmed). CPI-003 offline benchmark (Swordsman opening slash authored from scratch, original VFX, synthesized SFX) submitted at Gate B 2026-12-04 after internal iterations: animation r19, VFX v5, SFX v1. Not integrated, uploaded or published.",
+      "detail": "Gate A approved by the director with conditions 2026-12-04 (skills and standards baseline accepted; LUFS install not approved; VFX-D02-D09 wording still missing; Animation Blender confirmed). CPI-003 offline benchmark (Swordsman opening slash authored from scratch, original VFX, synthesized SFX) submitted at Gate B 2026-12-04 after internal iterations: animation r19, VFX v5, SFX v1. Not integrated, uploaded or published. Director notes after Gate B (2026-12-04): blade locked in one cutting plane from Swing, in-plane recovery, raised inward-leaning guard; Swordsman opening-slash animation approved at r24b; VFX and SFX rebuilt on it. Guardian one-handed slash on hold.",
       "evidence": "PR #121; design/creative-production/CPI-002_GATE_A_SUBMISSION.md §9; design/creative-production/CPI-003_GATE_B_SUBMISSION.md",
-      "next": "Director artistic review at Gate B (decisions B-1 to B-6, blank score sheet); then the turnover fix (D-1/D-2) if authorized; Gate C runtime acceptance needs the Studio lock and upload approval."
+      "next": "Director review of the VFX and SFX on r24b (B-4, B-5) and the score sheet; open: windup arm twist (35 deg). Gate C runtime acceptance needs the Studio lock and upload approval."
     },
     {
       "team": "Design & VFX",

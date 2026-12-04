@@ -2,7 +2,7 @@
 
 | Field | Value |
 |---|---|
-| Status | **Submitted for the director's artistic review at Gate B.** Not approved. Nothing integrated, uploaded or published |
+| Status | **Director review in progress at Gate B.** The animation is approved after director notes (r24b, 2026-12-04); VFX and SFX were rebuilt on it and await review. Nothing integrated, uploaded or published |
 | Authority | Director decision at Gate A, 2026-12-04 ([CPI-002 §9](CPI-002_GATE_A_SUBMISSION.md#9-director-decision-at-gate-a-2026-12-04)) |
 | Read against | `main` @ `508531d`; COMBAT-001 opening slash 0–0.140 / 0.140–0.240 / 0.240–0.450 s; Light advance 0.65 studs is server-applied (the clip stays in place) |
 | Scope | Offline only: animation authored from scratch, original VFX and synthesized SFX, review package. No Studio, uploads, installs, plugins, purchases or merges |
@@ -71,5 +71,18 @@
 7. Score sheet (readability, weight, impact, style fit, polish; acceptance requires an average ≥ 8 and no score below 7), left blank for the director.
 
 Still open: CPI-B13 (VFX-D02…D09 wording), B14, B15, B17 (marker names, with #116), B5 (#117), B6 (presentation values).
+
+## 6. Director review after submission (2026-12-04)
+
+| Director note | Change | Revision |
+|---|---|---|
+| Once the swing starts the sword must not rotate any further; the blade is set for the cut when the swing starts | Cutting-plane lock: from `Swing` the blade only turns inside one cutting plane, edge leading, with no roll about its own axis | r21b; director: the slash is fine |
+| No semicircle rotation in the recovery; when held (not slashing) the sword tilts the same way as the slash | Guard, windup, swing and recovery all stay in the cutting plane; the recovery returns along the plane | r22 |
+| Guard a little higher, tip closer to the helmet; idle sword leaned in toward the character, not held outwards | Guard angle rotated up and in within the plane (blade near-upright beside the helmet); hands 0.15 stud higher. A variant with the hands higher was rejected internally because the hands covered the face | r23, then r24b; **director: "r24b is right"** |
+| Class assignment | Per COMBAT-001 this two-handed slash is the **Swordsman** opening slash (a one-handed reading was raised, then withdrawn by the director in favour of the Bible). The Guardian one-handed sword-and-shield opening slash is **on hold** (director) | — |
+
+**Approved animation r24b (measured, not a quality verdict):** events exact; root static; grip weld and off-hand ≤ 0.007 stud; blade roll 0 °/s and cutting plane fixed from `Swing` to the end of the cut; no blade reversal after the strike; tip peak speed at 0.185 s. The turnover defects D-1 and D-2 no longer apply (there is no turnover). Still open: right upper-arm twist 35° in the windup (frames 7–8, envelope 30°), and small guard contacts of the blade with the forearms (≤ 0.075 stud). Mesh-contact maximum by category is unchanged from r22.
+
+**VFX and SFX rebuilt on r24b** with the same designs (VFX v5, SFX v1): sampled palette 0 % off-palette over bright, dark and busy backgrounds; all three swing variants peak 4–13 ms before the tip's peak speed (within one frame at 60 fps). No agent listened to the audio. Awaiting the director's review (B-4, B-5).
 
 Stop: Gate B.
