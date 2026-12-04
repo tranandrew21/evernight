@@ -558,3 +558,18 @@ The director decided that no previously developed DOM or ARC assets are used to 
 - **Preserved:** 4A r3 checkpoint start, layout, plot allocations, routes, markers, NPC reservations, encounters, coordinates, checkpoint history; footprint, clearance or route changes need documented review.
 - **Plan r2 submitted** (`design/MAP1_ENVIRONMENT_PRODUCTION_PLAN.md`): revised standards (design to plot, binding armoured-R15 scale, budgets calibrated at M0, new Map 1 material set, collision, neutral and atmospheric renders), original building and Gothic strategies (extracted ruin layouts kept as spatial constraints only), E01–E13, ownership, regression incl. a no-DOM/ARC check. M0 custom-world foundations; M1 original-building proof of quality, recommended Cottage C1 (infirmary), alternative Bellwyn Inn.
 - **Gate:** no mass production until r2 and the first-building direction are approved. 4C stays paused; no Studio, publishing, Nexus or merges.
+
+## Map 1 ENV-M0 authorization and submission (2026-12-04)
+The director accepted plan r2, authorized M0, and selected Cottage C1 (infirmary) as the M1 proof-of-quality building. The C1 direction is approved as a concept brief only. A design sheet and floor-plan review are required before M1 construction (`design/MAP1_WORLD_SPEC.md` §2j).
+- **Ownership:** Map 1 Design owns the world, architecture, composition, materials, assembly and regression. Asset Production may build Map-1-specific vegetation, rocks, cliffs, furnishings, props and bridges under Map 1 specifications. Gothic layouts are spatial constraints only; all Gothic geometry is new.
+- **M0 submitted** (`design/MAP1_ENV_M0.md`):
+  - original component library and collection hierarchy;
+  - 8-material Map 1 PBR set at 54 px/stud;
+  - calibrated budgets (cottage 30k, 12k per mesh);
+  - clearance tests;
+  - regression kit, all passing, with fault injection caught;
+  - R-LIB audit;
+  - review rig;
+  - C1 design sheet with six review items (P-EAVE, P-PORCH, H-RIDGE, D-LEAF, W-ROOM, I-PLINTH).
+- **Disclosure:** a 4C preflight file was restored to its preserved bytes, and the paused note was moved to a separate file.
+- **Gate:** stopped before M1 geometry. 4C stays paused; no Studio, publishing, Nexus or merges.

@@ -18,7 +18,7 @@ Coordinates, internal place and asset IDs and local paths are kept out of this p
 | GBX-02 layout decisions | **Approved** 2026-12-03 (§2). Technical preflight complete: read-only extraction of the existing Studio world data, no live-world change |
 | GBX-03 master world greybox | Stage A r2 **accepted** by the director 2026-12-03 as the **functional Blender greybox baseline**, subject to downstream technical validation gates (§2b). Not a Roblox runtime pass. Nexus arrival stays provisional ([summary](MAP1_GBX03_STAGE_A.md)) |
 | GBX-04 gameplay-marker integration | Plan decided (§2c). **Stage 4A accepted** 2026-12-03 (r3; §2d–§2e, [summary](MAP1_GBX04_STAGE_4A.md)). **Stage 4B r1 accepted** 2026-12-04 (§2f, [summary](MAP1_GBX04_STAGE_4B.md)). **Stage 4C paused** 2026-12-04 by the Blender-first priority change (§2h); decisions and tooling preserved ([summary](MAP1_GBX04_STAGE_4C_PREFLIGHT.md)) |
-| Environment production (Blender-first) | Custom Blender-built world (§2i; DOM/ARC assets not used). Plan r2 submitted 2026-12-04 for review ([summary](MAP1_ENVIRONMENT_PRODUCTION_PLAN.md)); mass production not started |
+| Environment production (Blender-first) | Custom Blender-built world (§2i; DOM/ARC assets not used). Plan r2 **accepted** 2026-12-04 and M0 authorized (§2j). **M0 submitted** 2026-12-04 for review ([summary](MAP1_ENV_M0.md)), including the C1 infirmary concept design; stopped before M1 geometry |
 | GBX-05 runtime validation | Not authorized |
 
 ## 2. Director decisions (2026-12-03)
@@ -205,6 +205,35 @@ All 55 story marker IDs, 32 construction reservations, correction logs, source c
 - **New M0:** custom-world production foundations. **New M1:** an original-building proof of quality (one representative Lumen's Rest building with exterior, roof, door and window detail, interior plan, materials, gameplay-scale validation, and neutral and atmospheric renders), establishing the visual standard before the remaining buildings.
 - **Gate:** no mass production until the revised plan and first-building direction are approved. Blender-first priority continues; GBX-04 Stage 4C remains paused. No Studio access, publishing, Nexus changes or PR merges.
 - **Outcome:** plan r2 submitted 2026-12-04 ([summary](MAP1_ENVIRONMENT_PRODUCTION_PLAN.md)); recommended first building: Cottage C1 (infirmary).
+
+## 2j. Environment production M0 authorization (2026-12-04)
+
+- **Decisions:**
+  1. Plan r2 accepted.
+  2. M0 (custom-world production foundations) authorized.
+  3. Cottage C1 (infirmary) selected as the M1 proof-of-quality building.
+  4. The C1 direction approved as a concept brief, not final geometry.
+  5. A C1 design sheet and floor-plan review are required before M1 construction is authorized.
+  6. Map 1 Design owns the authoritative world, architectural designs, environment composition, materials, assembly and regression validation.
+  7. Asset Production may develop Map-1-specific vegetation, rocks, cliffs, furnishings, props and bridges under Map 1 specifications and gates.
+  8. Gothic site footprints, floors, stairs, landings and clearances are spatial constraints; all Gothic geometry is newly authored.
+- **M0 scope:**
+  - the original component-library structure;
+  - the collection hierarchy;
+  - material and UV standards;
+  - geometry and texture budget calibration;
+  - game-ready modelling and collision conventions;
+  - R15 and armoured door, stair, headroom and interior-clearance tests;
+  - automated plot, marker, route, encounter and coordinate regression;
+  - an R-LIB audit;
+  - fixed neutral and atmospheric review-camera rigs;
+  - the C1 concept and technical design package.
+- **C1 constraints:** no reuse of DOM or ARC geometry; the accepted village layout and story-marker positions are not altered.
+- **Gate:** stop for director review before M1 geometry. GBX-04 Stage 4C remains paused. No Studio access, publishing, Nexus changes, PR merges, unauthorized production or mass construction. Existing Blender and export checkpoints are preserved.
+- **Outcome:**
+  - M0 was submitted 2026-12-04 ([summary](MAP1_ENV_M0.md)), and every regression check passes.
+  - The C1 design sheet requests decisions on P-EAVE, P-PORCH, H-RIDGE, D-LEAF, W-ROOM and I-PLINTH.
+  - Disclosure: a 4C preflight file had drifted after preservation (the paused note). It was restored to its preserved bytes, and the note was moved to a separate file.
 
 ## 3. World structure
 

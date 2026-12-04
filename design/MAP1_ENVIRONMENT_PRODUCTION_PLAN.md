@@ -1,7 +1,8 @@
 # Map 1 Chapter 1: environment production plan (summary)
 
-**Status:** r2 submitted 2026-12-04 for director review. It supersedes r1.
-- **No mass production has started, and no Map 1 geometry has been built.**
+**Status:** r2 **accepted** 2026-12-04, and M0 authorized (`MAP1_WORLD_SPEC.md` §2j). It supersedes r1.
+- M0 was submitted for review ([summary](MAP1_ENV_M0.md)), and Cottage C1 (infirmary) is selected for M1.
+- **No mass production has started, and no Map 1 building geometry has been built.**
 
 **Authority:**
 - Director, "Map 1 environment production plan r2: custom Blender-built world" (2026-12-04; `MAP1_WORLD_SPEC.md` §2i).
