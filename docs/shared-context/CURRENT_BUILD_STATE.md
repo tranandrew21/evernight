@@ -67,6 +67,12 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 ## Pending approval
 
+**EVN-MP-001 r1: Universal Mana System (design reconciliation and architecture plan; documentation only).** **Submitted for director review (2026-12-04). Pending. Not authorized for implementation.**
+- **Director decision (approved direction):** universal Mana Points (MP) replace the Swordsman's Resolve; all six classes use MP as the primary ability resource. Requirements: HP = health; stamina = movement and defence; basic and heavy attacks cost neither; ultimates need no full resource; atomic MP + cooldown commit; rejected actions cost nothing; no refunds after commit; passive regeneration, mana consumables, equipment modifiers and progression scaling supported; server authority and no restoration exploits.
+- **Proposed (not approved):** Swordsman base MP 100; Fang 10, Crescent 15, Blade Rush 20, Focus 25, Astral 50 MP; regeneration 1 % / 5 % of max per second (the Bible base is 3 % / 8 %, MP-D1). Damage, timings, cooldowns, geometry and unlocks unchanged.
+- **Records:** spec `design/UNIVERSAL_MANA_SYSTEM_SPEC_PROPOSAL.md` (model, server rules, resets and exploit table, Resolve retirement inventory, affected-system inventory from a read-only audit of v319, migration plan M0–M8 with test set MP-T01–T15, Bible amendment set, decisions MP-D0–D13); proposed numbers `docs/game-balance-studio/proposals/EVN-MP-001-r1.json` (canonical dataset unchanged); EVN-SWD-ABL-001 supersession notes; GDB §6.
+- **Build:** unchanged. **v319 / `90549568` is preserved as the recovery checkpoint** and still runs Resolve until MP is approved and implemented. No Studio edit. Blade Rush blocked (#86). Upload, merge, publishing, live-persistence and UI holds unchanged.
+
 **EVN-CGA04-b01 r4: CGA-04 Swordsman Ability Implementation, Batch 1.** **Submitted for director review (2026-12-04). Pending.** Implementer-reported, not independently verified. Studio **v319 / `90549568`** (159 scripts; switches saved off; not published; **no uploads**; live persistence not activated; System Menu and camera settings unchanged). Recovery: r3 v312 / `8fe2b460`. Record: `design/CGA04_BATCH1_SWORDSMAN_ABILITIES.md`. Basis: the director accepted EVN-SWD-ABL-001 r2 as the development implementation baseline (values = initial PvE tuning).
 - **Implemented and tested:**
   - Piercing Fang (line, first target only, +1 Resolve on posture break) and Crescent Edge (240° arc, up to 8 targets);

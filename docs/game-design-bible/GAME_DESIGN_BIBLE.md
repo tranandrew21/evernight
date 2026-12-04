@@ -65,6 +65,8 @@ Sources: `memory/CHARACTER_DESIGN.md` (the six classes); Command Center → Clas
 
 **APPROVED design:** universal health/stamina, mana and six class resources (Resolve, Fortitude, Momentum, Arcane Energy, Focus, Grace). See combat Bible; numerical tuning deferred.
 
+**Director decision (2026-12-04): universal Mana Points.** MP replaces the Swordsman's Resolve, and all six classes are to use MP as their primary ability resource, with class-specific capacities, regeneration, costs and modifiers. HP is health; stamina stays the movement and defensive resource; basic and heavy attacks cost neither; ultimates no longer need a full class resource; MP and cooldown commit atomically on the server; rejected actions cost nothing; no refunds after commit. **Specification and numbers pending director review:** EVN-MP-001 r1 (`design/UNIVERSAL_MANA_SYSTEM_SPEC_PROPOSAL.md`). The fate of the other five class resources is open (MP-D2). The Combat Bible Ch06 / Ch07 / Ch08 amendments are listed in EVN-MP-001 §12 and are applied only on approval.
+
 ## 7. Combat mechanics
 
 **APPROVED design:** COM-D01–D13, COM-D01-A and COM-D05-B. Hybrid targeting, no dedicated target-switch keys, Z/C consumables, zero offensive stamina, directional defense, posture, server-authoritative combat. Ranged distances authorized as provisional development baselines on 2026-12-03. Prototype is not final implementation. See [Combat Design Bible](COMBAT_DESIGN_BIBLE.md). No new Studio assignment authorized.
