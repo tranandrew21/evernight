@@ -84,7 +84,7 @@
       "status": "accepted",
       "detail": "Stage D local export approved; 1024 delivery maps; five legacy armor icons.",
       "evidence": "PR #71/#72; project context",
-      "next": "Not imported; rounded head fit and three-slot grouping migration."
+      "next": "Not imported. ARM-001 Rev 1.5 (rounded-head helmet, face opening raised, three-slot manifest, Stage D archived as checkpoint) submitted for Director review 2026-12-03; export and integration only after approval."
     },
     {
       "team": "Weapons & Armor",
@@ -117,10 +117,10 @@
       "team": "Weapons & Armor",
       "id": "EQP-3S",
       "title": "Three armor slots",
-      "status": "design",
-      "detail": "Helmet, Chest, Legs approved logical grouping; independent segment meshes retained.",
-      "evidence": "PR #75 director comment",
-      "next": "Migration plan, icons, stats, loot and UI reconciliation; no locked-source changes."
+      "status": "review",
+      "detail": "Helmet, Chest, Legs approved logical grouping; independent segment meshes retained. ARM-001 three-slot manifest (Helmet 1 / Chest 18 / Legs 14 meshes) and three icon previews submitted for Director review 2026-12-03.",
+      "evidence": "PR #75 director comment; ARM-001 Rev 1.5 PR",
+      "next": "Director review; reconcile with the Hands / Gloves retention amendment (#52) before catalogue or schema change; stats, loot and UI reconciliation; no locked-source changes."
     },
     {
       "team": "Weapons & Armor",
@@ -129,7 +129,7 @@
       "status": "accepted",
       "detail": "Director-approved reference rig and fidelity standard; r1 preserved.",
       "evidence": "PR #97",
-      "next": "Documentation branch unmerged; helmet revalidation and runtime fit pending."
+      "next": "Documentation branch unmerged. ARM-001 helmet revalidated on r2 (Rev 1.5, submitted for review); ARM-002 helmet revalidation and runtime fit pending; live rig still reports EVN_RigVersion r1."
     },
     {
       "team": "Animation",

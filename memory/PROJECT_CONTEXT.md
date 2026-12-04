@@ -483,3 +483,34 @@ Canonical schedule: `docs/shared-context/ROADMAP_STATUS.json` → `releaseSchedu
 | Dec 23–24 | Conditional public Alpha release |
 
 Dates are planning targets; no release gate waived. Update schedule and linked milestone deadlines together on director-approved changes. No new Studio assignment or publication authorized.
+
+## ARM-001 Rev 1.5 rounded-head helmet — submitted for Director review (2026-12-03)
+
+Helmet-only revalidation of ARM-001 on the EVN-RIG-R15-r2 rounded head, made on a non-destructive copy (Rev 1.4 preserved and hash-verified).
+
+**Director direction during the revision:**
+- Helmet face openings must give ample room for the face.
+- They must not obstruct the eyes or mouth.
+- This applies to all future headwear.
+
+**Rev 1.5 helmet:**
+- Liner refitted (clearance ≥ 0.020 to r2 and the live head.mesh) with a jaw taper.
+- Face opening raised by 0.38; eyes and mouth 100% visible from five views. Rev 1.4 covered the eyes completely on the rounded head.
+- 1,174 tris; set 5,502 / 6,000. Mount and metadata unchanged.
+- `EVN_HairMode = Hide` remains mandatory.
+- Rounded head only.
+
+**Deferred and open items:**
+- Head nod and turn contacts are up to 0.024 deeper; deferred to production animation.
+- UV clean-up is required before export.
+- Live rig `EVN_RigVersion` still r1 (Development).
+
+**Three-slot manifest (proposed):**
+- Helmet / Chest (chest, pauldrons, bracers, glove-look texture) / Legs (legs, boots).
+- Independent meshes.
+- Three icon previews.
+- Stage D five-item package archived as a locked checkpoint.
+- Hands / Gloves retention (#52) reconciliation is open for the Director and Development.
+
+**Not authorized:** export, upload, Studio edits, gameplay integration, ARM-002 / Guardian work, Void Reaver work.
+

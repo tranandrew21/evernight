@@ -8,6 +8,39 @@ Every implementer report below is *implementer-reported*. Director acceptance is
 ## Director clarification — rounded R15 head (2026-12-03)
 The Director confirms the character head changed from blocky to rounded. The rounded classic R15 head is the authoritative target for future asset fitting, not the obsolete blocky head proxy. This is a geometry change as well as the previously reported CGA-03B face/hair correction (r3 v267, fingerprint 43aead40). Development reports unchanged head dimensions, attachments, wrap cage, body proportions, joints and animation contracts; exact rounded mesh and Blender parity are not independently verified. Development must supply the current authoritative head/rig reference to Asset and Animation Production, with revision identification and fit evidence. Revalidate ARM-001 and ARM-002 helmets on non-destructive copies; use the rounded reference for ARM-003–006 hoods, masks and helmets. Hold new headwear fitting until reference synchronization; no automatic remodelling, source unlock, Guardian hold release, Studio edits or export authorized. Preserve prior checkpoints and record fit defects separately. CGA-03B r3 acceptance is separately recorded in PROJECT_CONTEXT and merged PR #96.
 
+## ARM-001 Rev 1.5: rounded-head helmet and three-slot manifest (2026-12-03, submitted for Director review)
+
+**Scope:** Asset Production revalidated the ARM-001 helmet on the EVN-RIG-R15-r2 rounded head, on a non-destructive copy.
+
+- Rev 1.4 on the rounded head was loose at the sides, corners and rear, and its brow covered the eyes.
+- Rev 1.5 is a **helmet-only** revision:
+  - liner refitted with at least 0.020 clearance to the r2 head and the live head.mesh;
+  - jaw taper;
+  - face opening raised by 0.38 at the Director's direction, so the eyes and mouth are fully visible from the front, three-quarter, above and below views.
+- Size and budget: 1,174 triangles; the set is 5,502 of 6,000.
+- Unchanged: transform, mount and metadata (EVN-EQP-ATT-r2; `EVN_HairMode = Hide` remains mandatory).
+- Rounded head only: it does not fit the blocky r1 cube head.
+
+**Validation:**
+- Core poses (T-pose, neutral, idle, combat stance, walk, jog, sprint) are identical to Rev 1.4.
+- Head nod and turn-plus-nod contacts with the chest plates are up to 0.024 deeper. They are deferred to production animation alongside the existing head-nod limit.
+- The UVs are unchanged, but texel density varies on the stretched brow walls and the compressed dome tier. A UV clean-up pass is required before export.
+
+**Three-slot manifest (proposed):**
+- Helmet: 1 mesh.
+- Chest: 18 meshes (chest, pauldrons, bracers; the glove look stays a body texture).
+- Legs: 14 meshes (legs and boots).
+- Every mesh stays independent on its own body part.
+- Three EVN-ICON-r1 icon previews.
+- The Stage D five-item package is archived as a checkpoint and stays locked in place.
+- Reconciliation with the Hands / Gloves retention amendment (#52) is open.
+
+**Integrity and status:**
+- Approved Rev 1.4 sources and every locked file are unchanged (hash-verified).
+- Implementer-reported; not independently verified.
+- No export, upload, Studio edit or gameplay integration.
+- Next gate: Director review.
+
 ## Latest approved build
 
 | Item | Value |
