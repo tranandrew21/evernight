@@ -606,6 +606,7 @@ The director accepted ENV-M0 and approved the standards: cottage budget 30k tris
 ## COT-001 Hearthwood Cottage M1 r1 submitted (2026-12-04)
 - **Director brief:** reusable residential cottage for Lumen's Rest from the concept sheet (`design/MAP1_WORLD_SPEC.md` §2x).
 - **Built:** one master cottage (about 5.5k triangles) instanced on residential plots C2–C7 (C1 is the infirmary), 6.0k–6.9k placed with removable props; variation by orientation, shutter finish and prop sets; existing materials only. All validation and regression checks pass (`design/MAP1_ENV_M0.md` §14).
+- **r1.1:** director reported z-fighting on the roofing and the front; all coplanar visible overlaps separated (barge boards, porch truss, windows, frame, planting); checks pass; resubmitted.
 - **Awaiting:** director visual approval; window emissive style, awning and vines variants, required props and final budget are open. Studio and 4C paused.
 
 ## Merchant Stall and Watchtower accepted (2026-12-04)

@@ -490,6 +490,7 @@ Result: about 10.3k triangles; full regression passes; accepted master checkpoin
 - Variation: plot orientation, shutter finish (oak, boards or banner blue) and per-plot prop sets (flower boxes, lantern, barrels, crate, shrubs, fence), each removable under its own pivot.
 - Validation: no roof gaps, no chimney clash, consistent UVs, foundations seated on every plot, no floating props, no hook or NPC intersections; door clear height matches the armoured R15. Full regression passes.
 - Open for the director: visual approval, window emissive style, whether to add the concept's awning and vines variants, required props, final budget.
+- **r1.1 (director review, 2026-12-04):** z-fighting on the roofing and the front corrected. Every coplanar overlap of visible surfaces was separated: barge boards proud of the slate ends on the main and porch roofs, porch truss and corner plates, window layers, crossing frame timbers and planting. Triangle counts unchanged; all checks pass; resubmitted.
 
 Studio and 4C remain paused.
 

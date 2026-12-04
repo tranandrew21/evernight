@@ -314,6 +314,8 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 
 **Superseded greyboxes:** the C2–C7 residential greyboxes and their collision are hidden in place and tagged, never deleted.
 
+**r1.1 z-fighting correction (director review, 2026-12-04):** a coplanar-face audit found visible surfaces sharing one plane: slab ends flush with the barge boards on the main and porch roofs, porch side plates and tie beam, porch rafters against the sarking, crossing sarking at the apexes, window leading against the glass, crossing frame timbers, and the planting. All separated by at least 0.04 or buried. The only remaining coplanar overlaps are hidden faces. Triangles unchanged; all checks pass.
+
 **Not built in r1:** the concept's awning and vines variants. **Open:** visual approval, window emissive style, variation set, required props, final budget.
 
 **Package (local):** design sheet, measurements and 31 review renders (all sides, aerial, orthographic elevations and plan, R15-scale views, close-ups of door, window, eaves, chimney, porch valley and foundation, and every placement).
