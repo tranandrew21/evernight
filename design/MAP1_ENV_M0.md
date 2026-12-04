@@ -322,6 +322,8 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 
 **Acceptance (director, 2026-12-04; world spec §2y):** COT-001 r1.1 accepted; accepted master checkpointed locally.
 
+**Finn's house (director, 2026-12-04; world spec §2ab):** the C3 cottage is Finn's house; metadata tag only, no geometry change; Finn's reservation and the SQ04 approach clear; regression passes.
+
 ## 15. Old Ward Gate: M2 construction r1 in the master (accepted 2026-12-04)
 
 **Brief:** world spec §2z. The gate between Lumen's Rest and Whisperwood, built from the concept sheet.

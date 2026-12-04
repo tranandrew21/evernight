@@ -517,6 +517,10 @@ Studio and 4C remain paused.
 
 **Director, 2026-12-04:** Old Ward Gate r1 accepted as submitted (§2z). Accepted with the build: about 14.7k triangles, gate leaves open at 115° toward the village by default, walls ending at the plot edge, and the tower-roof plot allowance. Full regression passes; the accepted master is checkpointed locally. Still open: budget headroom, which face carries the iron straps, wall extent and ruin percentage, dressing and signage. The next asset awaits director direction. Studio and 4C remain paused.
 
+## 2ab. Finn's house uses COT-001 (2026-12-04)
+
+**Director, 2026-12-04:** Finn's house uses the accepted COT-001 cottage. It is the C3 placement (Finn's garden house in the production plan), which already carries the COT-001 instance with the garden-side fences. No new building or geometry; the C3 cottage is tagged as Finn Bellwyn's house in the master. Finn's reservation stands in the garden beside the cottage, and it and the SQ04 approach are clear of the cottage. Full regression passes. Studio and 4C remain paused.
+
 ## 3. World structure
 
 | Region | Name | Role |

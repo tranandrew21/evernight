@@ -603,6 +603,9 @@ The director accepted ENV-M0 and approved the standards: cottage budget 30k tris
 - **Director:** inn r1 accepted as submitted; the refinement pass is cancelled. Architecture, furnishings, seven guest rooms, four dormers, signage, overhangs, concept adaptations and clearances accepted. 45k-tri inn budget approved. HD02 left unresolved. Accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2o).
 - **Next:** the Hunter Association (Association outpost, MQ03). Construction waits for its concept art. 4C paused; no Studio.
 
+## Finn's house = COT-001 on C3 (2026-12-04)
+- **Director:** Finn's house uses the accepted COT-001 cottage: the C3 placement (Finn's garden house). Tagged in the master; no new geometry; Finn's reservation and SQ04 approach clear; regression passes (`design/MAP1_WORLD_SPEC.md` §2ab).
+
 ## Old Ward Gate accepted (2026-12-04)
 - **Director:** r1 accepted as submitted (`design/MAP1_WORLD_SPEC.md` §2aa): about 14.7k triangles, leaves open at 115°, walls to the plot edge, tower-roof allowance. Accepted master checkpointed locally. Open: budget headroom, strap face, wall extent and ruin, dressing and signage. Next asset awaits director direction; Studio and 4C paused.
 
