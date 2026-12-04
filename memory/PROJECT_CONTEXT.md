@@ -603,6 +603,9 @@ The director accepted ENV-M0 and approved the standards: cottage budget 30k tris
 - **Director:** inn r1 accepted as submitted; the refinement pass is cancelled. Architecture, furnishings, seven guest rooms, four dormers, signage, overhangs, concept adaptations and clearances accepted. 45k-tri inn budget approved. HD02 left unresolved. Accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2o).
 - **Next:** the Hunter Association (Association outpost, MQ03). Construction waits for its concept art. 4C paused; no Studio.
 
+## Garrick's Blacksmith accepted (2026-12-04)
+- **Director:** r1 accepted with two corrections, both applied: platform foundation edges use the fieldstone wall material; the chimney no longer clips the forge roof (roof, trim and tie beam cut around the stack). About 10.3k triangles; regression passes; accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2u). Next building awaits director direction.
+
 ## Garrick's Blacksmith M1 r1 submitted (2026-12-04)
 - **Director:** build the blacksmith from the supplied concept sheet: compact, single storey, exterior-only main building, accessible covered outdoor forge holding Garrick and MQ04; reuse approved materials; 9–12k triangles; fire and smoke as VFX placeholders.
 - **r1** (`design/MAP1_WORLD_SPEC.md` §2t): built in the master; about 10.2k triangles; hooks and NPC volume clear; swept armoured reach to MQ04, SQ03a/b and SQ02b; existing material instances only; full regression passes. Awaiting visual approval; the next building is not started. Studio and 4C paused.

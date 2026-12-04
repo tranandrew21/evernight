@@ -256,7 +256,7 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 
 **Package (local):** brief and survey data.
 
-## 12. Garrick's Blacksmith: M1 construction r1 in the master (submitted 2026-12-04)
+## 12. Garrick's Blacksmith: M1 construction r1 in the master (accepted with corrections 2026-12-04)
 
 **Authority:** world spec §2t. Built from the accepted Hunter Association master with the supplied concept sheet as the visual reference.
 
@@ -269,4 +269,6 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 | Regression | All checks pass |
 
 **Package (local):** design sheet, measurements, 23 review renders (elevations, perspectives, R15-scale forge view).
+
+**Acceptance (director, 2026-12-04; world spec §2u):** accepted with two corrections, applied: platform foundation edges in the fieldstone wall material (paving on top only); forge roof, trim and tie beam cut around the chimney (no overlap). About 10.3k triangles; regression passes; accepted master checkpointed locally.
 

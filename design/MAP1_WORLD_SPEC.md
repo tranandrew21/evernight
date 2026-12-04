@@ -430,7 +430,7 @@ Prepared from the accepted master and the approved documents; no new gameplay va
   - Ranger and Mage starter weapons are gated;
   - a decorative loft (yes or no).
 
-## 2t. Garrick's Blacksmith: M1 construction r1 submitted (2026-12-04)
+## 2t. Garrick's Blacksmith: M1 construction r1 submitted (2026-12-04; accepted with corrections, §2u)
 
 **Director, 2026-12-04:** build Garrick's Blacksmith in Blender from the supplied concept sheet, as a compact single-storey building with no interior and an accessible covered outdoor forge; preserve the plot, routes and gameplay requirements; concept-sheet dimensions disregarded; fire and smoke are VFX placeholders. **Submitted for visual approval; the next building is not started.**
 
@@ -439,7 +439,7 @@ Prepared from the accepted master and the approved documents; no new gameplay va
 | Main building | Closed, exterior-only: fieldstone base, half-timbered plaster walls, 45° slate gable running forward over a front porch; one permanently shut plank door; curtained leaded casements; banner with crossed hammers on the front gable; iron-bracket sign (crossed hammers, no text) |
 | Covered forge | Open-sided timber pavilion beside the building with a lower 30° slate roof: arched fieldstone furnace with soot-lined mouth and fire preview, chimney rising above both ridges, anvil, quench trough, bellows, tool rack, workbench with vice, iron stock rack, coal bin, log pile, barrels |
 | Gameplay | Garrick's reservation at the porch/forge boundary facing the yard, with a short counter and weapon stand beside him; MQ04 stand point on the porch in front; SQ03b beside the anvil; SQ03a at the iron store; SQ02b and the six class displays unchanged in the yard. No geometry in any hook or NPC volume; MQ04, SQ03a, SQ03b and SQ02b reachable with swept armoured clearance |
-| Budget | About 10.2k visual triangles (target 9–12k); no mesh over 12k; box collision; LOD1 |
+| Budget | About 10.2k visual triangles at submission, about 10.3k after the §2u corrections (target 9–12k); no mesh over 12k; box collision; LOD1 |
 | Materials | Existing Map 1 instances of approved Evernight materials and existing concept materials; no new textures. Gaps: leather, hot metal and embers, bronze, furnace brick |
 | Overhangs | Eaves, verges and the sign within the approved 1.05 allowance |
 | VFX | Furnace fire and chimney smoke are placeholder anchors for future Roblox VFX |
@@ -447,6 +447,14 @@ Prepared from the accepted master and the approved documents; no new gameplay va
 | Regression | Full Blender regression passes |
 
 **Open:** visual approval; the spot directly in front of Garrick has minimum-width clearance only (MQ04 uses its own fully clear stand point); material gaps; display canopy not built. Studio and 4C remain paused. Design sheet, measurements and renders are local.
+
+## 2u. Garrick's Blacksmith acceptance (2026-12-04)
+
+**Director, 2026-12-04:** r1 is accepted, subject to two corrections, both applied:
+1. The stone foundation (porch and forge platform edges) uses the stone wall material, the same approved fieldstone instance as the building base and village walls; flagstone paving stays on top.
+2. The chimney no longer clips through the forge roof: the roof, its trim and the rear tie beam are cut around the stack (measured: no overlap).
+
+Result: about 10.3k triangles; full regression passes; accepted master checkpointed locally. The next building awaits director direction. Studio and 4C remain paused.
 
 ## 3. World structure
 
