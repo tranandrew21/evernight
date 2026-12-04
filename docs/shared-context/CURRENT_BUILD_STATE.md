@@ -49,7 +49,13 @@ Rev 1.4 stays locked as the blocky-head checkpoint. Export, the UV clean-up pass
 - Approved Rev 1.4 sources and every locked file are unchanged (hash-verified).
 - Implementer-reported; not independently verified.
 - No export, upload, Studio edit or gameplay integration.
-- Next gate (not yet authorized): UV clean-up pass and the three-slot export.
+- **UV clean-up and three-slot export (authorized and completed 2026-12-03; implementer-reported):**
+  - Helmet re-unwrapped at the set density into unused atlas space. Only its texels were rebaked, into a Rev 1.5 copy of the atlas; the locked masters are untouched.
+  - Texel-density outliers: 226 → 1. Palette and PBR in range.
+  - Three FBX files (Helmet / Chest / Legs; 33 meshes, 5,502 tris) with 1024 maps. Reimport is exact.
+  - The 32 unchanged meshes are identical to the locked Stage D export.
+  - Locked files unchanged.
+  - Exported for Director review. Not uploaded, imported or registered; final icons not authorized.
 
 ## Latest approved build
 

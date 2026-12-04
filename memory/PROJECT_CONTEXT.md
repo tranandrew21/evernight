@@ -532,3 +532,21 @@ Helmet-only revalidation of ARM-001 on the EVN-RIG-R15-r2 rounded head, made on 
 
 Rev 1.4 is preserved and locked as the blocky-head checkpoint.
 
+## ARM-001 Rev 1.5 UV clean-up and three-slot export — completed for Director review (2026-12-03)
+
+Director authorized the helmet UV clean-up pass and the three-slot export. Both were completed (implementer-reported).
+
+**UV clean-up:**
+- Helmet re-unwrapped with the Stage C recipe at the set density into atlas texels no other mesh uses.
+- Only its texels were rebaked from the unchanged procedural author material, into a Rev 1.5 copy of the shared atlas. The pipeline was first proven by rebaking the approved Rev 1.4 helmet against the locked texels.
+- Density outliers fell from 226 triangles to 1. Palette and PBR are in range.
+
+**Three-slot export (new Stage D revision package):**
+- Helmet 1 / Chest 18 / Legs 14 meshes, 5,502 tris, Mount empties, 1024 maps, Stage D FBX convention.
+- Reimport is exact. The 32 unchanged meshes are identical to the locked Stage D export.
+- The five-item Stage D package remains the locked archived checkpoint; WPN-001 is unchanged there.
+
+**Integrity:** all locked sources unchanged.
+
+**Still not authorized:** final icons, upload, Studio import, registration, integration. Development still owns the schema / catalogue / persistence mapping under #52.
+
