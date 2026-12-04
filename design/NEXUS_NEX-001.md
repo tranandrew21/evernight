@@ -277,6 +277,7 @@ Still open:
 | 2026-12-04 | Director accepted detail revision d1r2 "for now" (provisional detail baseline; gable pitch and opening-rim bands left open; no further stage authorised) |
 | 2026-12-04 | NEX-G01 Portal District Gate r3 submitted (section 10) from the director-approved NEX-G01 concept (registered at `docs/concept-art/NEX-G01_Portal_District_Gate.webp`): two slender towers, layered two-centred pointed arch, apex crest, banners; clear width 60 (Stage A maximum, keeps the step-free ramp landing open), axis y 189.5; clipping, mesh, symmetry, circulation and coplanar checks clean; 2,710 triangles. Sanctuary banner stars and gold spire tips added at the director's request (section 9.12.2; 54,420 sanctuary triangles). Not accepted |
 | 2026-12-04 | NEX-G01 r3b submitted (section 10.1): gold arch rolls continue down the jambs to the ground (director feedback); 2,802 triangles. B02 detail batch d2 submitted (section 9.12.3): buttress pinnacles, rear corner piers, blind lancet arcading on the rear elevation, turret crown bands; 42/42 targets, no new coplanar or stacked pairs; 57,094 triangles. Not accepted |
+| 2026-12-04 | B02 d2b submitted (section 9.12.3): interior glow strips on every nave shaft, connected from the gold base to the capital (director feedback); 57,214 triangles. Not accepted |
 | 2026-12-03 | Stage B01 Revision 3 submitted (Workstream A, section 8.9): radial placement, merged inlays, layered arcades, unified obelisks, staircase classification, craftsmanship audit clean; triangles 264,609 → 248,937 by chord reductions; about 69,000 over the provisional 180,000 (director decision). Not accepted |
 | 2026-12-03 | Stage B01 Revision 2 submitted after director review (section 8.6): integrated buttresses replace pavilions, 8 stair-head lanterns, well braziers removed, continuous facades and stairs, blind arcades, profiled gold, well mechanism, profiled rings, elongated crystal; continuity audit clean. Not accepted; B02 not started |
 | 2026-12-04 | Stage A Revision 4 submitted (Axis only): platform 110, pedestal 85 × 20 with monumental stairs, buttresses and an energy well; visual-only energy beam restored as a separate VFX object; Axis 180 / crystal 60 / rings 200 kept. Not approved; Stage B not started |
@@ -1075,6 +1076,13 @@ The director instructed "after this is completed continue with the second detail
   1. Accept d2, or list corrections.
   2. Pinnacle form: corbelled past the eave (as built) or through a notched eave (a massing change).
   3. Confirm that the studs and the front stair stay out of scope.
+
+**Revision d2b (director chat feedback, 2026-12-04: "there are glow strips missing as well as they need to connect top and bottom"; submitted, not accepted).**
+- **Change:** every interior nave shaft now has a violet glow strip that stands on its gold base and runs into its gold capital.
+  - This includes the one shaft that had none.
+  - On the banner shafts, the strip meets the banner foot and continues above the banner bar into the capital.
+- **Validation:** 42/42 targets; mesh clean; no new coplanar or stacked pairs.
+- **Triangles:** 57,214.
 
 ## 10. NEX-G01 Portal District Gate (submitted for director review, 2026-12-04; not accepted)
 
