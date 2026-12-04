@@ -571,3 +571,15 @@ Main Development submitted **EVN-CGA04-b01 r1 / Studio v304 / `8f07b030` (149 sc
 - **Open:** item statistics, animation upload approval, Character page left column, WPN-001 E-2 pommel margin, Pants layer covering the LowerTorso, FID-001 reference-head parity, deferred animation and equipment defects, multiplayer replication.
 
 Work has stopped for review. Main Development holds Studio.
+
+## CGA-04 r1 conditional acceptance and r2 audio hooks (2026-12-04)
+The director conditionally accepted **EVN-CGA04-b01 r1 / v304 / `8f07b030`** as the working equipment and locomotion development baseline. It is not full CGA-04 completion or production readiness.
+- The four animation uploads are held until Animation Production delivers the revised audio-marker exports.
+- Combat hit audio stays tied to confirmed combat events.
+- #86 is reconciled: reopened, since C2-07b still fails.
+
+Main Development submitted **EVN-CGA04-b01 r2 / v308 / `05f17ea0`** (153 scripts): the runtime audio event framework.
+- Covers marker listeners, surface and equipment selection, spatial audio, variation and volume, blend-safe dedupe, missing-asset safety, confirmed-only combat audio, and reserved ability and environment events.
+- Placeholder bindings only; no uploads.
+- Regression 522 / 523; the only failure is C2-07b.
+- **Pending; implementer-reported.**
