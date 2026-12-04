@@ -99,4 +99,11 @@ Still open: CPI-B13 (VFX-D02…D09 wording), B14, B15, B17 (marker names, with #
 
 **SFX skill v2.0 and whoosh benchmark (2026-12-04, awaiting director listening):** the director asked for the `evernight-sfx` skill to be refined (physical authenticity, layering, material recognition, reference analysis, a grounded medieval identity). The skill now requires a design brief before any generation and drives weapon swings from the animation's exported blade kinematics and the measured blade (aeolian tone from sources along the blade, turbulent edge hiss, displaced air, grip, cloth and armour foley, Doppler and distance to the gameplay camera). Benchmark on the opening slash r24b: three candidates (A grounded, B weighted, C grounded with subtle cinematic enhancement), three variants each, with isolated layers, audition files and gameplay-camera review videos. Every level peak is within one 60 fps frame of the tip's peak speed; 0 clipped samples; LUFS still unmeasured (CPI-B15). No agent listened to the files. Decisions requested: the candidate, whether to keep the recovery attenuation, and whether to model the asset's stylized blade thickness or a real one.
 
+**SFX whoosh direction approved (2026-12-04): B3.** The director found the v2 whooshes clunky and lacking fluidity, and redirected toward one smooth, clean, cohesive whoosh: no grip, armour, ring or cinematic pulses; pitched tones removed; smoothly evolving broadband noise; the animation's speed as a guide, not a rigid copy; no recovery whoosh. Review chain:
+- v3 A/B/C, loudness-matched: B was closest but "too techno" (resonant swept bands).
+- B2 (non-resonant filters, narrower movement, irregular air turbulence): "closer".
+- B3 (B2 plus a slight Doppler pass-by, a darker decay, fine air grain and more even brightness): **approved**.
+
+B3 measurements: level peak 11–16 ms before the tip's raw peak speed (inside one 60 fps frame); 0 clipped samples; sub-bass ≤ 1.2 %; spectral centroid 1.7–2.2 kHz. Loudness was matched with an in-house K-weighted estimate; LUFS is still unmeasured (CPI-B15). No agent listened to the files. The method is now the default whoosh in `evernight-sfx` (v2.1), and the v2 physical model is archived as a reference. Not integrated or uploaded; audio files kept locally.
+
 Stop: Gate B.
