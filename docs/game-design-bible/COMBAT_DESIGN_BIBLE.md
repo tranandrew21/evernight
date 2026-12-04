@@ -1,6 +1,6 @@
 # Combat Design Bible — Rev 2.1
 
-Director approved design; range baselines authorized 2026-12-03. Final balancing deferred. Initial Alpha: Swordsman, Ranger, Mage only; six-class design retained. No implementation authorization. Source: Command Center `index.html`, combat section, commit `f2a2b8e`.
+Director approved design; range baselines authorized 2026-12-03. Universal MP amendment EVN-MP-001 (director-approved 2026-12-04) applied to Ch06, Ch07, Ch08 and Ch15. Final balancing deferred. Initial Alpha: Swordsman, Ranger, Mage only; six-class design retained. No implementation authorization. Source: Command Center `index.html`, combat section, commit `f2a2b8e`.
 
 CHAPTER 01 · Design foundation
 
@@ -154,7 +154,7 @@ CHAPTER 06 · COM-D04 · B + amendment
 
 ## Resources & regeneration
 
-Health and stamina are universal; mana and unique class resources support ability decisions. All offensive actions cost exactly zero stamina. Regeneration continues during attacks when otherwise eligible; sprinting, guarding, dodging and posture break suppress it. At zero stamina full offense, walking, jumping and eligible perfect parry remain available.
+Health, MP and stamina are universal. MP (mana) is the ability resource for all six classes (EVN-MP-001, director-approved 2026-12-04); class spend resources are retired and their names reserved for non-gating flavour. Basic, heavy, sprint and riposte attacks cost no MP and no stamina. All offensive actions cost exactly zero stamina. Regeneration continues during attacks when otherwise eligible; sprinting, guarding, dodging and posture break suppress it. At zero stamina full offense, walking, jumping and eligible perfect parry remain available.
 
 
 
@@ -165,17 +165,17 @@ Health and stamina are universal; mana and unique class resources support abilit
 | Regen delay | 0.8s after expenditure |
 | Sprint | 5 per second |
 | Offensive cost | 0 (LOCKED) |
-| Mana regen | 3% / 8% base per second |
+| MP regen | 3% / 8% of max MP per second (in / out of combat); not suppressed, no post-spend delay, none while dead |
 | HP regen | 0 in combat / 3% outside |
 | Combat exit grace | 8s |
 
 
 ### Design requirements & tuning notes
 
-Posture decay delay 3s; combat decay 8/s, outside 30/s, none while guarding. Potions baseline HP 30%/30s, MP 25%/45s, stamina 40%/25s. No resource farming via overheal, empty swings or invulnerable targets. No restoration exploit on reconnect or loadout swap.
+Posture decay delay 3s; combat decay 8/s, outside 30/s, none while guarding. Potions baseline HP 30%/30s, MP 25%/45s, stamina 40%/25s. No resource farming via overheal, empty swings or invulnerable targets. No restoration exploit on reconnect or loadout swap. MP: no MP from hits, posture breaks, finishers or ripostes; full MP only on a genuine death or transfer to a different server; player reset, relog and character switch restore the same-server value with bounded elapsed regeneration; equipment changes never raise current MP. MP potion 25% instantly, 45s per character, no stacking.
 
 
-### Arcane Energy (proposed)
+### Arcane Energy (proposed; retired as a spend resource by EVN-MP-001 MP-D2 — Mage MP values await class-design approval)
 
 Capacity 100; mana baseline 100, regenerating 3/s in combat and 8/s outside. Confirmed basic strike +5 energy, chain finisher +10 instead of +5, charged heavy +10; eligible damaging mana skill +10 once per cast. No energy from DoT ticks, misses, invulnerable targets or repeated targets in one strike. Out-of-combat decay proposed 5/s after combat exit. Ultimate consumes 100; Arcane Lance consumes 20. No offensive stamina expenditure.
 
@@ -187,19 +187,19 @@ Class selection occurs after entering the world. Dedicated weapon families estab
 
 
 
-| Class | Weapon | Role | Resource |
+| Class | Weapon | Role | Ability resource |
 | --- | --- | --- | --- |
-| Guardian | Sword & shield | Tank | Fortitude 100 |
-| Swordsman | Two-handed longsword | Melee DPS | Resolve 5 |
-| Assassin | Dual daggers | Burst DPS | Momentum 100 |
-| Mage | Staff | Magical ranged DPS | Arcane Energy 100 (baseline) |
-| Ranger | Bow | Ranged DPS | Focus 100 |
-| Cleric | Scepter | Support | Grace 3 |
+| Guardian | Sword & shield | Tank | MP (base pending; Fortitude retired) |
+| Swordsman | Two-handed longsword | Melee DPS | MP 100 (Resolve retired) |
+| Assassin | Dual daggers | Burst DPS | MP (base pending; Momentum retired) |
+| Mage | Staff | Magical ranged DPS | MP (base pending; Arcane Energy retired) |
+| Ranger | Bow | Ranged DPS | MP (base pending; Focus retired) |
+| Cleric | Scepter | Support | MP (base pending; Grace retired) |
 
 
 ### Design requirements & tuning notes
 
-Guardian gains Fortitude through block/parry/protection; Swordsman Resolve through completed chains/finishers/ripostes; Assassin Momentum through hits/flanks/evading actual attacks; Ranger Focus through hits/draws/weak points; Cleric Grace through effective healing/protection/holy chains. Overlapping generation bonuses remain open. Standard arrows unlimited in the baseline.
+Class resource generation is withdrawn (EVN-MP-001 MP-D2 / D3): every class spends MP, which regenerates passively and is never generated by hits, finishers, ripostes or posture breaks. Fortitude, Resolve, Momentum, Arcane Energy, Focus and Grace are reserved names for possible non-gating flavour mechanics. Class base MP is flat (no INT or level scaling, MP-D7); bases other than the Swordsman’s await class-design approval. Standard arrows unlimited in the baseline.
 
 
 ### Mage — Arcane Spellcaster
@@ -226,7 +226,7 @@ Three skill branches per class, cross-branch investment, skill points, weapon-fa
 
 ### Design requirements & tuning notes
 
-Baseline unlocks: class level 3, slots at 5/8/12, tree at 10, ultimate at 15. Three free presets, safe out-of-combat swaps, no cooldown resets; respec with in-game currency after beginner allowance. Ordinary CDR cap 30% provisional. Ultimates consume full class resource plus cooldown: Unbreakable Citadel 90s, Astral Severance 75s, Midnight Execution 75s, Celestial Barrage 90s, Sanctuary of Light 120s; Mage Astral Cataclysm 90s (proposed).
+Baseline unlocks: class level 3, slots at 5/8/12, tree at 10, ultimate at 15. Three free presets, safe out-of-combat swaps, no cooldown resets; respec with in-game currency after beginner allowance. Ordinary CDR cap 30% provisional. Ultimates cost MP plus their cooldown, with no full-resource requirement (Swordsman Astral Severance 50 MP, castable at 50 MP): Unbreakable Citadel 90s, Astral Severance 75s, Midnight Execution 75s, Celestial Barrage 90s, Sanctuary of Light 120s; Mage Astral Cataclysm 90s (proposed).
 
 
 ### Mage skill tree · 15 approved design nodes
@@ -470,7 +470,7 @@ Production-grade automated, multiplayer, security, performance and regression te
 | Ranger | 105 | 105 | 55 |
 | Cleric | 75 | 65 | 70 |
 
-Illustrative indices, Mage values newly proposed. Test single-target and AoE separately, mana sustainability, casting interruptions, ward depletion, projectile walls, energy deduplication, zero offensive stamina, solo viability, party contribution and all 21 PvP matchup types. Six classes must pass Gate 03. Update balance manifest and Obsidian separately; no implementation authorized.
+Illustrative indices, Mage values newly proposed. Test single-target and AoE separately, mana sustainability, casting interruptions, ward depletion, projectile walls, MP sustainability, no-refund and restoration-exploit tests, zero offensive stamina, solo viability, party contribution and all 21 PvP matchup types. Six classes must pass Gate 03. Update balance manifest and Obsidian separately; no implementation authorized.
 
 
 ### Range validation requirements

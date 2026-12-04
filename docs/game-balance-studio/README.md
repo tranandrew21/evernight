@@ -2,7 +2,7 @@
 
 **Canonical dataset:** [`evernight-balance.json`](evernight-balance.json). It is the single machine-readable source for balance numbers. This README explains the data; it holds no values of its own.
 
-**Status: DRAFT v0.1.0. No balance value is approved for implementation.**
+**Status: DRAFT v0.1.1.** No draft value is approved for implementation; only `directorAuthorizedDevelopmentBaselines` (EVN-MP-001) is director-authorized, as initial tuning baselines.
 
 ## Where it came from
 
@@ -16,6 +16,7 @@ The Game Balance Studio is a tab of the Command Center app (`index.html`, the "G
 | Armor, class attributes, skills, enemies and bosses, level progression, loot, economy | `pendingDatasets` | **No numeric values exist** ("Design pending") |
 | Revision history | `history` (empty in the repository) | — |
 | Implemented development values read from the Roblox build (XP curve, max level) | `implementedDevelopmentValues` | **Implemented, not approved.** Used by the build today; replace when a Level Progression dataset is approved |
+| Director-authorized development baselines: universal MP regeneration 3 % / 8 %, Swordsman base MP 100, MP potion 25 % / 45 s, Swordsman ability MP costs | `directorAuthorizedDevelopmentBaselines` | **Director-authorized for implementation** (EVN-MP-001, 2026-12-04) as initial PvE tuning values, not final balance. Other class bases stay pending |
 
 ## Rules for development sessions
 
