@@ -39,6 +39,8 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Command Center Design Bible tab | `index.html` → `section#docs` | R15 character standard article | Approved standard (mirrored in the Bible §2) |
 | Core Gameplay Alpha roadmap | `design/CORE_GAMEPLAY_ALPHA.md` | CGA batch plan | **Approved** |
 | Core Gameplay Systems (2.4.1) | `design/CORE_GAMEPLAY_SYSTEMS.md` | Items, inventory, equipment, loot, economy, merchants, quests | **Approved** milestone (not implementation authority) |
+| CGA-04 r3 Swordsman reference class | `design/CGA04_SWORDSMAN_REFERENCE_CLASS.md` | Ability system, spec audit, placeholder registry, department handoffs, open decisions SWD-D1–D10 | **Submitted for director review** (2026-12-04) |
+| Chapter 1 dependency inventory | `design/CHAPTER1_DEPENDENCY_INVENTORY.md` | Planning only: Chapter 1 quests vs reusable systems, stable-id coordination with Map 1, blocking decisions | **Submitted for director review** (planning; no implementation) |
 | Character design direction | `memory/CHARACTER_DESIGN.md` | Six classes; phase plan for awakenings | **Approved** direction |
 
 ## Game Balance Studio
