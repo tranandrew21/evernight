@@ -26,7 +26,7 @@ ARM-001–006 concept stage; final fit blocked. Proposed rigid modular 3D geomet
 - Movement envelope accepted for Blender asset completion only. The set is **not clipping-free**; its remaining movement defects are preserved for production animation and Roblox integration validation.
 - Final inventory icons: five icons (Helmet, Chest, Hands-slot bracers, Legs, Boots) **director-approved** 2026-12-02 as delivered, including the existing lighting, highlights and bracer framing. Masters are kept locally; not uploaded or registered.
 - Export, import, upload, production animation, Roblox integration and runtime validation: pending.
-- **Rev 1.5 (submitted for Director review 2026-12-03):** helmet-only refit to the EVN-RIG-R15-r2 rounded head, with the face opening raised so the eyes and mouth are fully visible. 1,174 tris. Rounded head only. Three-slot manifest proposed (Helmet / Chest / Legs, independent meshes). Rev 1.4 is preserved.
+- **Rev 1.5 (director-approved 2026-12-03):** helmet-only refit to the EVN-RIG-R15-r2 rounded head, with the face opening raised so the eyes and mouth are fully visible. 1,174 tris. Rounded head only. Three-slot manifest proposed (Helmet / Chest / Legs, independent meshes). Rev 1.4 is preserved.
 
 **Rules for all armour sets, established from ARM-001:**
 - **Coverage hierarchy.** Use steel on suitable segment surfaces, leather where plates would restrict movement, and quilted underarmour at articulation zones.
@@ -38,7 +38,8 @@ ARM-001–006 concept stage; final fit blocked. Proposed rigid modular 3D geomet
   - Directional fabric patterns projected per face plane.
   - Bake margin below half the minimum UV island gap.
   - Palette and PBR ranges validated from the baked maps.
-- **Hands / Gloves (director amendment 2026-12-02).** Retain the existing Gloves equipment slot as the single Hands category for gloves, gauntlets and bracers. Preserve the existing schema key and slot count; ARM-001 bracers occupy this slot, with the approved glove body texture unchanged. Development must verify item/icon mapping before registration (#52). No additional slot or locked asset revision authorized.
+- **Three equipment slots (director decision 2026-12-03, supersedes the Hands / Gloves amendment below).** Helmet / Chest / Legs logical slots. Bracers, gauntlets and other forearm pieces belong to Chest, and boots and greaves to Legs; the glove look is an equipment-controlled body texture. Each MeshPart stays independent on its own R15 body part. Development reconciles the schema, catalogue and persistence mapping under #52 before registration.
+- ~~**Hands / Gloves (director amendment 2026-12-02).** Retain the existing Gloves equipment slot as the single Hands category for gloves, gauntlets and bracers. Preserve the existing schema key and slot count; ARM-001 bracers occupy this slot, with the approved glove body texture unchanged. Development must verify item/icon mapping before registration (#52). No additional slot or locked asset revision authorized.~~ *Superseded 2026-12-03.*
 - **Head-worn equipment (director direction 2026-12-03).**
   - Fit to the EVN-RIG-R15-r2 rounded head, with at least 0.020 clearance.
   - Face openings must leave the eyes and mouth fully visible, with margin. Measure from the front, both three-quarter views, above and below, and report before and after.

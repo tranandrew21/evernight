@@ -8,7 +8,17 @@ Every implementer report below is *implementer-reported*. Director acceptance is
 ## Director clarification — rounded R15 head (2026-12-03)
 The Director confirms the character head changed from blocky to rounded. The rounded classic R15 head is the authoritative target for future asset fitting, not the obsolete blocky head proxy. This is a geometry change as well as the previously reported CGA-03B face/hair correction (r3 v267, fingerprint 43aead40). Development reports unchanged head dimensions, attachments, wrap cage, body proportions, joints and animation contracts; exact rounded mesh and Blender parity are not independently verified. Development must supply the current authoritative head/rig reference to Asset and Animation Production, with revision identification and fit evidence. Revalidate ARM-001 and ARM-002 helmets on non-destructive copies; use the rounded reference for ARM-003–006 hoods, masks and helmets. Hold new headwear fitting until reference synchronization; no automatic remodelling, source unlock, Guardian hold release, Studio edits or export authorized. Preserve prior checkpoints and record fit defects separately. CGA-03B r3 acceptance is separately recorded in PROJECT_CONTEXT and merged PR #96.
 
-## ARM-001 Rev 1.5: rounded-head helmet and three-slot manifest (2026-12-03, submitted for Director review)
+## ARM-001 Rev 1.5: rounded-head helmet and three-slot manifest (2026-12-03, Director-approved)
+
+**Director decision (2026-12-03):**
+- **Rev 1.5 is approved,** including the silhouette change: brow band 0.38 higher, taller cheek guards, lower dome tier about 0.12 higher.
+- **The three-slot grouping (Helmet / Chest / Legs) supersedes the Hands / Gloves retention amendment (2026-12-02, #52).**
+  - The bracers belong to the Chest slot.
+  - The glove look stays a body texture.
+  - There is no separate Gloves or Hands equipment slot.
+
+Rev 1.4 stays locked as the blocky-head checkpoint. Export, the UV clean-up pass, final icons, upload, Studio work and integration still need separate authorization.
+
 
 **Scope:** Asset Production revalidated the ARM-001 helmet on the EVN-RIG-R15-r2 rounded head, on a non-destructive copy.
 
@@ -39,7 +49,7 @@ The Director confirms the character head changed from blocky to rounded. The rou
 - Approved Rev 1.4 sources and every locked file are unchanged (hash-verified).
 - Implementer-reported; not independently verified.
 - No export, upload, Studio edit or gameplay integration.
-- Next gate: Director review.
+- Next gate (not yet authorized): UV clean-up pass and the three-slot export.
 
 ## Latest approved build
 

@@ -514,3 +514,21 @@ Helmet-only revalidation of ARM-001 on the EVN-RIG-R15-r2 rounded head, made on 
 
 **Not authorized:** export, upload, Studio edits, gameplay integration, ARM-002 / Guardian work, Void Reaver work.
 
+## ARM-001 Rev 1.5 and three-slot grouping — director approved (2026-12-03)
+
+**Approved:**
+- ARM-001 Rev 1.5: the rounded-head helmet, including the raised face opening and the silhouette change.
+- The three-slot equipment grouping, Helmet / Chest / Legs.
+
+**Superseded:** the Hands / Gloves retention amendment (2026-12-02, #52).
+- Bracers belong to Chest.
+- Boots belong to Legs.
+- The glove look stays an equipment-controlled body texture.
+- No separate Gloves or Hands equipment slot.
+
+**Development:** reconcile the schema, item catalogue, icons and persistence mapping under #52 before registration.
+
+**Still not authorized:** export, the UV clean-up pass, final icons, upload, Studio edits, gameplay integration.
+
+Rev 1.4 is preserved and locked as the blocky-head checkpoint.
+
