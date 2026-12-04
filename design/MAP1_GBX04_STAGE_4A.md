@@ -4,7 +4,7 @@
 - **r1** was conditionally accepted as a Blender/data baseline on 2026-12-03.
 - **r2** (targeted) was reviewed on 2026-12-03 (G4R2-D01–D06).
 - **Stage 4A is accepted** as the functional Blender and gameplay-marker data baseline (**r3**, 2026-12-03), with the r2-review corrections implemented and regression checks passed ([r3 section](#revision-3-accepted-baseline-2026-12-03)).
-- Stage 4B (export-ready data) was authorized and is submitted for review ([summary](MAP1_GBX04_STAGE_4B.md)). Stage 4C is not authorized.
+- Stage 4B (export-ready data) was accepted on 2026-12-04 ([summary](MAP1_GBX04_STAGE_4B.md)). Stage 4C preflight is submitted for review ([summary](MAP1_GBX04_STAGE_4C_PREFLIGHT.md)); 4C execution is not authorized.
 **Scope (G4-D01):** Blender master and registry data only. No Studio or Nexus change, quest logic, production asset export, terrain edit or final environment production.
 **Baseline:** GBX-03 Stage A r2 (accepted functional greybox baseline). The r2 Blender project and marker registry v1 are preserved unchanged as read-only checkpoints.
 **Privacy:** coordinates, the world origin offset, internal asset IDs and local paths are kept local, as are the full report, data files, renders and overlays. This page summarizes them.

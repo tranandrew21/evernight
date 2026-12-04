@@ -1,6 +1,6 @@
 # Map 1 GBX-04 Stage 4B — export-ready gameplay data (summary, r1)
 
-**Status:** r1 submitted for director review on 2026-12-03. Not accepted.
+**Status:** r1 **accepted** on 2026-12-04 as the export-ready data baseline (`MAP1_WORLD_SPEC.md` §2f). MAP1-EXPORT-1.0 is approved as the Stage 4C input schema, subject to Studio compatibility and runtime validation. This accepts the data contract, not the correctness of gameplay behaviour or Roblox runtime geometry. The validation below is **implementer-reported data validation**. Stage 4C preflight: [summary](MAP1_GBX04_STAGE_4C_PREFLIGHT.md).
 **Authority:** director decision G4R2-D06 (`MAP1_WORLD_SPEC.md` §2e): export-ready marker and hook data preparation, authorized after the Stage 4A corrections and regression checks passed.
 **Scope:** data files only. Roblox Studio was not accessed; nothing was imported or placed. Stage 4C needs separate director authorization and coordination with the current Studio lock owner. No Nexus change, quest logic, production asset export or GBX-05 work.
 **Baseline:** the accepted Stage 4A baseline (r3), read from its read-only checkpoint. The Blender master was not changed for 4B.
@@ -25,7 +25,7 @@
 - Encounter reservations are 2D; their vertical extents are a Stage 4C decision.
 - Attributes never hold nil. Null gameplay values are listed explicitly instead.
 
-## Validation (data only) — 52 checks, all pass
+## Validation (data only, implementer-reported) — 52 checks, all pass
 
 | Group | Result |
 |---|---|

@@ -530,3 +530,10 @@ The director reviewed Stage 4A r2 (G4R2-D01–D06, `design/MAP1_WORLD_SPEC.md` �
 - No approved movement baseline exists: the CHEST1 route is a walking route under the 35° greybox limit; runtime confirmation is VR-4A-05. VR-4A-06 covers the E3 Ranger area.
 - Stage 4B r1 (`design/MAP1_GBX04_STAGE_4B.md`): schema MAP1-EXPORT-1.0; 55 markers, 9 NPCs + noticeboard, 55 hooks, E1–E4 reservations, 13 export units; 52 validation checks pass; 262 null fields mapped to gaps or decisions; no invented values. World origin to be re-confirmed at 4C.
 - Not done: Studio import or placement (4C needs separate authorization and Studio-lock coordination), Nexus, quest logic, GBX-05. Nothing merged; PR #118 is stacked on #113.
+
+## GBX-04 Stage 4B accepted; Stage 4C preflight submitted (2026-12-04)
+The director accepted Stage 4B r1 as the export-ready data baseline and approved MAP1-EXPORT-1.0 as the 4C input schema, subject to Studio compatibility and runtime validation (`design/MAP1_WORLD_SPEC.md` §2f). The 52-check validation is recorded as implementer-reported. All IDs, reservations, records, correction-log entries, the 262 unresolved fields, the 4A r3 checkpoint, the transform contract and the export hashes are preserved.
+- Stage 4C is preflight only (`design/MAP1_GBX04_STAGE_4C_PREFLIGHT.md`). It covers an 11-part integration plan, a 17-item compatibility checklist (9 pass offline, 8 pending Studio), a rollback procedure and the dependency list. The offline preflight passes 15/15.
+- Main Development (lock owner) has no window until its CGA-04 Batch 1 checkpoint. It prefers a local-file staging copy, and the target build is that checkpoint.
+- The architecture build tool rebuilds the reservations folder, so the proposed namespace sits beside it, keyed by `EvnId`; existing story-marker parts stay untouched.
+- No Studio access, import, merge, Nexus change, quest mechanics or environment production. Decisions 4C-D01–D05 are requested.

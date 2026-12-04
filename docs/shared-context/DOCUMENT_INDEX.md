@@ -96,7 +96,8 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Map 1 GBX-03 Stage A master greybox summary | `design/MAP1_GBX03_STAGE_A.md` | **r2 accepted** 2026-12-03 as the functional greybox baseline (GBX3-A1–A7; Blender project, renders and full report local) |
 | Map 1 GBX-04 gameplay-marker integration plan | `design/MAP1_GBX04_PLAN.md` | Plan **decided** 2026-12-03 (G4-D01–D07, world spec §2c; full plan local) |
 | Map 1 GBX-04 Stage 4A summary | `design/MAP1_GBX04_STAGE_4A.md` | **Accepted** 2026-12-03 as the functional Blender and gameplay-marker data baseline (r3; world spec §2e; full reports, data and renders local) |
-| Map 1 GBX-04 Stage 4B summary | `design/MAP1_GBX04_STAGE_4B.md` | r1 **submitted** 2026-12-03 for director review: export-ready data, schema MAP1-EXPORT-1.0, no Studio (data and full report local) |
+| Map 1 GBX-04 Stage 4B summary | `design/MAP1_GBX04_STAGE_4B.md` | r1 **accepted** 2026-12-04 as the export-ready data baseline; MAP1-EXPORT-1.0 approved as the 4C input schema (data and full report local) |
+| Map 1 GBX-04 Stage 4C preflight summary | `design/MAP1_GBX04_STAGE_4C_PREFLIGHT.md` | Preflight **submitted** 2026-12-04 for director review: integration plan, compatibility checklist, rollback, dependencies; no import (full plan local) |
 | Asset Design Studio and asset bible | `index.html` → `section#gallery` | Draft specifications |
 | Animation Design Studio | `index.html` → `section#animations` | Draft |
 | Village Batch 001 modular contract and asset IDs | Local only (`MISSING_DOCUMENTATION.md` §C) | Released and approved; not in GitHub |
