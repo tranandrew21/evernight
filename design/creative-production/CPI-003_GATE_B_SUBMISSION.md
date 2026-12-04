@@ -203,7 +203,7 @@ Hits 1–2 and all v2.0 assets are unchanged. Hit 3 costs 10 Beams, 1 Trail and 
 - **Perception:** no agent listened.
 - **Approved by the director (2026-12-04).** Not integrated or uploaded. If h6b changes, the sound is rebuilt from the new kinematics with the same recipe.
 
-**SFX v3.0: Overhead Cleave, very anime (2026-12-04, awaiting director listening).** Director: "start it however I want a very anime feel to the sound effect".
+**SFX v3.0: Overhead Cleave, very anime (2026-12-04; round 3 rejected by the director, round 4 below).** Director: "start it however I want a very anime feel to the sound effect".
 - **Animation:** the draft o24 (awaiting its own review). Kinematics exported read-only: Swing 0.18 s; tip-speed peak 0.246 s at 201 studs/s, slower and heavier than hits 1–2.
 - **Build:** reference A's katana family made heavier:
   - the blade at 0.86× with a second take, and a reverse swell rising 60 ms into the cut;
@@ -227,6 +227,19 @@ Hits 1–2 and all v2.0 assets are unchanged. Hit 3 costs 10 Beams, 1 Trail and 
 - **Pitched ringing:** the shing and glint ring by design for the anime brief. The earlier B3 brief excluded pitched tones.
 - **Decisions requested:** approval or notes on the anime level; keep or drop the charge; keep or drop the glint ting.
 - **Perception:** no agent listened.
+- Not integrated or uploaded.
+
+**SFX v3.0: Overhead Cleave round 4 (2026-12-04, awaiting director listening).** Director on round 3: "no i dont like it it sounds like chopsticks falling on the floor".
+- **Diagnosis (measured):** a new roughness measure (flicker of the 2.5–12 kHz band) gave 0.39–0.43 for round 3, against 0.28–0.30 for the chosen reference A and 0.28 for the approved Reverse Slash. The click-like metal layers (the double shing and the glint ting, 0.57–0.96) and the stick-swish air were the roughest parts.
+- **Rebuild:**
+  - kept the heavy katana cut and its reverse swell, low-passed at 7 kHz and lightly deflutted;
+  - replaced the stick swish with a smooth air body made with the approved B3 method on the o24 kinematics;
+  - removed the shing, sheath and glint; replaced them with one smooth metallic sheen from a slow blade-draw scrape, sustained through the cut;
+  - darker, shorter diffusion; dropped the optional charge (it measured as rough as round 3).
+- **Measurements:** roughness 0.17–0.19 (below A); level peaks −1.2 to +2.0 ms from the blade peak; 0 clipped samples. In the muxed videos the Overhead peaks within 2 ms of the blade peak, alone and in the combo.
+- **Review package:** a level-matched audition (round 4 variants, the combo for each set, then round 3 next to round 4); videos with VFX v2.1 hit 3 and the full combo. The combo render's confirmed-hit flash has no impact sound (impacts are confirmed-only and not built yet).
+- **Decisions requested:** approve round 4, or give notes (more or less sheen, heavier, shorter).
+- **Perception:** no agent listened. The roughness measure is a proxy for clicks, not a quality judgement.
 - Not integrated or uploaded.
 
 Stop: Gate B.
