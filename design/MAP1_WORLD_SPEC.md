@@ -513,6 +513,10 @@ Studio and 4C remain paused.
 
 Studio and 4C remain paused.
 
+## 2aa. Old Ward Gate acceptance (2026-12-04)
+
+**Director, 2026-12-04:** Old Ward Gate r1 accepted as submitted (§2z). Accepted with the build: about 14.7k triangles, gate leaves open at 115° toward the village by default, walls ending at the plot edge, and the tower-roof plot allowance. Full regression passes; the accepted master is checkpointed locally. Still open: budget headroom, which face carries the iron straps, wall extent and ruin percentage, dressing and signage. The next asset awaits director direction. Studio and 4C remain paused.
+
 ## 3. World structure
 
 | Region | Name | Role |

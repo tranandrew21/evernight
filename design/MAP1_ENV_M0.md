@@ -322,7 +322,7 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 
 **Acceptance (director, 2026-12-04; world spec §2y):** COT-001 r1.1 accepted; accepted master checkpointed locally.
 
-## 15. Old Ward Gate: M2 construction r1 in the master (submitted 2026-12-04)
+## 15. Old Ward Gate: M2 construction r1 in the master (accepted 2026-12-04)
 
 **Brief:** world spec §2z. The gate between Lumen's Rest and Whisperwood, built from the concept sheet.
 
@@ -357,3 +357,5 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 **Open:** visual approval, budget, dimensions and arch clearance, gate angle and strap face, wall extent and ruin percentage, dressing and signage, placement, tower-roof plot allowance.
 
 **Package (local):** design sheet, measurements and 30 review renders (perspectives from both sides, aerial, village context, R15-scale views, orthographic elevations and plan, close-ups of the arch, gate leaves and hinges, tower jetty, roof junctions, ruined wall and shore, banner and lantern, passage impost).
+
+**Acceptance (director, 2026-12-04; world spec §2aa):** Old Ward Gate r1 accepted as submitted; accepted master checkpointed locally.
