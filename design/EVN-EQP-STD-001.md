@@ -16,8 +16,17 @@ Preserve concepts, IDs, palettes, tier distinctions. Existing weapon budgets: 40
 | WPN-004 | 3.8–4.2 studs; 1400 tris | Concept; hand fit pending |
 | WPN-005 | 3.8–4.2 studs; 1800 tris | Concept; bow hand fit pending |
 | WPN-006 | 3.6–4 studs; 1400 tris | Concept; grip fit pending |
+| WPN-203 | Void Reaver Dagger (dual, Transcendent): 4.00 studs (handle 1.20, blade 2.80), width 0.82, thickness 0.26; 3000 tris per dagger | Combined Stage A + B geometry submitted 2026-12-02, pending; 1410 tris per dagger; dimensions verified; handle section versus R15 hand depth open (D-1); grip orientation open (D-2) |
 ## Armor
 ARM-001–006 concept stage; final fit blocked. Proposed rigid modular 3D geometry on individual R15 segments, shared skeleton A/B, future deformable fabric, hair/helmet compatibility and joint clearance. Distinct silhouettes, not reskins. Five logical armor slots head/chest/hands/legs/feet proposed; 6000 tris per set, 1200 per mesh, up to 2048 atlas subject to existing asset standards reconciliation. Removable helmets; cosmetic visibility rules pending. Use asset palettes, clean UVs, documented color spaces and no unnecessary emission.
+
+### ARM-203 Void Reaver Set (Assassin, Transcendent)
+
+- Combined Stage A + B geometry with WPN-203 submitted 2026-12-02; Stage B r1 not approved, r2 rejected, r3 + r3.1 reviewed (targeted refinement requested); r4 geometry refinement; breastplate reconstruction r5 (unified continuous torso shell, EVN-EQP-STD-002 Rev 1.2); final geometry refinement r6; r7 belt attachment (one Chest item: breastplate + 360 deg belt as two rigid parts); r8 ridged shoulder cap; r9 level arm bands + pauldron wrap; r10 360 deg pauldron layers; **r10 accepted 2026-12-03 as the development baseline with deferred revisions (#106); collection on indefinite director hold** (no Stage C, revisions, exports or integration).
+- **Director exception (2026-12-03):** fitted torso side armour for ARM-203 overrides the zero-clearance rule above; the concealed at-rest overlaps with the arms (≤ 0.031) are recorded.
+- Budget 9,500 tris (≤ 1,800 per piece); Stage B r7 16 meshes (hood + full fitted mask shell; unified breastplate including the back and top; 360 deg belt), 9,452 tris; slots Helmet / Chest / Gloves / Legs / Boots; shared 2048 master / 1024 runtime atlas planned.
+- Built to [EVN-EQP-STD-002](EVN-EQP-STD-002.md) (supported, connected construction) and the strict T-pose rules; no inner-thigh geometry; strict T-pose with no helmet contact.
+- Colour variants VOID_PURPLE (default), CRIMSON_SHADOW, AZURE_REAVER, SOLAR_ECLIPSE share geometry and UVs (proposed values; Stage C).
 
 ### ARM-001 status and armour production rules (director decisions, 2026-12-02)
 

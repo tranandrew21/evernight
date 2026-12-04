@@ -10,7 +10,6 @@ Lumen's Rest and Whisperwood are a private solo, semi-open tutorial region, targ
 Public progression recognized in-world; hidden player-exclusive System layer in personal narrative. Specific powers, dialogue, event, mechanics and balance pending story/design review. No automatic advanced class awakening approved.
 Phase 2.2.1 is reversible layout planning only; preserve production world. No permanent construction, publication, spending, live data or further phase advancement without approval. GitHub issues are authoritative task records; runtime claims require evidence.
 
-
 ### Architecture asset production — 2026-12-01
 - ARC-001 Rev 2.1: implemented, conditional approval; reported 16 × 24 × 3 studs, 1,540 triangles, bottom-center pivot.
 - ARC-002: director accepted integration; Blender Rev 1.1 reported 1,214 vertices / 2,424 triangles, 16 × 24 × 3 studs, 11-stud clear opening, one atlas/UV, 2048 master and 1024 optimized PBR. Integrated asset IDs and checkpoint remain unverified.
@@ -23,14 +22,11 @@ Creative Director design approval for EVN-2.2.1-PLAN-rc1 v75: compact 12-structu
 ## Approved R2 superseding scope
 See design/PHASE_2_2_1_R2.md and issue #49. Expanded experience and layout revision authorized, 220×180 village and 600×800 forest trial targets, 2–3 minute direct traversal, 35–45 minute main chapter. Preserve 12 structures, three main and one optional fight, direct catastrophe departure. Correct #43/#48; independent audit and director approval before 2.2.2. Exact catastrophe lore pending.
 
-
 ## Director-approved narrative amendment
 Chapter 1 quests and pacing are incomplete and provisional. Continue reversible R2 planning; permanent 2.2.2 construction requires finalized Chapter 1 narrative requirements and revised layout approval. Reconcile before independent audit. Core gameplay systems now planned in 2.4.1, after combat and before UI; see design/CORE_GAMEPLAY_SYSTEMS.md, issues #50–57. No implementation authorization yet.
 
-
 ## ARC integration director decision — v90
 Reported EVN-2.1.0-rc4, script fingerprint a7832588. ARC-001–009 integrated, 9/9 registry and 23/23 geometry checks reported. Director holds integration approval pending independent audit. ARC-005 geometry approved; functional doors deferred. ARC-009 ordinary railings jumpable. R3 reversible narrative reconciliation may proceed using v90 recovery baseline; no permanent construction. Verify actual world/lighting/manifest and script count. Real-device performance unverified; multipart collision tolerance 0.25 studs requires audit. #59 camera clipping, #58 stamina investigation remain open.
-
 
 ## Latest R3 director approval (supersedes conflicting earlier planning)
 # R3 Creative Director decision register — 2026-12-01
@@ -60,7 +56,6 @@ Audit 006 remains pending. R3 report: 12 main quests, 5 side quests, 5 discoveri
 
 No technical acceptance, issue closure, publication, spending, live data, permanent construction or Phase 2.2.2 authorization follows from this creative approval. Preserve R1/R2 and production baseline. Targeted corrections and independent verification precede final planning lock.
 
-
 ## Audit 006 — R3 conditional planning acceptance
 Reported v96, recovery v90; independently matched rc4 a7832588 (35 fingerprinted/37 authored), World 83a05f90, Lighting de4a5f38, manifest 34838fa0. Cloud history 403; no audit save. R3 55 inert reservations, 12 MQ/5 SQ/5 discoveries mapped; full route and MQ12 pending. #48 and #58 closed in tested scope; published cleanup deferred. #59 high, #61 sprint accounting (client exploitability unverified), #43 per-asset collision bounds, #62 manifest coverage, #63 documentation corrective batch. #49 open conditional; #60 ARC-003–009 hold remains. ARC-005 approved geometry, ARC-009 jumpable. DOM-001–005 isolated integration authorized after audit; recommend sequential after corrections and verification. No permanent construction until gate approval. Bedroom director-approved 18×22 interior, 20×24 footprint, 14 clear height; retest after camera correction. Audit screenshot capture white 3D layer, device rendering unverified.
 
@@ -88,16 +83,13 @@ EVN-2.2.2-b01 reported v109, scripts 33616d78 (37/39), terrain layout 812e28d0. 
 ## Combined construction authorization
 Director authorizes Batch 02A infrastructure and irregular peripheral terrain refinement plus Batch 05A ancient ruins (Watchpost, Collapsed Lookout, Sanctuary) using ARC-001–009. No DOM assets integrated; defer domestic assembly until integration. Preserve R3, D20 interior stair, D09 open-sky chamber, unique sealed doorway reservation, MQ12 gameplay deferred. L1 functional, accelerated production, no desktop control or publication/spending.
 
-
 ## Director sequencing decision — 2026-12-02
 
 Director decision 2026-12-02: Finish Lumen’s Rest (DOM integration, approved village architecture, essential interiors and environmental detailing), then pause further map construction including Whisperwood and sanctuary expansion. Preserve existing terrain and ruins. Prioritize standardized R15 rig, six starter weapons and Tier 1 armor sets, shared equipment/combat framework, Swordsman reference class then remaining five starter classes, animations, VFX and initial balance. UI may continue in parallel. Resume map expansion only after class milestone review and director authorization. This changes sequencing, not phase completion or import authorization.
 
-
 ## Gameplay-first pivot — director approved
 
 Director-approved gameplay-first pivot (2026-12-02): finish and validate the currently active DOM integration, save a safe checkpoint, then pause permanent map construction (including unfinished Lumen’s Rest), environmental asset production and visual world refinement. Preserve existing assets, terrain and ruins. Supersedes the earlier finish-Lumen’s-Rest-first sequencing. Core Gameplay Alpha priorities: standardized R15 and character persistence; shared combat; six starter classes with weapons and Tier 1 armor; inventory/equipment/loot/economy; progression; enemies and bosses; quests and multiplayer; functional UI, security and QA throughout. Use isolated internal greybox Development Grounds. Resume permanent world production only after Alpha acceptance and director authorization. No new Studio assignment, publication or spending authorized by this roadmap change.
-
 
 ## VB001 r2 integration handoff
 
@@ -186,7 +178,6 @@ Director approved all five ARM-001 inventory icons as delivered: Helmet, Chest, 
 
 **Swordsman collection:** prepared for the next authorized gate, collection export (Stage D). Export, Studio import, uploads, production animation and environment production are not authorized by this decision.
 
-
 ## DEV-01 — Developer Console & Playtest Tools — Director authorization 2026-12-02
 Schedule immediately after UI-I Gameplay HUD acceptance and Studio ownership handoff, before CGA-03. Do not interrupt active HUD work. Studio-only F8 console: enable isolated Development Grounds, teleport to registered safe destinations, grant registered items, test level/class/gold, restore health/stamina, spawn registered enemies, supported quest controls, combat debugging and clean test reset. Unimplemented dependencies disabled. Server validation, mock/session-only data, no published-server access, no live persistence, no publishing/spending. Require recovery checkpoint, real-input playtest, negative security tests and regression before acceptance. Permanent map remains paused.
 
@@ -212,10 +203,8 @@ Schedule immediately after UI-I Gameplay HUD acceptance and Studio ownership han
 - Deferred animation, clipping, stowing and runtime defects are preserved; the set is not clipping-free.
 - Roblox integration, production animation and environment production are not authorized.
 
-
 ## CHAR-01 — Original Clothing Compatibility — Director approved 2026-12-02
 Amends prior CGA-01/CGA-02 clothing removal rule only. Retain classic Roblox shirts/pants; fallback civilian clothing if unavailable. Evernight customization and standardized EVN-RIG-R15-r1 unchanged; external accessories, layered clothing, body packages and animation packs remain excluded. Preserve original clothing IDs per character; chest/leg equipment substitutes corresponding Evernight underarmour textures, unequip restores original clothing. Verify actual texture layering and partial equipment coverage before implementation; no rig or armor geometry changes authorized. Validate creation, previews, equip/unequip, respawn, character switching and mock persistence. Schedule alongside DEV-01 after UI-I acceptance and before CGA-03; no interruption of active HUD or asset work, no live persistence or publishing.
-
 
 ## CGA-03 consolidated batch scheduling amendment
 Director requested merging DEV-01 (#69) and CHAR-01 (#73) into the next development stage, CGA-03 Shared Combat Engine, after UI-I acceptance and Studio handoff. Supersedes separate pre-CGA-03 batch scheduling. Internal order developer tools, clothing compatibility, shared combat per completed Combat Design Bible, equipment/HUD integration, prototype validation. Two checkpoints L1 functional and L2 visually complete. Preserve security and appearance requirements, production class-specific animation and finished Swordsman integration remain CGA-04. Review actual Bible before drafting implementation instructions; no interruption of HUD or asset work, no concurrent Studio writers, publishing or live persistence.
@@ -228,7 +217,6 @@ Director statements to the Animation Design session: "The combat design bible ha
 - **Animation Design:** authorized to begin AN-SWD-001 Stage A rig preflight only (read-only inspection of EVN-RIG-R15-r1, WPN-001 and ARM-001 and the Blender-to-Roblox import route; report and stop). No export, upload, Studio edits or production animation.
 - **Open conflict for director reconciliation:** the draft AN-SWD-001 brief proposes a 1.0 s attack (wind-up ends 0.25 s, strike ends 0.45 s); the Bible's opening slash is windup 0–140 ms, active 140–240 ms, recovery 240–450 ms. Animation work follows the Bible unless the director decides otherwise.
 - PR #70 (dependency-record registration) describes Rev 2.0 with five starter classes and is superseded on that point by Rev 2.1; reconcile it before merging.
-
 
 ## Hands / Gloves retention — Director amendment 2026-12-02
 Supersedes earlier glove-slot removal and reconciliation instructions only. Retain existing Gloves schema slot as the single Hands equipment category for gloves, gauntlets and bracers. Preserve slot count, existing identifiers and persistence compatibility. ARM-001 locked bracers, approved icon and body-texture glove appearance remain unchanged. Development verifies mapping and equip/unequip under #52 before registration; no schema removal or extra slot. Future hand equipment may use rigid geometry or compatible appearance layers subject to normal fit and animation QA. No Studio handoff, asset unlock, export or publication authorized.
@@ -460,6 +448,215 @@ UI Development takes a recovery save before its first edit. The scope is the ini
 
 Main Development must not edit Studio until the lock records a transfer back. CGA-03B r3 final acceptance follow-ups and CGA-04 remain with Main Development and are not authorized during this hold.
 
+## Void Reaver combined Stage A+B — ARM-203 and WPN-203 submitted (2026-12-02, pending director review)
+**Director authorization (2026-12-02):** simultaneous production of ARM-203 Void Reaver Set and WPN-203 Void Reaver Dagger (Assassin, Transcendent, dual wield) as one collection, combined Stage A + B, from the approved concept artwork. Stop before Stage C. EVN-EQP-STD-002 is binding (already registered by PR #93).
+
+**Asset Team report (implementer-reported; measured on a diagnostic instance of EVN-RIG-R15-r1):**
+- Rig: the official file was used through a strict T-pose modelling instance and a separate diagnostic instance; all 15 part sizes matched the rig data exactly; the source was never modified.
+- ARM-203: 16 meshes, 7,536 / 9,500 tris (largest: helmet 1,732 / 1,800), all manifold.
+  - Hood: rigid pointed cowl with a recessed enclosed face, seated Y visor, and a silver face lip and brow crest following the shell.
+  - Pauldrons: three stacked lames on a fitted mounting strap, with an upper-arm band.
+  - Supports are modelled throughout (straps, bands, backing plates, crystal housings).
+  - No inner-thigh geometry; 0 left/right leg contacts in 59 diagnostic poses.
+  - Strict T-pose: no helmet contact.
+  - Clean or near-clean: rest, head yaw, shoulder flexion, elbow to 90°, wrist rotation, hip extension, knee to 110°.
+- WPN-203: one mesh, 1,410 tris per dagger; 4.000 / 1.200 / 2.800, width 0.820, thickness 0.258 (verified).
+  - Attachments (mesh-local): Grip (0, 0.875, 0) orientation (0, 90, −180) derived from the R15 hand frame; TrailBase (0, −0.42, 0); TrailTip (0, −2.80, 0).
+  - The same mesh and Grip serve both hands, with no mirroring.
+- Combined: daggers clear of armour and body in 50 of 59 poses; equipped total 10,356 / 15,500 tris.
+- **R15 lesson:** in the strict T-pose the upper-arm end face sits at x 0.80, 0.21 from the head's side. Helmet half-width must stay below it, and nothing on the arm may rise above its rest top.
+
+**Open:**
+- **D-1:** the approved 1.20 handle section cannot clear the 1.07-deep R15 hand in the forward grip; with the guard 0.05 clear, the pommel sits 0.135 inside the hand.
+- **D-2:** forward grip versus a reverse-grip variant.
+- Concept-fidelity compromises forced by the R15 constraints (hood width, pauldron coverage).
+- Articulation records (hip tassets, elbow beyond 105°, extreme wrist poses).
+- Development dependencies: `dual_daggers` weapon type, off-hand mounting, attachment creation, underarmour delivery (CHAR-01).
+
+**Status: pending director review; Stage C not started.** No export, upload, Studio or integration. Assets, renders and detailed reports remain local.
+
+## ARM-203 Stage B revision r2 + 360° equipment design continuity (2026-12-02, pending director review)
+**Director decisions (2026-12-02):**
+- ARM-203 Stage B r1 **not approved**. A geometry-only revision was ordered: continuous arm energy bands; torso side armour connecting front and rear; leg bands around the leg components with developed side and rear surfaces; sculpted, angular, layered pauldron upper surfaces; hood rebuilt without the conical peak (natural swept-back silhouette); a distinct fitted mask; no trim clipping or burying; concept fidelity through geometry. Budgets and source revisions preserved. Stop before Stage C.
+- New permanent **360° equipment design continuity** extension of EVN-EQP-STD-002 for all future equipment (`design/EVN-EQP-STD-002.md` Rev 1.1). Existing violations are deferred revisions only.
+
+**Asset Team report (implementer-reported; diagnostic instance of EVN-RIG-R15-r1):**
+- r2 geometry: 17 meshes (new separate fitted mask), 9,396 / 9,500 tris, all manifold.
+  - Hood: a real front opening with an integral raised rim; swept-back crown.
+  - Bands and channels: continuous round the front, outer face and back, with finished caps at the zero-clearance faces.
+  - Torso: corner wraps.
+  - Legs: outer shin, calf and rear thigh plates.
+  - Pauldrons: keeled lames with a chevron upper cap.
+- Results: rest clean; strict T-pose with no helmet contact; elbow improved; knee clean to 90° (110° graze −0.065); 0 cross-leg contacts; WPN-203 clear in 50 of 59 poses. r1 preserved unchanged.
+
+**Open (stricter reading followed):**
+- **C-1:** torso side plates versus the approved zero-clearance rule (arms touch the torso sides at 0.000).
+- **C-2:** leg bands end at the inner face (EQP-04; legs 0.0049 apart).
+- **C-3:** the pauldron upper surface can rise only about 0.05 under the strict T-pose / helmet rule.
+- WPN-203 D-1 and D-2 remain open.
+
+**Status: pending director review; Stage C not started.** No export, upload or Studio. Assets and reports remain local.
+
+## ARM-203 Stage B corrective revision r3 (2026-12-03, pending director review)
+**Director decisions (2026-12-03):** ARM-203 Stage B r2 **rejected**. Geometry corrections ordered:
+- **Hood:** discard and rebuild from the concept (pointed crown, sloping contours, no cylinder or rear bulge, angular opening, integrated brow ornament, angular fitted mask, violet Y kept).
+- **Arms:** complete fitted shells with front, rear, upper and underside construction.
+- **Pauldrons:** sculpted and tapered.
+- **Torso:** actual fitted side armour; corner wraps are not enough under 360° continuity. This is an explicit exception to the zero-clearance rule.
+- **Legs:** clean, level circumferential bands.
+- Visual concept fidelity must be judged independently of numerical tests. Stop before Stage C.
+
+**Asset Team report (implementer-reported; diagnostic instance of EVN-RIG-R15-r1):**
+- r3: 17 meshes, 8,464 / 9,500 tris, all manifold.
+- Hood rebuilt (teardrop pointed crown, brow overhang, angular opening, crest projected onto the shell); angular fitted mask.
+- Arm shells wrap all four faces; one tapered pauldron cap; fitted torso side plates; level leg bands.
+- Exception overlaps at rest are concealed between arm and torso (≤ 0.031) and recorded.
+- Rest otherwise clean; strict T-pose with no helmet contact; elbow and knee clean to 90°; 0 cross-leg contacts; WPN-203 clear in 50 of 59 poses.
+- **Not reported as passed:** the hood's side and rear silhouette still read rounder than the concept, and the pauldron is limited in height. Both are driven by the strict T-pose helmet-clearance rule and the R15 head size.
+- r1 and r2 preserved.
+
+**Open:** C-2 (inner-leg band caps), C-3 (T-pose clearance versus hood flare and pauldron height), D-1, D-2.
+
+**Status: pending director review; Stage C not started.**
+
+## ARM-203 Stage B r3.1 — hood and mask refit to EVN-RIG-R15-r2 (2026-12-03, pending director review)
+**Director decision (2026-12-03):** after approving EVN-RIG-R15-r2 as the authoritative rig, the director approved refitting the ARM-203 mask and narrowing the hood crown against the rounded gameplay head.
+
+**Asset Team report (implementer-reported):**
+- The working rig instances now carry the r2 head.
+- **Hood:** rounder, narrower teardrop sections with a sharper pointed crown. From the rear it now reads as a pointed teardrop, the main r3 shortfall. Minimum clearance to the head 0.032.
+- **Mask:** refitted onto the outermost head surface (gap 0.025–0.124, nothing inside); it sits 0.023 inside the hood.
+- Other pieces are unchanged; 8,464 tris.
+- **Head poses:** rest, strict T-pose and yaw ±70 clean for the hood; nod grazes are the same as r3. WPN-203 is clear in 50 of 59 poses.
+- r3 is preserved. Crown faceting is left for Stage C smoothing.
+
+**Status: r3 + r3.1 pending director review; Stage C not started.**
+
+## ARM-203 Stage B r4 — geometry refinement (2026-12-03, pending director review)
+**Director decision (2026-12-03):** r3 / r3.1 called "a significant improvement". The director asked for a targeted refinement on the approved rounded-head rig, refining rather than rebuilding:
+- hood: closer fit, pointed silhouette kept, tapered rear instead of a cylinder, a transition into the breastplate and collar without restricting head articulation;
+- mask: a complete shell connected to the hood, Y kept;
+- pauldrons: layered upper surfaces with more vertical depth;
+- arms: thinner, uniform, symmetric energy strips.
+
+**Asset Team report (implementer-reported):**
+- **Mask:** now a full fitted head shell; the head is fully covered.
+- **Hood:** seated on the mask with a smaller brow; the rear tapers to a flared, hollow base.
+- **Torso:** a rear hood mantle (Backplate) and a front gorget (Chestplate) stay below the hood base. Head yaw is clean; the head-nod grazes grow slightly.
+- **Pauldrons:** three stepped, keeled lames (offset ≤ 0.30) plus a layered top kept at 4.44.
+- **Arms:** 0.030 strips and 0.035 borders at constant height, mirrored left and right.
+- 9,440 / 9,500 tris. WPN-203 clear in 50 of 59 poses (unchanged).
+- Rear transition width and the rest-pose pauldron top are reported as **partial**: the strict T-pose clearance rule (C-3) limits both.
+- r3.1 is preserved.
+
+**Status: r4 pending director review; Stage C not started.**
+
+## ARM-203 Stage B r5 — breastplate reconstruction + EVN-EQP-STD-002 Rev 1.2 (2026-12-03, pending director review)
+**Director decision (2026-12-03):** the ARM-203 breastplate is to be rebuilt as one continuous, connected armour shell round the torso, replacing the separate front, rear and side foundation plates. Requirements:
+- the existing angular design is carried round the torso with continuous metallic trim;
+- the chest crystal and the design identity are kept;
+- decorative layers are built on the shell;
+- upper / lower torso articulation is preserved;
+- joining the existing objects does not count.
+
+**New permanent standard (Director-mandated):** EVN-EQP-STD-002 Rev 1.2, **Unified Armor Shell Construction**:
+- primary armour shells (breastplates, helmets, vambraces, greaves and similar) use continuous fitted geometry round their body region, never disconnected front / rear / side panels;
+- decoration is supported by the shell;
+- the shell has consistent thickness, clean corners and full coverage;
+- joining meshes does not satisfy the rule;
+- independently articulating regions stay separate.
+
+Existing violations are recorded without reopening anything: ARM-001 (front + back plates), ARM-002 Rev 2.0 (held), and the ARM-203 belt and leg guards.
+
+**Asset Team report (implementer-reported):**
+- The UpperTorso armour is now one closed shell (24 points round the torso, 1 connected component, constant 0.030, true corner arcs, continuous silver top border and rim edges).
+- Pectorals, V plates, trims, crystal, gorget, back plates and hood mantle are rebuilt seated on the shell.
+- The 3.62 / 3.12 silver lines are carried continuously front → side → back; they are flush on the arm-contact side face.
+- The Backplate object is merged (16 meshes).
+- 9,480 / 9,500 tris. WPN-203 50/59 unchanged.
+- Against the r4 plates in the same poses:
+  - belt contacts improve (−0.027 → −0.018);
+  - the slash upper-arm contact (−0.373) is gone;
+  - resting arm overlap −0.033 (was −0.031);
+  - head-up hood contact −0.066 (was −0.056);
+  - shoulder flexion 170 −0.031 (was −0.022).
+- Pauldron topology was trimmed for budget with zero surface change.
+- r4 is preserved.
+
+**Status: r5 pending director review; Stage C not started.**
+
+## ARM-203 Stage B r6 — final geometry refinement (2026-12-03, pending director review)
+**Director decision (2026-12-03):** targeted corrections of r5:
+- arms: the front energy pattern is the master, continued uniformly round the sides and rear, with the upper channel entirely below the pauldron;
+- breastplate: the unified shell is completed across the torso top (no flat platform), integrated with the front / side / rear, and the rear corners are recontoured;
+- hood: slightly deeper forward overhang at the face only;
+- visor: the Y stem extended downward;
+- shoulder, neck and waist articulation preserved.
+
+**Asset Team report (implementer-reported):**
+- **Arms:** one master pattern (silver 0.035 / violet 0.030 / silver 0.020) on every face of both arm shells. The upper-arm group is level at 4.02–4.105, and the pauldron lames are raised (lowest edge 4.13) so the channel sits below them.
+- **Breastplate:** the shell now rolls over the torso top (chamfered silver edge, top at 4.503 under the hood base at 4.51, oval neck opening 0.53 × 0.505); still one connected component. The rear plates sit inside the corner arcs and the mantle is recontoured.
+- **Hood:** face overhang +0.029 (brow 0.13, lip 0.06); width unchanged.
+- **Visor:** Y stem to 4.72, seated on the panel.
+- 9,456 / 9,500 tris. Head yaw clean; head-up improves (−0.047). WPN-203 50/59 unchanged.
+- **Reported trade-off:** covering the shoulder corners adds the shell thickness to the R15 rig's own T-pose / shoulder-raise overlap (T-pose −0.241, landing −0.138, slash −0.118, ART-ARMOUR). Stopping the top at |x| 0.78 would restore the r5 shoulder results; that is a director decision.
+- r5 is preserved.
+
+**Status: r6 pending director review; Stage C not started.**
+
+## ARM-203 Stage B r7 — belt attached to the breastplate, one Chest item (2026-12-03, pending director review)
+**Director decision (2026-12-03):** the belt attaches to the chestplate with a 360-degree wrap; the two will eventually be one item.
+
+**Implementation (implementer-reported):**
+- **Item structure:** one Chest-slot item made of two rigid parts: the breastplate (UpperTorso) and the belt (LowerTorso). The waist is an articulating joint, so the meshes are not fused (EVN-EQP-STD-001; EVN-EQP-STD-002 Rev 1.2).
+- **Belt:** rebuilt as a continuous 360-degree shell (same rounded footprint and 0.030 thickness as the breastplate) with buckle, keepers and gems seated on it. This clears its Rev 1.2 violation.
+- **Attachment:** the breastplate shell continues into a skirt that flares over the belt top on front / back (flush on the arm-contact sides), with a 0.010 articulation seam hidden by the flare.
+- **Waist articulation:** breastplate ↔ belt in torso lean −0.020 (r6 −0.018); no torso-twist contact. Belt ↔ resting forearm −0.031 under C-1.
+- 9,496 / 9,500 tris. WPN-203 50/59 unchanged. r6 is preserved.
+
+**Status: r7 pending director review; Stage C not started.**
+
+## ARM-203 Stage B r8 — ridged shoulder cap wrapped to the breastplate (2026-12-03, pending director review)
+**Director decision (2026-12-03):** the pauldrons are wrapped round the shoulder so they look continuous with the breastplate, the flat black slab on top is removed, and the shoulder design continues a little upward.
+
+**Implementation (implementer-reported):**
+- **Cap:** the flat top plate and chevron slab are removed. The top lame continues into an angular ridged cap (silver ridge) rising to 4.525 toward the outside.
+- **Connection:** the cap reaches inward to x 1.045, meeting the breastplate's roll edge. The shoulder articulates, so the pauldron stays a separate rigid part and the connection is visual.
+- **T-pose:** the ridge height follows the strict T-pose hood-clearance curve; no helmet contact.
+- **Arm raise:** grazes with the breastplate up to 0.042 (abduction 30, landing, slashes), the cost of the inward wrap.
+- 9,444 / 9,500 tris. WPN-203 50/59 unchanged. r7 is preserved.
+
+**Status: r8 pending director review; Stage C not started.**
+
+## ARM-203 Stage B r9 — level arm bands, pauldron wrapped front and back (2026-12-03, pending director review)
+**Director decisions (2026-12-03):**
+- the pauldron front and back sections should wrap round;
+- both arm bands should keep the front's size and shape all round;
+- the top band's larger black area under the energy stripe should run all round;
+- if it clips the elbow, shorten it all round.
+
+**Implementation (implementer-reported):**
+- **Pauldron:** lames and the ridged cap start at x 1.045 on the front and back (wrapping to the breastplate), thinning toward their inner ends (no torso contact in the dodge-roll tuck).
+- **Upper-arm band:** level all round, with the stripe group just under the pauldron (4.05–4.135) and a black band below to 3.95. It was shortened from 3.62, which clipped the forearm at elbow 90 (−0.309).
+- **Forearm band:** level all round at the front's size (2.72–2.88); vambrace plate removed.
+- **Elbow:** clean to 90 degrees; deep flexion (105+) touches more than r8.
+- 9,244 / 9,500 tris. WPN-203 50/59 unchanged. r8 is preserved.
+
+**Status: r9 pending director review; Stage C not started.**
+
+## ARM-203 Stage B r10 — pauldron layers wrapped all the way round (2026-12-03, pending director review)
+**Director decisions (2026-12-03):**
+- revert the raised-pauldron / inner-shoulder-plate attempt;
+- the sides of the pauldron should wrap around with the energy band beneath them (the cut-off ends looked unfinished).
+
+**Implementation (implementer-reported):**
+- The attempt is fully reverted (pauldron and breastplate as r9).
+- The pauldron's three stepped layers are now closed rings round the upper arm, like the energy band: front, outer, back and a thin (0.024) inner face against the torso, concealed under C-1.
+- The inner-face wrap moves into the torso in arm abduction (−0.11 / −0.18) and the dodge-roll tuck (−0.30). It is hidden inside the body and recorded.
+- 9,452 / 9,500 tris. WPN-203 50/59 unchanged. r9 is preserved.
+
+**Status: r10 pending director review; Stage C not started.**
+
 ## Director roadmap reconciliation and continuous tracking (2026-12-03)
 Director requests project-wide brain audit, current assignments, completed/approved work and continuous roadmap updates on every approval. Canonical GitHub reconciliation covers 35 stable milestone IDs across seven workstream groups in `docs/shared-context/ROADMAP_STATUS.json`, surfaced in Command Center via authenticated `api/issues.js` and `index.html`. Source review: main context/build/lock/index, roadmap, issues and PR search, detailed PRs #75/#90/#91/#94/#95/#97/#103/#104/#105 and director comments. Branch-only approvals recorded without merging held PRs. UI retains Studio (#100, PR #104 initial review v273 reported); Main Development waits for handoff before CGA-04. Preserve historical approvals, scope and audit failures. Mandatory per-event synchronization added to CLAUDE.md and AGENT_RULES.md. Source register validated (35 unique IDs, valid statuses, API/UI wiring); browser/deployment and local Obsidian sync not independently verified. Local-only files and unreported work remain outside audit coverage. No Studio, Blender, asset uploads or game publication authorized.
 
@@ -483,3 +680,15 @@ Canonical schedule: `docs/shared-context/ROADMAP_STATUS.json` → `releaseSchedu
 | Dec 23–24 | Conditional public Alpha release |
 
 Dates are planning targets; no release gate waived. Update schedule and linked milestone deadlines together on director-approved changes. No new Studio assignment or publication authorized.
+
+## Void Reaver collection — director development hold (2026-12-03)
+**Director decisions (2026-12-03):**
+- ARM-203 Stage B r10 is accepted as the current development baseline, with deferred revisions (#106). This is not release acceptance, independent QA or permission to merge PR #94.
+- The entire Void Reaver collection (ARM-203 + WPN-203) is on indefinite development hold.
+- Do not begin Stage C, further geometry revisions, exports or integration.
+- Production priority moves to the Swordsman, Ranger and Mage release requirements of the Christmas Alpha roadmap (Assassin is deferred post-launch).
+
+**Preserved:** all source files, checkpoints r3.1–r10 and review evidence (local, not in this public repository).
+**Backlog (kept open):** #106 pauldron inner-wrap articulation polish (abduction −0.11 / −0.18, dodge-roll −0.30, rest −0.014); r6 shoulder-corner top cover (T-pose −0.241); deep elbow flexion −0.145; head-nod grazes; leg guards rebuild to EVN-EQP-STD-002 Rev 1.2; C-2, C-3; WPN-203 D-1 / D-2.
+**Resume:** only by explicit director authorization.
+
