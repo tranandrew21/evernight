@@ -92,6 +92,11 @@ Rev 1.4 stays locked as the blocky-head checkpoint. Export, the UV clean-up pass
   - Validation: rest and core poses clean (the Rev 1.5 pauldron and strap contacts are gone). A few small head-tilt / look-up contacts with the chest plates, plus the existing overhead-arm extremes, are deferred to production animation.
   - Hair hiding stays mandatory. Rev 1.5 sources, the approved package and all locked files are unchanged.
   - **Stopped for Director review** before final export, the Helmet icon re-render, package revision and Studio integration.
+- **Stage D Rev 1.6 three-slot package (2026-12-03; implementer-reported): exported for Director review,** after Director authorization of the Helmet icon re-render and the export.
+  - Helmet icon re-rendered with the unchanged icon standard (the setup reproduces the approved Rev 1.5 icon). Chest and Legs icons kept: the belt change alters 0.07 % of the Chest icon's pixels.
+  - Three FBX files, 33 MeshParts, 5,424 / 6,000 triangles. Reimport is exact. Legs identical to Rev 1.5; Chest identical except the belt; helmet replaced. Mount positions unchanged.
+  - Texture maps differ from Rev 1.5 only inside the new helmet's atlas area.
+  - The approved Rev 1.5 package stays current until this one is approved. Final verification, the CGA-04 handoff revision, import, upload and registration are not authorized.
 ## Director decision — UI development hold (2026-12-03)
 
 The director accepted **EVN-UID2-b01 r3 / v296 / `9d5eba38`** as the **working System Menu development baseline** and paused further UI development to prioritize core gameplay. This is **not** UI-D Rev 2.0 Checkpoint 1 and **not** Production Ready.
