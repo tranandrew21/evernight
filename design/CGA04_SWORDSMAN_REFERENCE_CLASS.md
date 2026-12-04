@@ -122,7 +122,12 @@ No approved animation source, equipment geometry or visual asset was modified. T
 Requirements only. No other department's production was started.
 
 ### 5.1 Animation
-- **Replacement 14 studs/s run:** parallel dependency. The locomotion controller already plays an approved jog clip when it is registered; no Development change is needed beyond import and marker validation (EVN-ANIM-EVT-001, PR #116).
+- **Replacement 14 studs/s run:** parallel dependency. The director has superseded the AN-LOC-002 jog for runtime use, and a redesigned run is in review (PR #120). It is **not exported and not integrated**.
+  - The imported jog (PR #112 package) stays as a **temporary placeholder** only.
+  - When the run arrives as a new package revision (after director acceptance and export authorization), Development imports it into the same 14 studs/s locomotion slot and validates its markers on the real clip.
+  - The run's footstep frames are `Footstep_R` 10 and `Footstep_L` 33 of 46. The jog's 9 / 30 (PR #116 export r2) do not apply to it. The audio framework reads marker names, not frames, so no code change is expected.
+  - Animation's suggested fades, to check at integration: run ↔ sprint 0.15–0.25 s with phase carry-over; walk or idle ↔ run 0.25–0.35 s.
+  - Walk, idle and sprint, their markers and the speeds 2.8 / 14 / 24 are unchanged.
 - **Swordsman combat set (AN-SWD-001, on hold):**
   - light chain L1–L4;
   - heavy and the three branch heavies (LH, LLH, LLLH);
