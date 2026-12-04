@@ -278,6 +278,7 @@ Still open:
 | 2026-12-04 | NEX-G01 Portal District Gate r3 submitted (section 10) from the director-approved NEX-G01 concept (registered at `docs/concept-art/NEX-G01_Portal_District_Gate.webp`): two slender towers, layered two-centred pointed arch, apex crest, banners; clear width 60 (Stage A maximum, keeps the step-free ramp landing open), axis y 189.5; clipping, mesh, symmetry, circulation and coplanar checks clean; 2,710 triangles. Sanctuary banner stars and gold spire tips added at the director's request (section 9.12.2; 54,420 sanctuary triangles). Not accepted |
 | 2026-12-04 | NEX-G01 r3b submitted (section 10.1): gold arch rolls continue down the jambs to the ground (director feedback); 2,802 triangles. B02 detail batch d2 submitted (section 9.12.3): buttress pinnacles, rear corner piers, blind lancet arcading on the rear elevation, turret crown bands; 42/42 targets, no new coplanar or stacked pairs; 57,094 triangles. Not accepted |
 | 2026-12-04 | B02 d2b submitted (section 9.12.3): interior glow strips on every nave shaft, connected from the gold base to the capital (director feedback); 57,214 triangles. Not accepted |
+| 2026-12-04 | B02 d2c submitted (section 9.12.3): Portal ring rebuilt to the NEX-C03 portal-ring detail (stone body, gold rims, mid-face glow line, seven faceted gold clasps, static vortex surface); D5 dimensions kept; 62,098 triangles. Not accepted |
 | 2026-12-03 | Stage B01 Revision 3 submitted (Workstream A, section 8.9): radial placement, merged inlays, layered arcades, unified obelisks, staircase classification, craftsmanship audit clean; triangles 264,609 → 248,937 by chord reductions; about 69,000 over the provisional 180,000 (director decision). Not accepted |
 | 2026-12-03 | Stage B01 Revision 2 submitted after director review (section 8.6): integrated buttresses replace pavilions, 8 stair-head lanterns, well braziers removed, continuous facades and stairs, blind arcades, profiled gold, well mechanism, profiled rings, elongated crystal; continuity audit clean. Not accepted; B02 not started |
 | 2026-12-04 | Stage A Revision 4 submitted (Axis only): platform 110, pedestal 85 × 20 with monumental stairs, buttresses and an energy well; visual-only energy beam restored as a separate VFX object; Axis 180 / crystal 60 / rings 200 kept. Not approved; Stage B not started |
@@ -1083,6 +1084,18 @@ The director instructed "after this is completed continue with the second detail
   - On the banner shafts, the strip meets the banner foot and continues above the banner bar into the capital.
 - **Validation:** 42/42 targets; mesh clean; no new coplanar or stacked pairs.
 - **Triangles:** 57,214.
+
+**Revision d2c: Portal ring rebuilt to NEX-C03 (director chat, 2026-12-04: "i want the portal to match the concept image"; submitted, not accepted).**
+- **Reference:** the NEX-C03 "Portal Ring (Interior)" detail and the interior view.
+- **Ring:** keeps D5 (outer diameter 24, centre z 30.5, y 313) and is now layered:
+  - a dark stone body;
+  - gold outer rims on both faces;
+  - a glowing lavender line around the middle of each face;
+  - seven faceted, pointed gold clasps: top (this replaces the old spike crest), ±45°, ±90° (wrapping the monument holding bars) and two feet at ±145°.
+- **Vortex:** the portal surface is a static three-arm vortex (deep violet field, lavender spiral bands, bright core). The animated vortex is left to Roblox VFX. Its chirality is the only deviation from mirror symmetry (0.3).
+- **Validation:** 42/42 targets; mesh clean; no new coplanar or stacked pairs.
+- **Triangles:** 62,098; the ring and vortex together are about 5.5k.
+- **Open decisions:** accept the ring; the triangle cost (a lighter 48-segment ring is about 3.5k); a static vortex now, with animation at Roblox VFX.
 
 ## 10. NEX-G01 Portal District Gate (submitted for director review, 2026-12-04; not accepted)
 
