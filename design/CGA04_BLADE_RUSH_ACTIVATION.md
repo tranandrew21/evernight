@@ -1,6 +1,6 @@
 # CGA-04: Blade Rush activation (EVN-CGA04-b01 r7)
 
-**Status:** submitted for director review. Pending. Implementer-reported; not independently verified.
+**Status:** **conditionally accepted by the director (2026-12-04, PR #128 review) as the current Swordsman development baseline.** Conditional development activation, multiplayer BR-09 pending. Implementer-reported; not independently verified. Superseded as the current baseline by r8 v350 / `c5f76440` (director-approved 2026-12-04 as the functional Swordsman development baseline; r7 stays a recovery checkpoint). Follow-up: r8 playtest build (`design/CGA04_R8_SWORDSMAN_PLAYTEST.md`).
 **Date:** 2026-12-04. **Author:** Main Development.
 **Authorization:** director, review of PR #127: "Approve activation" (Blade Rush for normal gameplay). This approval does not cover the three r6 review decisions (always-on separation, owner-side horizontal push-out, RTT cap 0.3 s), which stay pending, and it does not close #86.
 **Checkpoint:** Studio **v343 / `f7c3ffd0`** (162 scripts; switches saved off; not published; no uploads; no live DataStore writes). Separate from r6 v340 / `88fcf068` (#86 movement safety) and r5 v328 / `8ee8abe0` (MP). **Original recovery checkpoint: r4 v319 / `90549568`**, unchanged.
@@ -52,7 +52,7 @@ Blade Rush (`SWD_BLADE_RUSH`) is now an ordinary BASELINE ability. The r6 test a
 
 ## 3. Still open
 
-- r6 decisions 1–3 (always-on separation, owner-side horizontal push-out, RTT cap 0.3 s) await director review.
+- r6 decisions 1–3: **accepted 2026-12-04** (separation; push-out with a server check, added in r8; RTT cap 0.3 s provisional).
 - **#86 stays open** until the director closes it.
 - BR-09 and multiplayer movement need two clients.
 - Production animation, VFX and audio for Blade Rush need separate authorization; the placeholder animation is in use.

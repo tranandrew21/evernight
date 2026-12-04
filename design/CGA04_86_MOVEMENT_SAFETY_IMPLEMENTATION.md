@@ -109,6 +109,8 @@ Defects found and fixed while testing: occupancy used bounding boxes (a walkable
 
 ## 7. Deviations and decisions for review
 
+> **Decided (director, 2026-12-04; PR #127 review, reaffirmed in the PR #128 review and the r7 acceptance):** 1 always-on separation **accepted**; 2 owner-client horizontal push-out **accepted** as horizontal, bounded, wall-limited and **server checked** (server check added in r8, `design/CGA04_R8_SWORDSMAN_PLAYTEST.md`); 3 RTT cap 0.3 s **accepted provisionally** (network margin, not a combat constant). #86 stays **open** pending multiplayer and independent QA; BR-09 unrun.
+
 1. **Always-on separation instead of "during movement actions + 0.5 s"** (§4.3.3 proposed the narrower window). The root cause showed the lift can happen whenever an enemy drives into a capsule, so the separation is permanent and physical enemy–character contact is removed entirely.
 2. **The client may move its own character horizontally out of an enemy's replicated body** (never up). This is the owner-side half of body blocking now that physics no longer blocks; the server never moves the player.
 3. **Latency compensation:** the dash watch's expected timeline is shifted by the player's measured RTT, capped at 0.3 s (engineering margin; above that, a fast client is corrected conservatively).
