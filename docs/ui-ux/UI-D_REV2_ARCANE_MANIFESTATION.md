@@ -1,6 +1,11 @@
 # UI-D Rev 2.0: Arcane Manifestation (System Menu redesign)
 
-> **Implementation status (2026-12-03):** Studio was transferred to UI Development (PR #102). The initial visual review (Phases A + B: shared framework + Character page) is **submitted for director review** as **EVN-UID2-b01 r1 / v273 / `3cc51772`**. It uses native stand-ins for all UIA assets (none received), the provisional D9 slot positions, a centred crest (0.00 px) and the scoped overrides D1–D5. **Update (2026-12-03):** r1 is superseded by the consolidated visual correction and the navigation & summoning circle refinement, **submitted for director review** as **EVN-UID2-b01 r2 / v285 / `a5018bb0`**. Director-supplied artwork replaces the stand-ins for the section frames, background, aura, navigation bar and summoning circle. The rear rune ring stays native (no artwork supplied). The table below records the plan as written before implementation.
+> **Implementation status (2026-12-03):** Studio was transferred to UI Development (PR #102). The initial visual review (Phases A + B: shared framework + Character page) is **submitted for director review** as **EVN-UID2-b01 r1 / v273 / `3cc51772`**. It uses native stand-ins for all UIA assets (none received), the provisional D9 slot positions, a centred crest (0.00 px) and the scoped overrides D1–D5. **Update r3 (2026-12-03):** r2 is superseded by the arcane visual refinement and the proportion & arcane effect refinement, **submitted for director review** as **EVN-UID2-b01 r3 / v296 / `9d5eba38`**.
+  - The shell is 66 × 80 % and the outer frame is the nine-sliced section-frame artwork with an orbiting border highlight.
+  - The summoning system is procedural: the rear rune ring and a perspective floor circle come from one rune specification, with shared spin and illumination. The director's floor-circle and aura artwork are removed from the interface but kept registered.
+  - The preview is about 10 % smaller and the close button 25 % larger.
+
+**Update (2026-12-03):** r1 is superseded by the consolidated visual correction and the navigation & summoning circle refinement, **submitted for director review** as **EVN-UID2-b01 r2 / v285 / `a5018bb0`**. Director-supplied artwork replaces the stand-ins for the section frames, background, aura, navigation bar and summoning circle. The rear rune ring stays native (no artwork supplied). The table below records the plan as written before implementation.
 
 | Item | Value |
 |---|---|

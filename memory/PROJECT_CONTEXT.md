@@ -528,3 +528,21 @@ UI Development submitted the consolidated visual correction and the navigation &
 - Regression 479/480 (one order-dependent failure that passes 47/47 alone).
 
 This is a visual review milestone, not Checkpoint 1. UI Development holds Studio and has stopped pending director review. Remaining pages are not redesigned until the framework is approved.
+
+## UI-D Rev 2.0 r3 submitted (2026-12-03)
+UI Development submitted r3 of UI-D Rev 2.0 (#100) as EVN-UID2-b01 r3 / Studio v296 / fingerprint 9d5eba38 (147 scripts). It combines the arcane visual refinement and the proportion & arcane effect refinement directives, and supersedes r2 (v285 / a5018bb0, the recovery point).
+
+**What changed:**
+- Shell 66 × 80 % (was 72 × 76 %); Character Overview columns 29 / 40 / 31 %.
+- Outer frame from the nine-sliced section-frame artwork, with an orbiting border highlight (10 s per orbit) that fades out before the crest and the close button.
+- Procedural summoning system: the rear rune ring and a perspective floor circle come from one rune specification, with synchronised spin and illumination, plus soft spiralling sparks and motes.
+- The director's floor-circle and aura artwork are removed from the interface but kept registered. No new uploads.
+- Preview about 10 % smaller; close button +25 %.
+- Detailed Stats clipping and a sub-tab resize overflow fixed.
+
+**Implementer-reported tests:**
+- Audit 168/168 in two orders, 41-step resize sweep and full orbit laps.
+- Reduced motion live; leak test; 60 FPS.
+- Regression 478/480 (two known failures: ItemSystemLiveTests P3, order-dependent; C2-07b, #86 residual).
+
+This is a visual review milestone, not Checkpoint 1. UI Development holds Studio and has stopped pending director review.

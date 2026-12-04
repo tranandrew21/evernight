@@ -72,9 +72,9 @@
       "id": "UI-D Rev 2.0",
       "title": "Arcane Manifestation System Menu",
       "status": "review",
-      "detail": "Studio owner; consolidated visual correction + nav and summoning circle refinement submitted as r2 v285 / a5018bb0 (supersedes r1 v273 / 3cc51772); framework + Character page, not CP1.",
+      "detail": "Studio owner; arcane visual + proportion & arcane effect refinement submitted as r3 v296 / 9d5eba38 (supersedes r2 v285 / a5018bb0); framework + Character page, not CP1.",
       "evidence": "PR #104; #100; lock",
-      "next": "Director visual review of r2; then remaining pages after framework approval. D9 positions open.",
+      "next": "Director visual review of r3; then remaining pages after framework approval. D9 positions open.",
       "targetDue": "2026-12-06"
     },
     {

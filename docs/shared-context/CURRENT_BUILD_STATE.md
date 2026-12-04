@@ -52,6 +52,37 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 ## Pending approval
 
+**EVN-UID2-b01 r3: UI-D Rev 2.0 arcane visual refinement + proportion & arcane effect refinement** (System Menu framework + Character page; issue #100). **Submitted for director visual review on 2026-12-03. Not approved; not Checkpoint 1.** Implementer-reported, not independently verified.
+
+| Item | Value |
+|---|---|
+| Studio version | **v296** |
+| Script fingerprint | **`9d5eba38`** (147 scripts; no new scripts) |
+| Assets | No new uploads in this pass. The director's floor-circle and aura artwork are removed from the interface (procedural replacements) but stay registered for possible future use. Asset IDs are in the local manifest, not in this public repository |
+| Recovery | r2 v285 / `a5018bb0`; r1 v273 / `3cc51772` |
+| State | Development switches saved off. Not published |
+
+Implementer-reported summary:
+- **Proportions:** the shell is 66 × 80 % of the viewport (was 72 × 76 %). Space is reallocated, not shrunk: Character Overview columns 29 / 40 / 31 %, with text and navigation sizes unchanged.
+- **Outer frame:** the director's section-frame artwork, nine-sliced at the panels' SliceScale, so lines and ornamental corners match. The old strokes, corner ornaments, corner circles and animated bars are removed.
+- **Orbiting border energy:** one small luminous head with a fading trail travels clockwise along the frame's traced outer line, corners included, at constant speed (10 s per orbit). It fades out before the SYSTEM crest and the close button.
+- **Procedural summoning system:**
+  - the rear rune ring and a new perspective floor circle are built from one rune specification (lines, 24 marks, small diamonds);
+  - they share spin and one travelling illumination (measured 0.000° apart);
+  - soft spiralling sparks, motes and a feet glow replace the vertical light streaks;
+  - there is no static PNG and no large diamond.
+- **Preview:** about 10 % smaller (camera distance only). Feet sit on the floor-circle centre and the body is centred in the rear ring. The camera stays constant through equip / unequip and rotation. The missing model in the earlier baseline screenshot was a temporary Studio render failure, not a preview defect.
+- **Close button:** +25 %, anchored to the frame interior.
+- **Fixes:** Detailed Stats is no longer clipped. Sub-tab widths now follow the shell on resize; before, shrinking the window after opening Inventory overflowed into the close button.
+- **Tests:**
+  - layout audit 168 / 168 in two orders (24 sub-pages × 7 resolutions), 41-step resize sweep, full orbit laps at three resolutions;
+  - reduced motion is static and resumes live; open/close × 10 with 0 leftovers; 60 FPS;
+  - regression 478 / 480. The two failures are known: ItemSystemLiveTests P3 (order-dependent) and C2-07b (#86 residual).
+- **Not verified:** physical controller, mobile and real devices. The remaining pages are not redesigned.
+- **Evidence:** local `Development/Phase Reports/UI-D Rev 2.0 Arcane Manifestation/`; not published to this public repository.
+
+Superseded by r3, kept for the record:
+
 **EVN-UID2-b01 r2: UI-D Rev 2.0 consolidated visual correction + navigation & summoning circle refinement** (System Menu framework + Character page; issue #100). **Submitted for director visual review on 2026-12-03. Not approved; not Checkpoint 1.** Implementer-reported, not independently verified.
 
 | Item | Value |
@@ -214,7 +245,7 @@ Director authorized 2026-12-02: Main Development owns Studio for the consolidate
 ## Active UI development
 
 **UI-D Rev 2.0: Arcane Manifestation** (System Menu redesign; issue #100). The director authorized the initial implementation on 2026-12-03, subject to Studio ownership and the lock.
-- **Status:** Studio transferred to UI Development on 2026-12-03. Initial visual review r1 (v273 / `3cc51772`) superseded. **Consolidated visual correction + navigation & summoning circle refinement submitted** (EVN-UID2-b01 r2 / v285 / `a5018bb0`; see Pending approval). Development stopped until the director reviews the shared framework.
+- **Status:** Studio transferred to UI Development on 2026-12-03. Initial visual review r1 (v273 / `3cc51772`) superseded. Consolidated visual correction r2 (v285 / `a5018bb0`) superseded. **Arcane visual refinement + proportion & arcane effect refinement submitted** (EVN-UID2-b01 r3 / v296 / `9d5eba38`; see Pending approval). Development stopped until the director reviews the shared framework.
 - **Specification and plan:** [`../ui-ux/UI-D_REV2_ARCANE_MANIFESTATION.md`](../ui-ux/UI-D_REV2_ARCANE_MANIFESTATION.md).
 - **First milestone:** initial visual review of the shared framework plus the Character page. This is not Checkpoint 1.
 - **Open before implementation:**
