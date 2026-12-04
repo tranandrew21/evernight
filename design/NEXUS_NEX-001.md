@@ -1550,3 +1550,5 @@ No Stage C, export or Studio work is authorised.
 - **Renders:** D01–D10 rendered again. The before/after sheets compare against r3b.
 
 **Decision 13.8.3 now covers the stair cheek walls and the parapet infills.** Please also confirm that the loss of a step-free link to the commons and the promenade is intended.
+
+**Director decision (2026-12-04, "Yes, stairs only"): CONFIRMED.** The Arrival District links to the Central Plaza commons and the outer promenade by stairs only, with no step-free route. Step-free circulation applies inside the district. The rest of section 13 (the finalization as a whole, reserves, stair cheek walls and parapet infills, the placeholder deletion, the Portal District stair-side question) is still awaiting review.
