@@ -613,6 +613,8 @@ Director direction (2026-12-03): the helmet is still too big and does not hug th
 - Rev 1.5 sources, the approved package and locked files unchanged.
 - **Stopped for Director review** before final export, the Helmet icon re-render, package revision and Studio integration.
 
+**Director approval (2026-12-03):** the Rev 1.6 rounded helmet is approved: rounded shell, visor height, straight skirt, and deferral of the small head-motion contacts to production animation. Final export, the Helmet icon re-render, package revision and Studio integration still need authorization.
+
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.
 

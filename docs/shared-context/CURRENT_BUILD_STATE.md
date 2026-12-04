@@ -84,7 +84,7 @@ Rev 1.4 stays locked as the blocky-head checkpoint. Export, the UV clean-up pass
   - Rev 1.5 sources, the approved package and all locked files are unchanged. The helmet is untouched; its fit issue stays open.
   - New permanent standard: encircling components need continuous 360° coverage (EVN-EQP-STD-001).
   - **Stopped before final export, icon updates and Studio integration.** In game, the side band needs Development's body-appearance implementation.
-- **Rev 1.6 rounded helmet (2026-12-03; implementer-reported): submitted for Director review.**
+- **Rev 1.6 rounded helmet (2026-12-03; implementer-reported): Director-approved 2026-12-03,** including the visor height, the straight skirt and the deferral of the small head-motion contacts. Export, the Helmet icon re-render and Studio integration still need authorization.
   - Defect: Rev 1.5 moved only the helmet liner onto the rounded head. The outer shell, brow band and cheek guards kept their cube-head size: gaps up to about 0.34 at the corners and 0.29 at the front, crown about 0.45 above the head.
   - A warp of the existing helmet was tried and rejected (its square-topped topology cannot follow the rounded head). On Director direction the helmet is rebuilt as a rounded shell on the rounded head profile, in the Rev 1.6 working copy.
   - Result: even gap of about 0.03 all round; visor lowered (Director direction); straight skirt that does not hug the jaw (Director direction); 1,096 triangles (set 5,424 / 6,000); eyes and mouth fully visible; manifold, no self-intersections.
