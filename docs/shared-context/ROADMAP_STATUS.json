@@ -108,10 +108,10 @@
       "team": "Weapons & Armor",
       "id": "ARM-203 + WPN-203",
       "title": "Void Reaver collection",
-      "status": "review",
-      "detail": "Combined Stage A+B submitted; further geometry feedback in local work not independently verified.",
-      "evidence": "PR #94",
-      "next": "Grip and visual acceptance, rounded-head fit; no Stage C approval recorded."
+      "status": "conditional",
+      "detail": "ARM-203 Stage B r10 director-accepted for progression (56c6b0e); 9,452/9,500 tris. Hidden inner pauldron wrap penetrations and 0.014 rest graze deferred to #106. WPN-203 not finally accepted.",
+      "evidence": "PR #94 director comment; issue #106; ARM203_STAGEB_r10_REPORT.md (local)",
+      "next": "ARM-203 eligible for separately authorized Stage C; defer #106 to later armor polish before production-ready verification. WPN-203 D-1/D-2 grip decisions remain open. No export, merge or Studio integration authorization."
     },
     {
       "team": "Weapons & Armor",
