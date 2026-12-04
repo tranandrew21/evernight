@@ -1553,27 +1553,37 @@ No Stage C, export or Studio work is authorised.
 
 **Director decision (2026-12-04, "Yes, stairs only"): CONFIRMED.** The Arrival District links to the Central Plaza commons and the outer promenade by stairs only, with no step-free route. Step-free circulation applies inside the district. The rest of section 13 (the finalization as a whole, reserves, stair cheek walls and parapet infills, the placeholder deletion, the Portal District stair-side question) is still awaiting review.
 
-### 13.10 r2b: guardrail clash fixed; ACCEPTED by the director (2026-12-04)
-**Director instruction:** "theres a gray box that collides with guardrails on the stairs fix that and accept r2."
+### 13.10 r2b: grey stair rail blocks removed; ACCEPTED by the director (2026-12-04)
+**Director instructions:**
+- "theres a gray box that collides with guardrails on the stairs fix that and accept r2";
+- then, after a first fix that removed the side walls instead: "no i wanted you to remove that gray thing not the sides".
 
-- **Fix:**
-  - The stair cheek walls (13.4) duplicated the Stage A stair guardrails (x ±18..±19.8, rising 2.5 above the flight) and clashed with them. They are removed.
-  - The front guardrails stop 1.1 short of the commons-edge parapet. A guardrail head post on each side, in the guardrail stone (x ±17.8..±20.0, y −180.6..−177.0, to h 2.9), closes that gap. It is embedded in the rail and the parapet.
-- **Checks:**
-  - perimeter: 0 unprotected drops;
-  - district finalization objects: no mesh defects;
-  - C04 validator: 0 defects, no unexpected clipping;
-  - coplanar pairs: 8, all inherited, none new;
-  - reserves: empty;
-  - destinations: all reachable; step-free inside the district (21,363 cells from the fast-travel node); stairs only to the commons and the promenade (confirmed 13.9).
-- **Triangles:** 19,812 in the district.
-- **Accepted (director, "accept r2"):** the Arrival District finalization r2b as the district baseline:
-  - the placeholder deletion (13.1);
-  - the four Stage C reserves (13.3);
-  - stairs-only links (13.9);
-  - the parapet infills and guardrail head posts.
-- **Superseded:** decision 13.8.3. The stair cheek walls and the corner pier are not built.
-- **Still open:** the Portal District stair-side question (13.8.5). The Portal approach keeps its ramp, so the slot between its stairs and ramp still needs a check with the lower-floor fall test.
-- **Checkpoint:** the accepted checkpoint is saved locally.
+**Fix:**
+- The grey Stage A stair rail blocks (stone, x ±18..±19.8) poked through the gold-coped stair cheek walls (13.4). They are removed from the stairs-only approach.
+- The stair side faces they carried are re-capped, so the flights are closed solids with 0 non-manifold edges. The 8 inherited Stage A defects are gone.
+- The cheek walls with gold coping stay as the stair sides on both flights.
+
+**Checks:**
+- perimeter: 0 unprotected drops;
+- C04 validator: 0 defects, no unexpected clipping;
+- coplanar pairs: 8. The stair side caps at x ±18 share the avenue's side plane inside the cheek walls; they are hidden and inherited from the Stage A layout. Nothing else is new.
+- reserves: empty;
+- destinations: all reachable; step-free inside the district; stairs only to the commons and the promenade (confirmed 13.9).
+
+**Triangles:** 19,892 in the district.
+
+**Accepted (director, "accept r2"):** the Arrival District finalization r2b as the district baseline:
+- the placeholder deletion (13.1);
+- the four Stage C reserves (13.3);
+- the stair cheek walls (13.4);
+- stairs-only links (13.9);
+- the parapet infills;
+- the removal of the grey rail blocks.
+
+The ramp-head corner pier is not built.
+
+**Still open:** the Portal District stair-side question (13.8.5).
+
+**Checkpoint:** the accepted checkpoint is saved locally.
 
 No Stage C, export or Studio work is authorised.
