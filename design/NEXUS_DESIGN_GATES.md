@@ -198,6 +198,7 @@ Consolidate D01–D09 and reconcile with canonical lore, Chapter One progression
 | Date | Change |
 |---|---|
 | 2026-12-04 | Stage B02 Revision 2 full-footprint revision submitted (`NEXUS_NEX-001.md` section 9.9): enclosed step-free wing walkways carry the GLD–CLS route; dormant portals kept at Stage A positions; rear stairs removed under director authorisation. Gate statuses unchanged |
+| 2026-12-04 | Stage B02: director confirmed D6-B (D6 gate closed) and the revised D8 width 133.2 (`NEXUS_NEX-001.md` section 9.11). Gate statuses unchanged |
 | 2026-12-04 | Stage B02 g1 accepted with corrections; g2 submitted (`NEXUS_NEX-001.md` section 9.11): wing parapet clearance (width 133.2), cross-gable roofs, symmetrical rear parapet, L-junction eaves. D6 gate open. Gate statuses unchanged |
 | 2026-12-04 | Stage B02 Revision 2 conditional massing approval (D1–D9, PR #108); g1 refinement submitted (`NEXUS_NEX-001.md` section 9.10): ribbed vault, Gate aedicule, D1 transition, D7 fast-travel check, D6 rear-stair audit (no connection lost; D6 gate left open). Gate statuses unchanged |
 | 2026-12-04 | Stage B02 r1 rejected; Revision 2 simplified massing submitted (`NEXUS_NEX-001.md` sections 9.7 and 9.8). For B02, NEX-C03 governs the architecture and Stage A the placement and circulation. Gate statuses unchanged |

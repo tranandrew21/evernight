@@ -569,7 +569,7 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
 - **Stage B02 g1 accepted with corrections; g2 submitted (2026-12-04):**
   - **Director:** accepted g1; asked for wing clearance to the wall, wing roofs combined with the main roof, and a symmetrical rear wall.
   - **g2:** wings shortened 2.0 per side (width 133.2); cross-gable wing roofs fused with the nave roof; symmetrical rear parapet; L-junction eaves and cornice at the aisle/wing corner.
-  - **D6:** gate open pending confirmation of D6-B (rear kept closed).
+  - **D6:** director confirmed D6-B (rear kept closed, detour accepted); D6 gate closed. Width 133.2 confirmed (D8 revised).
   - **Status:** submitted on PR #108; not accepted. See `design/NEXUS_NEX-001.md` section 9.11.
 
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)

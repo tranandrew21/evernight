@@ -302,9 +302,9 @@ Implementer-reported summary:
   - **Status:** not accepted; no detailing.
 - **Stage B02 g1 accepted with corrections; g2 submitted (2026-12-04; `design/NEXUS_NEX-001.md` section 9.11):**
   - **Corrections:** wings shortened 2.0 per side so the outer turrets clear the platform parapet (width 137.2 → 133.2; 0 overlaps); wing roofs continue as cross gables fused with the nave roof; rear parapet rebuilt symmetrical (15 mirrored bays) in place of the g1 infill; L-junction eaves and one wrapping cornice at the aisle/wing corner (director request).
-  - **Validation (Blender only):** 42 / 42 route targets; mesh clean; mirror-exact; 41,190 triangles. D6 re-run unchanged; D6 gate open pending confirmation of D6-B.
+  - **Validation (Blender only):** 42 / 42 route targets; mesh clean; mirror-exact; 41,190 triangles. D6 re-run unchanged. **Director confirmed D6-B (D6 gate closed) and the revised width 133.2 (2026-12-04).**
   - **Status:** not accepted; no detailing.
-- **Next:** director review of Revision 3 and of the B02 g2 corrections (separate packages); D6-B confirmation; D9 detailing permission. The Arrival and Class sanctuaries are not authorized. No Stage C, export or Studio work.
+- **Next:** director review of Revision 3 and of the B02 g2 corrections (separate packages); D9 detailing permission. The Arrival and Class sanctuaries are not authorized. No Stage C, export or Studio work.
 
 ## Current development phase
 
