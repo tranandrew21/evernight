@@ -73,7 +73,7 @@ Rev 1.4 stays locked as the blocky-head checkpoint. Export, the UV clean-up pass
   - A consolidated Development handoff is prepared. The outdated icon line in the approved manifest is superseded by a status addendum, not edited.
   - **Asset-ready, not integrated.** Nothing imported, uploaded or registered; each step needs separate authorization. Registration stays blocked on #52.
 
-- **Rev 1.6 belt coverage correction (2026-12-03; implementer-reported): submitted for Director review.**
+- **Rev 1.6 belt coverage correction (2026-12-03; implementer-reported): Director-approved 2026-12-03.** The Director then directed a Rev 1.6 helmet refit: the helmet is still too large and does not hug the rounded head, with visible gaps at the front.
   - Defect: the belt covered only the front and back of the lower torso. It stopped short of the torso corners and had no side completion, so the sides read as gambeson in game. It originates in the Blender model.
   - Correction, in a separate Rev 1.6 working copy:
     - the belt is corner-wrapped to the torso contact planes, with no new triangles; buckle, thickness, material, colour and UVs unchanged;

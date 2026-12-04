@@ -596,3 +596,5 @@ Director directive: the CGA-04 runtime armour coverage defect (belt visible only
 - **Preserved:** Rev 1.5 sources, the approved Stage D Rev 1.5 package and all locked files are unchanged. The helmet is untouched; its fit issue stays open. WPN-001 untouched.
 - **Standard (permanent, all future sets):** every component encircling a body segment gives continuous 360° coverage. Geometry wraps to the corners, and equipment-controlled body textures complete the contact faces. A per-face coverage audit is required before export.
 - **Stopped for Director review** before final export, icon updates and Studio integration. In game, the side band depends on Development's body-appearance implementation.
+
+**Director approval (2026-12-03):** the Rev 1.6 belt correction is approved: geometry, lower-torso leather band, deferral of the deepened hand contacts, and the two minor corner gaps as reported only. Export, icon updates and Studio integration still need authorization. The Director then directed a Rev 1.6 helmet refit: the helmet is still too large and does not hug the rounded head, with noticeable gaps, especially at the front.
