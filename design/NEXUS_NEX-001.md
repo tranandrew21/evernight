@@ -1431,7 +1431,7 @@ Still deferred to later stages, unchanged: the floor star inlay, vegetation, lan
 
 No Stage C, export or Studio work is authorised.
 
-## 13. Arrival District finalization (r2b ACCEPTED by the director, 2026-12-04)
+## 13. Arrival District finalization (r2c ACCEPTED by the director, 2026-12-04)
 
 **Director instruction (2026-12-04):**
 - finalize the Arrival District around NEX-C04;
@@ -1588,7 +1588,7 @@ The ramp-head corner pier is not built.
 
 No Stage C, export or Studio work is authorised.
 
-### 13.11 r2c: clean stair-head junctions (submitted 2026-12-04; not accepted)
+### 13.11 r2c: clean stair-head junctions; ACCEPTED by the director (2026-12-04)
 **Director instruction:** "i want the part where it touches the wall at the top of the stairs to have a clean intersection so it doesnt look jank. Do this for all of them."
 
 - **Problem:** at all four stair heads (front, onto the commons-edge parapet; rear, onto the promenade-edge parapet; west and east), the stair cheek coping (h ~2.6 front, ~3.4 rear) butted into the parapet end and its coping (h 3.5–3.9) at a different height.
@@ -1606,4 +1606,51 @@ No Stage C, export or Studio work is authorised.
 - **Triangles:** 19,988 in the district.
 - **Renders:** close-ups of each junction before and after, plus D01–D10, are kept locally.
 
-**Decision requested:** accept r2c (the stair-head piers) on top of the accepted r2b.
+**Director decision (2026-12-04, "Yes, accept r2c"): ACCEPTED.** r2c is the Arrival District baseline. The same treatment is extended to every other district staircase (section 14).
+
+## 14. Nexus-wide staircase finalization r1 (submitted 2026-12-04; not accepted)
+
+**Director instruction (2026-12-04):** "okay make the staircase changes with every staircase". Asked whether the ramps go too, the director answered "Remove ramps too".
+
+**Scope:** the accepted Arrival treatment (13.9–13.11) is applied to the seven other district approaches: MER, CLS, POR, GLD, PTY, TRN and FRG. There are 13 flights; Portal has a front flight only.
+
+### 14.1 Per flight
+1. **Ramps removed.**
+   - The step-free ramp and its walls beside every flight are gone.
+   - The live approach is a stairs-only copy. The Stage A source approach is kept hidden and tagged superseded, so the change can be undone.
+2. **Grey stair rail blocks removed.** The sides are re-capped as closed solids.
+3. **Cheek walls.** Gold-coped cheek walls run along both sides of every flight.
+   - Position: v ±(w − 0.25)..±(w + 2.6), where w is the stair half-width (18 cardinal, 10 diagonal).
+   - Height: the nosing line plus 3.0; gold coping as in Arrival.
+4. **Ramp-head openings closed.**
+   - Each opening the ramp used in the commons-edge (r 180) or promenade-edge (r 340) parapet is closed with the district's own parapet section: wall to H + 3.5, gold coping H + 3.5..3.9, where H is the platform level.
+   - Each infill ends exactly on the Stage A parapet's radial end face.
+   - Junction posts were added at the MER, POR and PTY inner edges, where no Stage A post covered the joint.
+5. **Newel piers.** Every stair head has a pier on both sides: 3.6 × 3.6, H − 0.75..H + 4.6, with a gold cap 0.25 proud to H + 5.2. The cheek coping and the parapet copings stop inside the pier.
+
+**New geometry:** 85 objects, 8,522 triangles, all manifold.
+
+### 14.2 Checks
+- **Perimeter** (R15 grid per approach, including falls onto a lower floor):
+  - no new unprotected drop anywhere;
+  - MER and TRN are at 0;
+  - POR, PTY and FRG fall from 9 / 24 / 29 to 3 / 6 / 13. Those that remain are pre-existing ground seams at z 0.
+- **CLS and GLD ground slit (pre-existing, Stage A):**
+  - The platform walls have an undercut base along their whole edge, leaving an open slit in the ground between the commons edge (r 180) and the wall foot (r ~182–184).
+  - The ramp used to cover 7–8 cells of it at each head, so those cells now show, the same as the rest of the edge.
+  - Before this change there were 126 such cells; now there are 130.
+  - It is reported, not fixed: the fix belongs to a separate Stage A pass.
+- **Accessibility:**
+  - Every destination (commons, district platform, promenade) is reachable by the stairs.
+  - **No step-free route to any district remains anywhere in the Nexus.** This applies the Arrival "stairs only" decision (c2742c5) Nexus-wide.
+- **Coplanar:**
+  - The new objects have 0 true overlaps; the remaining contacts are end-to-end abutments, confirmed by an exact in-triangle test.
+  - All pairs on the stair copies are inherited from Stage A.
+- **Portal District (section 11):** the accepted ramp-head fix there is moot, because Portal has no ramp now. The 11.4 open stair-side question is resolved by the cheeks and piers.
+- **Kept locally:** before and after renders (head-junction close-ups from each platform and an aerial per flight), the scripts and the checkpoint.
+
+**Decisions requested:**
+1. Accept the staircase finalization r1, or list corrections.
+2. Should the CLS/GLD ground slit get a separate Stage A pass?
+
+No Stage C, export or Studio work is authorised.
