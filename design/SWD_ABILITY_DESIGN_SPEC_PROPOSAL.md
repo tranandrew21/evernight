@@ -1,6 +1,6 @@
 # EVN-SWD-ABL-001: Swordsman Ability Design Specification (r2)
 
-**Status:** **r2, director-accepted (2026-12-04) as the development implementation baseline**, with every numerical value treated as an initial PvE tuning value subject to later balancing. Approved requirements and deferred items are preserved as written. Implementation: CGA-04 Batch 1 (EVN-CGA04-b01 r4, `design/CGA04_BATCH1_SWORDSMAN_ABILITIES.md`, pending director review). Blade Rush stays blocked until #86 is resolved and BR-01–BR-13 pass. **#86 fix and BR-01–BR-13 (BR-09 not run, second client) implemented and tested in EVN-CGA04-b01 r6 (v340 / `88fcf068`, `design/CGA04_86_MOVEMENT_SAFETY_IMPLEMENTATION.md`, pending director review); Blade Rush still blocked pending a director decision.** History: r1 direction accepted for refinement; r2 applied the twelve Director Review r1 amendments.
+**Status:** **r2, director-accepted (2026-12-04) as the development implementation baseline**, with every numerical value treated as an initial PvE tuning value subject to later balancing. Approved requirements and deferred items are preserved as written. Implementation: CGA-04 Batch 1 (EVN-CGA04-b01 r4, `design/CGA04_BATCH1_SWORDSMAN_ABILITIES.md`, pending director review). Blade Rush stays blocked until #86 is resolved and BR-01–BR-13 pass. **#86 fix and BR-01–BR-13 (BR-09 not run, second client) implemented and tested in EVN-CGA04-b01 r6 (v340 / `88fcf068`, `design/CGA04_86_MOVEMENT_SAFETY_IMPLEMENTATION.md`, pending director review); Blade Rush **activated for normal gameplay by the director (2026-12-04, review of PR #127)** and implemented in EVN-CGA04-b01 r7 / v343 / `f7c3ffd0` (`design/CGA04_BLADE_RUSH_ACTIVATION.md`, pending director review).** History: r1 direction accepted for refinement; r2 applied the twelve Director Review r1 amendments.
 > **Director decision 2026-12-04: universal Mana Points (MP) replace Resolve.** The resource rules in this r2 baseline are **superseded in direction** by the Universal Mana System. Its specification, EVN-MP-001 r1 (`design/UNIVERSAL_MANA_SYSTEM_SPEC_PROPOSAL.md`), was **approved by the director (2026-12-04, review of PR #125)** and is **implemented** in EVN-CGA04-b01 r5 (Studio v328, `8ee8abe0`; report `design/EVN_MP_001_IMPLEMENTATION.md`, pending director review). v319 / `90549568` (Resolve) is the original recovery checkpoint. Affected here: §3 cost rows, §3.1 Fang's posture-break Resolve, §5 Astral Resonance, §7 (whole), §8 U-MANA, §12 SWD-D7 / SWD-U1 / U-MANA. Damage, timings, cooldowns, geometry and unlocks are unchanged.
 
 **Date:** 2026-12-04. **Author:** Main Development (Claude).
@@ -147,7 +147,7 @@ Only VFX-D01 Option C is referenced. If the director supplies the original recor
 | Range and hit geometry | Dash up to 10 studs (§4), then three strikes with the standard melee volume **from the server-validated end position**. The dash deals no damage |
 | Phases | Windup 0.00–0.20; dash 0.20–0.50; strikes 0.50–0.56, 0.65–0.71, 0.80–0.86; recovery 0.86–1.20 s |
 | Cooldown | 14 s |
-| Resolve | Costs 0; generates none. **Superseded (EVN-MP-001, director-approved and implemented in r5 v328):** 20 MP [DIR]; Blade Rush still blocked (#86) |
+| Resolve | Costs 0; generates none. **Superseded (EVN-MP-001, director-approved and implemented in r5 v328):** 20 MP [DIR]; Blade Rush activated 2026-12-04 (director, r7) |
 | Posture | +6 per strike |
 | Movement | **§4: a dedicated server-planned, collision-resolved dash. Not the existing attack advance** |
 | Cancellation | Defensive cancel in the windup only. Dash and strikes committed; late-recovery cancel. Death or stun ends the action at once |
@@ -450,7 +450,7 @@ Each item lists what must exist before that part can be built. **Batch 1 status 
 | Id | Dependency | Blocks | Owner | State |
 |---|---|---|---|---|
 | **D-0** | **Director implementation authorization** for EVN-SWD-ABL-001 (or parts of it) and a lock entry | Everything | Director | **Given 2026-12-04** (CGA-04 Batch 1; Blade Rush excluded) |
-| **D-1** | **#86 residual root cause** (C2-07b) fixed or explicitly waived; shared movement resolver (§4.3) | Blade Rush; also Piercing Fang and Astral advances through the new resolver | Main Development; director | **Implemented in r6 (v340 / `88fcf068`), pending director review**; Blade Rush activation needs a director decision |
+| **D-1** | **#86 residual root cause** (C2-07b) fixed or explicitly waived; shared movement resolver (§4.3) | Blade Rush; also Piercing Fang and Astral advances through the new resolver | Main Development; director | **Implemented in r6 (v340 / `88fcf068`), pending director review**; Blade Rush **activation approved by the director (2026-12-04)**, implemented in r7 (v343 / `f7c3ffd0`); #86 closure pending |
 | D-2 | Hit geometries: line box (Fang), arc (Crescent), box sized per action (Astral); multi-strike actions (Rush) | All signatures | Main Development | Not started; r3 has the swept-strike pipeline |
 | D-3 | Hyperarmor window and the posture-broken damage bonus | Astral Severance | Main Development | Not started |
 | D-4 | Central status scheduler (Ch14) and HUD status row | Swordmaster's Focus | Main Development; UI (on hold) | Not started |
@@ -486,7 +486,7 @@ Each item lists what must exist before that part can be built. **Batch 1 status 
 | SWD-D8 | Per-character cooldowns (§8) | **[DD]**; persistence model **[P]** | Approve the model |
 | SWD-D9 | Awakening and specialization | **[DEF]** | None now |
 | SWD-D10 | Chapter 1 and starter package (§9) | **[DD]**; grant mechanics, level-3 prompt and showcase **[P]** | Approve the §9 proposals; SWD-U7 |
-| SWD-D11 | Blade Rush collision design (§4) | Requirements **[DD]**; design and tests **[P]** | Approve the design; decide D-1 (#86 fix or waiver) |
+| SWD-D11 | Blade Rush collision design (§4) | Requirements **[DD]**; design and tests **[P]** | Approve the design; decide D-1 (#86 fix or waiver). **Activation approved 2026-12-04**; r6 decisions (always-on separation, owner-side push-out, RTT cap) pending |
 | SWD-U1 | Refund on an early cancel | **Closed by director (2026-12-04):** no refund after a valid commit | None |
 | SWD-U2 | Riposte Instinct timing | **Closed by [DD]:** window unchanged | None |
 | SWD-U3 | Skill-point economy and respec | **[DEF]** | Later |

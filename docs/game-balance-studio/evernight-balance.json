@@ -236,7 +236,7 @@
         "SWD_ASTRAL_SEVERANCE": 50
       },
       "notes": [
-        "Blade Rush cost is data only; the ability stays blocked on issue #86.",
+        "Blade Rush is active (director activation 2026-12-04, PR #127 review); the cost is spent like the other abilities.",
         "Astral Severance is castable at 50 MP or more, including at fight start; 75 s cooldown unchanged.",
         "Equipment keys MaxMana, ManaRegenPct and ManaCostPct exist; no item values or caps are authorized.",
         "Cooldowns, damage, timing, hitboxes and unlock levels are unchanged (EVN-SWD-ABL-001 r2)."
