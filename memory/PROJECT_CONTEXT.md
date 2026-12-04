@@ -483,3 +483,74 @@ Canonical schedule: `docs/shared-context/ROADMAP_STATUS.json` → `releaseSchedu
 | Dec 23–24 | Conditional public Alpha release |
 
 Dates are planning targets; no release gate waived. Update schedule and linked milestone deadlines together on director-approved changes. No new Studio assignment or publication authorized.
+
+## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
+UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.
+
+**Shell and navigation:**
+- Centred shell at 72 % × 76 % of the viewport; SYSTEM crest centred within 0.00 px.
+- Six diamond sigils with sub-pages; all UI-D v1 pages relocated.
+
+**Character page:**
+- Information panel, live projection effects, and nine equipment slots with Ring I / Ring II labels.
+- D9 slot positions provisional; Detailed Stats sub-page.
+- BUG-UI-002 fixed.
+
+**Implementer-reported tests:**
+- Audit 168/168 plus a 53-size sweep.
+- Real-key input and isolation; reduced motion; leak test.
+- 60 FPS in Studio.
+- Regression 480/481 (known #86 residual).
+
+**Open items:**
+- UIA PNG assets were not received, so all decorative art is native stand-ins.
+- Inventory, Map, Quests, Social and Settings content awaits framework approval.
+- D1–D15 await the director.
+
+This is a visual review milestone, not Checkpoint 1. UI Development holds Studio and has stopped pending review.
+
+## UI-D Rev 2.0 consolidated visual correction submitted (2026-12-03)
+UI Development submitted the consolidated visual correction and the navigation & summoning circle refinement for UI-D Rev 2.0 (#100) as EVN-UID2-b01 r2 / Studio v285 / fingerprint a5018bb0 (147 scripts). It supersedes the r1 initial visual review (v273 / 3cc51772, the recovery point).
+
+**What changed:**
+- Director artwork imported under the controlled-import authorization, validated, palette-corrected where needed, and registered in UI.Theme.Assets.SystemMenu. Asset IDs are kept in the local manifest only.
+- Navigation bar container: five-piece, undistorted, 825 × 142, larger sigils, labels at full size.
+- Thin divider with 17.5 px clearance at 1920 × 1080.
+- Transparent section frames.
+- Static summoning circle anchored at the feet, with separate animated aura layers.
+- Preview scaling fixed: constant camera through equipment changes.
+- Animated outer border overlays.
+- Reduced motion now resumes live.
+
+**Implementer-reported tests:**
+- Audit 168/168 (24 sub-pages × 7 resolutions) and a 41-step resize sweep.
+- Leak test, 60 FPS.
+- Regression 479/480 (one order-dependent failure that passes 47/47 alone).
+
+This is a visual review milestone, not Checkpoint 1. UI Development holds Studio and has stopped pending director review. Remaining pages are not redesigned until the framework is approved.
+
+## UI-D Rev 2.0 r3 submitted (2026-12-03)
+UI Development submitted r3 of UI-D Rev 2.0 (#100) as EVN-UID2-b01 r3 / Studio v296 / fingerprint 9d5eba38 (147 scripts). It combines the arcane visual refinement and the proportion & arcane effect refinement directives, and supersedes r2 (v285 / a5018bb0, the recovery point).
+
+**What changed:**
+- Shell 66 × 80 % (was 72 × 76 %); Character Overview columns 29 / 40 / 31 %.
+- Outer frame from the nine-sliced section-frame artwork, with an orbiting border highlight (10 s per orbit) that fades out before the crest and the close button.
+- Procedural summoning system: the rear rune ring and a perspective floor circle come from one rune specification, with synchronised spin and illumination, plus soft spiralling sparks and motes.
+- The director's floor-circle and aura artwork are removed from the interface but kept registered. No new uploads.
+- Preview about 10 % smaller; close button +25 %.
+- Detailed Stats clipping and a sub-tab resize overflow fixed.
+
+**Implementer-reported tests:**
+- Audit 168/168 in two orders, 41-step resize sweep and full orbit laps.
+- Reduced motion live; leak test; 60 FPS.
+- Regression 478/480 (two known failures: ItemSystemLiveTests P3, order-dependent; C2-07b, #86 residual).
+
+This is a visual review milestone, not Checkpoint 1. UI Development holds Studio and has stopped pending director review.
+
+## Director decision: UI development hold (2026-12-03)
+The director accepted EVN-UID2-b01 r3 / Studio v296 / fingerprint 9d5eba38 (147 scripts) as the working System Menu development baseline and paused further UI development to prioritize core gameplay.
+- Not UI-D Rev 2.0 Checkpoint 1 and not Production Ready.
+- All implemented UI functionality, artwork, animations, source files and recovery checkpoints are preserved (r2 v285 / a5018bb0, r1 v273 / 3cc51772, CGA-03B r3 v267 / 43aead40). The asset manifest UID-R2-ASSETS-r3 stays local.
+- Deferred: the remaining page redesigns (Inventory, Map, Quests, Social, Settings), aesthetic refinements and mobile development. Outstanding defects and validation requirements are preserved in the CURRENT_BUILD_STATE backlog and spec §12 (issue #100).
+- Studio ownership was released by UI Development to Main Development to resume core gameplay; the handoff is recorded in ACTIVE_DEVELOPMENT_LOCK. No new UI assignment, gameplay change or publication was authorized by this decision.
+- PR #104 (UI-D Rev 2.0 review records) merged as the documentation checkpoint.
