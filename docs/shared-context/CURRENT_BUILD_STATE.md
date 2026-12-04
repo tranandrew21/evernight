@@ -67,6 +67,13 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 ## Pending approval
 
+**AN-LOC-002 r2 default run redesign (Animation, 2026-12-03).** **Director-approved 2026-12-03 (RUN-1, as submitted).** Run export, marker export and integration still need separate authorization (RUN-3, RUN-4).
+- Director decision 2026-12-03: the accepted AN-LOC-002 jog is rejected as the final default running animation (it reads as a jog played faster). A newly designed run, `AN-LOC-002_r2_UnarmedRun`, replaces it for planned runtime integration once accepted; the jog's source, approval (PR #95) and history are kept.
+- Run: 14 studs/s (unchanged), 46 frames at 60 fps, in place, looping; measured 156.5 steps/min, 5.37-stud steps, 0.154 s contact, 0.229 s flight per step. Walk, idle, jog and sprint actions unchanged; speeds unchanged.
+- Measured footstep contacts for the run: `Footstep_R` frame 10, `Footstep_L` frame 33. The jog markers (9 / 30) are not reused.
+- **Development handoff dependency:** the CGA-04 package (PR #112) and marker export r2 (PR #116) still carry the jog. Keep the jog only as a temporary placeholder; do not integrate the run until it is accepted and a run export is authorized. Walk, idle and sprint entries are unaffected.
+- Not exported, not uploaded, no Studio change.
+
 **AN-LOC audio event marker amendment, export r2 (Animation, 2026-12-03).** Submitted for director review. Pending.
 - `Footstep_L` / `Footstep_R` KeyframeMarkers added to the walk (frames 0 / 30), jog (30 / 9) and sprint (26 / 8) `.rbxmx` files, on the first frame where each sole reaches the ground. Idle has none.
 - Every keyframe time and pose is identical to the accepted r1; markers sit only on keyframes 0…N−1 (one per foot per cycle, none on the loop-closing keyframe); marker `Value` is empty, so there are no audio IDs.
