@@ -42,10 +42,10 @@
       "team": "Main Development",
       "id": "CGA-04",
       "title": "Swordsman reference class",
-      "status": "review",
-      "detail": "Swordsman equipment integration EVN-CGA04-b01 r1 / v304 / 8f07b030: three-slot schema + migration, WPN-001 + ARM-001 Rev 1.5 imported and registered, runtime rig r2, underarmour/glove appearance, approved AN-LOC locomotion (local registration); 508/509 regression.",
-      "evidence": "PR #114; local CGA-04 report",
-      "next": "Director review. Open: item statistics, animation upload approval, Character page left column, E-2 pommel margin; class mechanics and abilities not started.",
+      "status": "conditional",
+      "detail": "r1 v304 / 8f07b030 conditionally accepted as the working equipment + locomotion baseline (not full CGA-04). r2 v308 / 05f17ea0: runtime audio event framework (markers, surfaces, spatial, equipment, variation/volume, blend-safe dedupe, missing-asset safety; placeholder bindings); 522/523.",
+      "evidence": "PR #114 (r1); CGA-04 r2 audio PR; local CGA-04 reports",
+      "next": "Director review of r2. Revised audio-marker exports (PR #116) -> import, validate, then animation upload with separate approval; item statistics; production audio.",
       "targetDue": "2026-12-10"
     },
     {

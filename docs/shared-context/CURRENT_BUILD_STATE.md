@@ -67,7 +67,25 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 ## Pending approval
 
-**EVN-CGA04-b01 r1: CGA-04 Swordsman equipment integration (with the locomotion scope amendment).** **Submitted for director review (2026-12-04). Pending.** Implementer-reported, not independently verified. Built on the UI-D Rev 2.0 r3 working baseline v296 / `9d5eba38` (recovery checkpoint).
+**EVN-CGA04-b01 r2: CGA-04 runtime audio event framework.** **Submitted for director review (2026-12-04). Pending.** Implementer-reported, not independently verified. v308 / `05f17ea0` (153 scripts; switches off; not published; **no uploads, no new audio assets**). Recovery: r1 v304 / `8f07b030`.
+- **Framework:** `Shared.AudioCatalog` (data), `Shared.AudioCore` (pure logic), `Controllers.AudioEvents` (client runtime); `Controllers.Sound` is now a façade over it.
+- **Capabilities:**
+  - animation marker listeners (draft EVN-ANIM-EVT-001 `Footstep_L` / `Footstep_R` accepted);
+  - surface-dependent footsteps;
+  - spatial audio;
+  - equipment-dependent selection;
+  - variation and SoundGroup volume controls;
+  - blend-safe duplicate prevention (dominant-weight marker plus a per-foot window);
+  - safe skipping of unknown, unbound or failed assets (preload detects non-playable files);
+  - reserved ability and environment events.
+- **Combat:** hit, parry, block and guard break audio is confirmed-only, playing from server `CombatEvent` handlers.
+- **Bindings:** placeholders only (engine-bundled sounds plus the ids already in the CGA-03 build).
+- **Tests:** AudioTests 14 / 14. Live checks with synthetic marker clips: time-0 marker fires on first play and every loop; 0 doubled footsteps in cross-fades; missing asset skipped; combat audio routed. **Regression 522 / 523**; the only failure is the intermittent #86 test C2-07b.
+- **Test fix:** CombatLiveTests reused request ids across runs; it now passes 50 / 50 three times in a row.
+- **#86** reopened: it had been closed while C2-07b still fails.
+- **Next, on approval of the revised exports (PR #116):** import, validate markers on the real clips, enable marker footsteps, then upload with separate approval.
+
+**EVN-CGA04-b01 r1: CGA-04 Swordsman equipment integration (with the locomotion scope amendment).** **Conditionally director-accepted (2026-12-04) as the working equipment and locomotion development baseline; not full CGA-04 completion or production readiness.** Animation uploads held until the revised audio-marker exports. Implementer-reported, not independently verified. Built on the UI-D Rev 2.0 r3 working baseline v296 / `9d5eba38` (recovery checkpoint).
 
 | Item | Value |
 |---|---|
