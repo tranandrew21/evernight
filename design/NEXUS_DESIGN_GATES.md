@@ -18,7 +18,7 @@
 | NEX-D03 | Districts & Facilities | **APPROVED**; facility functions deferred | NEX-001 assignment; D04 board shows "NEX-D03: APPROVED" |
 | NEX-D04 | Layout & Navigation (the board says "Master Layout & Navigation") | **APPROVED** | NEX-001 assignment; D05 board shows "NEX-D04: APPROVED" |
 | NEX-D05 | Axis & Storytelling (the D04 board tracker says "Landmark & Story") | **APPROVED**; narrative subject to lore reconciliation | NEX-001 assignment; D06 board shows "NEX-D05: APPROVED" |
-| NEX-D06 | Materials & Atmosphere | **PENDING: under review** | NEX-001 assignment; Rev 2 instructions |
+| NEX-D06 | Materials & Atmosphere | **APPROVED** — Director | NEX-001 assignment; Rev 2 instructions |
 | NEX-D07 | Performance | **PENDING** | No content supplied |
 | NEX-D08 | Release Scope | **PENDING** | No content supplied |
 | NEX-D09 | Production Standards | **PENDING** | No content supplied |
@@ -139,14 +139,14 @@ The Portal, Class, Forge, Party and Guild rear exits are **stairs only**.
 - Aetherian remnants, dormant systems, a lost civilization's legacy, a living sanctuary;
 - Lower Nexus, further strata gateways, research facilities, raid and world-boss access, a later story chapter.
 
-**Axis foundation (Stage A Rev 4 proposal, superseding Rev 3):**
+**Axis foundation (Stage A Rev 4 approved baseline, superseding Rev 3):**
 - ceremonial platform 110 across;
 - four-tier pedestal 85 across and 20 tall, with four 16-wide stairs and an energy well;
 - crystal suspended with no support;
 - visible violet energy beam as a separate, non-structural VFX object;
 - unchanged: height 180, crystal 60, three rings, outer ring 200.
 
-The proportions are proposed for director review, not approved.
+Director approved Revision 4 as final greybox baseline. Camera validation (44 pedestal and 5 gate samples) deferred to Roblox integration.
 
 The NEX-C01 source is not in the repository, and its dimensions are proposed working targets, not an approved gate.
 
@@ -156,9 +156,9 @@ The NEX-C01 source is not in the repository, and its dimensions are proposed wor
 - the Lower Seal in the commons belt;
 - the Convergence Gate at the Portal avenue terminus, with an improved forecourt and visible bypass lanes.
 
-## NEX-D06: Materials & Atmosphere (PENDING, under review)
+## NEX-D06: Materials & Atmosphere (APPROVED)
 
-**Not approved.** Stage A uses the proposed palette only for temporary presentation materials. Stage A creates no PBR materials, UVs, bakes or final textures.
+**Director approved.** Stage A uses the proposed palette only for temporary presentation materials. Stage A creates no PBR materials, UVs, bakes or final textures.
 
 | Proposed (board / assignment) | Notes |
 |---|---|
@@ -172,6 +172,10 @@ The NEX-C01 source is not in the repository, and its dimensions are proposed wor
 1. **Platform.** "Console-ready" conflicts with the approved PC-first Alpha. Mobile and controller support are deferred until their supported-platform release (`design/CORE_GAMEPLAY_ALPHA.md`).
 2. **Performance gate.** The performance figures belong to NEX-D07, which is pending. They are not accepted targets.
 3. **Palette naming.** "Carved Slate" and "Slate Gray" are the same colour, `#555867`.
+
+### Director-approved D06 resolution
+
+PC-first; mobile and console optimization deferred. Standard atmosphere required at release; Aether Surge and Calm future only. Retain eight-color palette, shared PBR library plus cathedral ivory, reusable trim sheets and UV layouts. Approximate visual distribution 55% dark stone, 20% secondary surfaces, 10% gold, 10% violet, 5% warm accents (guidance only). Ancient sanctuaries use violet/lavender and gold; hunter districts use warm amber/gold, slate, ivory and wood, with orange forge accents and neutral warm training grounds. Permanent dimensional void, no terrestrial day/night cycle. Prioritize readable stairs, entrances and characters. Roblox-native real-time beam, rings, crystal pulse, inscriptions, portals, floating remnants, underside streams, lantern flicker and sparse particles; Blender establishes geometry and references. Performance budgets deferred to D07; console-ready wording superseded. No Stage B, export, Studio or merge authorization.
 
 ## NEX-D07: Performance (PENDING)
 
