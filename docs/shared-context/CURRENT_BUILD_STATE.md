@@ -245,7 +245,7 @@ Implementer-reported summary:
 
 **Conditional acceptance follow-ups:** (1) physical MMB lock-on targeting; (2) CHAR-01 appearance on actual R15 at partial armor and equip/unequip, with approved underarmour/fallback assets; (3) two-client disconnect riposte-cleanup retest; (4) independent audit, including server security and zero-offensive-stamina invariants. No P0/P1 accepted and no waived test marked as passed.
 
-## Environment development — NEX-001 Nexus (Stage B01 Revision 2 accepted; Revision 3 and B02 Revision 2 full-footprint massing in review)
+## Environment development — NEX-001 Nexus (Stage B01 Revision 2 accepted; Revision 3 and B02 Revision 2 g1 refinement in review)
 
 **NEX-001 Stage B01: Central Plaza and Aetherian Axis architecture. The director required revision of r1; Revision 2 accepted by the director on 2026-12-03 as the B01 architecture baseline (PR #108, not merged).** Stage A Revision 4 is the director-approved greybox baseline. NEX-D01–D10 are approved. The work is in Blender only, under the director's B01-only GOV-04 exception. It is not exported to Roblox, and Studio is unchanged.
 
@@ -294,7 +294,13 @@ Implementer-reported summary:
   - **Validation (Blender only):** 36 / 36 route targets step-free; no reachable cell beyond the platform edge; headroom at least 7; mesh checks clean; mirror-exact; 7,274 triangles.
   - **Decisions requested:** profile, narthex cross route, terraces L1/R1 removal, portal positions, Gate, rear-stair removal and promenade dependency, fast-travel node, width, silhouette approval.
   - **Status:** not accepted; no detailing.
-- **Next:** director review of Revision 3 and of the B02 Revision 2 full-footprint massing (separate packages). The Arrival and Class sanctuaries are not authorized. No Stage C, export or Studio work.
+- **Stage B02 Revision 2 conditional massing approval and g1 refinement (2026-12-04; `design/NEXUS_NEX-001.md` section 9.10):**
+  - **Director:** conditional massing approval D1–D9 on PR #108 (not final); interior corrections directive rejected the f1 ceiling and Gate monuments.
+  - **g1:** Gothic quadripartite ribbed vault (transverse apex 60.5, six bays, ribs on shafts with gold capitals); purpose-built Gate aedicule (stepped, layered, tapered monuments with recessed panels and violet crystals, clasping the ring; mounting screen with niche screening the rear window); coped rear gable for the D1 transition; envelope, footprint, wings, single level and circulation unchanged.
+  - **Validation (Blender only):** 42 / 42 route targets; mesh clean; mirror-exact; 41,022 triangles. Fast travel (0, 214) fits (provisional).
+  - **D6 audit:** no connection or step-free connection lost; no reserved expansion access dependent; detour +836 studs (about 60 s) from the Portal to the promenade behind it. Options D6-A (corner-court descents) / D6-B (accept). **D6 gate open.**
+  - **Status:** not accepted; no detailing.
+- **Next:** director review of Revision 3 and of the B02 Revision 2 g1 refinement (separate packages; decisions G1–G5). The Arrival and Class sanctuaries are not authorized. No Stage C, export or Studio work.
 
 ## Current development phase
 

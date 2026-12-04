@@ -6,8 +6,8 @@
 |---|---|
 | Workstream | Environment and Assets (Blender) |
 | Assignment | NEX-001, director assignment of 2026-12-03 |
-| Current stage | **Stage B01: Central Plaza and Aetherian Axis architecture. Revision 2 accepted as the baseline (2026-12-03); Revision 3 submitted for director review (sections 8.8 and 8.9); not accepted. Stage B02 Portal Sanctuary r1 rejected by the director (2026-12-04, section 9.7); Revision 2 simplified massing (section 9.8) superseded the same day by the director's full-footprint revision directive; the Revision 2 full-footprint massing is submitted (section 9.9); not accepted.** Stage A Revision 4 is the director-approved greybox baseline (camera validation deferred to Roblox integration) |
-| Next stage | Director review of B01 Revision 3 and of the B02 Revision 2 full-footprint massing (separate packages); B02 detailing waits for silhouette approval. The Arrival and Class sanctuaries are not authorized |
+| Current stage | **Stage B01: Central Plaza and Aetherian Axis architecture. Revision 2 accepted as the baseline (2026-12-03); Revision 3 submitted for director review (sections 8.8 and 8.9); not accepted. Stage B02 Portal Sanctuary r1 rejected by the director (2026-12-04, section 9.7); Revision 2 simplified massing (section 9.8) superseded the same day by the director's full-footprint revision directive; the Revision 2 full-footprint massing (section 9.9) received conditional massing approval (D1–D9, PR #108); the g1 refinement with the ribbed vault, Gate aedicule, D1 transition and D6 audit is submitted (section 9.10); not accepted.** Stage A Revision 4 is the director-approved greybox baseline (camera validation deferred to Roblox integration) |
+| Next stage | Director review of B01 Revision 3 and of the B02 Revision 2 g1 refinement (separate packages; decisions G1–G5 and the open D6 gate); B02 detailing waits for D9. The Arrival and Class sanctuaries are not authorized |
 | Design gates | NEX-D01 to NEX-D10 approved; narrative elements remain subject to lore reconciliation. See [`NEXUS_DESIGN_GATES.md`](NEXUS_DESIGN_GATES.md) |
 | Source | Editable `.blend`, procedural generator, renders and validation data. They stay in the local project folder (`Assets/NEX-001_Nexus/StageA/`, `Assets/NEX-001_Nexus/StageB01/`, `Assets/NEX-001_Nexus/StageB02_Portal/`), as other asset sources do. Evidence is not copied into this public repository without director approval |
 | Visual references | NEX-C01 Aetherian Axis replacement concept, director-approved: [`docs/concept-art/NEX-C01_Aetherian_Axis.png`](../docs/concept-art/NEX-C01_Aetherian_Axis.png). NEX-C02 Central Plaza, director-approved (PR #108). NEX-C03 Portal Sanctuary concept, director-approved: [`docs/concept-art/NEX-C03_Portal_Sanctuary.png`](../docs/concept-art/NEX-C03_Portal_Sanctuary.png). Written dimensions override artwork |
@@ -268,6 +268,7 @@ Still open:
 | 2026-12-03 | Stage B02 Portal Sanctuary r1 submitted (Workstream B, section 9) under the extended GOV-04 exception: director layout decision "forecourt sanctuary"; Stage A pathways preserved; buried-surface scan B02 = 0; 22 / 22 route targets; 37,572 triangles; four concept vs Stage A conflicts for director decision. NEX-C03 PNG registered. Not accepted |
 | 2026-12-04 | Stage B02 r1 rejected by the director (section 9.7): NEX-C03 now governs the sanctuary's architecture, Stage A its placement and circulation. Revision 2 simplified massing submitted (section 9.8): concept front proportions within 2 %; proposed Gate resize, dormant portal relocation, rear towers removed; 26 / 26 route targets. Not accepted; no detailing |
 | 2026-12-04 | Stage B02 Revision 2 full-footprint revision submitted (section 9.9): sanctuary extended into the available district depth (facade y 226, depth 110.4, depth/width 0.80 vs concept about 0.8); wings rebuilt as enclosed step-free walkways carrying the GLD–CLS route; dormant portals kept at Stage A positions; rear stairs removed under director chat authorisation, parapet closes the opening; 36 / 36 route targets; 7,274 triangles. Not accepted; no detailing |
+| 2026-12-04 | Stage B02 Revision 2 refinement g1 submitted (section 9.10) under the director's conditional massing approval (D1–D9) and interior corrections directive: Gothic quadripartite ribbed vault replaces the rejected double-lobed ceiling; purpose-built Gate aedicule (clasped monuments, mounting screen, ambulatory) replaces the capped blocks; coped rear gable for the D1 transition; fast travel (0, 214) validated; D6 audit: no connection or step-free connection lost, no reserved access dependent, +836-stud detour to the promenade behind the Portal, options D6-A/B; 42 / 42 route targets; 41,022 triangles. Not accepted; D6 gate open; no detailing |
 | 2026-12-03 | Stage B01 Revision 3 submitted (Workstream A, section 8.9): radial placement, merged inlays, layered arcades, unified obelisks, staircase classification, craftsmanship audit clean; triangles 264,609 → 248,937 by chord reductions; about 69,000 over the provisional 180,000 (director decision). Not accepted |
 | 2026-12-03 | Stage B01 Revision 2 submitted after director review (section 8.6): integrated buttresses replace pavilions, 8 stair-head lanterns, well braziers removed, continuous facades and stairs, blind arcades, profiled gold, well mechanism, profiled rings, elongated crystal; continuity audit clean. Not accepted; B02 not started |
 | 2026-12-04 | Stage A Revision 4 submitted (Axis only): platform 110, pedestal 85 × 20 with monumental stairs, buttresses and an energy well; visual-only energy beam restored as a separate VFX object; Axis 180 / crystal 60 / rings 200 kept. Not approved; Stage B not started |
@@ -526,9 +527,9 @@ Director accepts latest single-level production concept sheet. Open Gothic entra
 
 Repository placement (recorded 2026-12-03, not part of the director's text above): [`docs/concept-art/NEX-C03_Portal_Sanctuary.png`](../docs/concept-art/NEX-C03_Portal_Sanctuary.png).
 
-## 9. Stage B02 — Portal Sanctuary architecture (r1 rejected; Revision 2 full-footprint massing submitted)
+## 9. Stage B02 — Portal Sanctuary architecture (r1 rejected; Revision 2 conditionally approved as massing; g1 refinement submitted)
 
-**Status: r1 rejected by the director on 2026-12-04 (section 9.7). Revision 2 simplified massing (section 9.8) was followed the same day by the director's full-footprint revision directive. The Revision 2 full-footprint massing is submitted (section 9.9); not accepted.** PR #108 is not merged. Sections 9.1 to 9.6 record r1.
+**Status: r1 rejected by the director on 2026-12-04 (section 9.7). Revision 2 simplified massing (section 9.8) was followed the same day by the director's full-footprint revision directive. The Revision 2 full-footprint massing (section 9.9) received conditional massing approval (D1–D9); the g1 refinement is submitted (section 9.10); not accepted.** PR #108 is not merged. Sections 9.1 to 9.6 record r1.
 
 **Authorization:** director directive "Nexus Parallel Architectural Production" (2026-12-03). It extends the GOV-04 exception to the Portal Sanctuary architecture only, in parallel with completing B01 Revision 3 (Workstream A). The two are separate submissions.
 
@@ -712,7 +713,7 @@ The front and rear silhouettes match within 2 %.
 - Report: `Assets/NEX-001_Nexus/StageB02_Portal/R2_Massing/NEX001_STAGE_B02_R2_MASSING_REPORT.md`.
 
 
-### 9.9 Revision 2: full-footprint architectural and circulation revision (submitted; not accepted)
+### 9.9 Revision 2: full-footprint architectural and circulation revision (conditional massing approval D1–D9; see section 9.10)
 
 **Status: submitted for director review; not accepted. No detailing has started.** This is a massing revision in its own working file. The Stage A objects it would replace are hidden in that file only. Nothing is integrated, and nothing is exported.
 
@@ -803,3 +804,94 @@ The front and rear silhouettes match within 2 %.
 - The B01 checkpoints.
 - r1.
 - The section 9.8 massing checkpoint.
+
+### 9.10 Revision 2 refinement g1: conditional-approval items and interior corrections (submitted; not accepted)
+
+**Status: submitted for director review; not accepted.**
+- No detailed architectural construction has started.
+- No other district has been touched.
+- Nothing is exported or integrated, and Studio is unchanged.
+- **The D6 gate is not closed.**
+
+**Authority:**
+- Director conditional massing approval of section 9.9 on PR #108 (2026-12-04, decisions D1–D9). This is not final approval.
+- Director directive "NEX-001 B02 — Interior Architectural Corrections" (2026-12-04). It rejected the f1 rounded double-lobed ceiling and the capped rectangular Gate monuments.
+
+**Director conditional decisions (PR #108):**
+
+| | Decision |
+|---|---|
+| D1 | Keep body ridge 64; refine the roof/gable transition; show matched comparisons |
+| D2 | GLD–CLS route through the wings and narthex approved; keep the 22-stud wing clearance |
+| D3 | Terraces L1/R1 removed only where directly displaced |
+| D4 | Portals stay at (±54, 288) |
+| D5 | Ring 24 at y 313 is the architectural baseline (no VFX or gameplay) |
+| D6 | Rear-stair removal accepted in principle only. Requires an impact matrix and proof that it is neither the sole route nor a reserved NEX-D08 access; requires an alternate step-free connection if a dependency exists |
+| D7 | Fast travel at (0, 214) preferred if it fits; provisional |
+| D8 | Width 137.2 approved |
+| D9 | Conditional silhouette approval; no detail until the transition, the rear composition and D6 are submitted |
+
+**What g1 changes (the envelope is unchanged):**
+
+| | f1 (section 9.9) | g1 |
+|---|---|---|
+| Nave ceiling | Rounded pointed profile; double-lobed (rejected) | **Quadripartite ribbed vault:** continuous two-centred pointed transverse arches (springing 33, apex 60.5) at every pier line; six repeated bays; pointed lateral cells (wall-rib apex 52); diagonal ribs on the true groins to gold bosses; ridge rib. Every transverse rib lands on an engaged shaft with a gold capital and base. Porch lancet vault apex 75. Clear height in the nave 41.65 |
+| Gate monuments | Rectangular blocks with caps (rejected) | **Purpose-built aedicule** fused with a mounting screen. Each monument has: a three-tier stepped foundation; lower and upper shafts with recessed lancet panels and inset violet crystals; a set-back; a gold capital band; a tapered spire with corner pinnacles; and a crystal finial. Gold clasps hold the ring at its centre height |
+| Rear composition | Ring in front of the rear window | Ring → clasped monuments → mounting screen with a pointed niche (it backs the ring and screens the window from the nave axis) → 16.8 ambulatory → rear wall with the great violet window. Ambulatory flank walls with blind arches |
+| D1 transition | Raw drop from the 82 ridge to the 64 body | The front block ends in a **coped rear gable** standing on the body roof, with a blind rose |
+| Narthex crossing | 19.2 | 17.2, to clear the diaphragm shaft; arcade openings spring at 31.6 |
+
+**Validation (Blender only):**
+- 42 / 42 route targets, all step-free where required.
+- GLD–CLS route 168 studs, step-free.
+- No reachable cell beyond the platform edge.
+- Headroom at least 7 (nave 41.65).
+- Mesh checks clean; mirror-exact across 98 pairs.
+- 41,022 triangles: 26,370 massing + 14,652 trim. The vault intrados and ribs account for the increase; this is massing stage.
+
+**D7, fast travel at (0, 214):**
+- On the avenue centreline; standable and step-free.
+- Minimum radial clearance 20.6; ±23.4 sideways.
+- 12.65 from the entrance ramps; 18.86 from lamps 025/026.
+- Clear sightlines to the entrance and, through it, to the Gate ring (98 studs).
+- **Fits. Provisional pending director confirmation.**
+
+**D6, rear-stair impact audit:**
+- **Method:** Nexus-wide multi-layer grid, comparing Stage A as approved with g1.
+- **Targets:** 16 outer-promenade samples, the promenade behind the Portal, strata gateways EXP-02…05, the Lower Seal EXP-01, all fast-travel nodes and all district rear exits.
+
+| Finding | Result |
+|---|---|
+| Connections lost | **None.** Every target stays reachable on any route |
+| Step-free connections lost | **None.** The Portal rear stairs were stairs only; step-free distances are unchanged |
+| Reserved expansion access (NEX-D08) | Not dependent. EXP-02…05 stay reachable from the promenade; EXP-01 is unaffected |
+| Convenience impact | Shortest route from the Portal forecourt to the promenade behind the Portal 201.6 → 1037.8 studs (+836, about 60 s at jog 14 studs/s). To strata gateway 1 (EXP-02): +586 (about 42 s). Promenade sectors 45°–135° are affected; the other ten samples are unchanged |
+
+**D6 options for the director** (not built):
+- **D6-A:** paired public descents from the open rear corner courts to the promenade, off axis, with the rear gable kept closed.
+- **D6-B:** accept the detour.
+
+**Decisions requested:**
+
+| | Decision |
+|---|---|
+| G1 | Vault as the interior baseline |
+| G2 | Gate aedicule and rear composition |
+| G3 | D1 coped rear gable |
+| G4 | D6-A or D6-B, and closure of the D6 gate |
+| G5 | Fast travel at (0, 214) |
+
+Then permission for detailed construction (D9).
+
+**Evidence (local, not in this public repository):**
+- 21 renders. Interiors use neutral Workbench lighting.
+- Required views: entrance, nave centre, upward ceiling, isolated vault, both monuments, Gate front elevation, longitudinal section, dimensioned plan, D1 transition and aerial views, player-level views.
+- 15 comparison sheets, including concept vs g1 for all seven NEX-C03 panels, and concept / f1 / g1 matched D1 views.
+- Validation JSON and D6 audit JSON.
+- Report: `Assets/NEX-001_Nexus/StageB02_Portal/R2_Massing/Refinement_g1/NEX001_STAGE_B02_R2_REFINEMENT_G1_REPORT.md`.
+
+**Preserved:**
+- Stage A Revision 4.
+- The B01 checkpoints, including B01 R3 status.
+- r1.
+- The section 9.8 and section 9.9 checkpoints.

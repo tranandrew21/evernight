@@ -561,6 +561,11 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
   - **Validation:** 36 / 36 step-free route targets; 7,274 triangles.
   - **Open:** profile (low body ridge 64 vs 82), narthex cross route, terrace L1/R1 removal, Gate, fast-travel node, width 137.2 (92 % of concept), silhouette approval before detailing.
   - **Status:** submitted on PR #108; not accepted. See `design/NEXUS_NEX-001.md` section 9.9.
+- **Stage B02 Revision 2 conditional massing approval and g1 refinement (2026-12-04):**
+  - **Director:** conditional massing approval D1–D9 (body ridge 64 kept, GLD–CLS route, portals at (±54, 288), ring 24 at y 313, width 137.2; rear-stair removal accepted in principle only, pending audit; fast travel (0, 214) preferred). Interior corrections directive: rebuild the ceiling as a Gothic ribbed vault and redesign the Gate monuments.
+  - **g1:** quadripartite ribbed vault; Gate aedicule with clasped monuments and mounting screen; coped rear gable for the roof transition.
+  - **D6:** no connection lost; detour +836 studs to the promenade behind the Portal; options D6-A / D6-B. Gate open.
+  - **Status:** submitted on PR #108; not accepted. See `design/NEXUS_NEX-001.md` section 9.10.
 
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.
