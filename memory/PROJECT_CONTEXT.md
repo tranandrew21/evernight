@@ -544,3 +544,11 @@ The director approved 4C-D01–D04 and conditionally approved D05 for an isolate
 - **Prepared offline:** a payload of 138 inert records (55 markers, 9 NPCs, 1 noticeboard, 4 encounters, 12 encounter volumes, 2 safe respawns, 55 hooks); read-only snapshot, guarded idempotent import and namespace-only rollback scripts; an evaluator self-tested with fault injection.
 - **Next:** read-only preflight, then staging import, verification, idempotency and rollback rehearsal; Stage 4C r1 report.
 - **Excluded:** live place, Team Create, publishing, quests, GBX-05, merges and Nexus.
+
+## Map 1 priority change: Blender-first environment; GBX-04 4C paused (2026-12-04)
+The director changed the Map 1 priority: build the complete Chapter 1 environment in Blender, continuing from the accepted Stage 4A r3 master, before full Roblox Studio integration (`design/MAP1_WORLD_SPEC.md` §2h).
+- **Paused:** GBX-04 Stage 4C, including the conditional staging-import authorization. Tooling, data, checkpoints and validation evidence are preserved. The Studio lock is not awaited.
+- **Preserved:** boundaries, quest routes, encounter reservations, story markers, construction reservations, coordinate conventions; no enlargement. Terrain and water are visual in Blender; hybrid runtime (LD-2 C) stands.
+- **Audit:** ARC-001–009 and DOM Village Batch 001 are reusable; no environment, vegetation, prop, furnishing or story-unique library exists; the Gothic sites are merged greybox proxies of 184 ARC placements.
+- **Plan r1 submitted** (`design/MAP1_ENVIRONMENT_PRODUCTION_PLAN.md`): regions E01–E13, asset inventory and revisions (DOM-009-REV, ARC ruin family, ARC and DOM backlog items), dependency matrix, milestones M0–M9 (M1 = Gothic ruins re-assembled from linked ARC instances). Each region needs director visual approval.
+- **Not authorized:** mass asset production before review, Studio access, imports, publishing, Nexus changes, merges.

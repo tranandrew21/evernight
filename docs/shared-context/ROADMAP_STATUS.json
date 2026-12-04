@@ -225,10 +225,19 @@
       "team": "Environment & Assets",
       "id": "GBX-04",
       "title": "Map 1 gameplay-marker integration",
-      "status": "active",
-      "detail": "Stage 4A accepted 2026-12-03 (r3). Stage 4B r1 accepted 2026-12-04 as the export-ready data baseline; MAP1-EXPORT-1.0 approved as the 4C input schema (data contract only). Stage 4C authorized 2026-12-04: D01-D04 approved, D05 conditionally approved for an isolated local-file Studio staging copy only. Execution waits for the coordination gate: Main Development's CGA-04 Batch 1 checkpoint, exact version and fingerprint, and a documented integration window. Import, snapshot, rollback and evaluation tooling prepared and self-tested offline (138 inert records). No Studio instance accessed yet.",
-      "evidence": "design/MAP1_GBX04_STAGE_4C_PREFLIGHT.md; design/MAP1_WORLD_SPEC.md §2f-2g; design/MAP1_GBX04_STAGE_4B.md; PR #118 (stacked on #113); full plan, tooling and data local",
-      "next": "Main Development coordination gate, then read-only staging preflight, staging import, verification, idempotency and rollback rehearsal; submit Stage 4C r1 and stop. Live place, Team Create, publishing, quests, GBX-05, merges and Nexus excluded."
+      "status": "deferred",
+      "detail": "Stage 4A accepted 2026-12-03 (r3). Stage 4B r1 accepted 2026-12-04 (MAP1-EXPORT-1.0, data contract only). Stage 4C (D01-D04 approved, D05 conditional staging copy) PAUSED 2026-12-04 by the director's Blender-first priority change; import, snapshot, rollback and evaluation tooling, data, checkpoints and evidence preserved. No Studio instance was accessed.",
+      "evidence": "design/MAP1_WORLD_SPEC.md §2f-2h; design/MAP1_GBX04_STAGE_4C_PREFLIGHT.md; design/MAP1_GBX04_STAGE_4B.md; PR #118 (stacked on #113); tooling and data local",
+      "next": "Paused. Resume only with fresh director authorization and a re-check against the then-current build and Studio lock."
+    },
+    {
+      "team": "Environment & Assets",
+      "id": "ENV-M1",
+      "title": "Map 1 Chapter 1 environment (Blender-first)",
+      "status": "review",
+      "detail": "Director priority change 2026-12-04: build the complete Chapter 1 environment in Blender from the accepted 4A r3 master before Studio integration. Plan r1 submitted: asset audit (ARC-001-009 and DOM VB001 reusable; no environment, vegetation or prop library exists), 13 regional packages E01-E13, asset inventory, dependency matrix, milestones M0-M9, overview renders (local). Mass asset production not started.",
+      "evidence": "design/MAP1_ENVIRONMENT_PRODUCTION_PLAN.md; design/MAP1_WORLD_SPEC.md §2h; full plan and renders local",
+      "next": "Director review of the plan; then M0 foundations and M1 Gothic ruins re-assembly if authorized. Each region needs director visual approval. No Studio, imports, publishing, Nexus or merges."
     },
     {
       "team": "Design & VFX",
