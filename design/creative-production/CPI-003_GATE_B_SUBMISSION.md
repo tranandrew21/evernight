@@ -106,4 +106,38 @@ Still open: CPI-B13 (VFX-D02…D09 wording), B14, B15, B17 (marker names, with #
 
 B3 measurements: level peak 11–16 ms before the tip's raw peak speed (inside one 60 fps frame); 0 clipped samples; sub-bass ≤ 1.2 %; spectral centroid 1.7–2.2 kHz. Loudness was matched with an in-house K-weighted estimate; LUFS is still unmeasured (CPI-B15). No agent listened to the files. The method is now the default whoosh in `evernight-sfx` (v2.1), and the v2 physical model is archived as a reference. Not integrated or uploaded; audio files kept locally.
 
+**VFX skill v2.0 and Swordsman combo VFX benchmark (2026-12-04, awaiting director artistic review).** The director asked for the `evernight-vfx` skill to be overhauled into an anime-inspired production skill (fluid, sharp, layered effects in Evernight's medieval dark-fantasy identity) and for a cohesive VFX set on the three-hit Swordsman combo.
+
+**Skill:** a concise SKILL.md, plus references for:
+- art direction (shape language, hierarchy, timing, colour and value, intensity tiers);
+- Roblox capabilities (native, baked approximation, Blender-only);
+- techniques and recipes;
+- production pipeline;
+- validation.
+
+Scripts extract the actual blade trajectory, generate original textures, flipbooks and meshes, and render a Roblox-faithful preview. The preview emulates the Trail sampled once per frame, chained Beams with ≤ 20 Transparency keypoints, particle orientation modes and the LightEmission blend, and stamps every frame RBX-NATIVE, RBX+BAKED or BLENDER-ONLY. v1.0 is kept as a backup.
+
+**Benchmark:** built on the actual blade paths:
+- hit 1: opening r24b, diagonal cut;
+- hit 2: horizontal h6b, stored draft;
+- hit 3: Overhead Cleave o24, vertical cut, awaiting review.
+
+The three attacks share one texture vocabulary and the issue #20 palette and differ by silhouette:
+- hit 1: a thin diagonal crescent;
+- hit 2: a horizontal crescent;
+- hit 3: a heavier vertical crescent with a translucent halo, directional streaks along the downward drive and a baked erosion dissolve.
+
+Each crescent reveals with the blade tip (never ahead of it), holds briefly, fades from the tail, and is gone inside the recovery. Swing layers are separate from confirmed-hit layers (flash, sparks, and a ring on hit 3 only), and nothing plays on a miss. The preview's hit moments are illustrative.
+
+Roblox route: Trail, chained `FaceCamera` Beams, ParticleEmitters. Per play: 2 Beams, 1 Trail and 2 emitters on hits 1–2; 8 Beams, 1 Trail and 3 emitters on hit 3. Texture set about 11 MB uncompressed (upper bound). Bloom is Blender-only.
+
+**Decisions requested:**
+- artistic review;
+- how to treat cut planes that are nearly edge-on to the gameplay camera;
+- the dissolve and flash routes (baked or native);
+- the reduced variant for other players;
+- budgets.
+
+The previews are re-rendered if h6b or o24 change. No agent watched the videos in motion. Not integrated, uploaded or published; evidence kept locally.
+
 Stop: Gate B.

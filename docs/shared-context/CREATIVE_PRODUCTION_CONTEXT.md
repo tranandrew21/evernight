@@ -1,6 +1,6 @@
 # Creative production context (compact brief)
 
-**Status: Gate A approved with conditions (2026-12-04); CPI-003 at Gate B: Swordsman opening-slash animation approved by the director after notes (r24b, 2026-12-04); VFX and SFX on hold after director review (VFX to be built mainly in Roblox, not on the exact slash path; SFX does not read as a sword slash); second attack restarted by the director as a horizontal right-to-left swing (same timing; draft h6b stored); `evernight-sfx` v2.1: director approved the organic smooth whoosh (B3) for the opening slash, now the skill's default swing method (not integrated or uploaded); Guardian slash on hold.** Read this brief instead of the full package when a task only needs the current state.
+**Status: Gate A approved with conditions (2026-12-04); CPI-003 at Gate B: Swordsman opening-slash animation approved by the director after notes (r24b, 2026-12-04); VFX and SFX on hold after director review (VFX to be built mainly in Roblox, not on the exact slash path; SFX does not read as a sword slash); second attack restarted by the director as a horizontal right-to-left swing (same timing; draft h6b stored); `evernight-sfx` v2.1: director approved the organic smooth whoosh (B3) for the opening slash, now the skill's default swing method (not integrated or uploaded); third attack (Overhead Cleave) draft o24 awaiting director review; `evernight-vfx` overhauled to v2.0 with a three-hit combo VFX benchmark awaiting director artistic review; Guardian slash on hold.** Read this brief instead of the full package when a task only needs the current state.
 
 ## Where things are
 
@@ -8,7 +8,7 @@
 - **Checks:** `design/creative-production/CPI-001_QUALITY_FRAMEWORK.md`.
 - **VFX decisions:** `design/creative-production/VFX_DECISION_REGISTER.md` (VFX-D01-C directions recovered; D02…D09 wording missing).
 - **Gate A decision:** `design/creative-production/CPI-002_GATE_A_SUBMISSION.md` §9. **Gate B submission:** `design/creative-production/CPI-003_GATE_B_SUBMISSION.md`.
-- **Skills (local project folders, baseline accepted at Gate A):** `evernight-animation` v2.0 (Animations), `evernight-vfx`, `evernight-sfx` (v2.1 2026-12-04: design brief; director-approved organic smooth whoosh B3 as the default swing method; references for metal, magic and reference analysis), `evernight-creative-qa`, `evernight-ability` (project root). The third-party `roblox-vfx-animation` skill is user-invocable only in the Evernight folders (model-level check: invoked in 0 of 7 tests).
+- **Skills (local project folders, baseline accepted at Gate A):** `evernight-animation` v2.0 (Animations), `evernight-vfx` (v2.0 2026-12-04, pending director review: concise skill plus references for art direction, Roblox native vs baked vs Blender-only techniques, recipes, pipeline and validation; blade-trajectory extraction, procedural assets and a Roblox-faithful preview; v1.0 kept as a local backup), `evernight-sfx` (v2.1 2026-12-04: design brief; director-approved organic smooth whoosh B3 as the default swing method; references for metal, magic and reference analysis), `evernight-creative-qa`, `evernight-ability` (project root). The third-party `roblox-vfx-animation` skill is user-invocable only in the Evernight folders (model-level check: invoked in 0 of 7 tests).
 
 ## Key rules
 
