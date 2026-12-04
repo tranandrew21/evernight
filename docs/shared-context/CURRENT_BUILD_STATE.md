@@ -23,9 +23,11 @@ The director accepted **EVN-UID2-b01 r3 / v296 / `9d5eba38`** as the **working S
 
 All implemented UI functionality, artwork, animations, source and recovery checkpoints are preserved. The approved gameplay HUD baseline (UI-I Checkpoint 1, below) is unchanged.
 
-## Current Swordsman development baseline (conditional)
+## Current Swordsman development baseline
 
-**EVN-CGA04-b01 r7 / v343 / `f7c3ffd0`** was **conditionally accepted by the director on 2026-12-04** as the current Swordsman development baseline (not independent verification, release readiness or class completion). Always-on enemy separation, server-validated horizontal push-out and the provisional 0.3 s rtt cap accepted (director 2026-12-04). **#86 stays open** pending multiplayer and independent QA. Blade Rush: conditional development activation, multiplayer BR-09 pending. Recovery checkpoints: r6 v340 / `88fcf068`, r5 v328 / `8ee8abe0`, **original r4 v319 / `90549568`** (historical; Resolve not to return to gameplay).
+**EVN-CGA04-b01 r8 / v350 / `c5f76440`** (163 scripts; switches saved off; not published; no uploads; no live DataStore writes) was **Approved by the director (2026-12-04) as the functional Swordsman development baseline for now**: functional only, not independent verification, release readiness or class completion. Still outstanding: production animation, VFX and SFX; balancing (CGA-11); multiplayer, BR-09 and network / anti-cheat QA, including the 400 ms Blade Rush watch issue (CGA-10); independent QA; **#86 open**. Record: `design/CGA04_R8_SWORDSMAN_PLAYTEST.md`. Next assignment proposed (not authorized): `design/CGA05_ASSIGNMENT_PROPOSAL.md`.
+
+Previous baseline: **EVN-CGA04-b01 r7 / v343 / `f7c3ffd0`** was **conditionally accepted by the director on 2026-12-04** as the current Swordsman development baseline (not independent verification, release readiness or class completion). Always-on enemy separation, server-validated horizontal push-out and the provisional 0.3 s rtt cap accepted (director 2026-12-04). **#86 stays open** pending multiplayer and independent QA. Blade Rush: conditional development activation, multiplayer BR-09 pending. Recovery checkpoints: r6 v340 / `88fcf068`, r5 v328 / `8ee8abe0`, **original r4 v319 / `90549568`** (historical; Resolve not to return to gameplay).
 
 ## Latest approved build
 
@@ -71,7 +73,7 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 ## Pending approval
 
-**EVN-CGA04-b01 r8 / v350 / `c5f76440`: Swordsman playtest build.** **Ready for the director's real-input playtest (2026-12-04).** Implementer-reported, not independently verified. Studio **v350 / `c5f76440`** (163 scripts: + `Tests.PushGuardTests`; switches saved off; not published; no uploads; no live DataStore writes). Record and playtest checklist: `design/CGA04_R8_SWORDSMAN_PLAYTEST.md`.
+**EVN-CGA04-b01 r8 / v350 / `c5f76440`: Swordsman playtest build.** **Approved 2026-12-04 as the functional Swordsman development baseline** (see above). Implementer-reported, not independently verified. Studio **v350 / `c5f76440`** (163 scripts: + `Tests.PushGuardTests`; switches saved off; not published; no uploads; no live DataStore writes). Record and playtest checklist: `design/CGA04_R8_SWORDSMAN_PLAYTEST.md`.
 - **Push-out server check** (director condition): a client displacement over a 0.5 s window beyond the locomotion envelope + 2 studs (no latency carry), a wall skip or a wall crossing, an enemy body crossing, or staying inside an enemy body core > 0.35 s is corrected at once. Limit: displacement inside the locomotion envelope equals walking (input-level checks are CGA-10).
 - **Blade Rush development-only gate:** `DevOnly`; refused (`devonly`) and shown Unavailable on any non-Studio server.
 - **Playtest tooling (F8, Studio + mock persistence only):** one-click level 15 Swordsman with WPN-001 and ARM-001, level 1 / 3 / 5 / 8 / 12 / 15, MP refill, cooldown reset, Thornwolf / pack of 3 / Mossling spawns, arena and production-world teleports.

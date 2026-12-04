@@ -486,7 +486,7 @@ Each item lists what must exist before that part can be built. **Batch 1 status 
 | SWD-D8 | Per-character cooldowns (§8) | **[DD]**; persistence model **[P]** | Approve the model |
 | SWD-D9 | Awakening and specialization | **[DEF]** | None now |
 | SWD-D10 | Chapter 1 and starter package (§9) | **[DD]**; grant mechanics, level-3 prompt and showcase **[P]** | Approve the §9 proposals; SWD-U7 |
-| SWD-D11 | Blade Rush collision design (§4) | Requirements **[DD]**; design and tests **[P]** | Approve the design; decide D-1 (#86 fix or waiver). **Activation approved 2026-12-04** (conditional development activation, unpublished builds only; multiplayer BR-09 pending). **Decided 2026-12-04:** always-on enemy separation, server-validated horizontal push-out (server check in r8) and the 0.3 s RTT cap (provisional network margin) accepted; #86 open pending multiplayer and independent QA |
+| SWD-D11 | Blade Rush collision design (§4) | Requirements **[DD]**; design and tests **[P]** | Approve the design; decide D-1 (#86 fix or waiver). **Activation approved 2026-12-04** (conditional development activation, unpublished builds only; multiplayer BR-09 pending). **Decided 2026-12-04:** always-on enemy separation, server-validated horizontal push-out (server check in r8) and the 0.3 s RTT cap (provisional network margin) accepted; #86 open pending multiplayer and independent QA  **r8 v350 / `c5f76440` approved 2026-12-04 as the functional Swordsman development baseline.** |
 | SWD-U1 | Refund on an early cancel | **Closed by director (2026-12-04):** no refund after a valid commit | None |
 | SWD-U2 | Riposte Instinct timing | **Closed by [DD]:** window unchanged | None |
 | SWD-U3 | Skill-point economy and respec | **[DEF]** | Later |

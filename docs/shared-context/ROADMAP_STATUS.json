@@ -43,9 +43,9 @@
       "id": "CGA-04",
       "title": "Swordsman reference class",
       "status": "review",
-      "detail": "r7 v343 / f7c3ffd0 CONDITIONALLY ACCEPTED (director 2026-12-04) as the current Swordsman development baseline; always-on enemy separation, server-validated horizontal push-out and the provisional 0.3 s RTT cap accepted; Blade Rush = conditional development activation, multiplayer BR-09 pending; #86 open pending multiplayer and independent QA. r8 playtest build v350 / c5f76440 (163 scripts): push-out server check, development-only Blade Rush gate, F8 Playtest tab; PushGuardTests 12/12; regression 700 / 700; ready for the director's real-input playtest. Earlier checkpoints conditionally accepted as recovery baselines: r6 v340 / 88fcf068, r5 v328 / 8ee8abe0, original r4 v319 / 90549568 (Resolve; not to return to gameplay). r7 history: v343 / f7c3ffd0 (162 scripts); Blade Rush BASELINE for normal gameplay (r2 3.3: level 8, 20 MP, 14 s, 3 x 70 %, 10-stud dash through the r6 path plan); regression 688/688; latency pass 18/18; BR-09 not run (second client)",
-      "evidence": "PR #114 (r1); PR #117 (r2); PR #119 (r3); PR #122 (EVN-SWD-ABL-001 r2); Batch 1 review PR; design/CGA04_BATCH1_SWORDSMAN_ABILITIES.md; design/SWD_ABILITY_DESIGN_SPEC_PROPOSAL.md; design/UNIVERSAL_MANA_SYSTEM_SPEC_PROPOSAL.md; local CGA-04 reports; PR #125 (EVN-MP-001 decisions); MP implementation review PR; design/EVN_MP_001_IMPLEMENTATION.md; #86 movement-safety review PR; design/CGA04_86_MOVEMENT_SAFETY_IMPLEMENTATION.md; Blade Rush activation review PR; design/CGA04_BLADE_RUSH_ACTIVATION.md; r8 playtest review PR; design/CGA04_R8_SWORDSMAN_PLAYTEST.md",
-      "next": "Director real-input Swordsman playtest of r8 (checklist in design/CGA04_R8_SWORDSMAN_PLAYTEST.md), then playtest findings. BR-09 and multiplayer movement / network authority / anti-cheat QA at CGA-10; independent QA; #86 closure. AN-SWD animations, production VFX / audio, uploads, live persistence (CGA-10), Chapter 1 (CGA-09), Ranger / Mage (CGA-05) need separate authorization.",
+      "detail": "r8 v350 / c5f76440 APPROVED by the director (2026-12-04) as the functional Swordsman development baseline for now (163 scripts; push-out server guard, Blade Rush DevOnly, F8 Playtest tab; regression 700/700). Still outstanding: production animation / VFX / SFX, balancing (CGA-11), multiplayer / BR-09 / network and anti-cheat QA including the 400 ms latency issue (CGA-10), independent QA; #86 open. r7 v343 / f7c3ffd0 CONDITIONALLY ACCEPTED (director 2026-12-04) as the current Swordsman development baseline; always-on enemy separation, server-validated horizontal push-out and the provisional 0.3 s RTT cap accepted; Blade Rush = conditional development activation, multiplayer BR-09 pending; #86 open pending multiplayer and independent QA. r8 playtest build v350 / c5f76440 (163 scripts): push-out server check, development-only Blade Rush gate, F8 Playtest tab; PushGuardTests 12/12; regression 700 / 700; ready for the director's real-input playtest. Earlier checkpoints conditionally accepted as recovery baselines: r6 v340 / 88fcf068, r5 v328 / 8ee8abe0, original r4 v319 / 90549568 (Resolve; not to return to gameplay). r7 history: v343 / f7c3ffd0 (162 scripts); Blade Rush BASELINE for normal gameplay (r2 3.3: level 8, 20 MP, 14 s, 3 x 70 %, 10-stud dash through the r6 path plan); regression 688/688; latency pass 18/18; BR-09 not run (second client)",
+      "evidence": "PR #114 (r1); PR #117 (r2); PR #119 (r3); PR #122 (EVN-SWD-ABL-001 r2); Batch 1 review PR; design/CGA04_BATCH1_SWORDSMAN_ABILITIES.md; design/SWD_ABILITY_DESIGN_SPEC_PROPOSAL.md; design/UNIVERSAL_MANA_SYSTEM_SPEC_PROPOSAL.md; local CGA-04 reports; PR #125 (EVN-MP-001 decisions); MP implementation review PR; design/EVN_MP_001_IMPLEMENTATION.md; #86 movement-safety review PR; design/CGA04_86_MOVEMENT_SAFETY_IMPLEMENTATION.md; Blade Rush activation review PR; design/CGA04_BLADE_RUSH_ACTIVATION.md; r8 playtest review PR; design/CGA04_R8_SWORDSMAN_PLAYTEST.md; PR #129 (r8)",
+      "next": "Director review of the proposed next assignment (CGA-05 Ranger and Mage, design/CGA05_ASSIGNMENT_PROPOSAL.md). Outstanding Swordsman items: AN-SWD animations, production VFX / audio, balancing (CGA-11), BR-09 + multiplayer + 400 ms latency issue + anti-cheat QA (CGA-10), independent QA, #86 closure. Uploads, merges, publishing and live persistence not authorized.",
       "targetDue": "2026-12-10"
     },
     {
@@ -256,8 +256,8 @@
       "title": "Ranger and Mage starter class integration",
       "status": "planned",
       "detail": "Director-approved three-class initial release scope: Swordsman, Ranger, Mage. Guardian, Assassin and Cleric deferred post-launch; preserve designs and assets.",
-      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate implementation authorization; class quest acquisition unchanged.",
+      "evidence": "design/CORE_GAMEPLAY_ALPHA.md; design/CGA05_ASSIGNMENT_PROPOSAL.md",
+      "next": "Proposed as the next assignment for director review (design/CGA05_ASSIGNMENT_PROPOSAL.md): Stage 0 EVN-RNG-ABL-001 / EVN-MAG-ABL-001 specs, Stage 1 ranged delivery foundation, Stage 2 kits, Stage 3 three-class playtest. Not authorized; class quest acquisition unchanged.",
       "targetDue": "2026-12-14"
     },
     {
@@ -424,7 +424,7 @@
     "title": "Christmas Gameplay Alpha",
     "assignmentId": "CGA-04",
     "nextId": "CGA-05",
-    "summary": "CGA-04 Swordsman: r7 v343 / f7c3ffd0 conditionally accepted as the current development baseline (2026-12-04); r8 playtest build v350 / c5f76440 ready for the director's real-input playtest; #86 open pending multiplayer and independent QA; Main Development holds Studio; no uploads, merges, publishing, live persistence or Chapter 1. CGA-05 (Ranger, Mage) not started.",
+    "summary": "CGA-04 Swordsman: r8 v350 / c5f76440 approved by the director (2026-12-04) as the functional Swordsman development baseline for now; animation / VFX / SFX, balancing, multiplayer (incl. 400 ms latency issue, CGA-10) and independent QA outstanding; #86 open. Next assignment proposed for review: CGA-05 Ranger and Mage. Main Development holds Studio; no uploads, merges, publishing, live persistence or Chapter 1.",
     "target": "2026-12-24"
   }
 }

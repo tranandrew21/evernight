@@ -1,6 +1,6 @@
 # CGA-04 r8: Swordsman playtest build and the director playtest checklist
 
-**Status:** ready for the director's real-input playtest. The playtest build is pending director review. Implementer-reported; not independently verified.
+**Status:** **Approved by the director (2026-12-04) as the functional Swordsman development baseline for now** (not independent verification, release readiness or class completion). Still outstanding: production animation, VFX and SFX; balancing (CGA-11); multiplayer, BR-09 and network / anti-cheat QA, including the 400 ms Blade Rush watch issue (CGA-10); independent QA; **#86 open**. Implementer-reported; not independently verified. Next assignment proposed: `design/CGA05_ASSIGNMENT_PROPOSAL.md`.
 **Date:** 2026-12-04. **Author:** Main Development.
 
 **Authorization:** the director's instruction of 2026-12-04, which:
