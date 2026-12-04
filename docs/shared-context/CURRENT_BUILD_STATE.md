@@ -306,8 +306,8 @@ Implementer-reported summary:
   - **Status:** not accepted; no detailing.
 - **B02 g2 accepted; D9 granted (2026-12-04):** g2 is the massing baseline. No Stage C materials, export or Studio.
 - **B02 detail pass d1 submitted (2026-12-04; `design/NEXUS_NEX-001.md` section 9.12):** NEX-C03 architectural detail set on the g2 massing. The wing turrets now stand proud, with the roof stopping at the turret (director feedback). A new coplanar-overlap scan found visible z-fighting, now removed. 42/42 targets; mesh clean; 53,338 triangles. Awaiting director review; not accepted.
-- **B02 detail revision d1r2 submitted (2026-12-04; section 9.12.1):** after director feedback, the facade and rear gables are parapets standing above the roof, and the roof and facade gold forms one connected network. 42/42 targets; mesh clean; 53,868 triangles. Not accepted.
-- **Next:** director review of B01 Revision 3; B02 detail revision d1r2. The Arrival and Class sanctuaries are not authorized. No Stage C, export or Studio work.
+- **B02 detail revision d1r2 submitted (2026-12-04; section 9.12.1):** after director feedback, the facade and rear gables are parapets standing above the roof, and the roof and facade gold forms one connected network. 42/42 targets; mesh clean; 53,868 triangles. **Director accepted it "for now" (2026-12-04)** as the provisional detail baseline; gable pitch and opening-rim bands left open.
+- **Next:** director review of B01 Revision 3; next B02 step awaits director direction (no d2, Stage C, export or Studio authorised). The Arrival and Class sanctuaries are not authorized. No Stage C, export or Studio work.
 
 ## Current development phase
 
