@@ -271,6 +271,7 @@ Still open:
 | 2026-12-04 | Stage B02 Revision 2 refinement g1 submitted (section 9.10) under the director's conditional massing approval (D1–D9) and interior corrections directive: Gothic quadripartite ribbed vault replaces the rejected double-lobed ceiling; purpose-built Gate aedicule (clasped monuments, mounting screen, ambulatory) replaces the capped blocks; coped rear gable for the D1 transition; fast travel (0, 214) validated; D6 audit: no connection or step-free connection lost, no reserved access dependent, +836-stud detour to the promenade behind the Portal, options D6-A/B; 42 / 42 route targets; 41,022 triangles. Not accepted; D6 gate open; no detailing |
 | 2026-12-04 | Stage B02 g1 accepted by the director with three corrections; correction pass g2 submitted (section 9.11): wings shortened 2.0 per side to clear the platform parapet (width 137.2 → 133.2), wing roofs as cross gables fused with the nave roof, symmetrical rear parapet (15 mirrored bays) replacing the g1 infill, L-junction eaves and cornice at the aisle/wing corner; 42 / 42 route targets; 41,190 triangles; D6 unchanged, gate open pending D6-B confirmation. Not accepted; no detailing |
 | 2026-12-04 | Director confirmed D6-B (rear stairs stay removed, rear closed, detour accepted; **D6 gate closed**) and the revised D8 width 133.2 (section 9.11). The g2 corrections remain under review; no detailing until D9 permission |
+| 2026-12-04 | Director accepted the g2 correction pass (section 9.11) as the B02 massing baseline and granted D9 permission: detailed architectural construction of the Portal Sanctuary begins (detail pass d1). No materials/PBR stage, export, Studio or merge |
 | 2026-12-03 | Stage B01 Revision 3 submitted (Workstream A, section 8.9): radial placement, merged inlays, layered arcades, unified obelisks, staircase classification, craftsmanship audit clean; triangles 264,609 → 248,937 by chord reductions; about 69,000 over the provisional 180,000 (director decision). Not accepted |
 | 2026-12-03 | Stage B01 Revision 2 submitted after director review (section 8.6): integrated buttresses replace pavilions, 8 stair-head lanterns, well braziers removed, continuous facades and stairs, blind arcades, profiled gold, well mechanism, profiled rings, elongated crystal; continuity audit clean. Not accepted; B02 not started |
 | 2026-12-04 | Stage A Revision 4 submitted (Axis only): platform 110, pedestal 85 × 20 with monumental stairs, buttresses and an energy well; visual-only energy beam restored as a separate VFX object; Axis 180 / crystal 60 / rings 200 kept. Not approved; Stage B not started |
@@ -531,7 +532,7 @@ Repository placement (recorded 2026-12-03, not part of the director's text above
 
 ## 9. Stage B02 — Portal Sanctuary architecture (r1 rejected; Revision 2 conditionally approved as massing; g1 accepted with corrections; g2 submitted)
 
-**Status: r1 rejected by the director on 2026-12-04 (section 9.7). Revision 2 simplified massing (section 9.8) was followed the same day by the director's full-footprint revision directive. The Revision 2 full-footprint massing (section 9.9) received conditional massing approval (D1–D9); the g1 refinement (section 9.10) was accepted with corrections; g2 is submitted (section 9.11, including an L-junction eave fix); not accepted.** PR #108 is not merged. Sections 9.1 to 9.6 record r1.
+**Status: r1 rejected by the director on 2026-12-04 (section 9.7). Revision 2 simplified massing (section 9.8) was followed the same day by the director's full-footprint revision directive. The Revision 2 full-footprint massing (section 9.9) received conditional massing approval (D1–D9); the g1 refinement (section 9.10) was accepted with corrections; g2 (section 9.11) is accepted as the massing baseline and D9 detailing is authorised; detail pass d1 in progress.** PR #108 is not merged. Sections 9.1 to 9.6 record r1.
 
 **Authorization:** director directive "Nexus Parallel Architectural Production" (2026-12-03). It extends the GOV-04 exception to the Portal Sanctuary architecture only, in parallel with completing B01 Revision 3 (Workstream A). The two are separate submissions.
 
@@ -898,7 +899,7 @@ Then permission for detailed construction (D9).
 - r1.
 - The section 9.8 and section 9.9 checkpoints.
 
-### 9.11 Director acceptance of g1, with corrections; correction pass g2 (submitted; not accepted)
+### 9.11 Director acceptance of g1, with corrections; correction pass g2 (accepted; D9 detailing authorised)
 
 **Director (2026-12-04, chat):** g1 (section 9.10) is **accepted**, with three corrections:
 1. The wing edges clip into the wall. Shorten them slightly for clearance, or propose another attractive fix.
@@ -931,3 +932,5 @@ Then permission for detailed construction (D9).
 - Renders and comparison sheets regenerated from g2.
 - Validation and D6 JSON.
 - Correction section appended to the g1 report.
+
+**Director decision (2026-12-04): g2 accepted; D9 granted.** g2 (checkpoint g2) is the accepted B02 massing baseline. Detailed architectural construction is authorised for the Portal Sanctuary only. Still not authorised: Stage C materials/PBR, other districts, export, Studio and merge.
