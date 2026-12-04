@@ -43,9 +43,9 @@
       "id": "CGA-04",
       "title": "Swordsman reference class",
       "status": "review",
-      "detail": "r3 v312 / 8fe2b460 conditionally accepted (2026-12-04) as the working Swordsman ability-system checkpoint (not ability approval or class completion); recovery v308 / 05f17ea0. Ability design proposal EVN-SWD-ABL-001 r1 submitted for director review (no values approved; Studio not edited). r1 v304 conditionally accepted baseline; r2 v308 audio framework.",
+      "detail": "r3 v312 / 8fe2b460 conditionally accepted (2026-12-04) as the working Swordsman ability-system checkpoint; recovery v308 / 05f17ea0. EVN-SWD-ABL-001: r1 design direction accepted for refinement (Director Review r1), not authorized for implementation; r2 submitted for director review (Studio not edited). r1 v304 conditionally accepted baseline; r2 v308 audio framework.",
       "evidence": "PR #114 (r1); PR #117 (r2); PR #119 (r3); design/CGA04_SWORDSMAN_REFERENCE_CLASS.md; design/SWD_ABILITY_DESIGN_SPEC_PROPOSAL.md; local CGA-04 reports",
-      "next": "Director review of the ability design proposal (SWD-D1..D10, SWD-U1..U5, VFX-R1 source of VFX D01-D09, Chapter 1 conflicts C3/C4). Implementation of approved abilities needs a separate authorization. AN-SWD animations; production audio; animation uploads after the revised marker exports.",
+      "next": "Director review of EVN-SWD-ABL-001 r2 (decision matrix §12: SWD-D2 camera, D7 Resolve resets, D8 cooldown persistence, D10 Chapter 1 proposals, D11 Blade Rush collision; SWD-U1/U6/U7). Implementation needs separate authorization; Blade Rush also needs the #86 residual fixed or waived (D-1). AN-SWD animations; production audio; animation uploads after the revised marker exports.",
       "targetDue": "2026-12-10"
     },
     {
