@@ -214,6 +214,15 @@
     },
     {
       "team": "Design & VFX",
+      "id": "CPI-001",
+      "title": "Creative Production Intelligence (animation, VFX, SFX)",
+      "status": "review",
+      "detail": "Proposed initiative submitted for director design review: environment audit, source register, five-skill architecture, quality framework, Creative Production Bible outline, capability matrix and Swordsman opening slash benchmark plan. Not implemented; no assets, skills, installs, Studio or Blender changes.",
+      "evidence": "design/creative-production/CPI-001_PROPOSAL.md",
+      "next": "Director decisions CPI-D1 to CPI-D8; benchmark not started."
+    },
+    {
+      "team": "Design & VFX",
       "id": "BALANCE",
       "title": "Game Balance Studio",
       "status": "planned",
