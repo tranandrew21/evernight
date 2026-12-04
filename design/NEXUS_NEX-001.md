@@ -1180,7 +1180,7 @@ The director's feedback was "the gold should continue down": the arch gold rolls
 - **Triangles:** **2,802**.
 - **Checkpoint:** `NEX001_Nexus_G01_Gate_SubmissionCheckpoint_r3b.blend` (local only).
 
-### 10.2 Revision r3c: banners on both faces (director chat instruction, 2026-12-04; submitted, not accepted)
+### 10.2 Revision r3c: banners on both faces (director chat instruction, 2026-12-04; ACCEPTED by the director 2026-12-04; the G01 baseline is now r3c)
 The director asked that "the gates going into the districts should display banners on both sides". Each tower now carries its banner on both faces, and the gold panel strips also run on both faces. The geometry is otherwise r3b. The rear banners touch the tower gold exactly as the front ones do (by design). **Triangles: 3,170.** The Arrival gate reuse (12.9) uses r3c.
 
 ## 11. Portal District finalization (submitted for director review, 2026-12-04; not accepted)
@@ -1285,7 +1285,7 @@ The director asked that "the gates going into the districts should display banne
 ### 12.2 Stage A objects superseded (hidden, not deleted)
 `NEX_ARR_SanctuaryHall`, `NEX_ARR_ArrivalDais`, `NEX_ARR_ApproachPylons`, `NEX_ARR_EntryArch`, `NEX_CIR_ARR_Approach` (replaced by a proposal copy, 12.3) and lamps `NEX_PROP_Lamp_071`–`080`. The terraces L2/R2, platform, avenue, parapets, cross street and bridges are unchanged.
 
-### 12.3 Ramp head (Stage A defect, proposal copy)
+### 12.3 Ramp head (Stage A defect, proposal copy; fix ACCEPTED by the director 2026-12-04)
 The Arrival approach ramp top (x −28 to −20, y −180) left a **1.6-stud gap** against the platform arc (r 180), the same defect fixed for the Portal (section 11.4). In the proposal copy `NEX_ARRS_PROPOSED_Approach_RampHeadFlush` the two top vertices move onto r 179.97, so the ramp meets the platform flush. The Stage A source is untouched. The copy keeps the original's 8 non-manifold edges and 2 coplanar contacts (inherited, not new).
 
 ### 12.4 Validation (Blender, working model)
@@ -1423,7 +1423,7 @@ Checkpoint `NEX001_Nexus_ArrivalC04_SubmissionCheckpoint_r1.blend`. Renders A01�
 
 **Director decision (2026-12-04): "Accept r3b".** r3b is the NEX-C04 Arrival Sanctuary architecture baseline, as built. This covers the single level with no raised podium, the 24-clear entrance, the three 9-clear rear arches, the crystal tip at h 68.3 and terraces L2/R2 hidden.
 
-Still open, because the acceptance did not address them explicitly:
+**Director decision (2026-12-04): "Accept both".** NEX-G01 r3c is the G01 baseline for the Portal gate and its Arrival reuse (10.2). The ramp-head fix is accepted (12.3): `NEX_ARRS_PROPOSED_Approach_RampHeadFlush` replaces the hidden Stage A approach. The Stage A original is kept and not deleted, and the copy inherits its 8 non-manifold edges. Previously open (now closed):
 - NEX-G01 r3c as the Portal gate baseline (10.2; r3b uses the r3c copy);
 - the ramp-head fix (12.3);
 - the deferrals (the floor star inlay, vegetation, lanterns, lighting and VFX stay deferred).
