@@ -245,7 +245,7 @@ Implementer-reported summary:
 
 **Conditional acceptance follow-ups:** (1) physical MMB lock-on targeting; (2) CHAR-01 appearance on actual R15 at partial armor and equip/unequip, with approved underarmour/fallback assets; (3) two-client disconnect riposte-cleanup retest; (4) independent audit, including server security and zero-offensive-stamina invariants. No P0/P1 accepted and no waived test marked as passed.
 
-## Environment development — NEX-001 Nexus (Stage B01 Revision 2 accepted; Revision 3 and B02 g2 corrections in review)
+## Environment development — NEX-001 Nexus (Stage B01 Revision 2 accepted; Revision 3 and B02 detail pass d1 in review)
 
 **NEX-001 Stage B01: Central Plaza and Aetherian Axis architecture. The director required revision of r1; Revision 2 accepted by the director on 2026-12-03 as the B01 architecture baseline (PR #108, not merged).** Stage A Revision 4 is the director-approved greybox baseline. NEX-D01–D10 are approved. The work is in Blender only, under the director's B01-only GOV-04 exception. It is not exported to Roblox, and Studio is unchanged.
 
@@ -304,7 +304,8 @@ Implementer-reported summary:
   - **Corrections:** wings shortened 2.0 per side so the outer turrets clear the platform parapet (width 137.2 → 133.2; 0 overlaps); wing roofs continue as cross gables fused with the nave roof; rear parapet rebuilt symmetrical (15 mirrored bays) in place of the g1 infill; L-junction eaves and one wrapping cornice at the aisle/wing corner (director request).
   - **Validation (Blender only):** 42 / 42 route targets; mesh clean; mirror-exact; 41,190 triangles. D6 re-run unchanged. **Director confirmed D6-B (D6 gate closed) and the revised width 133.2 (2026-12-04).**
   - **Status:** not accepted; no detailing.
-- **B02 g2 accepted; D9 granted (2026-12-04):** g2 is the massing baseline; detailed architectural construction (detail pass d1) is in progress. No Stage C materials, export or Studio.
+- **B02 g2 accepted; D9 granted (2026-12-04):** g2 is the massing baseline. No Stage C materials, export or Studio.
+- **B02 detail pass d1 submitted (2026-12-04; `design/NEXUS_NEX-001.md` section 9.12):** NEX-C03 architectural detail set on the g2 massing. The wing turrets now stand proud, with the roof stopping at the turret (director feedback). A new coplanar-overlap scan found visible z-fighting, now removed. 42/42 targets; mesh clean; 53,338 triangles. Awaiting director review; not accepted.
 - **Next:** director review of B01 Revision 3; B02 detail pass d1 submission. The Arrival and Class sanctuaries are not authorized. No Stage C, export or Studio work.
 
 ## Current development phase

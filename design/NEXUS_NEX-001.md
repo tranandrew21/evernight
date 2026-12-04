@@ -272,6 +272,7 @@ Still open:
 | 2026-12-04 | Stage B02 g1 accepted by the director with three corrections; correction pass g2 submitted (section 9.11): wings shortened 2.0 per side to clear the platform parapet (width 137.2 → 133.2), wing roofs as cross gables fused with the nave roof, symmetrical rear parapet (15 mirrored bays) replacing the g1 infill, L-junction eaves and cornice at the aisle/wing corner; 42 / 42 route targets; 41,190 triangles; D6 unchanged, gate open pending D6-B confirmation. Not accepted; no detailing |
 | 2026-12-04 | Director confirmed D6-B (rear stairs stay removed, rear closed, detour accepted; **D6 gate closed**) and the revised D8 width 133.2 (section 9.11). The g2 corrections remain under review; no detailing until D9 permission |
 | 2026-12-04 | Director accepted the g2 correction pass (section 9.11) as the B02 massing baseline and granted D9 permission: detailed architectural construction of the Portal Sanctuary begins (detail pass d1). No materials/PBR stage, export, Studio or merge |
+| 2026-12-04 | B02 detail pass d1 submitted (section 9.12): NEX-C03 detail set (gold arch rims and archivolts, lancet tower windows, string courses, rear-window tracery, buttresses, plinth, ridge caps, interior glow strips, floor lines, nosings). Corrections: turret 1.0 proud of the wing end wall with the roof stopping at the turret (director feedback); visible coplanar overlaps removed. 42/42 targets; 53,338 triangles. Not accepted |
 | 2026-12-03 | Stage B01 Revision 3 submitted (Workstream A, section 8.9): radial placement, merged inlays, layered arcades, unified obelisks, staircase classification, craftsmanship audit clean; triangles 264,609 → 248,937 by chord reductions; about 69,000 over the provisional 180,000 (director decision). Not accepted |
 | 2026-12-03 | Stage B01 Revision 2 submitted after director review (section 8.6): integrated buttresses replace pavilions, 8 stair-head lanterns, well braziers removed, continuous facades and stairs, blind arcades, profiled gold, well mechanism, profiled rings, elongated crystal; continuity audit clean. Not accepted; B02 not started |
 | 2026-12-04 | Stage A Revision 4 submitted (Axis only): platform 110, pedestal 85 × 20 with monumental stairs, buttresses and an energy well; visual-only energy beam restored as a separate VFX object; Axis 180 / crystal 60 / rings 200 kept. Not approved; Stage B not started |
@@ -530,7 +531,7 @@ Director accepts latest single-level production concept sheet. Open Gothic entra
 
 Repository placement (recorded 2026-12-03, not part of the director's text above): [`docs/concept-art/NEX-C03_Portal_Sanctuary.png`](../docs/concept-art/NEX-C03_Portal_Sanctuary.png).
 
-## 9. Stage B02 — Portal Sanctuary architecture (r1 rejected; Revision 2 conditionally approved as massing; g1 accepted with corrections; g2 submitted)
+## 9. Stage B02 — Portal Sanctuary architecture (r1 rejected; Revision 2 conditionally approved as massing; g1 accepted with corrections; g2 accepted; detail pass d1 submitted)
 
 **Status: r1 rejected by the director on 2026-12-04 (section 9.7). Revision 2 simplified massing (section 9.8) was followed the same day by the director's full-footprint revision directive. The Revision 2 full-footprint massing (section 9.9) received conditional massing approval (D1–D9); the g1 refinement (section 9.10) was accepted with corrections; g2 (section 9.11) is accepted as the massing baseline and D9 detailing is authorised; detail pass d1 in progress.** PR #108 is not merged. Sections 9.1 to 9.6 record r1.
 
@@ -934,3 +935,61 @@ Then permission for detailed construction (D9).
 - Correction section appended to the g1 report.
 
 **Director decision (2026-12-04): g2 accepted; D9 granted.** g2 (checkpoint g2) is the accepted B02 massing baseline. Detailed architectural construction is authorised for the Portal Sanctuary only. Still not authorised: Stage C materials/PBR, other districts, export, Studio and merge.
+
+### 9.12 Detail pass d1 (NEX-D09 Stage B detailing; submitted, not accepted)
+
+**Scope:** architectural geometry detail on the Portal Sanctuary only, built on the accepted g2 massing. The detail is held in separate objects. The palette is still the provisional D06 visualisation palette. No Stage C materials, PBR, UVs or textures; no export, Studio or merge.
+
+**Massing corrections made during d1:**
+1. **Wing corner turret (director feedback, 2026-12-04):** the roof must not collide with the pillar, and the pillar must not be flush with that side.
+   - The wing end wall is set 1.0 inboard (x 63.6–65.6), so each corner turret stands 1.0 proud.
+   - The cross-gable roof stops at the turret faces; the barge keeps its 0.6 overhang.
+   - Overall width at the turrets is still 133.2 (D8).
+   - The aisle rear turrets had the same flush condition and now also stand 1.0 proud.
+2. **Visible coplanar z-fighting:** a new scan for same-plane, same-facing overlaps found these cases, now removed:
+   - the lean-to inner step against the aisle wall face;
+   - the cornices against the eave fascia;
+   - the wing end-wall/rear-wall corner;
+   - the rear window sill top;
+   - the wing ramp end.
+
+**Detail set (NEX-C03):**
+
+| Element | Detail |
+|---|---|
+| Gold arch rims | On every arched opening and blind arch: aisle arcade, wing windows, wing bridge doors, portal-court doors, chamber blind arches, rear great window. Rims overlap each opening by 0.45 and run down to the sill |
+| Facade archivolt | A gold rim on each of the three stepped orders |
+| Towers | Window heads closed to pointed lancets, with gold window rims; two gold string courses per tower |
+| Rear great window | Stone diamond-lattice tracery |
+| Aisle buttresses | Three per side, with a set-off and weathered heads |
+| Plinth course | Dark plinth course at the exposed wall feet |
+| Roofs | Gold ridge caps on the nave body and front block |
+| Interior | Violet glow strips on the vault shafts that carry no banner; processional gold floor lines; gold dais and step nosings (none on the ramps) |
+
+**Validation (Blender only):**
+- **Routes:** 42 / 42 route targets, step-free where required. GLD–CLS route 168, step-free. No reachable cell beyond the platform edge.
+- **Clearances:** 0 overlaps with the parapet proposal. Fast travel (0, 214) unchanged.
+- **Mesh:** 0 defects; mirror-exact (123 pairs); no tessellation spill.
+- **Coplanar scan:** 0 overlaps involving the detail. The remaining pairs are hidden contacts (bottom faces below ground; faces inside solids).
+- **Stacked-surface scan (whole sanctuary):** no visible stacking from the detail. The only detail hits are contact ties where the g2 tower glass sits in the lancet plates.
+- **Triangles:** 53,338 in total (massing 26,542 + trim 14,668 + detail 12,128), against the provisional district guide of about 100,000.
+
+**Evidence (local, not in this public repository):**
+- Checkpoint d1 (the g2 checkpoint is preserved).
+- 27 renders: the E01–E21 cameras plus six detail close-ups.
+- 11 comparison sheets (concept vs g2 vs d1).
+- Validation, coplanar and stacked-surface JSON.
+- The d1 report.
+
+**Remaining differences from NEX-C03 (a possible d2 batch, not started):**
+- rear-gable piers and blind arcading;
+- buttress pinnacles (blocked by the eave line);
+- gold rake and eave trims on the cross gables and turret crowns;
+- banner emblems and portal-ring studs (better handled in Stage C);
+- the concept's broad central stair (the accepted circulation keeps the step and side ramps).
+
+**Director decisions requested:**
+1. Accept d1, or list corrections.
+2. Accept the turret and wing-roof correction.
+3. Choose between a d2 detail batch and moving toward Stage C when it is authorised.
+
