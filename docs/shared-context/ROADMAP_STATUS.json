@@ -217,9 +217,9 @@
       "id": "GBX-03",
       "title": "Map 1 master world greybox",
       "status": "review",
-      "detail": "Stage A r1 submitted 2026-12-03 for director review: unified Chapter 1 master Blender greybox (ten regions plus scenery ring, terrain-data contract, 12 enterable village structures, MQ03-MQ05 spaces, Whisperwood routes and clearings, static Sanctuary spaces, 55 preserved story markers in a versioned registry). Blender inspection only; no Studio change, Roblox import/export, final art, quest mechanics or Nexus transfer.",
-      "evidence": "design/MAP1_GBX03_STAGE_A.md; design/MAP1_WORLD_SPEC.md; full report, renders and Blender project local",
-      "next": "Director review and decisions (region boundaries, training courtyard layout, marker re-seating, MQ03 placeholders, master file designation). Nexus arrival ID pending. GBX-04 not authorized."
+      "detail": "Director reviewed Stage A r1 2026-12-03 (GBX3-D01-D08: regions provisional, stations preserved, cottage doors for the armoured R15 envelope, marker fixes deferred to GBX-04, lighting inheritance, MQ03 placeholders provisional, E4 via vegetation only, master file designated). Targeted Revision 2 submitted 2026-12-03: ranged training lane re-laid clear of all stations, cottage doors pass the armoured envelope, E4 engagement area +27%, lighting inheritance defined, markers and terrain regression-identical. Blender only; not final Stage A approval.",
+      "evidence": "design/MAP1_GBX03_STAGE_A.md; design/MAP1_WORLD_SPEC.md; PR #113 (stacked on #111, #110); full report, renders and Blender project local",
+      "next": "Director review of r2. Open: domestic doorway module revision for the armoured envelope, side-content lighting availability, vegetation and landmark pass scope. Nexus arrival provisional. GBX-04 not authorized."
     },
     {
       "team": "Design & VFX",

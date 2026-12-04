@@ -1,6 +1,6 @@
 # Map 1 GBX-03 Stage A Revision 1: master world greybox (summary)
 
-**Status:** submitted for director review, 2026-12-03. Not accepted.
+**Status:** r1 reviewed by the director 2026-12-03 (decisions GBX3-D01–D08 in `MAP1_WORLD_SPEC.md` §2a). **Revision 2 submitted for director review** 2026-12-03. Not final Stage A approval.
 **Scope:** the Chapter 1 master Blender greybox authorized by the director's GBX-02 approval (`MAP1_WORLD_SPEC.md`). Blender only.
 **Not done (stop conditions):** no Studio change, no Roblox import or export, no final textures, vegetation assets or lighting, no quest mechanics, no Nexus transfer, no GBX-04.
 
@@ -61,7 +61,7 @@ Per the directive, no enlargement is proposed to meet the historical 2–3 minut
 
 Roblox collision, streaming, camera and performance behaviour is **not** claimed. That belongs to GBX-05.
 
-## Decisions requested
+## Decisions requested in r1 (answered by GBX3-D01–D08)
 
 1. Approve the proposed region boundaries (derived from the generator zones; none existed before).
 2. Training courtyard: the existing station reservations conflict with the R3 ranged-lane props. Recommendation: the stations govern, and the lane is re-laid at GBX-04.
@@ -80,3 +80,34 @@ Roblox collision, streaming, camera and performance behaviour is **not** claimed
 - The water surface height is unverified until GBX-05.
 - Assumptions: the outpost door opening, and Thornwolf territory centred on the clearing.
 - Pending contracts: MQ03 detailed quest contract (Main Development); MQ12 mechanics.
+
+## Revision 2 (2026-12-03)
+
+A targeted Blender-only revision implementing GBX3-D01–D08. The r1 master is preserved unchanged as a checkpoint; the designated master file is the working Map 1 Blender source.
+
+| Decision | r2 result |
+|---|---|
+| D01 regions | Unchanged; provisional |
+| D02 training | The ranged lane is re-laid from the unchanged Ranger station over open ground north of the courtyard, into a natural berm backstop, with targets at the reserved 16 / 28 / 40 distances. It no longer crosses any station: the nearest station is more than 12 studs from the line of fire. Line of sight to every target is clear, and the far target is within the provisional Ranger basic reach. R3 courtyard props that conflicted with the live stations are archived unchanged, not deleted |
+| D03 doors | Cottage openings widened to the inn-door size already used in the project. Every door passes the armoured R15 envelope (EVN-RIG-R15-r1) in a swept check, with camera aperture above the head. The greybox scale rig is corrected from an obsolete proxy to EVN-RIG-R15-r1. **Asset implication:** the approved domestic doorway module is narrower than the armoured envelope and would need a revision before final cottages |
+| D04 markers | No marker moved; the production registry is byte-identical to r1. Planned GBX-04 corrections recorded with reasons |
+| D05 lighting | Default inheritance from the scripted Chapter 1 time progression: main-quest markers hold the most recent scheduled state; village side content and discoveries inherit the player's current state and are flagged as needing an availability decision |
+| D06 MQ03 | Placeholders unchanged; the layout is class-neutral (one assessment and choice point) |
+| D07 E4 | Two placeholder canopy cells removed; the clear engagement area grows by about 27% and now fits the provisional Ranger and Mage basic reach. Terrain, boundary and reservations unchanged |
+| D08 master | Designated; r1 checkpoint preserved |
+
+**Regression:** all 55 marker IDs and positions are unchanged, and the terrain data and generator port are identical to r1. Traversal estimates, stairs, the bedroom wing and collision coverage are unchanged.
+
+**Visual inspection.** The three overlays and representative views were inspected. Defects visible only by eye are recorded in the local defect register:
+- the placeholder canopy reads as a grid and hides forest paths from above;
+- the Great Oak placeholder does not read as a landmark;
+- the widened greybox doors look oversized;
+- the third-person view inside the outpost is tight;
+- canopy transitions at region boundaries are hard-edged;
+- the square's tree placeholder dominates the square.
+
+None of these changes the approved layout.
+
+**Nexus:** `NEX_ARR_Chapter1` stays explicitly provisional. The candidate Nexus spawn and its orientation correction are not approved implementation values. Nexus is unmodified and no transfer is implemented.
+
+**Not claimed:** Roblox collision, streaming, camera or performance behaviour (GBX-05).

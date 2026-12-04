@@ -16,7 +16,7 @@ Coordinates, internal place and asset IDs and local paths are kept out of this p
 |---|---|
 | GBX-01 documentation audit | **Accepted** by the director 2026-12-03 as a completed documentation audit. Not an independent technical validation of the existing Studio world |
 | GBX-02 layout decisions | **Approved** 2026-12-03 (§2). Technical preflight complete: read-only extraction of the existing Studio world data, no live-world change |
-| GBX-03 master world greybox | Stage A Revision 1 **submitted for director review** 2026-12-03 ([summary](MAP1_GBX03_STAGE_A.md)). Blender greybox only. Nexus arrival ID is a placeholder pending director / Nexus Development |
+| GBX-03 master world greybox | Stage A r1 reviewed by the director 2026-12-03 (§2a decisions). Targeted Revision 2 **submitted for director review** 2026-12-03 ([summary](MAP1_GBX03_STAGE_A.md)). Blender greybox only; not final Stage A approval. Nexus arrival stays provisional |
 | GBX-04 gameplay markers / GBX-05 runtime validation | Not authorized |
 
 ## 2. Director decisions (2026-12-03)
@@ -36,6 +36,19 @@ Coordinates, internal place and asset IDs and local paths are kept out of this p
 | U-04 | Nexus transfer | **A.** Departure and arrival contracts are reserved now; the transfer itself is implemented later |
 
 U-01, U-03 and U-04 are resolved **for spatial planning and greybox construction only**. Their detailed gameplay contracts remain outstanding.
+
+## 2a. Director decisions on GBX-03 Stage A r1 (2026-12-03)
+
+| ID | Decision |
+|---|---|
+| GBX3-D01 | Proposed regional boundaries approved **provisionally**; ten logical regions plus the scenery ring kept. Runtime streaming acceptance remains GBX-05 |
+| GBX3-D02 | The six approved training station reservations are preserved (Swordsman, Ranger, Mage active). The ranged training lane is reconfigured in GBX-03 r2 so it does not intersect the Swordsman station, validated for line of sight, basic attack range, player clearance and station separation |
+| GBX3-D03 | Cottage door openings are corrected in the greybox for the full armoured R15 envelope (EVN-RIG-R15-r1) and reasonable camera clearance, without inventing final domestic asset dimensions. Changes affecting approved architecture or future asset revisions are documented |
+| GBX3-D04 | Corrections to the hidden chest and one merchant interaction marker are authorized **for GBX-04**, preserving immutable IDs, original positions, source revision and relocation reasons. The production marker registry is not moved during Stage A |
+| GBX3-D05 | Default lighting-state inheritance is defined for the 18 previously unassigned village markers, derived from the approved scripted time progression; ambiguous markers are flagged, not assigned invented story states |
+| GBX3-D06 | MQ03 Aether assessment placeholder positions **provisionally accepted**; the layout stays compatible with player-selected Swordsman, Ranger and Mage. Final UI, camera and VFX validation outstanding |
+| GBX3-D07 | The optional E4 clearing is improved by adjusting procedural placeholder vegetation only; boundary and quest reservations preserved; no terrain enlargement without further approval |
+| GBX3-D08 | The Map 1 master Blender file is designated the **official working Map 1 Blender source**, with r1 and future revision checkpoints preserved. This does not approve r1 geometry as production-ready |
 
 ## 3. World structure
 
@@ -75,7 +88,7 @@ All other quests keep the R3 quest-world mapping summarized in the GBX-01 audit.
 
 | Field | Chapter 1 side | Nexus side |
 |---|---|---|
-| Marker | `C1_S_NexusDeparture` (stable ID, at the emergency passage) | Arrival marker named by Nexus Development; NEX-001 D06–D10 pending |
+| Marker | `C1_S_NexusDeparture` (stable ID, at the emergency passage) | **Provisional** placeholder `NEX_ARR_Chapter1`. No arrival ID is reserved; the only candidate is a NEX-001 Stage A validation marker in the south district (Stage A unmerged). Neither its position nor the orientation correction it needs is an approved implementation value. Final marker, orientation and transfer contract: director and Nexus Development |
 | Direction | One-way, per character, no normal return (`design/TUTORIAL_AND_SYSTEM.md`) | Receives the displaced player; the attendant notices the unscheduled transfer |
 | Saves | After escape, and after successful Nexus arrival (narrative v1.0) | — |
 | Implementation | **Not implemented.** No teleport, no transfer script | No change to the Nexus project |
