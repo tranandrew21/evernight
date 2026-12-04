@@ -67,6 +67,12 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 ## Pending approval
 
+**AN-LOC audio event marker amendment, export r2 (Animation, 2026-12-03).** Submitted for director review. Pending.
+- `Footstep_L` / `Footstep_R` KeyframeMarkers added to the walk (frames 0 / 30), jog (30 / 9) and sprint (26 / 8) `.rbxmx` files, on the first frame where each sole reaches the ground. Idle has none.
+- Every keyframe time and pose is identical to the accepted r1; markers sit only on keyframes 0…N−1 (one per foot per cycle, none on the loop-closing keyframe); marker `Value` is empty, so there are no audio IDs.
+- EVN-ANIM-EVT-001 Rev 0.1 (`design/EVN-ANIM-EVT-001.md`): event naming convention for locomotion, combat and class animations, coordinated with Main Development.
+- r1 is kept as the recovery set. Not uploaded, no Studio change, approved motion unchanged.
+
 **AN-LOC CGA-04 unarmed locomotion export package (Animation, 2026-12-03).** **Director-accepted 2026-12-03 (CGA-L1)** and delivered to Main Development for CGA-04 integration. Priority: **Core** for all four clips (CGA-L2, director 2026-12-03). Import route: the `.rbxmx` KeyframeSequence files (CGA-L3, director 2026-12-03); the FBX files are kept as a fallback. Upload and publishing still need separate approval.
 - AN-LOC-001A idle, AN-LOC-001B walk, AN-LOC-002 jog (14 studs/s) and AN-LOC-003 sprint (24 studs/s), exported as FBX and as Roblox KeyframeSequence (`.rbxmx`; Loop true; Core priority).
 - Validated on EVN-RIG-R15-r2 with ARM-001 Rev 1.5: skeleton identical to r1; 0 joint-envelope flags; round trip and independent KeyframeSequence rebuild within 4e-6 studs.
