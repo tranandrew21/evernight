@@ -1,6 +1,6 @@
 # CGA-06 E2: merchants, Sell and Buyback (checkpoint record)
 
-**Status:** **E2 checkpoint submitted for director review.** Implementer-reported; not independently verified. Not merged, published or uploaded. No live persistence.
+**Status:** **E2 checkpoint APPROVED by the director (2026-12-04); E3 crafting and salvage authorized.** Implementer-reported; not independently verified. Not merged, published or uploaded. No live persistence.
 **Date:** 2026-12-04. **Author:** Main Development.
 **Authority:** EVN-ECO-001 r1 approved as proposed (D1–D11, director 2026-12-04; `design/CGA06_LOOT_ECONOMY_CRAFTING_PROPOSAL.md` §6, §10 stage E2). E1 checkpoint approved by the director (2026-12-04; `design/CGA06_E1_CHECKPOINT.md`). Values: `docs/game-balance-studio/evernight-balance.json` v0.2.0, `directorAuthorizedDevelopmentBaselines.economy`. No new gameplay values.
 
