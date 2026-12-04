@@ -599,6 +599,10 @@ The director accepted ENV-M0 and approved the standards: cottage budget 30k tris
   - About 43.8k tris; regression all pass; greybox hidden in place.
 - **Next:** director visual review and decisions: large-building budget class, room and dormer counts, sign, allowances, concept adaptations. The HD02 prop is a gap.
 
+## Bellwyn Inn M1 r1 accepted; Hunter Association next (2026-12-04)
+- **Director:** inn r1 accepted as submitted; the refinement pass is cancelled. Architecture, furnishings, seven guest rooms, four dormers, signage, overhangs, concept adaptations and clearances accepted. 45k-tri inn budget approved. HD02 left unresolved. Accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2o).
+- **Next:** the Hunter Association (Association outpost, MQ03). Construction waits for its concept art. 4C paused; no Studio.
+
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.
 

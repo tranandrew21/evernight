@@ -292,6 +292,23 @@ All 55 story marker IDs, 32 construction reservations, correction logs, source c
   - Gap: the HD02 discovery prop is undefined.
 - **Gate:** 4C stays paused; when it resumes, the export takes the new inn collection. No Studio, publishing or merges.
 
+## 2o. Bellwyn Inn acceptance and next building (2026-12-04)
+
+- **Decisions (director):**
+  1. Bellwyn Inn M1 r1 **accepted as submitted**. The proposed visual refinement pass is cancelled.
+  2. Accepted:
+     - the architecture and furnishings;
+     - seven guest rooms and four dormers;
+     - the signage;
+     - the eave and sign overhang allowances;
+     - the concept adaptations (recessed gable entrance at the lane end, chimney on the hearth wall, 45° pitch, player bedroom in the wing);
+     - the reported armoured clearances, including the furniture fronts that pass only in the oriented test.
+  3. **Budget:** 45,000 visual triangles approved for the inn (r1 uses about 43.8k). The 12k per-mesh limit is unchanged.
+  4. The HD02 discovery prop is **left unresolved**.
+  5. The accepted master is saved as a local checkpoint.
+  6. **Next building:** the **Hunter Association** (the Association outpost, MQ03 registration and Aether assessment). Construction waits for its concept art.
+- **Gate:** 4C stays paused. No Studio, publishing or merges.
+
 ## 3. World structure
 
 | Region | Name | Role |

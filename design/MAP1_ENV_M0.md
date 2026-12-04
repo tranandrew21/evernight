@@ -165,7 +165,7 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 
 **Next:** placing C1 in the master and adding the healer NPC to the export data each need a director decision.
 
-## 9. Bellwyn Inn: M1 construction r1 in the master (submitted 2026-12-04)
+## 9. Bellwyn Inn: M1 construction r1 in the master (accepted 2026-12-04)
 
 **Authority:** world spec §2n. Built directly in the master, from the inn concept sheet. A checkpoint of the master was taken first.
 
@@ -199,3 +199,11 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 - the concept adaptations (recessed gable entrance, chimney position, pitch, player bedroom in the wing);
 - worst-case furniture-front clearance.
 - Gap: the HD02 discovery prop is undefined.
+
+**Acceptance (2026-12-04, world spec §2o):**
+- Accepted as submitted. The refinement pass is cancelled.
+- Accepted: architecture, furnishings, room and dormer counts, sign, overhang allowances, concept adaptations and clearances.
+- Inn budget: 45,000 tris.
+- HD02 is left unresolved.
+- The accepted master is checkpointed locally.
+- Next building: the Hunter Association, awaiting concept art.
