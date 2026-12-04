@@ -507,3 +507,11 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
     - composition and silhouette revision only.
   - **Evidence:** renders and the `.blend` stay local.
   - **Status:** Rev 2 resubmitted, pending. Gates register: `design/NEXUS_DESIGN_GATES.md`.
+- **Stage A Revision 3 design review (2026-12-04):**
+  - **Accepted:** Rev 2 conditionally accepted as the architectural and navigation foundation; final Stage A approval withheld.
+  - **Rev 3 scope:**
+    - Axis foundation per NEX-C01 working targets (base about 70 × 12, platform about 100), with the crystal suspended and no pole;
+    - Arrival–Forge bridge to 22° or less;
+    - minimize camera obstructions;
+    - document step-free routes without implying every rear entrance is accessible.
+  - **Status:** Rev 3 submitted, pending.

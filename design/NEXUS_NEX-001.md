@@ -6,7 +6,7 @@
 |---|---|
 | Workstream | Environment and Assets (Blender) |
 | Assignment | NEX-001, director assignment of 2026-12-03 |
-| Current stage | **Stage A Revision 2: Master Greybox. Resubmitted for director review; pending, not approved** |
+| Current stage | **Stage A Revision 3: Master Greybox. Submitted for director review; pending, not approved.** Rev 2 was conditionally accepted as the architectural and navigation foundation |
 | Next stage | Stage B. Needs director approval; not started |
 | Design gates | NEX-D01 to NEX-D05 approved, with narrative elements subject to lore reconciliation. NEX-D06 under review (pending). NEX-D07 to NEX-D10 pending. See [`NEXUS_DESIGN_GATES.md`](NEXUS_DESIGN_GATES.md) |
 | Source | Editable `.blend`, procedural generator, renders and validation data. They stay in the local project folder (`Assets/NEX-001_Nexus/StageA/`), as other asset sources do. Evidence is not copied into this public repository without director approval |
@@ -44,7 +44,22 @@ The director accepted the layout and validation as a working foundation and with
 9. **Arrival rear connection.** Connect the Arrival Sanctuary rear to the outer promenade.
 10. **Evidence stays local.** Full-resolution renders and the Blender source stay in the local project folder, not in this public repository.
 
-Instructions:
+### Stage A Revision 3 design review (2026-12-04)
+
+Rev 2 is **conditionally accepted** as the architectural and navigation foundation. Final Stage A approval is withheld. The narrowly scoped Revision 3 covers:
+
+1. **Axis foundation.** Reconcile the Aetherian Axis with NEX-C01:
+   - a substantial tiered base, about 70 across and 12 tall;
+   - inside a ceremonial platform about 100 across;
+   - a crystal that is visibly suspended, with no support pole;
+   - unchanged: Axis height 180, crystal 60, three rings, outer ring 200.
+   - The NEX-C01 dimensions are proposed working targets.
+2. **Arrival–Forge bridge.** Bring it to the 22° guideline, or designate it not accessible and validate a separate route. Do not claim an accessible loop until it is verified.
+3. **Camera obstructions.** Reduce the 19 boom obstructions where possible at greybox level. Log the rest for Roblox camera validation.
+4. **Step-free paths.** Keep step-free paths from the plaza to every district. Document the reachable routes; do not imply that every rear entrance is accessible.
+5. **Preserve and revalidate.** Keep the map, the districts and all checkpoints. Re-run the tests and submit actual Blender renders.
+
+Instructions (Rev 2):
 - **Keep:** the 800-stud radial map, district allocation, plaza, pathways, Axis and source checkpoints.
 - **Revise:** massing and silhouettes only:
   - a more open plaza and a dominant Axis;
@@ -121,11 +136,26 @@ Instructions:
 | Arrival Sanctuary | Hall pulled forward to r 298, with a 40 × 26 front arch and a 36 × 24 rear opening. Rear court, stairs and ramp reach the belt and promenade. Approach pylons moved clear of the ramp |
 | Density | Fewer, more varied blocks with open rear yards; the footprint is unchanged |
 
+### Revision 3 changes
+
+**NEX-C01 is not in the repository.** The dimensions below follow the targets written in the Rev 3 review and were reconciled against the existing plaza.
+
+| Area | Change |
+|---|---|
+| Ceremonial platform | 100 across (r 50), raised 1 stud (one riser all round, within the 1-stud riser standard). Gold edge, lavender ring at r 44, glyph inlays. Replaces the r1/r2 dais (52 across, 2 tall) |
+| Tiered base | 70 across, 12 tall: three 4-stud tiers at r 35, 28 and 21, top at z 13, with gold copings and violet glyph bands. Four cardinal stairs, one 4-riser flight per tier (riser 1, tread 1.5, 12 wide). The basin, violet well and eight braziers sit on top |
+| Suspended crystal | The energy column (the physical pole) is removed. The crystal runs z 102.2–162.2, **89.2 studs clear above the base**, with nothing touching it. The finial floats above it |
+| Axis invariants | Top z 180; crystal 60; three rings; outer ring now exactly **200** (R 97 + section 3; r2 was 202) |
+| Plaza floor | Inlays reworked around the platform; the plaza is still 200 across. Gathering area excluding the base is about 27,600 sq studs: 551 per player at 50 |
+| Arrival–Forge bridge | The 21° bridge target can't fit across the 54.8-stud chasm, so the slope carries on 7.7 studs onto the lower Arrival platform as a solid, parapeted ramp. Slope **23.7° → 21.0°** |
+| Camera obstructions | Road-mouth obelisks moved off the plaza to r 126. Merchant trade hall moved to x 54, clear of its rear ramp. Arrival hall depth 32 → 28 (centre r 295; spawn moved with it) |
+| Cross-street fixes (found by new samples) | Dormant regional portals moved from the cross-street ends, where the Portal bridges land, to the forecourt sides (x ±54, r 288). Lamps removed from avenue and cross-street crossings. Class shrines moved 6 studs out of the cross street. Arrival pylons moved to r 204, 224 and 244 so their braziers stay off the cross street |
+
 ### Landmarks (greybox stand-ins)
 
 | Landmark | Placement | Specification |
 |---|---|---|
-| Aetherian Axis | Plaza centre | Total height 180; crystal 60 (z 102–162); three rings, the outer 200 in diameter, on independent tilted pivots, each spinning at its own rate (Stage A driver placeholders) |
+| Aetherian Axis | Plaza centre | Total height 180; crystal 60 (z 102–162), suspended with no support (Rev 3); three rings, the outer exactly 200 in diameter, on independent tilted pivots, each spinning at its own rate (Stage A driver placeholders). Rev 3 foundation: ceremonial platform 100 × 1 and three-tier base 70 × 12 with four stairs |
 | Convergence Gate | Portal Sanctuary, r = 318 | Ring portal about 57 studs across, facing the plaza. Rev 2: open forecourt, marked bypass lanes, cathedral screen behind |
 | Founders' Statues | Arrival road mouth, r = 150, 29 studs either side | About 37 tall including the 10-stud plinth, facing the arrival route |
 | Orrery | Class Sanctuary terrace (+24, raised 8) | Armillary rings and a central globe |
@@ -140,49 +170,55 @@ These placements are proposals. Their canonical meaning remains subject to lore 
 - **EXP-02 to EXP-05:** sealed strata gateways at the four promenade diagonals. They have bridge stubs into the void, outside the safety line.
 - **Fast-travel markers:** one internal fast-travel node marker per district square, for travel unlocked later.
 
-## 4. Stage A validation (Blender geometry ray tests, Revision 2)
+## 4. Stage A validation (Blender geometry ray tests, Revision 3)
 
-| Check | Rev 2 result | r1 |
+| Check | Rev 3 | Rev 2 |
 |---|---|---|
-| Walkable path samples | 3,398, including ramps, bridges, forecourt and the Arrival rear route | 2,993 |
-| Overhead clearance on paths | No sample under 7 studs. The lowest is 23.65, inside the Arrival hall | None under 7 (lowest 11.65) |
-| Obstructions on routes | Only the Convergence Gate, which ends the Portal avenue by design. Bypass lanes, forecourt, ramps and bridges all test clear | Same |
-| Third-person camera boom (12 back, 4 up) | 19 samples blocked: 5 at the gate, 6 on the Merchant and Arrival rear ramps (camera behind a hall corner), 8 in the plaza (road-mouth obelisks). **The Arrival hall interior and the gate bypass lanes no longer block** | Blocked in the Arrival hall, at the gate and in the bypass lanes |
-| Doorways | 48, all at least 6 × 10. Arrival hall 40 × 26 front and 36 × 24 rear | 69 |
-| Stairs and ramps | 16 flights (riser 1, tread 1.5, at least 20 wide); 11 ramps at 22° | 15 flights, no ramps |
-| Bridges | 8; slopes 8.3–16.3°, except Arrival–Forge at 23.7° | None |
-| Void-edge protection | 1,065 of 1,065 edge samples (now including bridge edges) blocked by a parapet; 1,065 of 1,065 also covered by an invisible safety volume | 937 / 937 |
-| Sightlines to the Axis crystal | 23 of 30. Clear from the Arrival spawn, every district square, every plaza mouth and the Arrival road. The 7 blocked are promenade points behind districts, screened by entry arches, the gate and the halls | 26 of 30 |
-| Travel time to essential services | Under 30 s jogging for all 15 service points. Longest 25.4 s from the plaza centre; Arrival rear court 23.0 s | 25.4 s |
-| Gathering space | Plaza open area about 29,300 sq studs: 586 per player at 50 players | Same |
-| Height envelope | Foundation −100 to the tallest tower at z 224: 324 structural (accepted); 343 including stalactites. Axis top z 180 | Same |
-| Geometry (greybox) | 600 objects, 488 meshes (283 unique), about 125,300 triangles, 14 shared materials | 543 objects, about 127,500 triangles |
-| R15 scale | Rig height 5.638. The scale render shows the Guild stairs and ramp, the 20-stud avenue, a 6 × 10 door and a 6 × 7 gauge | Same |
+| Walkable path samples | 4,230. New: Axis base stairs and top; the cross streets out to every bridge landing; bridge decks sampled along the actual slope | 3,398 |
+| Overhead clearance on paths | No sample under 7 studs | Same |
+| Obstructions on routes | Only the Convergence Gate footprint (18 avenue samples), which ends the Portal avenue by design. Bypass lanes, forecourt, cross streets, ramps, bridges and the Axis stairs are clear | Gate only (cross streets were not sampled) |
+| Third-person camera boom (12 back, 4 up) | **5 blocked**, all in the Portal avenue directly behind the gate, at r 329–332, x 0 and ±15.5. A camera looking back at the plaza meets the gate ring 8.7–11.4 studs away. This is logged for Roblox camera and transparency validation (see §5) | 19 |
+| Doorways | 48, all at least 6 × 10 | 48 |
+| Stairs and ramps | 17 stair sets (riser 1, tread 1.5), including the Axis base stairs (12 wide); 11 ramps at 22° | 16 / 11 |
+| Bridges | 8, all at 21.0° or less: Arrival–Forge 21.0, Training–Arrival and Merchant–Class 16.3, the rest 8.3 | Arrival–Forge 23.7 |
+| Step-free network | **Verified in geometry:** plaza → every district by inner ramp; complete 8-bridge loop; promenade step-free through the Merchant, Training and Arrival rear exits. Portal, Class, Forge, Party and Guild rear exits are **stairs only**. The Axis base top is stairs only (ceremonial, not a service). Elevators not modelled | Bridge loop broken by Arrival–Forge |
+| Void-edge protection | 1,065 of 1,065 by parapet; 1,065 of 1,065 by safety volume | Same |
+| Sightlines to the Axis crystal | 23 of 30. The same 7 promenade points behind districts are blocked; every plaza, district-square, plaza-mouth, Arrival spawn and Arrival road point is clear | 23 of 30 |
+| Travel time to essential services | All 15 under 30 s jogging; longest 25.8 s (Class shrine moved 6 studs) | 25.4 s |
+| Gathering space | About 27,600 sq studs outside the base: 551 per player at 50. 50 R15 instances re-placed outside the base, with those on the platform at +1 | 586 |
+| Height envelope | Unchanged: 324 structural (accepted), 343 with stalactites; Axis top z 180 | Same |
+| Geometry (greybox) | 584 objects, 472 meshes, about 128,900 triangles, 14 materials | 600 objects, about 125,300 triangles |
+
+"Step-free" and "accessible" mean slope ≤ 22°, risers ≤ 1 and an unobstructed path in Blender ray tests. That is not an accessibility certification. Landings, rest areas and real Roblox `Humanoid` behaviour are not tested.
 
 **These are Blender geometry checks only.** They do not prove Roblox collision, streaming, frame rate or multiplayer performance.
 
 ## 5. Open items for the director
 
-Resolved by the Rev 2 review: total height, landmark placements, the gate terminus, ramps and the Arrival rear exit (§1).
+Resolved in Rev 3: the Arrival–Forge slope; the bridge loop (now verified step-free); camera obstructions from the plaza obelisks, rear-ramp hall corners and cross-street lamps.
 
 Still open:
-1. **Arrival–Forge bridge slope.** It is 23.7°, above the 22° ramp target, because of its 24-stud rise. A step-free alternative exists through the plaza. Options: accept it, or add a landing and switchback in Stage B.
-2. **Rear ramps for the 16- and 24-stud districts.** They do not fit the 36-stud belt. Step-free access is through the plaza ramps and the bridges.
-3. **Elevators.** NEX-D04 lists elevators; they are not modelled.
-4. **Camera occlusion.** The plaza obelisks and hall corners above two rear ramps are single-object occluders. They need checking against the real Roblox camera.
-5. **Ramps to raised landmark terraces** (the Orrery and decorative terraces). These have stairs only.
-6. **NEX-D06 to NEX-D10 are pending.** See [`NEXUS_DESIGN_GATES.md`](NEXUS_DESIGN_GATES.md). D06's "console-ready" target conflicts with the PC-first Alpha.
+1. **Camera behind the Convergence Gate.** The 5 boom samples behind the gate need validation against the real Roblox camera (occlusion zoom or transparency). Options for later stages:
+   - make the gate ring non-occluding for the camera;
+   - push the gate to r ≥ 330 so the strip behind it is shorter than the boom.
+2. **Rear entrances that are stairs only:** Portal, Class, Forge, Party and Guild (rises of 16 and 24; a 22° run doesn't fit the 36-stud belt). Step-free alternatives:
+   - promenade ↔ Merchant, Training or Arrival rear ramps ↔ bridges, or
+   - the plaza ramps.
+3. **Elevators** listed in NEX-D04 are not modelled.
+4. **Axis base top** is stairs only (ceremonial). Decide whether it needs a ramp.
+5. **NEX-C01 source.** It is not in the repository; the Rev 3 targets are taken from the director's review text.
+6. **NEX-D06 to NEX-D10 are pending.** See [`NEXUS_DESIGN_GATES.md`](NEXUS_DESIGN_GATES.md).
 
 ## 6. Preliminary optimization concerns (for Stage B and integration)
 
 - **Object scale.** Greybox objects carry no non-uniform scale; dimensions are in the geometry. Remnants and parts are single meshes per element.
 - **N-gons and parts.**
-  - About 747 n-gons remain (695 in r1), mostly sector caps.
+  - About 765 n-gons remain (695 in r1), mostly sector caps.
   - Final modular meshes must be triangulated and split for Roblox, which has a MeshPart limit of 20,000 triangles each.
 - **Unique materials.** 14 now. Stage B should keep a small shared material library (NEX-D06) with trim sheets.
 - **Lights.** Lantern windows and lamps are emissive. The greybox uses 13 lights. Roblox needs a light budget per area (asset standards: about 8–12 shadow-free local lights within a 60-stud radius).
 - **Distant silhouettes.** The 30 remnants and the rim towers are candidates for low-detail meshes and StreamingEnabled tuning.
-- **Axis rings.** The animated rings (about 11,400 triangles in the Axis) should become lightweight rotating meshes in Roblox.
+- **Axis rings.** The animated rings (about 11,400 triangles in the Axis; Rev 3 base and platform add about 3,000) should become lightweight rotating meshes in Roblox.
 - **Chasm energy falls.** 250-stud emissive planes. They become particle or beam effects in Stage B or VFX.
 - **Kill plane.** Marked at z −300 for integration (Roblox `FallenPartsDestroyHeight`).
 
@@ -192,3 +228,4 @@ Still open:
 |---|---|
 | 2026-12-03 | Stage A master greybox submitted for director review (this record). Not approved; Stage B not started |
 | 2026-12-03 | Stage A Revision 2 resubmitted after director review: composition and silhouettes revised, ramps, bridges, Portal forecourt and Arrival rear connection added, revalidated. Design gate register added. Not approved; Stage B not started |
+| 2026-12-04 | Stage A Revision 3 submitted. Rev 2 conditionally accepted as the foundation. Axis foundation reconciled with NEX-C01 targets (platform 100, tiered base 70 × 12, column removed, outer ring exactly 200); Arrival–Forge bridge 21.0°; camera-boom blocks 19 → 5; step-free network verified. Not approved; Stage B not started |

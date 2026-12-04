@@ -132,38 +132,30 @@ Implementer-reported summary:
 
 **Conditional acceptance follow-ups:** (1) physical MMB lock-on targeting; (2) CHAR-01 appearance on actual R15 at partial armor and equip/unequip, with approved underarmour/fallback assets; (3) two-client disconnect riposte-cleanup retest; (4) independent audit, including server security and zero-offensive-stamina invariants. No P0/P1 accepted and no waived test marked as passed.
 
-## Environment development — NEX-001 Nexus (Stage A Revision 2 pending)
+## Environment development — NEX-001 Nexus (Stage A Revision 3 pending)
 
-**NEX-001 Stage A Revision 2: Nexus Master Greybox. Resubmitted for director review; pending, not approved.** The Environment and Assets workstream built it in Blender under the director assignment of 2026-12-03, a scoped exception to GOV-04. The director accepted r1 as a working foundation and asked for composition changes (Rev 2). It is not exported to Roblox, and Studio is unchanged.
+**NEX-001 Stage A Revision 3: Nexus Master Greybox. Submitted for director review; pending, not approved.** Revision 2 was conditionally accepted as the architectural and navigation foundation (design review, 2026-12-04). The workstream works in Blender under the director assignment of 2026-12-03, a scoped exception to GOV-04. It is not exported to Roblox, and Studio is unchanged.
 
 - **Records:**
   - [`design/NEXUS_NEX-001.md`](../../design/NEXUS_NEX-001.md);
   - the design gates in [`design/NEXUS_DESIGN_GATES.md`](../../design/NEXUS_DESIGN_GATES.md).
-- **Layout (unchanged):**
-  - 800-stud radial city; Central Plaza (200) at the origin;
-  - north = Blender +Y (Roblox −Z);
-  - eight districts at +8 to +24 and −8;
-  - 36 / 20 / 24-stud circulation; 180-stud Aetherian Axis.
-- **Rev 2 changes:**
-  - **Plaza and Axis:** an open plaza with arcades and obelisks; a stronger Axis.
-  - **Massing:** monumental entry arches; varied Gothic silhouettes with a height gradient; Aetherian and hunter quarters separated.
-  - **Circulation:** 7 terraces; 8 chasm bridges; 11 accessible ramps at 22°.
-  - **Portal Sanctuary:** open forecourt, marked bypass lanes and a cathedral screen.
-  - **Arrival Sanctuary:** a large front arch, and a rear connection to the promenade.
-- **Director decisions (Rev 2 review):**
-  - 324 structural height accepted;
-  - landmark placements retained: the Founders' Statues, the Orrery, the Lower Seal, and the Convergence Gate as the terminus.
+- **Unchanged:**
+  - 800-stud radial city; Central Plaza (200) at the origin; north = Blender +Y (Roblox −Z);
+  - eight districts at +8 to +24 and −8; 36 / 20 / 24-stud circulation;
+  - Rev 2 massing, bridges, ramps, Portal forecourt and Arrival rear link.
+- **Rev 3:**
+  - **Axis foundation** (NEX-C01 working targets): ceremonial platform 100 × 1, three-tier base 70 × 12 with four stairs.
+  - **Axis:** support column removed, so the crystal floats 89 studs above the base. Axis 180, crystal 60, three rings, outer ring exactly 200.
+  - **Arrival–Forge bridge:** 23.7° → 21.0°.
+  - **Camera:** boom blocks 19 → 5, all behind the Convergence Gate; logged for Roblox camera validation.
+  - **Cross streets:** cleared to every bridge landing.
 - **Validation (Blender only):**
-  - every service under 30 s jogging (at most 25.4 s);
-  - 1,065 of 1,065 void edges protected;
-  - no route overhead under 7;
-  - doorways at least 6 × 10; stair risers 1 stud.
-- **Design gates:** NEX-D01–D05 approved (narrative subject to lore reconciliation); NEX-D06–D10 pending.
-- **Open items:**
-  - Arrival–Forge bridge slope 23.7°;
-  - no rear ramps for the 16- and 24-stud districts;
-  - elevators (D04) not modelled.
-- **Next:** Stage B needs director approval. ARC individual production is on hold (ENV-09).
+  - step-free from the plaza to every district, and a complete step-free bridge loop;
+  - promenade step-free through the Merchant, Training and Arrival rear exits (the other five rear exits are stairs only);
+  - every service under 30 s jogging (at most 25.8 s);
+  - 1,065 of 1,065 void edges protected; no route overhead under 7.
+- **Design gates:** NEX-D01–D05 approved (narrative subject to lore reconciliation); NEX-D06–D10 pending. The NEX-C01 source is not in the repository.
+- **Next:** director review of Revision 3. Stage B needs director approval. ARC individual production is on hold (ENV-09).
 
 ## Current development phase
 

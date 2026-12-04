@@ -115,6 +115,13 @@ Stage A Rev 2 implementation:
 
 **Gap:** the board lists elevators, which the greybox does not model. Treat them as an open Stage B or integration item.
 
+**Stage A Rev 3 step-free network** (geometry check, not an accessibility certification):
+- plaza → every district by the inner ramps;
+- all 8 bridges at 21° or less, forming a complete step-free loop;
+- the promenade reached step-free through the Merchant, Training and Arrival rear exits.
+
+The Portal, Class, Forge, Party and Guild rear exits are **stairs only**.
+
 ## NEX-D05: Axis & Storytelling (APPROVED; narrative subject to lore reconciliation)
 
 **Axis specification (v1.0):**
@@ -131,6 +138,14 @@ Stage A Rev 2 implementation:
 **Board narrative and expansion hooks** are recorded as headings only; their canonical meaning awaits lore reconciliation:
 - Aetherian remnants, dormant systems, a lost civilization's legacy, a living sanctuary;
 - Lower Nexus, further strata gateways, research facilities, raid and world-boss access, a later story chapter.
+
+**Axis foundation (Stage A Rev 3, against the NEX-C01 working targets):**
+- ceremonial platform 100 across, raised 1;
+- three-tier base 70 across and 12 tall, with four stairs;
+- crystal suspended 89 studs above the base, with no support column;
+- unchanged: height 180, crystal 60, three rings, outer ring 200.
+
+The NEX-C01 source is not in the repository, and its dimensions are proposed working targets, not an approved gate.
 
 **Director-confirmed placements (Stage A Rev 2):**
 - the Founders' Statues at the Arrival road mouth;
@@ -178,4 +193,5 @@ No content has been supplied.
 
 | Date | Change |
 |---|---|
+| 2026-12-04 | Stage A Rev 3 notes added under D04 (step-free network) and D05 (Axis foundation). Gate statuses unchanged |
 | 2026-12-03 | Created on the NEX-001 review branch (Stage A Revision 2). Records D01–D05 as approved and D06–D10 as pending. Not merged |
