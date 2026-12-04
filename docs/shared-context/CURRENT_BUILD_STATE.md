@@ -132,30 +132,29 @@ Implementer-reported summary:
 
 **Conditional acceptance follow-ups:** (1) physical MMB lock-on targeting; (2) CHAR-01 appearance on actual R15 at partial armor and equip/unequip, with approved underarmour/fallback assets; (3) two-client disconnect riposte-cleanup retest; (4) independent audit, including server security and zero-offensive-stamina invariants. No P0/P1 accepted and no waived test marked as passed.
 
-## Environment development — NEX-001 Nexus (Stage A Revision 3 pending)
+## Environment development — NEX-001 Nexus (Stage A Revision 4 pending)
 
-**NEX-001 Stage A Revision 3: Nexus Master Greybox. Submitted for director review; pending, not approved.** Revision 2 was conditionally accepted as the architectural and navigation foundation (design review, 2026-12-04). The workstream works in Blender under the director assignment of 2026-12-03, a scoped exception to GOV-04. It is not exported to Roblox, and Studio is unchanged.
+**NEX-001 Stage A Revision 4: Nexus Master Greybox, Axis proportion correction. Submitted for director review; pending, not approved.** Revision 2 is conditionally accepted as the architectural and navigation foundation. The Rev 3 Axis pedestal was judged undersized, and the energy beam was restored. The workstream works in Blender under the director assignment of 2026-12-03, a scoped exception to GOV-04. It is not exported to Roblox, and Studio is unchanged.
 
 - **Records:**
   - [`design/NEXUS_NEX-001.md`](../../design/NEXUS_NEX-001.md);
   - the design gates in [`design/NEXUS_DESIGN_GATES.md`](../../design/NEXUS_DESIGN_GATES.md).
 - **Unchanged:**
-  - 800-stud radial city; Central Plaza (200) at the origin; north = Blender +Y (Roblox −Z);
-  - eight districts at +8 to +24 and −8; 36 / 20 / 24-stud circulation;
-  - Rev 2 massing, bridges, ramps, Portal forecourt and Arrival rear link.
-- **Rev 3:**
-  - **Axis foundation** (NEX-C01 working targets): ceremonial platform 100 × 1, three-tier base 70 × 12 with four stairs.
-  - **Axis:** support column removed, so the crystal floats 89 studs above the base. Axis 180, crystal 60, three rings, outer ring exactly 200.
-  - **Arrival–Forge bridge:** 23.7° → 21.0°.
-  - **Camera:** boom blocks 19 → 5, all behind the Convergence Gate; logged for Roblox camera validation.
-  - **Cross streets:** cleared to every bridge landing.
+  - 800-stud radial city; plaza 200 at the origin; districts and circulation;
+  - Rev 2 massing, bridges and ramps; the Rev 3 21° Arrival–Forge bridge and cross-street fixes.
+- **Rev 4 (Axis only, proposed proportions):**
+  - **Platform and pedestal:** ceremonial platform 110; pedestal 85 × 20 with four tiers, four 16-wide monumental stairs, diagonal buttresses and an energy well.
+  - **Beam:** violet energy beam restored as a separate visual-only VFX object, excluded from collision and navigation.
+  - **Crystal:** still suspended, with no support.
+  - **Invariants:** Axis 180, crystal 60, outer ring 200.
 - **Validation (Blender only):**
-  - step-free from the plaza to every district, and a complete step-free bridge loop;
-  - promenade step-free through the Merchant, Training and Arrival rear exits (the other five rear exits are stairs only);
-  - every service under 30 s jogging (at most 25.8 s);
-  - 1,065 of 1,065 void edges protected; no route overhead under 7.
+  - 360° circulation around the foundation is clear; the pedestal stairs are clear;
+  - 31 of 38 Axis sightlines clear (every point around the pedestal);
+  - 502 sq studs per player at 50;
+  - step-free network unchanged; 1,065 of 1,065 void edges protected; every service under 30 s.
+- **Camera:** 49 boom-probe blocks: 5 behind the Gate, and 44 next to the 20-stud pedestal (descending its stairs, or within 12 studs facing away). All are logged for Roblox camera validation.
 - **Design gates:** NEX-D01–D05 approved (narrative subject to lore reconciliation); NEX-D06–D10 pending. The NEX-C01 source is not in the repository.
-- **Next:** director review of Revision 3. Stage B needs director approval. ARC individual production is on hold (ENV-09).
+- **Next:** director review of Revision 4. Stage B needs director approval.
 
 ## Current development phase
 

@@ -515,3 +515,8 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
     - minimize camera obstructions;
     - document step-free routes without implying every rear entrance is accessible.
   - **Status:** Rev 3 submitted, pending.
+- **Stage A Revision 4 director feedback (2026-12-04):**
+  - **Feedback:** the Rev 3 pedestal was undersized. The intended requirement was no physical support pole, not removal of the visible energy beam.
+  - **Rev 4 (Axis only):** proposed platform about 110, pedestal about 85 × 20 with monumental tiers, stairs and an energy well; visual-only beam restored as a separate VFX element.
+  - **Unchanged:** Axis 180, crystal 60, rings 200.
+  - **Status:** proportions proposed, not final; Rev 4 submitted, pending.

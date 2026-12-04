@@ -139,11 +139,14 @@ The Portal, Class, Forge, Party and Guild rear exits are **stairs only**.
 - Aetherian remnants, dormant systems, a lost civilization's legacy, a living sanctuary;
 - Lower Nexus, further strata gateways, research facilities, raid and world-boss access, a later story chapter.
 
-**Axis foundation (Stage A Rev 3, against the NEX-C01 working targets):**
-- ceremonial platform 100 across, raised 1;
-- three-tier base 70 across and 12 tall, with four stairs;
-- crystal suspended 89 studs above the base, with no support column;
+**Axis foundation (Stage A Rev 4 proposal, superseding Rev 3):**
+- ceremonial platform 110 across;
+- four-tier pedestal 85 across and 20 tall, with four 16-wide stairs and an energy well;
+- crystal suspended with no support;
+- visible violet energy beam as a separate, non-structural VFX object;
 - unchanged: height 180, crystal 60, three rings, outer ring 200.
+
+The proportions are proposed for director review, not approved.
 
 The NEX-C01 source is not in the repository, and its dimensions are proposed working targets, not an approved gate.
 
@@ -193,5 +196,6 @@ No content has been supplied.
 
 | Date | Change |
 |---|---|
+| 2026-12-04 | D05 Axis note updated for Stage A Rev 4 (proposal). Gate statuses unchanged |
 | 2026-12-04 | Stage A Rev 3 notes added under D04 (step-free network) and D05 (Axis foundation). Gate statuses unchanged |
 | 2026-12-03 | Created on the NEX-001 review branch (Stage A Revision 2). Records D01–D05 as approved and D06–D10 as pending. Not merged |

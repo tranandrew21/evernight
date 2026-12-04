@@ -199,9 +199,9 @@
       "id": "NEX-001",
       "title": "Nexus master environment",
       "status": "review",
-      "detail": "Stage A Revision 3 master greybox (Blender only): Rev 2 layout and massing conditionally accepted as foundation; Axis foundation reconciled to NEX-C01 targets (100 platform, 70 x 12 tiered base, suspended crystal); all bridges at 21 degrees or less with a verified step-free loop; camera-boom blocks 19 to 5. Scoped GOV-04 exception; ARC hold (ENV-09).",
+      "detail": "Stage A Revision 4 master greybox (Blender only): Rev 2 layout conditionally accepted as foundation; Axis pedestal enlarged to proposed 110 platform / 85 x 20 pedestal with monumental stairs and energy well; visual-only energy beam restored; bridges at 21 degrees or less; step-free network verified. Scoped GOV-04 exception; ARC hold (ENV-09).",
       "evidence": "design/NEXUS_NEX-001.md; design/NEXUS_DESIGN_GATES.md; review PR",
-      "next": "Director review of Stage A Revision 3; NEX-D06 to D10 pending. Stage B needs approval."
+      "next": "Director review of Stage A Revision 4 (Axis proportions); NEX-D06 to D10 pending. Stage B needs approval."
     },
     {
       "team": "Design & VFX",
