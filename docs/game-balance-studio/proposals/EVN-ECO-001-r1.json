@@ -1,0 +1,1213 @@
+{
+  "$schema_note": "PROPOSAL ONLY. Not part of the canonical dataset (evernight-balance.json) and not approved for implementation. Every number here is tagged [P] (proposed by Main Development for director review) unless it cites an existing source. Specification: design/CGA06_LOOT_ECONOMY_CRAFTING_PROPOSAL.md (EVN-ECO-001 r1).",
+  "proposal": "EVN-ECO-001-r1",
+  "status": "APPROVED as proposed by the director (D1-D11, 2026-12-04, PR #130); values moved to evernight-balance.json directorAuthorizedDevelopmentBaselines.economy (v0.2.0). This file is the historical proposal record.",
+  "date": "2026-12-04",
+  "fillsPendingDatasets": [
+    "Loot Tables",
+    "Economy",
+    "Armor Balancing (equipment stat budget only)"
+  ],
+  "existingInputsUsed": {
+    "rarities": "evernight-balance.json rarities (draft power multipliers 1 / 1.15 / 1.35 / 1.65 / 2 / 3); six-tier naming director-approved 2026-12-02",
+    "formula": "evernight-balance.json formula (proposed): defense constant K = 100",
+    "weapons": "evernight-balance.json weapons (draft): WPN-001 Longsword base 20 (not used by the build's item stats)",
+    "implementedDevelopmentValues": "Config.DamageFor 12 + 1.5/level, Config.MaxHealthFor 100 + 12/level, XPToNext floor(80 * level^1.55), max level 30 (implemented, not approved)",
+    "enemies": "Config.Enemies Thornwolf L2 70 HP 35 XP, Mossling L3 140 HP 60 XP (implemented development values)",
+    "quest": "Config.Quests.FirstSteps 250 XP / 50 gold (implemented)",
+    "mana": "directorAuthorizedDevelopmentBaselines.mana potionFixture 25 % / 45 s (director-authorized)",
+    "goldCap": "ItemConfig.Gold.Max 1e9; inventory Capacity 40 / MaxCapacity 200 (implemented)"
+  },
+  "itemLevelBands": [
+    {
+      "band": "B1",
+      "levels": "1-5",
+      "itemLevel": 1
+    },
+    {
+      "band": "B2",
+      "levels": "6-10",
+      "itemLevel": 6
+    },
+    {
+      "band": "B3",
+      "levels": "11-15",
+      "itemLevel": 11
+    },
+    {
+      "band": "B4",
+      "levels": "16-20",
+      "itemLevel": 16
+    },
+    {
+      "band": "B5",
+      "levels": "21-25",
+      "itemLevel": 21
+    },
+    {
+      "band": "B6",
+      "levels": "26-30",
+      "itemLevel": 26
+    }
+  ],
+  "statBudget": {
+    "weaponAttackDamage": "round(0.35 * Config.DamageFor(iL) * rarityPowerMultiplier)",
+    "armourSetDefense": "round((5 + 1.2 * iL) * rarityPowerMultiplier); split Chest 40 % / Legs 35 % / Helmet 25 % (rounded, remainder to Chest)",
+    "chestMaxHealthRarePlus": "round(0.04 * Config.MaxHealthFor(iL) * rarityPowerMultiplier), Rare and above only",
+    "rarityPowerMultiplier": "dataset rarities (draft): {\"Common\": 1, \"Uncommon\": 1.15, \"Rare\": 1.35, \"Epic\": 1.65, \"Legendary\": 2, \"Transcendent\": 3}"
+  },
+  "weaponAttackDamageTable": {
+    "1": {
+      "Common": 4,
+      "Uncommon": 5,
+      "Rare": 6,
+      "Epic": 7,
+      "Legendary": 8,
+      "Transcendent": 13
+    },
+    "6": {
+      "Common": 7,
+      "Uncommon": 8,
+      "Rare": 9,
+      "Epic": 11,
+      "Legendary": 14,
+      "Transcendent": 20
+    },
+    "11": {
+      "Common": 9,
+      "Uncommon": 11,
+      "Rare": 13,
+      "Epic": 16,
+      "Legendary": 19,
+      "Transcendent": 28
+    },
+    "16": {
+      "Common": 12,
+      "Uncommon": 14,
+      "Rare": 16,
+      "Epic": 20,
+      "Legendary": 24,
+      "Transcendent": 36
+    },
+    "21": {
+      "Common": 15,
+      "Uncommon": 17,
+      "Rare": 20,
+      "Epic": 24,
+      "Legendary": 29,
+      "Transcendent": 44
+    },
+    "26": {
+      "Common": 17,
+      "Uncommon": 20,
+      "Rare": 23,
+      "Epic": 29,
+      "Legendary": 35,
+      "Transcendent": 52
+    }
+  },
+  "armourDefenseTable": {
+    "1": {
+      "Common": {
+        "set": 6,
+        "Helmet": 2,
+        "Chest": 2,
+        "Legs": 2,
+        "ChestMaxHealth": 0
+      },
+      "Uncommon": {
+        "set": 7,
+        "Helmet": 2,
+        "Chest": 3,
+        "Legs": 2,
+        "ChestMaxHealth": 0
+      },
+      "Rare": {
+        "set": 8,
+        "Helmet": 2,
+        "Chest": 3,
+        "Legs": 3,
+        "ChestMaxHealth": 5
+      },
+      "Epic": {
+        "set": 10,
+        "Helmet": 3,
+        "Chest": 3,
+        "Legs": 4,
+        "ChestMaxHealth": 7
+      },
+      "Legendary": {
+        "set": 12,
+        "Helmet": 3,
+        "Chest": 5,
+        "Legs": 4,
+        "ChestMaxHealth": 8
+      },
+      "Transcendent": {
+        "set": 19,
+        "Helmet": 5,
+        "Chest": 7,
+        "Legs": 7,
+        "ChestMaxHealth": 12
+      }
+    },
+    "6": {
+      "Common": {
+        "set": 12,
+        "Helmet": 3,
+        "Chest": 5,
+        "Legs": 4,
+        "ChestMaxHealth": 0
+      },
+      "Uncommon": {
+        "set": 14,
+        "Helmet": 4,
+        "Chest": 5,
+        "Legs": 5,
+        "ChestMaxHealth": 0
+      },
+      "Rare": {
+        "set": 16,
+        "Helmet": 4,
+        "Chest": 6,
+        "Legs": 6,
+        "ChestMaxHealth": 9
+      },
+      "Epic": {
+        "set": 20,
+        "Helmet": 5,
+        "Chest": 8,
+        "Legs": 7,
+        "ChestMaxHealth": 11
+      },
+      "Legendary": {
+        "set": 24,
+        "Helmet": 6,
+        "Chest": 10,
+        "Legs": 8,
+        "ChestMaxHealth": 13
+      },
+      "Transcendent": {
+        "set": 37,
+        "Helmet": 9,
+        "Chest": 15,
+        "Legs": 13,
+        "ChestMaxHealth": 19
+      }
+    },
+    "11": {
+      "Common": {
+        "set": 18,
+        "Helmet": 5,
+        "Chest": 7,
+        "Legs": 6,
+        "ChestMaxHealth": 0
+      },
+      "Uncommon": {
+        "set": 21,
+        "Helmet": 5,
+        "Chest": 9,
+        "Legs": 7,
+        "ChestMaxHealth": 0
+      },
+      "Rare": {
+        "set": 25,
+        "Helmet": 6,
+        "Chest": 10,
+        "Legs": 9,
+        "ChestMaxHealth": 12
+      },
+      "Epic": {
+        "set": 30,
+        "Helmet": 8,
+        "Chest": 11,
+        "Legs": 11,
+        "ChestMaxHealth": 15
+      },
+      "Legendary": {
+        "set": 36,
+        "Helmet": 9,
+        "Chest": 14,
+        "Legs": 13,
+        "ChestMaxHealth": 18
+      },
+      "Transcendent": {
+        "set": 55,
+        "Helmet": 14,
+        "Chest": 22,
+        "Legs": 19,
+        "ChestMaxHealth": 26
+      }
+    },
+    "16": {
+      "Common": {
+        "set": 24,
+        "Helmet": 6,
+        "Chest": 10,
+        "Legs": 8,
+        "ChestMaxHealth": 0
+      },
+      "Uncommon": {
+        "set": 28,
+        "Helmet": 7,
+        "Chest": 11,
+        "Legs": 10,
+        "ChestMaxHealth": 0
+      },
+      "Rare": {
+        "set": 33,
+        "Helmet": 8,
+        "Chest": 13,
+        "Legs": 12,
+        "ChestMaxHealth": 15
+      },
+      "Epic": {
+        "set": 40,
+        "Helmet": 10,
+        "Chest": 16,
+        "Legs": 14,
+        "ChestMaxHealth": 18
+      },
+      "Legendary": {
+        "set": 48,
+        "Helmet": 12,
+        "Chest": 19,
+        "Legs": 17,
+        "ChestMaxHealth": 22
+      },
+      "Transcendent": {
+        "set": 73,
+        "Helmet": 18,
+        "Chest": 29,
+        "Legs": 26,
+        "ChestMaxHealth": 34
+      }
+    },
+    "21": {
+      "Common": {
+        "set": 30,
+        "Helmet": 8,
+        "Chest": 11,
+        "Legs": 11,
+        "ChestMaxHealth": 0
+      },
+      "Uncommon": {
+        "set": 35,
+        "Helmet": 9,
+        "Chest": 14,
+        "Legs": 12,
+        "ChestMaxHealth": 0
+      },
+      "Rare": {
+        "set": 41,
+        "Helmet": 10,
+        "Chest": 17,
+        "Legs": 14,
+        "ChestMaxHealth": 18
+      },
+      "Epic": {
+        "set": 50,
+        "Helmet": 13,
+        "Chest": 19,
+        "Legs": 18,
+        "ChestMaxHealth": 22
+      },
+      "Legendary": {
+        "set": 60,
+        "Helmet": 15,
+        "Chest": 24,
+        "Legs": 21,
+        "ChestMaxHealth": 27
+      },
+      "Transcendent": {
+        "set": 91,
+        "Helmet": 23,
+        "Chest": 36,
+        "Legs": 32,
+        "ChestMaxHealth": 41
+      }
+    },
+    "26": {
+      "Common": {
+        "set": 36,
+        "Helmet": 9,
+        "Chest": 14,
+        "Legs": 13,
+        "ChestMaxHealth": 0
+      },
+      "Uncommon": {
+        "set": 42,
+        "Helmet": 11,
+        "Chest": 16,
+        "Legs": 15,
+        "ChestMaxHealth": 0
+      },
+      "Rare": {
+        "set": 49,
+        "Helmet": 12,
+        "Chest": 20,
+        "Legs": 17,
+        "ChestMaxHealth": 22
+      },
+      "Epic": {
+        "set": 60,
+        "Helmet": 15,
+        "Chest": 24,
+        "Legs": 21,
+        "ChestMaxHealth": 26
+      },
+      "Legendary": {
+        "set": 72,
+        "Helmet": 18,
+        "Chest": 29,
+        "Legs": 25,
+        "ChestMaxHealth": 32
+      },
+      "Transcendent": {
+        "set": 109,
+        "Helmet": 27,
+        "Chest": 44,
+        "Legs": 38,
+        "ChestMaxHealth": 48
+      }
+    }
+  },
+  "defenseMitigationAtSetValue": {
+    "formula": "defense / (K + defense), K = 100 (dataset formula draft)",
+    "samples": {
+      "iL1 Common": 0.057,
+      "iL1 Rare": 0.074,
+      "iL1 Legendary": 0.107,
+      "iL11 Common": 0.153,
+      "iL11 Rare": 0.2,
+      "iL11 Legendary": 0.265,
+      "iL26 Common": 0.265,
+      "iL26 Rare": 0.329,
+      "iL26 Legendary": 0.419
+    }
+  },
+  "itemValue": {
+    "formula": "round(categoryBase * (1 + 0.2 * (iL - 1)) * rarityValueMultiplier)",
+    "categoryBase": {
+      "Weapon": 60,
+      "Chest": 48,
+      "Legs": 42,
+      "Helmet": 36,
+      "Accessory": 54
+    },
+    "rarityValueMultiplier": {
+      "Common": 1,
+      "Uncommon": 2.5,
+      "Rare": 6,
+      "Epic": 15,
+      "Legendary": 40,
+      "Transcendent": null
+    },
+    "merchantBuyPrice": "itemValue (merchants stock Common equipment only)",
+    "merchantSellPrice": "max(1, floor(0.20 * itemValue))",
+    "buyback": "last 10 items sold this session, at the sell price"
+  },
+  "itemValueTable": {
+    "1": {
+      "Common": {
+        "Weapon": 60,
+        "Chest": 48,
+        "Legs": 42,
+        "Helmet": 36,
+        "Accessory": 54
+      },
+      "Uncommon": {
+        "Weapon": 150,
+        "Chest": 120,
+        "Legs": 105,
+        "Helmet": 90,
+        "Accessory": 135
+      },
+      "Rare": {
+        "Weapon": 360,
+        "Chest": 288,
+        "Legs": 252,
+        "Helmet": 216,
+        "Accessory": 324
+      },
+      "Epic": {
+        "Weapon": 900,
+        "Chest": 720,
+        "Legs": 630,
+        "Helmet": 540,
+        "Accessory": 810
+      },
+      "Legendary": {
+        "Weapon": 2400,
+        "Chest": 1920,
+        "Legs": 1680,
+        "Helmet": 1440,
+        "Accessory": 2160
+      },
+      "Transcendent": null
+    },
+    "6": {
+      "Common": {
+        "Weapon": 120,
+        "Chest": 96,
+        "Legs": 84,
+        "Helmet": 72,
+        "Accessory": 108
+      },
+      "Uncommon": {
+        "Weapon": 300,
+        "Chest": 240,
+        "Legs": 210,
+        "Helmet": 180,
+        "Accessory": 270
+      },
+      "Rare": {
+        "Weapon": 720,
+        "Chest": 576,
+        "Legs": 504,
+        "Helmet": 432,
+        "Accessory": 648
+      },
+      "Epic": {
+        "Weapon": 1800,
+        "Chest": 1440,
+        "Legs": 1260,
+        "Helmet": 1080,
+        "Accessory": 1620
+      },
+      "Legendary": {
+        "Weapon": 4800,
+        "Chest": 3840,
+        "Legs": 3360,
+        "Helmet": 2880,
+        "Accessory": 4320
+      },
+      "Transcendent": null
+    },
+    "11": {
+      "Common": {
+        "Weapon": 180,
+        "Chest": 144,
+        "Legs": 126,
+        "Helmet": 108,
+        "Accessory": 162
+      },
+      "Uncommon": {
+        "Weapon": 450,
+        "Chest": 360,
+        "Legs": 315,
+        "Helmet": 270,
+        "Accessory": 405
+      },
+      "Rare": {
+        "Weapon": 1080,
+        "Chest": 864,
+        "Legs": 756,
+        "Helmet": 648,
+        "Accessory": 972
+      },
+      "Epic": {
+        "Weapon": 2700,
+        "Chest": 2160,
+        "Legs": 1890,
+        "Helmet": 1620,
+        "Accessory": 2430
+      },
+      "Legendary": {
+        "Weapon": 7200,
+        "Chest": 5760,
+        "Legs": 5040,
+        "Helmet": 4320,
+        "Accessory": 6480
+      },
+      "Transcendent": null
+    },
+    "16": {
+      "Common": {
+        "Weapon": 240,
+        "Chest": 192,
+        "Legs": 168,
+        "Helmet": 144,
+        "Accessory": 216
+      },
+      "Uncommon": {
+        "Weapon": 600,
+        "Chest": 480,
+        "Legs": 420,
+        "Helmet": 360,
+        "Accessory": 540
+      },
+      "Rare": {
+        "Weapon": 1440,
+        "Chest": 1152,
+        "Legs": 1008,
+        "Helmet": 864,
+        "Accessory": 1296
+      },
+      "Epic": {
+        "Weapon": 3600,
+        "Chest": 2880,
+        "Legs": 2520,
+        "Helmet": 2160,
+        "Accessory": 3240
+      },
+      "Legendary": {
+        "Weapon": 9600,
+        "Chest": 7680,
+        "Legs": 6720,
+        "Helmet": 5760,
+        "Accessory": 8640
+      },
+      "Transcendent": null
+    },
+    "21": {
+      "Common": {
+        "Weapon": 300,
+        "Chest": 240,
+        "Legs": 210,
+        "Helmet": 180,
+        "Accessory": 270
+      },
+      "Uncommon": {
+        "Weapon": 750,
+        "Chest": 600,
+        "Legs": 525,
+        "Helmet": 450,
+        "Accessory": 675
+      },
+      "Rare": {
+        "Weapon": 1800,
+        "Chest": 1440,
+        "Legs": 1260,
+        "Helmet": 1080,
+        "Accessory": 1620
+      },
+      "Epic": {
+        "Weapon": 4500,
+        "Chest": 3600,
+        "Legs": 3150,
+        "Helmet": 2700,
+        "Accessory": 4050
+      },
+      "Legendary": {
+        "Weapon": 12000,
+        "Chest": 9600,
+        "Legs": 8400,
+        "Helmet": 7200,
+        "Accessory": 10800
+      },
+      "Transcendent": null
+    },
+    "26": {
+      "Common": {
+        "Weapon": 360,
+        "Chest": 288,
+        "Legs": 252,
+        "Helmet": 216,
+        "Accessory": 324
+      },
+      "Uncommon": {
+        "Weapon": 900,
+        "Chest": 720,
+        "Legs": 630,
+        "Helmet": 540,
+        "Accessory": 810
+      },
+      "Rare": {
+        "Weapon": 2160,
+        "Chest": 1728,
+        "Legs": 1512,
+        "Helmet": 1296,
+        "Accessory": 1944
+      },
+      "Epic": {
+        "Weapon": 5400,
+        "Chest": 4320,
+        "Legs": 3780,
+        "Helmet": 3240,
+        "Accessory": 4860
+      },
+      "Legendary": {
+        "Weapon": 14400,
+        "Chest": 11520,
+        "Legs": 10080,
+        "Helmet": 8640,
+        "Accessory": 12960
+      },
+      "Transcendent": null
+    }
+  },
+  "gold": {
+    "perKill": "round(1 + 0.8 * enemyLevel), uniform integer in [floor(0.7x), ceil(1.3x)]; elite x3; boss x10",
+    "perKillSamples": {
+      "L2": {
+        "mean": 3,
+        "min": 1,
+        "max": 4
+      },
+      "L3": {
+        "mean": 3,
+        "min": 2,
+        "max": 5
+      },
+      "L5": {
+        "mean": 5,
+        "min": 3,
+        "max": 7
+      },
+      "L10": {
+        "mean": 9,
+        "min": 6,
+        "max": 12
+      },
+      "L15": {
+        "mean": 13,
+        "min": 9,
+        "max": 17
+      },
+      "L20": {
+        "mean": 17,
+        "min": 11,
+        "max": 23
+      },
+      "L25": {
+        "mean": 21,
+        "min": 14,
+        "max": 28
+      },
+      "L30": {
+        "mean": 25,
+        "min": 17,
+        "max": 33
+      }
+    },
+    "existingDevValue": "EnemyService: math.random(2, 6) per contributor (implemented, not approved; bypasses the ledger)",
+    "questGold": "main quests round(20 + 12 * questLevel); side quests 60 % of that; existing FirstSteps 50 stays as implemented",
+    "questGoldSamples": {
+      "Q2": {
+        "main": 44,
+        "side": 26
+      },
+      "Q5": {
+        "main": 80,
+        "side": 48
+      },
+      "Q10": {
+        "main": 140,
+        "side": 84
+      },
+      "Q15": {
+        "main": 200,
+        "side": 120
+      },
+      "Q20": {
+        "main": 260,
+        "side": 156
+      },
+      "Q30": {
+        "main": 380,
+        "side": 228
+      }
+    },
+    "cap": "ItemConfig.Gold.Max 1e9 (existing)"
+  },
+  "consumables": [
+    {
+      "id": "CON-HP-001",
+      "name": "Minor Health Potion",
+      "effect": "restore 30 % MaxHealth",
+      "cooldownSeconds": 30,
+      "cooldownScope": "per character, health potions",
+      "stack": 20,
+      "buy": 15,
+      "sell": 3,
+      "status": "[P]"
+    },
+    {
+      "id": "CON-MP-001",
+      "name": "Minor Mana Potion",
+      "effect": "restore 25 % MaxMP (EVN-MP-001 MP-D6 approved fixture)",
+      "cooldownSeconds": 45,
+      "cooldownScope": "per character (approved)",
+      "stack": 20,
+      "buy": 20,
+      "sell": 4,
+      "status": "effect/cooldown approved; price [P]"
+    }
+  ],
+  "materials": [
+    {
+      "id": "MAT-001",
+      "name": "Wolf Pelt",
+      "rarity": "Common",
+      "source": "Thornwolf",
+      "stack": 99,
+      "sell": 2
+    },
+    {
+      "id": "MAT-002",
+      "name": "Thornwolf Fang",
+      "rarity": "Uncommon",
+      "source": "Thornwolf",
+      "stack": 99,
+      "sell": 6
+    },
+    {
+      "id": "MAT-003",
+      "name": "Moss Fibre",
+      "rarity": "Common",
+      "source": "Mossling",
+      "stack": 99,
+      "sell": 2
+    },
+    {
+      "id": "MAT-004",
+      "name": "Spore Heart",
+      "rarity": "Uncommon",
+      "source": "Mossling",
+      "stack": 99,
+      "sell": 6
+    },
+    {
+      "id": "MAT-005",
+      "name": "Iron Scrap",
+      "rarity": "Common",
+      "source": "salvage; merchant (buy 8)",
+      "stack": 99,
+      "sell": 2
+    },
+    {
+      "id": "MAT-006",
+      "name": "Arcane Dust",
+      "rarity": "Rare",
+      "source": "salvage of Rare and above",
+      "stack": 99,
+      "sell": 15
+    }
+  ],
+  "lootTables": {
+    "eligibility": "personal loot: every player who dealt >= 10 % of the enemy's MaxHealth (or the killing blow) rolls independently; delivered straight to the inventory",
+    "Thornwolf": [
+      {
+        "item": "MAT-001",
+        "chance": 0.55,
+        "qty": [
+          1,
+          2
+        ]
+      },
+      {
+        "item": "MAT-002",
+        "chance": 0.12,
+        "qty": [
+          1,
+          1
+        ]
+      },
+      {
+        "item": "CON-HP-001",
+        "chance": 0.04,
+        "qty": [
+          1,
+          1
+        ]
+      },
+      {
+        "table": "EQUIP_NORMAL",
+        "chance": 0.03
+      }
+    ],
+    "Mossling": [
+      {
+        "item": "MAT-003",
+        "chance": 0.55,
+        "qty": [
+          1,
+          2
+        ]
+      },
+      {
+        "item": "MAT-004",
+        "chance": 0.12,
+        "qty": [
+          1,
+          1
+        ]
+      },
+      {
+        "item": "CON-MP-001",
+        "chance": 0.04,
+        "qty": [
+          1,
+          1
+        ]
+      },
+      {
+        "table": "EQUIP_NORMAL",
+        "chance": 0.03
+      }
+    ],
+    "equipmentRarityWeights": {
+      "EQUIP_NORMAL": [
+        70,
+        24,
+        5,
+        1,
+        0,
+        0
+      ],
+      "EQUIP_ELITE": [
+        40,
+        40,
+        15,
+        5,
+        0,
+        0
+      ],
+      "EQUIP_BOSS": [
+        0,
+        30,
+        45,
+        20,
+        5,
+        0
+      ],
+      "CHEST_STANDARD": [
+        55,
+        35,
+        9,
+        1,
+        0,
+        0
+      ],
+      "CHEST_HIDDEN": [
+        0,
+        65,
+        30,
+        5,
+        0,
+        0
+      ],
+      "order": [
+        "Common",
+        "Uncommon",
+        "Rare",
+        "Epic",
+        "Legendary",
+        "Transcendent"
+      ]
+    },
+    "equipmentDropChance": {
+      "normal": 0.03,
+      "elite": 0.25,
+      "boss": "1 guaranteed + second roll 0.35"
+    },
+    "equipmentItemLevel": "band of the enemy / chest level; class-appropriate item for the looter's class (Swordsman only in Alpha)",
+    "chests": {
+      "standard": "gold 3 x perKill(level) + one CHEST_STANDARD roll; per character, respawns daily",
+      "hidden": "one-time per character: gold 5 x perKill(level) + one CHEST_HIDDEN roll (answers the unresolved CH1 hidden-chest repeat rule: once per character)"
+    },
+    "badLuckProtection": {
+      "rarePlusAfterEquipmentDrops": 25,
+      "epicPlusAfterEliteOrBossDrops": 20,
+      "note": "counter per character, persisted, reset on a qualifying drop"
+    },
+    "transcendent": "not obtainable in the Alpha (weights 0); reserved",
+    "expectedRarityPer100EquipmentDrops": {
+      "EQUIP_NORMAL": {
+        "Common": 70.0,
+        "Uncommon": 24.0,
+        "Rare": 5.0,
+        "Epic": 1.0,
+        "Legendary": 0.0,
+        "Transcendent": 0.0
+      },
+      "EQUIP_ELITE": {
+        "Common": 40.0,
+        "Uncommon": 40.0,
+        "Rare": 15.0,
+        "Epic": 5.0,
+        "Legendary": 0.0,
+        "Transcendent": 0.0
+      },
+      "EQUIP_BOSS": {
+        "Common": 0.0,
+        "Uncommon": 30.0,
+        "Rare": 45.0,
+        "Epic": 20.0,
+        "Legendary": 5.0,
+        "Transcendent": 0.0
+      },
+      "CHEST_STANDARD": {
+        "Common": 55.0,
+        "Uncommon": 35.0,
+        "Rare": 9.0,
+        "Epic": 1.0,
+        "Legendary": 0.0,
+        "Transcendent": 0.0
+      },
+      "CHEST_HIDDEN": {
+        "Common": 0.0,
+        "Uncommon": 65.0,
+        "Rare": 30.0,
+        "Epic": 5.0,
+        "Legendary": 0.0,
+        "Transcendent": 0.0
+      }
+    }
+  },
+  "crafting": {
+    "stations": "Garrick's forge (equipment, salvage) and an alchemy bench (potions); world placement is a Map 1 decision, development stations in the Development Grounds",
+    "recipes": [
+      {
+        "id": "RCP-CON-HP-001",
+        "output": "CON-HP-001 x1",
+        "inputs": {
+          "MAT-003": 2
+        },
+        "gold": 5,
+        "level": 1
+      },
+      {
+        "id": "RCP-CON-MP-001",
+        "output": "CON-MP-001 x1",
+        "inputs": {
+          "MAT-004": 1,
+          "MAT-003": 1
+        },
+        "gold": 8,
+        "level": 3
+      },
+      {
+        "id": "RCP-WPN-SWD-U06",
+        "output": "Uncommon iL6 Swordsman longsword",
+        "inputs": {
+          "MAT-001": 6,
+          "MAT-002": 3,
+          "MAT-005": 4
+        },
+        "gold": 60,
+        "level": 6
+      },
+      {
+        "id": "RCP-ARM-SWD-U06",
+        "output": "Uncommon iL6 Swordsman armour piece (x3 recipes: Helmet / Chest / Legs)",
+        "inputs": {
+          "MAT-001": 4,
+          "MAT-003": 4,
+          "MAT-005": 3
+        },
+        "gold": 40,
+        "level": 6
+      },
+      {
+        "id": "RCP-WPN-SWD-R11",
+        "output": "Rare iL11 Swordsman longsword",
+        "inputs": {
+          "MAT-002": 6,
+          "MAT-004": 4,
+          "MAT-005": 8,
+          "MAT-006": 2
+        },
+        "gold": 250,
+        "level": 11
+      },
+      {
+        "id": "RCP-ARM-SWD-R11",
+        "output": "Rare iL11 Swordsman armour piece (x3)",
+        "inputs": {
+          "MAT-001": 8,
+          "MAT-004": 3,
+          "MAT-005": 6,
+          "MAT-006": 1
+        },
+        "gold": 180,
+        "level": 11
+      }
+    ],
+    "salvage": {
+      "Common": {
+        "MAT-005": [
+          1,
+          2
+        ]
+      },
+      "Uncommon": {
+        "MAT-005": [
+          2,
+          3
+        ]
+      },
+      "Rare": {
+        "MAT-005": [
+          3,
+          3
+        ],
+        "MAT-006": [
+          1,
+          1
+        ]
+      },
+      "Epic": {
+        "MAT-005": [
+          5,
+          5
+        ],
+        "MAT-006": [
+          3,
+          3
+        ]
+      },
+      "Legendary": {
+        "MAT-005": [
+          8,
+          8
+        ],
+        "MAT-006": [
+          6,
+          6
+        ]
+      }
+    },
+    "rules": "fixed outputs (no random crafting quality in the Alpha); recipes known by default per band; no durability, enhancement, sets or mastery (Phase 4); no player trading (Phase 11)"
+  },
+  "economyModel": {
+    "assumptions": "solo; 90 kills per hour of active play (40 s per kill incl. travel); 1.5 main quests per hour; 4 health + 2 mana potions bought per hour; 2 hours per level band; half the players buy one merchant Common set per band; crafting fees for one weapon + three armour pieces per band (B2, B3). Enemy levels / XP pacing belong to CGA-07 / CGA-08 (pending): re-run this model when they are approved.",
+    "perHour": [
+      {
+        "level": 2,
+        "itemLevelBand": 1,
+        "goldFromKills": 234,
+        "materialSellValueIfAllSold": 213,
+        "questGold": 66,
+        "faucetPerHour": 513,
+        "sinkPotions": 100,
+        "sinkMerchantGearAmortized": 47,
+        "sinkCraftingFeesAmortized": 0,
+        "sinkPerHour": 147,
+        "sinkShare": 0.29,
+        "commonMerchantSetCost": 186,
+        "minutesOfIncomeForCommonSet": 21.7
+      },
+      {
+        "level": 3,
+        "itemLevelBand": 1,
+        "goldFromKills": 306,
+        "materialSellValueIfAllSold": 213,
+        "questGold": 84,
+        "faucetPerHour": 603,
+        "sinkPotions": 100,
+        "sinkMerchantGearAmortized": 47,
+        "sinkCraftingFeesAmortized": 0,
+        "sinkPerHour": 147,
+        "sinkShare": 0.24,
+        "commonMerchantSetCost": 186,
+        "minutesOfIncomeForCommonSet": 18.5
+      },
+      {
+        "level": 6,
+        "itemLevelBand": 6,
+        "goldFromKills": 522,
+        "materialSellValueIfAllSold": 213,
+        "questGold": 138,
+        "faucetPerHour": 873,
+        "sinkPotions": 100,
+        "sinkMerchantGearAmortized": 93,
+        "sinkCraftingFeesAmortized": 90,
+        "sinkPerHour": 283,
+        "sinkShare": 0.32,
+        "commonMerchantSetCost": 372,
+        "minutesOfIncomeForCommonSet": 25.6
+      },
+      {
+        "level": 11,
+        "itemLevelBand": 11,
+        "goldFromKills": 882,
+        "materialSellValueIfAllSold": 213,
+        "questGold": 228,
+        "faucetPerHour": 1323,
+        "sinkPotions": 100,
+        "sinkMerchantGearAmortized": 140,
+        "sinkCraftingFeesAmortized": 395,
+        "sinkPerHour": 635,
+        "sinkShare": 0.48,
+        "commonMerchantSetCost": 558,
+        "minutesOfIncomeForCommonSet": 25.3
+      },
+      {
+        "level": 16,
+        "itemLevelBand": 16,
+        "goldFromKills": 1242,
+        "materialSellValueIfAllSold": 213,
+        "questGold": 318,
+        "faucetPerHour": 1773,
+        "sinkPotions": 100,
+        "sinkMerchantGearAmortized": 186,
+        "sinkCraftingFeesAmortized": 0,
+        "sinkPerHour": 286,
+        "sinkShare": 0.16,
+        "commonMerchantSetCost": 744,
+        "minutesOfIncomeForCommonSet": 25.2
+      }
+    ],
+    "targets": {
+      "sinkShareOfFaucet": "35-60 % in B1-B3 (no durability or repair sink in the Alpha; the remainder funds the next band's crafting)",
+      "merchantCommonSetPerBand": "<= 30 min of income",
+      "craftedUncommonSet": "about 45-60 min of farming",
+      "rareCraftedSet": "about 2 h including Arcane Dust from salvage"
+    }
+  },
+  "arbitrageGuards": [
+    "merchant sell price (20 %) < buy price (100 %); buyback at sell price only",
+    "crafted item value >= ... output never sells for more than input sell values + gold fee (checked by EconomyTests for every recipe)",
+    "salvage yields' sell value < item sell value + recipe fees (no salvage-craft-sell loop)"
+  ],
+  "arbitrageCheck": [
+    {
+      "recipe": "RCP-WPN-SWD-U06",
+      "inputSellValuePlusFee": 98,
+      "outputSellPrice": 60,
+      "profitable": false
+    },
+    {
+      "recipe": "RCP-ARM-SWD-U06",
+      "inputSellValuePlusFee": 62,
+      "outputSellPrice": 48,
+      "profitable": false
+    },
+    {
+      "recipe": "RCP-WPN-SWD-R11",
+      "inputSellValuePlusFee": 356,
+      "outputSellPrice": 216,
+      "profitable": false
+    },
+    {
+      "recipe": "RCP-ARM-SWD-R11",
+      "inputSellValuePlusFee": 241,
+      "outputSellPrice": 172,
+      "profitable": false
+    }
+  ],
+  "inventoryExpansion": {
+    "status": "[P] optional sink",
+    "steps": [
+      {
+        "slots": "40->50",
+        "gold": 500
+      },
+      {
+        "slots": "50->60",
+        "gold": 1500
+      },
+      {
+        "slots": "60->70",
+        "gold": 4000
+      },
+      {
+        "slots": "70->80",
+        "gold": 10000
+      }
+    ],
+    "basis": "ItemConfig.Inventory.Capacity 40 (development) and schema MaxCapacity 200 (existing)"
+  }
+}

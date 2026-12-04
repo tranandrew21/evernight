@@ -2,7 +2,7 @@
 
 **Canonical dataset:** [`evernight-balance.json`](evernight-balance.json). It is the single machine-readable source for balance numbers. This README explains the data; it holds no values of its own.
 
-**Status: DRAFT v0.1.1.** No draft value is approved for implementation; only `directorAuthorizedDevelopmentBaselines` (EVN-MP-001) is director-authorized, as initial tuning baselines.
+**Status: DRAFT v0.2.0.** No draft value is approved for implementation; only `directorAuthorizedDevelopmentBaselines` (mana: EVN-MP-001; economy: EVN-ECO-001) is director-authorized, as initial tuning baselines.
 
 ## Where it came from
 
@@ -13,10 +13,20 @@ The Game Balance Studio is a tab of the Command Center app (`index.html`, the "G
 | Six starter weapons: base damage, attacks per second, crit chance %, crit multiplier | `weapons` (`weaponColumns` names the fields) | Draft |
 | Six rarity power multipliers (Common 1 … Transcendent 3) | `rarities` | Draft, "illustrative, not final item budgets". The six-tier naming itself is director-approved (2026-12-02) |
 | Damage model: attribute coefficient 0.5, defense constant K 100, formula expressions | `formula` | Proposed |
-| Armor, class attributes, skills, enemies and bosses, level progression, loot, economy | `pendingDatasets` | **No numeric values exist** ("Design pending") |
+| Armor attributes, class attributes, skills, enemies and bosses, level progression | `pendingDatasets` | **No numeric values exist** ("Design pending"). Loot and economy are now approved (below) |
+| Director-approved economy baseline: item-level bands, equipment stat budgets, loot tables, rarity weights, bad-luck protection, chests, gold, prices, consumables, materials, recipes, salvage, inventory expansion | `directorAuthorizedDevelopmentBaselines.economy` | **Director-approved for implementation** (EVN-ECO-001 D1–D11, 2026-12-04) as initial PvE tuning values, not final balance. Invariants: `node automation/check-economy-dataset.js` |
 | Revision history | `history` (empty in the repository) | — |
 | Implemented development values read from the Roblox build (XP curve, max level) | `implementedDevelopmentValues` | **Implemented, not approved.** Used by the build today; replace when a Level Progression dataset is approved |
 | Director-authorized development baselines: universal MP regeneration 3 % / 8 %, Swordsman base MP 100, MP potion 25 % / 45 s, Swordsman ability MP costs | `directorAuthorizedDevelopmentBaselines` | **Director-authorized for implementation** (EVN-MP-001, 2026-12-04) as initial PvE tuning values, not final balance. Other class bases stay pending |
+
+## Proposals (not part of the dataset)
+
+Proposed numbers awaiting director review live in `proposals/`. They do not change the dataset until approved.
+
+| Proposal | Fills | Status |
+|---|---|---|
+| `proposals/EVN-MP-001-r1.json` | Universal MP | Decided (PR #125); approved values moved to `directorAuthorizedDevelopmentBaselines` |
+| `proposals/EVN-ECO-001-r1.json` | Loot Tables, Economy, Armor budget (equipment stat budgets, drop tables, rarity weights, gold, prices, recipes, salvage, gold model) | Approved as proposed (PR #130); values moved to `directorAuthorizedDevelopmentBaselines.economy` (v0.2.0) |
 
 ## Rules for development sessions
 

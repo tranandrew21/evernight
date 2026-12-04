@@ -69,3 +69,9 @@ Canonical schedule: `docs/shared-context/ROADMAP_STATUS.json` → `releaseSchedu
 | Dec 23–24 | Conditional public Alpha release |
 
 Dates are planning targets; no release gate waived. Update schedule and linked milestone deadlines together on director-approved changes. No new Studio assignment or publication authorized.
+
+## Sequencing and Christmas scope change — director 2026-12-04
+- CGA-05 Ranger and Mage is **deferred**: planned, not authorized. The Swordsman is the only class authorized for implementation.
+- CGA-06 Loot, Economy and Crafting is prioritized. Its design EVN-ECO-001 r1 is approved as proposed (`design/CGA06_LOOT_ECONOMY_CRAFTING_PROPOSAL.md`).
+- **D10:** the Dec 23–24 target becomes a **private Swordsman-only Alpha / vertical slice**. The three-class public Alpha moves to January, after CGA-05 is authorized.
+- Milestone ids are unchanged. This supersedes the three-class scope of the 2026-12-03 entries above for the Christmas date only.
