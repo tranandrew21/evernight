@@ -1426,6 +1426,7 @@ Checkpoint `NEX001_Nexus_ArrivalC04_SubmissionCheckpoint_r1.blend`. Renders A01â
 **Director decision (2026-12-04): "Accept both".** NEX-G01 r3c is the G01 baseline for the Portal gate and its Arrival reuse (10.2). The ramp-head fix is accepted (12.3): `NEX_ARRS_PROPOSED_Approach_RampHeadFlush` replaces the hidden Stage A approach. The Stage A original is kept and not deleted, and the copy inherits its 8 non-manifold edges. Previously open (now closed):
 - NEX-G01 r3c as the Portal gate baseline (10.2; r3b uses the r3c copy);
 - the ramp-head fix (12.3);
-- the deferrals (the floor star inlay, vegetation, lanterns, lighting and VFX stay deferred).
+
+Still deferred to later stages, unchanged: the floor star inlay, vegetation, lanterns, lighting and VFX.
 
 No Stage C, export or Studio work is authorised.
