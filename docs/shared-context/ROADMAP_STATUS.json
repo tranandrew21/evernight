@@ -414,11 +414,11 @@
     {
       "team": "Environment & Assets",
       "id": "NEX-001",
-      "title": "Nexus master greybox",
-      "status": "review",
-      "detail": "Stage A Blender master greybox submitted; not approved, exported or integrated.",
-      "evidence": "PR #108",
-      "next": "Director review; Stage B not started per PR."
+      "title": "Nexus master greybox and district production",
+      "status": "active",
+      "detail": "Stage A r4 approved; D01–D10 design gates approved with documented qualifications. Scoped Stage B Blender production underway: B02 Portal Sanctuary d2c and NEX-G01 r3b accepted Dec 4. Portal District finalization and Arrival Sanctuary r1 submitted for review; not exported or integrated.",
+      "evidence": "PR #108 comments 7399605990, 7399819847, 7423314040, 7423331595, 7423777618, 7424255573",
+      "next": "B01 r3 review, Portal District finalization (reserve outlines/rear step), Arrival Sanctuary r1 §12.7 review; preserve GOV-04, camera/profiling gates, no Stage C/export/Studio/merge."
     }
   ],
   "releaseSchedule": {
