@@ -18,7 +18,7 @@ Coordinates, internal place and asset IDs and local paths are kept out of this p
 | GBX-02 layout decisions | **Approved** 2026-12-03 (§2). Technical preflight complete: read-only extraction of the existing Studio world data, no live-world change |
 | GBX-03 master world greybox | Stage A r2 **accepted** by the director 2026-12-03 as the **functional Blender greybox baseline**, subject to downstream technical validation gates (§2b). Not a Roblox runtime pass. Nexus arrival stays provisional ([summary](MAP1_GBX03_STAGE_A.md)) |
 | GBX-04 gameplay-marker integration | Plan decided (§2c). **Stage 4A accepted** 2026-12-03 (r3; §2d–§2e, [summary](MAP1_GBX04_STAGE_4A.md)). **Stage 4B r1 accepted** 2026-12-04 (§2f, [summary](MAP1_GBX04_STAGE_4B.md)). **Stage 4C paused** 2026-12-04 by the Blender-first priority change (§2h); decisions and tooling preserved ([summary](MAP1_GBX04_STAGE_4C_PREFLIGHT.md)) |
-| Environment production (Blender-first) | Plan r1 submitted 2026-12-04 for review (§2h, [summary](MAP1_ENVIRONMENT_PRODUCTION_PLAN.md)); mass production not started |
+| Environment production (Blender-first) | Custom Blender-built world (§2i; DOM/ARC assets not used). Plan r2 submitted 2026-12-04 for review ([summary](MAP1_ENVIRONMENT_PRODUCTION_PLAN.md)); mass production not started |
 | GBX-05 runtime validation | Not authorized |
 
 ## 2. Director decisions (2026-12-03)
@@ -190,10 +190,21 @@ All 55 story marker IDs, 32 construction reservations, correction logs, source c
 - **GBX-04 Stage 4C is paused,** including the conditional staging-import authorization (§2g). The completed tooling, data, checkpoints and validation evidence are preserved for later use. The Studio lock is not awaited.
 - **Preserved:** approved world boundaries, quest routes, encounter reservations, story markers, construction reservations and coordinate conventions. No map enlargement.
 - **Terrain and water** are represented visually in Blender; the hybrid runtime (LD-2 C) stands, and the terrain is not a mandatory single-mesh export.
-- **Asset rules:** audit and reuse the approved DOM, ARC and environment libraries first; register required revisions, including DOM-009-REV, without silently modifying approved sources; modular linked instances, consistent texel density, practical budgets, Roblox-compatible materials; no generic procedural layouts, tree grids, unfinished interiors or placeholder geometry in finished regions.
+- **Asset rules (as issued; reuse superseded by §2i):** audit the approved libraries; register required revisions without silently modifying approved sources; modular linked instances, consistent texel density, practical budgets, Roblox-compatible materials; no generic procedural layouts, tree grids, unfinished interiors or placeholder geometry in finished regions.
 - **Approval:** each region needs the director's visual approval before it is marked complete.
 - **First submission:** the environment production plan, asset inventory, dependency matrix and milestone sequence ([summary](MAP1_ENVIRONMENT_PRODUCTION_PLAN.md)), with current overview renders (local). Mass asset production waits for its review.
 - **Not authorized:** Roblox Studio access, imports, publishing, Nexus changes and PR merges.
+
+
+## 2i. Environment production plan r2: custom Blender-built world (2026-12-04)
+
+- **Decision:** the director does not want previously developed DOM or ARC assets used to assemble Map 1. Every building, ruin, landmark and environmental structure is authored specifically for the Chapter 1 world in Blender. This supersedes r1's mandatory approved-asset reuse.
+- **Asset restrictions:** existing DOM Village Batch 001 and ARC-001–009 assets are not imported, linked, instanced or otherwise used, and are preserved unchanged for historical reference and other uses. New modular components may be developed internally when they are original to this Map 1 production. Earlier DOM/ARC geometry and dimensions do not constrain the new buildings.
+- **Preserved:** the accepted Stage 4A r3 checkpoint as the starting point; world layout, building plot allocations, main routes, quest markers, NPC reservations, encounter areas, coordinate conventions and checkpoint history. Changes to approved footprints, gameplay clearances or routes need documented review.
+- **Plan revision:** the 13 regional work packages stay; asset requirements and sequence are rewritten for original construction. Dependencies on DOM-009-REV, ARC backlog variants and U-09 are removed; unique building configurations suit the approved plots and narrative.
+- **New M0:** custom-world production foundations. **New M1:** an original-building proof of quality (one representative Lumen's Rest building with exterior, roof, door and window detail, interior plan, materials, gameplay-scale validation, and neutral and atmospheric renders), establishing the visual standard before the remaining buildings.
+- **Gate:** no mass production until the revised plan and first-building direction are approved. Blender-first priority continues; GBX-04 Stage 4C remains paused. No Studio access, publishing, Nexus changes or PR merges.
+- **Outcome:** plan r2 submitted 2026-12-04 ([summary](MAP1_ENVIRONMENT_PRODUCTION_PLAN.md)); recommended first building: Cottage C1 (infirmary).
 
 ## 3. World structure
 

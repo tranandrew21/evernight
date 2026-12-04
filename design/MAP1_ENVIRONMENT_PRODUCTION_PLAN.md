@@ -1,127 +1,151 @@
 # Map 1 Chapter 1: environment production plan (summary)
 
-**Status:** r1 submitted 2026-12-04 for director review. **No mass asset production has started.**
-**Authority:** director, "Map 1 development priority change" (2026-12-04; `MAP1_WORLD_SPEC.md` §2h).
-- The complete Chapter 1 environment is built in Blender before full Roblox Studio integration.
-- GBX-04 Stage 4C is paused, including its conditional staging-import authorization. Its tooling, data, checkpoints and validation evidence are preserved.
+**Status:** r2 submitted 2026-12-04 for director review. It supersedes r1.
+- **No mass production has started, and no Map 1 geometry has been built.**
 
-**Privacy:** the full plan, the asset audit, the overview renders, coordinates, local paths and file hashes are kept local. This page summarizes them.
+**Authority:**
+- Director, "Map 1 environment production plan r2: custom Blender-built world" (2026-12-04; `MAP1_WORLD_SPEC.md` §2i).
+- The Blender-first priority change (§2h) stands, and GBX-04 Stage 4C stays paused.
 
-**Not authorized:** Roblox Studio access, imports, publishing, Nexus changes, PR merges, and mass asset production before review.
+**Privacy:** the full plan, renders, coordinates, local paths and hashes are kept local.
 
-## 1. Baseline and preservation
+**Not authorized:**
+- Roblox Studio access;
+- publishing;
+- Nexus changes;
+- PR merges;
+- mass production before r2 and the first-building direction are approved.
 
-- **Master:** the accepted GBX-04 Stage 4A r3 Blender master. It must grow into the entire visually complete Chapter 1 world.
-- **Preserved without change:** world boundaries, quest routes, encounter reservations (E1–E4), the 55 story markers, the 32 construction reservations and coordinate conventions (MAP1-XFORM-1.0).
-- **No map enlargement.**
-- **Hybrid runtime (LD-2 C):**
-  - terrain and water are represented visually in Blender for review;
-  - Roblox-native terrain and water may be reconstructed at integration;
-  - the Blender terrain is not a mandatory single-mesh export.
+## 1. What changed from r1
 
-## 2. Current state (audit, 2026-12-04)
+- **Original world.** Every building, ruin, landmark and environmental structure is authored specifically for Chapter 1 in Blender.
+- **No DOM or ARC assets.** DOM Village Batch 001 and ARC-001–009 assets are not imported, linked, instanced or used, and their dimensions do not constrain the new buildings. Both libraries are preserved unchanged.
+- **Original local components.** New modular components may be built for modelling efficiency, provided they are original to this Map 1 production.
+- **Dependencies removed:** DOM-009-REV, the ARC backlog variants and the U-09 allocation.
+- **Replacement milestone.** The old "Gothic ruins re-assembly" milestone is replaced by an **original-building proof of quality**.
+- **Kept:** the 13 regional work packages E01–E13, the hybrid terrain runtime (LD-2 C) and the director's visual approval per region.
 
-| Area | State |
+## 2. Preservation
+
+The work continues from the accepted Stage 4A r3 checkpoint. The following are preserved:
+- world layout and building plot allocations (centre, footprint, yaw, level);
+- main and optional routes;
+- the 55 quest markers, NPC reservations and 32 construction reservations;
+- encounter areas E1–E4 and their validated clearances;
+- MAP1-XFORM-1.0;
+- checkpoint history.
+
+Changes to footprints, gameplay clearances or routes need documented review first.
+
+## 3. Revised production standards (summary)
+
+1. **Original authorship.** Buildings are designed to their plots and narrative roles, not to a module grid. Original local components are construction aids only, and no two buildings share a configuration.
+2. **Gameplay scale (binding).**
+   - EVN-RIG-R15-r1 and its armoured envelope.
+   - Player doors keep at least the greybox clear openings and pass a swept armoured-envelope check.
+   - Clear armoured interior paths; walkable stairs; ceiling clearance.
+3. **Organisation.**
+   - Per-region and per-site collections (exterior, roof, openings, interior, furnishing, props, collision, LOD).
+   - A separate Map 1 component library, linked into the master.
+   - Greybox shells are archived, never deleted.
+4. **Geometry budgets.** Calibrated at M0 per asset class and tested on the first building, using limits taken from current Roblox documentation. **No figures are adopted before calibration.**
+5. **Materials.**
+   - A new Map 1 PBR material set, Roblox-compatible (colour, normal, roughness, metallic).
+   - Texel density target from the project texturing standard, confirmed at M1.
+   - Shared-atlas and bake-isolation standards apply.
+6. **Collision.** Simple box and wedge collision per building; visual meshes do not collide.
+7. **Optimisation.** Silhouette detail in geometry, surface detail in normal maps, instancing of repeated elements, separate interior and exterior meshes, LOD for distant buildings and trees.
+8. **Review renders.** Front, side, rear, top-down, eye-level and interior views, in neutral and atmospheric (lighting-state preview) versions.
+9. **Quality bar.** No placeholder geometry, empty interiors, repetitive grids or generic procedural layouts in completed regions.
+
+## 4. Original building strategy
+
+Lumen's Rest is a festival village "built around that light". It is younger and warmer than the ruins: timber, plaster, fieldstone, slate and shingle. Each plot gets its own design sheet, and a variation card records its plan shape, roof form, entrance, chimney and material mix.
+
+| Plot(s) | Design direction (proposal) |
 |---|---|
-| Master | 436 objects, flat greybox materials, no linked library assets |
-| Village | 12 structures plus the lantern tower as solid shells with roof slabs; interior planning blocks from the R3 fixture |
-| Gothic sites | Old Ward Gate, Forgotten Watchpost, Collapsed Lookout and Forgotten Sanctuary as merged greybox proxies of 184 extracted ARC placements |
-| Vegetation | Placeholder canopy masses on a regular grid |
-| Terrain and water | Generator heightfield reference with Roblox terrain material classes as flat colours; water reference surface |
+| Bellwyn Inn and bedroom wing | Common-room hall with a great hearth and gallery; a wing joined by an internal passage; a porch toward the square |
+| Association outpost | The most formal building: a stone ground storey and a tall hall for the Aether instrument |
+| Forge and yard | Open timber forge hall with a massive hearth and chimney, and a lean-to over the displays |
+| Lantern tower | Stone base, timber belfry, lantern crown visible from Whisperwood |
+| Cottages C1–C7 | Seven distinct houses: the infirmary (C1), Finn's garden house (C3), three small houses with different roof forms, and two different two-storey houses |
+| Merchant | A bespoke caravan wagon, awning and counter |
 
-**Overview renders:** 15 region and world views plus 10 eye-level walkthrough views of the current master are kept local.
+## 5. Original Gothic architecture strategy
 
-## 3. Asset library audit
+- **Spatial constraints.** The extracted ruin layouts (walkable floors, stairs, landings, heights, openings) and the encounter clearances are preserved. No earlier geometry or module dimension is reused.
+- **Style.** An older, colder, monumental limestone architecture with original motifs: the twelve stars, flame, reflection and void.
+- **Damage designed per site:**
+  - **Old Ward Gate:** a surviving arch between collapsed walls.
+  - **Collapsed Lookout:** a fallen tower with a climbable stair stump.
+  - **Forgotten Watchpost:** the most intact ruin, with broken vault ends and a beacon platform.
+  - **Forgotten Sanctuary:** forecourt, colonnade, sealed facade, damaged east tower, surviving aisle vault and an open-sky inner chamber.
+  - **Fracture chamber:** static broken architecture.
+- **Weathering.** Geometric damage plus moss, lichen and staining layers. Rubble is placed by hand.
 
-- **Gothic architecture ARC-001–009:** approved and Roblox-integrated. They cover walls, pointed arches, pillars, stained glass, grand entrance, floors, stairs, vaulted ceilings and balustrades.
-  - ARC-001–005 geometry is locked.
-  - Backlog B-01–B-10 is registered but not authorized.
-  - **No ruin or damage variants exist.**
-- **Domestic Village Batch 001 (DOM-001–020 + DOM-AX):** released and locked. Shells, roofs, openings, stairs, partitions, ceilings, porches and entrances; 8 reference buildings.
-  - DOM-009-REV is registered (a single door for the armoured R15 envelope), with DOM-009 preserved.
-  - Limits: unsupported junctions D-46/D-47.
-  - L3 backlog: D-20 glazing, D-31–D-37 roofs, fabrics, coffered ceilings, lanterns and banners.
-- **Environment, vegetation, props, furnishings, water, bridges and story uniques:** **none exist.**
+## 6. Revised asset inventory and ownership
 
-## 4. Proposed production standards (for approval at M0)
+- **Map 1 Design session:**
+  - Map 1 materials;
+  - village and Gothic components;
+  - 11 unique buildings plus the tower;
+  - five Gothic sites;
+  - story uniques: the Unfading Flame, the Watchpost beacon, the Sanctuary door, mural, emblem, mechanisms, seal dais and records, the hidden-discovery items;
+  - lighting preview rigs.
+- **Shared families: owner to be decided.** Interior furnishing, village, festival, Association, forge and training props, the merchant set, vegetation, rocks, cliffs, water, bridges and paths. They go to either the Map 1 session or the asset production session.
+- **Design & VFX:** VFX and the lighting brief.
 
-1. **Reuse first.** Every structure is assembled from approved DOM and ARC modules. A new asset needs a registered gap.
-2. **Linked instances.** The master links locked library modules and never edits approved sources. Revisions get new IDs or revision folders.
-3. **Texel density.** 54 px/stud and 1024 atlases (Village Batch 001 standard). Landmarks may use tiling materials and trim sheets.
-4. **Materials.** Roblox-compatible PBR (SurfaceAppearance colour, normal, roughness, metallic), under the shared-atlas, bake-isolation and artistic texturing standards.
-5. **Geometry budgets.** Calibrated at M0 on an assembled test block against the approved assets. The Roblox mesh limits are checked in current documentation. **No figures are adopted before that.**
-6. **Collision.** Collision definitions in the Village Batch 001 convention; visual meshes do not collide.
-7. **Vegetation.** Authored clusters and density gradients shaped by routes and combat sightlines. **No grids.** Encounter canopy thinning is preserved.
-8. **Review.** A fixed camera set per region, rendered in neutral and in the approved lighting-state previews (morning, afternoon, dusk, night, fracture).
-9. **Region completion.** A region is complete only after the director's visual approval.
+All IDs are proposed placeholders. Quantities come only from plots, quests and reservations.
 
-## 5. Regions
+## 7. Updated milestone order
 
-| ID | Region | Reuse | Main missing assets | Key dependencies |
-|---|---|---|---|---|
-| E01 | Lumen's Rest architecture and complete interiors | DOM kit, reference buildings | DOM-009-REV, interior furnishing set, infirmary, inn bedroom, inn ledger (HD02), lanterns, banners, night glazing | U-09 building allocation, D-46/D-47, furnishing concept |
-| E02 | Village square, Unfading Flame, lantern tower and props | DOM kit, festival and Flame reservations | Unfading Flame monument (HD01), lantern tower, festival lanterns, square paving, gathering tree, SQ01 memorial | Flame and tower concepts, lighting |
-| E03 | Hunter Association and class training grounds | DOM kit, R3 fixture layout, 7 station reservations | Registration desk, Aether instrument, noticeboard, forge yard, weapon displays ×6, dummies, targets, magic focus target | GAP-10, CGA-05 starter weapons |
-| E04 | Old Ward Gate | ARC set | Ruin damage, rubble, overgrowth | Ruin family |
-| E05 | Whisperwood terrain, paths and vegetation | Terrain reference, route network | Whole natural kit: trees, understorey, ground cover, logs, rocks, cliffs, path edging | Biome key art, budgets |
-| E06 | Great Oak and landmarks | Knoll and landmark massing | Great Oak (unique), MQ08 fragments, HD03 carving, HD04 relic | Cinematic framing |
-| E07 | Encounter clearings and exploration areas | E1–E4 reservations, Lookout ARC set | Low cover dressing, quest props, Silverleaf nodes, SQ05 evidence | Clearance re-validation |
-| E08 | Hidden Stream and ravine crossings | Stream bed, waterfall ledge, pool, crossings | Waterfall and water visuals, bridges, cliffs, bank vegetation, hidden chest | Movement baseline (VR-4A-05) |
-| E09 | Forgotten Watchpost and ruins | ARC set | Ruin damage variants, rubble, Watchpost beacon (unique), entrance features | ARC backlog B-02/B-04/B-05 |
-| E10 | Forgotten Sanctuary and puzzle chambers | ARC set | Sealed doorway, mural (HD05), twelve-star emblem, Flame/Reflection/Void mechanisms, Mnemonic Seal dais, records, inscriptions | Concept set; puzzle logic is not specified |
-| E11 | Fracture chamber and provisional Nexus departure | Static-space reservations | Chamber surfaces, emergency passage, departure point (static only; VFX out of scope) | MQ12 mechanics (U-03/GAP-11), Nexus contract |
-| E12 | Background scenery and boundaries | Scenery ring | Far forest silhouettes, mountain materials, natural boundary dressing | Vegetation and atmosphere |
-| E13 | Materials, textures, lighting previews and atmosphere | ARC and DOM material libraries | Terrain, vegetation and water materials; five lighting-state preview rigs; atmosphere | Lighting brief (B-10) |
+| Milestone | Content |
+|---|---|
+| **M0 Custom-world production foundations** | Construction standards, component library and linking test, budget calibration, material strategy, collision plan, review render kit, regression kit, concept briefs |
+| **M1 Original-building proof of quality** | One fully custom Lumen's Rest building that sets the visual standard |
+| M2 Gothic proof and component set | Ruin language and components; Old Ward Gate as the proof site |
+| M3 Terrain, rock and water | Terrain paint, paths, rocks, cliffs, water visuals |
+| M4 Village buildings | Remaining buildings in batches, each from a design sheet |
+| M5 Interiors, square and Flame | All interiors and furnishing; square, Unfading Flame and festival; Association, forge, training, merchant |
+| M6 Whisperwood vegetation | Authored dressing per region; clearance re-validation |
+| M7 Landmarks and optional regions | Great Oak, stream and waterfall, bridges, Watchpost and Lookout |
+| M8 Sanctuary and fracture | Custom Sanctuary, uniques, fracture chamber, departure point |
+| M9 Scenery, atmosphere and audit | Scenery ring, lighting previews, whole-world regression and checkpoint |
 
-The local plan gives every region all eight required items: existing assets, missing assets and revisions, design requirements, concept art, dependencies, assembly stages, visual acceptance criteria and Roblox optimization.
+## 8. M1 first building (proposal)
 
-## 6. Proposed new asset families and revisions
+**Recommended building:** Cottage C1, the infirmary (D-05).
+- It represents the most common building type (seven of the twelve structures are cottages).
+- Its story role gives the interior a purpose.
+- It is small enough to finish to full quality quickly.
 
-- **Revisions** (registered, not silent edits):
-  - DOM-009-REV;
-  - DOM L3 backlog items (D-20, D-35, D-37);
-  - ARC backlog items (B-01, B-02, B-04, B-05, B-06, B-09);
-  - a new ARC ruin/damage family.
-- **New families** (proposed IDs, placeholders only):
-  - Whisperwood vegetation; hero trees; rocks and cliffs; water visuals; bridges; path edging;
-  - village interior furnishing; village exteriors; festival dressing;
-  - Association, forge and training props; merchant set; forest quest props;
-  - village, ruin and Sanctuary unique assets; fracture chamber; scenery; material sets and lighting preview rigs.
+**Alternative:** the Bellwyn Inn. It has the highest profile but is the largest building, so it fits better in the first M4 batch.
 
-Quantities come only from quests and reservations. **No gameplay values are invented.**
+**Proposed direction:**
+- **Exterior and roof.** A fieldstone plinth, a timber frame with limewash, and a steep half-hipped roof with deep eaves, rafter tails, ridge and verge detail. A stone chimney and a covered herb porch.
+- **Doors and windows.** A planked door with strap hinges, at least the approved clear opening, passing the armoured check. Shuttered windows.
+- **Interior.** A treatment room, a ward room and a healer's room, with armoured clear paths.
+- **Renders.** Neutral and morning-atmosphere views: front, sides, rear, top-down and eye level, plus interiors and a view from the square.
+- **Report.** Measured geometry, materials and validation.
 
-## 7. Proposed milestone sequence
+## 9. Preservation and regression
 
-| Milestone | Content | Exit |
-|---|---|---|
-| M0 Foundations | Library linking, review cameras, preview lighting rigs, terrain materials, budget calibration, concept briefs, revision registrations | Standards and briefs approved |
-| M1 Gothic ruins | Gate, Watchpost, Lookout and Sanctuary exteriors re-assembled from linked ARC instances (100% approved reuse) | Ruins match the extracted layout |
-| M2 Village shells | DOM shells, roofs and openings; tower massing; DOM-009-REV if authorized | Village silhouette approved |
-| M3 Terrain and rock | Terrain material paint, paths, cliffs, rocks and water surfaces | Terrain renders reviewed |
-| M4 Vegetation | Vegetation kit and authored Whisperwood dressing; clearance re-validation | Per-region approvals |
-| M5 Village interiors and square | Interiors, square, Flame, festival, Association, forge, training, merchant | Village approved |
-| M6 Landmarks and optional regions | Great Oak, discoveries, waterfall, bridges, chest, Watchpost beacon and damage | Region approvals |
-| M7 Sanctuary | Sanctuary uniques and chambers, fracture chamber, departure point | Sanctuary approved |
-| M8 Scenery and atmosphere | Scenery ring, boundaries, lighting-state previews | Lighting review set |
-| M9 Whole-world audit | Continuity, readability, budget audit, marker and reservation regression, checkpoint | Whole world approved |
+Checks run at every milestone and before and after each building or site:
+- checkpoint hashes;
+- markers, reservations and NPC reservations identical;
+- encounter clearances re-checked;
+- routes, including the hidden-chest route, still walkable;
+- buildings inside their plots, with doors on the approved faces;
+- armoured swept checks;
+- transform round trips;
+- export data reproducing from the accepted snapshot;
+- the 4C preserved hash list still verifying.
+- **New check R-LIB:** no DOM or ARC data in the Map 1 master or library, and the library files unchanged.
 
-**Parallel work:** concept art starts at M0, and asset kits are produced in parallel with the M1–M3 assembly.
+## 10. Decisions requested
 
-**Every milestone:** a regression of markers, reservations, encounter clearances and routes with the existing validation scripts.
-
-## 8. Roles
-
-- **Map 1 Design session:** master assembly, dressing, renders and regression.
-- **Asset production session:** new families and revisions, each under director authorization.
-- **Design & VFX:** lighting brief and VFX.
-- **Roblox integration:** later, under separate authorization.
-
-## 9. Decisions requested
-
-1. The plan, regions E01–E13 and milestones M0–M9.
-2. The production standards (§4).
-3. Authorization of M0 and M1, which reuse approved assets only.
-4. The concept-art route.
-5. Registration of the new families and revisions.
-6. The building allocation U-09.
-7. The work split between sessions.
+1. Approve plan r2.
+2. Choose the first building (C1 infirmary recommended, or the Bellwyn Inn) and approve its direction, including the concept route.
+3. Authorize M0, then M1 once the direction is approved.
+4. Decide who owns the shared families.
+5. Confirm the ruin layouts as spatial constraints, with all geometry new.
