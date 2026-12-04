@@ -561,3 +561,5 @@ Director authorized the final three-slot icons. Completed (implementer-reported)
 - Added to the three-slot Stage D Rev 1.5 package for Director review.
 
 **Still not authorized:** icon upload, registration, Studio import, integration. Development still owns the schema / catalogue / icon / persistence mapping under #52.
+
+**Director approval (2026-12-03):** the three final icons are approved as delivered, including their highlight clipping. Upload and registration still need authorization.

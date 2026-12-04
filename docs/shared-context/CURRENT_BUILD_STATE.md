@@ -56,10 +56,10 @@ Rev 1.4 stays locked as the blocky-head checkpoint. Export, the UV clean-up pass
   - The 32 unchanged meshes are identical to the locked Stage D export.
   - Locked files unchanged.
   - Exported for Director review. Not uploaded, imported or registered.
-- **Final three-slot icons (authorized and completed 2026-12-03; implementer-reported):**
+- **Final three-slot icons (authorized, completed and Director-approved 2026-12-03):**
   - Helmet, Chest and Legs icons to the existing icon standard, rendered from the approved models on the Rev 1.5 atlas, mannequin-supported; the helmet sits on the rounded head.
   - Highlight clipping is within the range the Director accepted for the earlier five icons. Locked files and the approved Rev 1.5 sources are unchanged.
-  - Added to the Rev 1.5 package for Director review. Not uploaded or registered.
+  - Director-approved as delivered, in the Rev 1.5 package. Not uploaded or registered.
 
 ## Latest approved build
 

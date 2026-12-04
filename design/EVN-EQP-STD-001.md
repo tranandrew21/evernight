@@ -26,7 +26,7 @@ ARM-001–006 concept stage; final fit blocked. Proposed rigid modular 3D geomet
 - Movement envelope accepted for Blender asset completion only. The set is **not clipping-free**; its remaining movement defects are preserved for production animation and Roblox integration validation.
 - Final inventory icons: five icons (Helmet, Chest, Hands-slot bracers, Legs, Boots) **director-approved** 2026-12-02 as delivered, including the existing lighting, highlights and bracer framing. Masters are kept locally; not uploaded or registered.
 - Export, import, upload, production animation, Roblox integration and runtime validation: pending.
-- **Rev 1.5 (director-approved 2026-12-03):** helmet-only refit to the EVN-RIG-R15-r2 rounded head, with the face opening raised so the eyes and mouth are fully visible. 1,174 tris. Rounded head only. Three-slot grouping approved (Helmet / Chest / Legs, independent meshes). UV clean-up done and three-slot Stage D Rev 1.5 package exported, with final three-slot icons, for review 2026-12-03. Rev 1.4 is preserved.
+- **Rev 1.5 (director-approved 2026-12-03):** helmet-only refit to the EVN-RIG-R15-r2 rounded head, with the face opening raised so the eyes and mouth are fully visible. 1,174 tris. Rounded head only. Three-slot grouping approved (Helmet / Chest / Legs, independent meshes). UV clean-up done and three-slot Stage D Rev 1.5 package exported for review 2026-12-03; final three-slot icons Director-approved 2026-12-03. Rev 1.4 is preserved.
 
 **Rules for all armour sets, established from ARM-001:**
 - **Coverage hierarchy.** Use steel on suitable segment surfaces, leather where plates would restrict movement, and quilted underarmour at articulation zones.
