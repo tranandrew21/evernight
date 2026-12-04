@@ -140,4 +140,7 @@ Roblox route: Trail, chained `FaceCamera` Beams, ParticleEmitters. Per play: 2 B
 
 The previews are re-rendered if h6b or o24 change. No agent watched the videos in motion. Not integrated, uploaded or published; evidence kept locally.
 
+
+**VFX v2.0 approved for now (2026-12-04).** The director approved the skill overhaul and the combo VFX benchmark "for now": a provisional approval. The decisions requested above stay open, and the shown defaults remain until the director rules on them. Not integrated or uploaded.
+
 Stop: Gate B.
