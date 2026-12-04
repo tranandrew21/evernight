@@ -1,6 +1,6 @@
 # EVN-SWD-ABL-001: Swordsman Ability Design Specification (r2)
 
-**Status:** **r2, director-accepted (2026-12-04) as the development implementation baseline**, with every numerical value treated as an initial PvE tuning value subject to later balancing. Approved requirements and deferred items are preserved as written. Implementation: CGA-04 Batch 1 (EVN-CGA04-b01 r4, `design/CGA04_BATCH1_SWORDSMAN_ABILITIES.md`, pending director review). Blade Rush stays blocked until #86 is resolved and BR-01–BR-13 pass. History: r1 direction accepted for refinement; r2 applied the twelve Director Review r1 amendments.
+**Status:** **r2, director-accepted (2026-12-04) as the development implementation baseline**, with every numerical value treated as an initial PvE tuning value subject to later balancing. Approved requirements and deferred items are preserved as written. Implementation: CGA-04 Batch 1 (EVN-CGA04-b01 r4, `design/CGA04_BATCH1_SWORDSMAN_ABILITIES.md`, pending director review). Blade Rush stays blocked until #86 is resolved and BR-01–BR-13 pass. **#86 fix and BR-01–BR-13 (BR-09 not run, second client) implemented and tested in EVN-CGA04-b01 r6 (v340 / `88fcf068`, `design/CGA04_86_MOVEMENT_SAFETY_IMPLEMENTATION.md`, pending director review); Blade Rush still blocked pending a director decision.** History: r1 direction accepted for refinement; r2 applied the twelve Director Review r1 amendments.
 > **Director decision 2026-12-04: universal Mana Points (MP) replace Resolve.** The resource rules in this r2 baseline are **superseded in direction** by the Universal Mana System. Its specification, EVN-MP-001 r1 (`design/UNIVERSAL_MANA_SYSTEM_SPEC_PROPOSAL.md`), was **approved by the director (2026-12-04, review of PR #125)** and is **implemented** in EVN-CGA04-b01 r5 (Studio v328, `8ee8abe0`; report `design/EVN_MP_001_IMPLEMENTATION.md`, pending director review). v319 / `90549568` (Resolve) is the original recovery checkpoint. Affected here: §3 cost rows, §3.1 Fang's posture-break Resolve, §5 Astral Resonance, §7 (whole), §8 U-MANA, §12 SWD-D7 / SWD-U1 / U-MANA. Damage, timings, cooldowns, geometry and unlocks are unchanged.
 
 **Date:** 2026-12-04. **Author:** Main Development (Claude).
@@ -50,7 +50,7 @@ No Studio gameplay may be implemented from this document until the director sepa
 | Game Design Bible §3–§8 | Awakening in Phase 7, never automatic. XP curve and level cap **not approved** | **[A]** / [U] |
 | Game Balance Studio dataset (DRAFT v0.1.0) | WPN-001 base damage 20, 1.2 attacks/s; skill balancing "design pending"; development XP curve `floor(80 × level^1.55)` | DRAFT / [DA] |
 | Build, read-only (CombatDefs, MovementController, CombatService) | **Combat:** melee volume 7.5 × 7 (sweep 11), 3 samples; cancel fractions 0.5; latency grace 0.15; Resolve +1 per finisher or riposte hit.<br>**Dodge:** probe radius 1.3, with a body probe that always obstructs.<br>**Attack advance:** server spherecast once at commit; the client then translates the character's position (CFrame) with no further probe | **[DA]** fixtures (§4 explains why the advance is unsafe for a dash) |
-| Issue #86 (open) and C2-07b | Dodge-roll body collision fixed for stationary enemies. **Residual:** a charging enemy can lift a stopped player 0.36–5.44 studs about 0.4 s after a shortened roll. Root cause not isolated | Open defect |
+| Issue #86 (open) and C2-07b | Dodge-roll body collision fixed for stationary enemies. **Residual:** a charging enemy can lift a stopped player 0.36–5.44 studs about 0.4 s after a shortened roll. **Root cause isolated and fixed in r6 (pending review):** the enemy root was driven into the character capsule and physics ejected the player upward | Fix pending director review |
 | CGA-04 r1 three-slot standard | Armour slots Helmet / Chest / Legs; bracers belong to Chest, boots to Legs | Conditionally accepted baseline |
 
 ## 2. VFX design direction (amendment 11)
@@ -255,6 +255,7 @@ The 0.65–1.25-stud basic advances are small enough that these assumptions have
 - While a player is in a committed movement action, and for 0.5 s after, enemy approach (EnemyService) stops at a minimum separation from that player's capsule rather than driving into it.
 - Enemy bodies never push or lift players: no physical contact resolution as a movement source.
 - The #86 investigation must confirm or replace this before Blade Rush is built (§11, dependency D-1).
+- **As implemented (r6, pending review):** confirmed and widened. Enemy–character physical collision is removed entirely; the separation hold is always on (not only during movement actions); the owning client moves its character horizontally out of a replicated enemy body, never up. See `design/CGA04_86_MOVEMENT_SAFETY_IMPLEMENTATION.md`.
 
 **4. Server reconciliation.**
 - The server tracks the replicated root along the dash against the polyline. Tolerance per frame is lateral ≤ 1.0 stud, ahead of plan ≤ planned speed × latency grace (0.15 s, [DA]), and **vertical ≤ 0.5 stud**.
@@ -449,7 +450,7 @@ Each item lists what must exist before that part can be built. **Batch 1 status 
 | Id | Dependency | Blocks | Owner | State |
 |---|---|---|---|---|
 | **D-0** | **Director implementation authorization** for EVN-SWD-ABL-001 (or parts of it) and a lock entry | Everything | Director | **Given 2026-12-04** (CGA-04 Batch 1; Blade Rush excluded) |
-| **D-1** | **#86 residual root cause** (C2-07b) fixed or explicitly waived; shared movement resolver (§4.3) | Blade Rush; also Piercing Fang and Astral advances through the new resolver | Main Development; director | Open |
+| **D-1** | **#86 residual root cause** (C2-07b) fixed or explicitly waived; shared movement resolver (§4.3) | Blade Rush; also Piercing Fang and Astral advances through the new resolver | Main Development; director | **Implemented in r6 (v340 / `88fcf068`), pending director review**; Blade Rush activation needs a director decision |
 | D-2 | Hit geometries: line box (Fang), arc (Crescent), box sized per action (Astral); multi-strike actions (Rush) | All signatures | Main Development | Not started; r3 has the swept-strike pipeline |
 | D-3 | Hyperarmor window and the posture-broken damage bonus | Astral Severance | Main Development | Not started |
 | D-4 | Central status scheduler (Ch14) and HUD status row | Swordmaster's Focus | Main Development; UI (on hold) | Not started |
