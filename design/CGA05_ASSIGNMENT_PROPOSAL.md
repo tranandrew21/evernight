@@ -1,10 +1,10 @@
 # CGA-05: Ranger and Mage integration. Proposed next core gameplay assignment
 
-**Status:** **proposed, for director review.** Not authorized; no implementation has started.
+**Status:** **DEFERRED by the director (2026-12-04): Ranger and Mage remain planned but are not authorized for implementation; CGA-06 Loot, Economy and Crafting is prioritized (`design/CGA06_LOOT_ECONOMY_CRAFTING_PROPOSAL.md`).** Kept as the reference plan for when CGA-05 is authorized. The Swordsman is the only class authorized for implementation.
 **Date:** 2026-12-04. **Author:** Main Development.
 
 **Basis:**
-- The director approved CGA-04 r8 (v350 / `c5f76440`) on 2026-12-04 as the functional Swordsman development baseline, and asked for the next core gameplay development assignment to be prepared for review.
+- The director conditionally approved CGA-04 r8 (v350 / `c5f76440`) on 2026-12-04 as the Swordsman functional development baseline (playtest-ready checkpoint), and asked for the next core gameplay development assignment to be prepared for review.
 - On the Christmas PC Alpha schedule (`ROADMAP_STATUS.json`, director-approved targets), CGA-05 "Ranger and Mage integration" follows CGA-04 (target 2026-12-10 to 2026-12-14).
 - The initial release scope is Swordsman, Ranger and Mage (`design/CORE_GAMEPLAY_ALPHA.md`).
 
@@ -91,9 +91,9 @@ Rules for the values:
 - One Studio writer (Main Development holds the lock).
 - Never invent gameplay values: anything not in the Bible or the dataset is proposed, not implemented.
 - Recovery checkpoints are preserved:
-  - r8 v350 / `c5f76440` (approved functional Swordsman baseline);
+  - r8 v350 / `c5f76440` (conditionally approved Swordsman functional baseline);
   - r7 v343 / `f7c3ffd0`;
   - r6 v340 / `88fcf068`;
   - r5 v328 / `8ee8abe0`;
   - original r4 v319 / `90549568`.
-- Still outstanding for the Swordsman, carried forward: production animation, VFX and SFX; balancing (CGA-11); multiplayer, BR-09, the 400 ms latency issue and network / anti-cheat QA (CGA-10); independent QA; #86 open.
+- Still outstanding for the Swordsman, carried forward: production animation, VFX and SFX; balancing (CGA-11); the CGA-10 network-authority security gate incl. the 400 ms latency issue; BR-09 as a hard release gate; independent QA; #86 open.

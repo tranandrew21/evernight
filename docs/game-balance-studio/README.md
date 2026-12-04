@@ -18,6 +18,15 @@ The Game Balance Studio is a tab of the Command Center app (`index.html`, the "G
 | Implemented development values read from the Roblox build (XP curve, max level) | `implementedDevelopmentValues` | **Implemented, not approved.** Used by the build today; replace when a Level Progression dataset is approved |
 | Director-authorized development baselines: universal MP regeneration 3 % / 8 %, Swordsman base MP 100, MP potion 25 % / 45 s, Swordsman ability MP costs | `directorAuthorizedDevelopmentBaselines` | **Director-authorized for implementation** (EVN-MP-001, 2026-12-04) as initial PvE tuning values, not final balance. Other class bases stay pending |
 
+## Proposals (not part of the dataset)
+
+Proposed numbers awaiting director review live in `proposals/`. They do not change the dataset until approved.
+
+| Proposal | Fills | Status |
+|---|---|---|
+| `proposals/EVN-MP-001-r1.json` | Universal MP | Decided (PR #125); approved values moved to `directorAuthorizedDevelopmentBaselines` |
+| `proposals/EVN-ECO-001-r1.json` | Loot Tables, Economy, Armor budget (equipment stat budgets, drop tables, rarity weights, gold, prices, recipes, salvage, gold model) | **Proposed, pending director review** (`design/CGA06_LOOT_ECONOMY_CRAFTING_PROPOSAL.md`) |
+
 ## Rules for development sessions
 
 - Read numbers only from `evernight-balance.json`. Never copy them into Markdown or code comments as a second source.
