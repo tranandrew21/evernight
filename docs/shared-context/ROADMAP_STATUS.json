@@ -1,0 +1,430 @@
+{
+  "revision": "2026-12-03",
+  "note": "Scoped approvals, authored assets and runtime integration are distinct. Current status is last recorded, not live telemetry. Historical Phase 2 work is retained alongside the active Alpha plan.",
+  "items": [
+    {
+      "team": "Main Development",
+      "id": "CGA-01",
+      "title": "Character framework",
+      "status": "accepted",
+      "detail": "v170 / 548938b0; standardized R15, isolated grounds.",
+      "evidence": "PR #66 / project context",
+      "next": ""
+    },
+    {
+      "team": "Main Development",
+      "id": "CGA-02",
+      "title": "Inventory, equipment and gold",
+      "status": "accepted",
+      "detail": "v187 / c95115d0; six rarity tiers, 40-slot development inventory.",
+      "evidence": "PR #66",
+      "next": "Live saves and equipment schema migration pending."
+    },
+    {
+      "team": "Main Development",
+      "id": "CGA-03",
+      "title": "Shared combat engine",
+      "status": "conditional",
+      "detail": "v239 / 7d0a1c70; CP1/CP2 accepted for development only.",
+      "evidence": "PR #84, #92",
+      "next": "#69, #73, #86, #88, #89 remain open; independent QA."
+    },
+    {
+      "team": "Main Development",
+      "id": "CGA-03B",
+      "title": "Character creation and selection",
+      "status": "accepted",
+      "detail": "v267 / 43aead40; default face, 45 layered hairs, original clothing, classless start; 30/30 creator, 480/481 regression.",
+      "evidence": "PR #96; #98 closed",
+      "next": "Additional faces #99; live persistence and production helmet fit deferred."
+    },
+    {
+      "team": "Main Development",
+      "id": "CGA-04",
+      "title": "Swordsman reference class",
+      "status": "blocked",
+      "detail": "Next gameplay assignment; production weapon, armor, animations and class mechanics.",
+      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
+      "next": "UI owns Studio; rig fit, asset/animation integration authorization and provisional values.",
+      "targetDue": "2026-12-10"
+    },
+    {
+      "team": "UI Development",
+      "id": "UI-A–D v1",
+      "title": "Title, menu and System Menu",
+      "status": "accepted",
+      "detail": "Existing title/menu and original System Menu baseline preserved.",
+      "evidence": "Project context; #33",
+      "next": "Rev 2.0 supersedes visual design."
+    },
+    {
+      "team": "UI Development",
+      "id": "UI-I CP1",
+      "title": "Gameplay HUD",
+      "status": "accepted",
+      "detail": "v204 / fac50648; approved visual revision 1.2.",
+      "evidence": "PR #74",
+      "next": "CP2 and minimap #83 remain open.",
+      "targetDue": "2026-12-06"
+    },
+    {
+      "team": "UI Development",
+      "id": "UI-D Rev 2.0",
+      "title": "Arcane Manifestation System Menu",
+      "status": "review",
+      "detail": "Studio owner; consolidated visual correction + nav and summoning circle refinement submitted as r2 v285 / a5018bb0 (supersedes r1 v273 / 3cc51772); framework + Character page, not CP1.",
+      "evidence": "PR #104; #100; lock",
+      "next": "Director visual review of r2; then remaining pages after framework approval. D9 positions open.",
+      "targetDue": "2026-12-06"
+    },
+    {
+      "team": "Weapons & Armor",
+      "id": "WPN-001 + ARM-001",
+      "title": "Swordsman collection",
+      "status": "accepted",
+      "detail": "Stage D local export approved; 1024 delivery maps; five legacy armor icons.",
+      "evidence": "PR #71/#72; project context",
+      "next": "Not imported; rounded head fit and three-slot grouping migration."
+    },
+    {
+      "team": "Weapons & Armor",
+      "id": "WPN-002",
+      "title": "Guardian sword and shield",
+      "status": "conditional",
+      "detail": "Stage C approved; final lock held.",
+      "evidence": "PR #75",
+      "next": "Grip verification and shield mount decision."
+    },
+    {
+      "team": "Weapons & Armor",
+      "id": "ARM-002",
+      "title": "Guardian armor Rev 2.0",
+      "status": "deferred",
+      "detail": "Stage A approved; Stage B checkpoint held, not finally approved.",
+      "evidence": "PR #75 comments",
+      "next": "B-01 open; B-02/B-03/B-11 deferred; no Stage C."
+    },
+    {
+      "team": "Weapons & Armor",
+      "id": "ARM-203 + WPN-203",
+      "title": "Void Reaver collection",
+      "status": "deferred",
+      "detail": "Director hold: ARM-203 r10 accepted as working geometry baseline; entire Void Reaver collection paused.",
+      "evidence": "PR #94; #106; director decision 2026-12-03",
+      "next": "Resume only by explicit director authorization. Stage C not authorized; pauldron polish #106 and WPN-203 grip decisions remain open."
+    },
+    {
+      "team": "Weapons & Armor",
+      "id": "EQP-3S",
+      "title": "Three armor slots",
+      "status": "design",
+      "detail": "Helmet, Chest, Legs approved logical grouping; independent segment meshes retained.",
+      "evidence": "PR #75 director comment",
+      "next": "Migration plan, icons, stats, loot and UI reconciliation; no locked-source changes."
+    },
+    {
+      "team": "Weapons & Armor",
+      "id": "EVN-RIG-R15-r2",
+      "title": "Rounded head reference",
+      "status": "accepted",
+      "detail": "Director-approved reference rig and fidelity standard; r1 preserved.",
+      "evidence": "PR #97",
+      "next": "Documentation branch unmerged; helmet revalidation and runtime fit pending."
+    },
+    {
+      "team": "Animation",
+      "id": "AN-SWD-001",
+      "title": "Opening slash",
+      "status": "conditional",
+      "detail": "Stage C r3 accepted development baseline; no export.",
+      "evidence": "PR #90 director comment",
+      "next": "AN-POL-001 clipping, wrist, blade dip and body variants deferred."
+    },
+    {
+      "team": "Animation",
+      "id": "AN-LOC-001",
+      "title": "Unarmed idle and walk",
+      "status": "accepted",
+      "detail": "Authored loops approved for development.",
+      "evidence": "PR #91 director comments",
+      "next": "Runtime cadence and body appearance validation."
+    },
+    {
+      "team": "Animation",
+      "id": "AN-LOC-002",
+      "title": "Unarmed jog",
+      "status": "accepted",
+      "detail": "14 studs/s authored baseline approved.",
+      "evidence": "PR #95 director comments",
+      "next": "LOC2-01/02 deferred; no export."
+    },
+    {
+      "team": "Animation",
+      "id": "AN-LOC-003",
+      "title": "Unarmed sprint",
+      "status": "accepted",
+      "detail": "24 studs/s authored baseline approved; core unarmed authoring complete.",
+      "evidence": "PR #103 director comments; #105",
+      "next": "LOC3-01/02, rear-camera distinction, runtime transitions; no new animation authorized."
+    },
+    {
+      "team": "Environment & Assets",
+      "id": "ARC-001–009",
+      "title": "Architecture kit",
+      "status": "conditional",
+      "detail": "Ordinary construction released; audit findings retained.",
+      "evidence": "Project context; #60–63",
+      "next": "Independent acceptance and runtime findings remain."
+    },
+    {
+      "team": "Environment & Assets",
+      "id": "VB001",
+      "title": "Village modular library",
+      "status": "accepted",
+      "detail": "v157 / 6a088f78; 165 registry masters, eight reference buildings.",
+      "evidence": "Project context",
+      "next": "Runtime checks deferred."
+    },
+    {
+      "team": "Environment & Assets",
+      "id": "WORLD",
+      "title": "Permanent world and tutorial construction",
+      "status": "deferred",
+      "detail": "Gameplay-first pivot; terrain and ruins preserved.",
+      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
+      "next": "Resume only after CGA-11 and director authorization."
+    },
+    {
+      "team": "Design & VFX",
+      "id": "COMBAT-001",
+      "title": "Combat Design Bible Rev 2.1",
+      "status": "design",
+      "detail": "Six classes, 13 approved decisions; offensive stamina zero.",
+      "evidence": "PR #76; project context",
+      "next": "Numbers provisional; class acquisition quest missing."
+    },
+    {
+      "team": "Design & VFX",
+      "id": "VFX",
+      "title": "Combat VFX direction",
+      "status": "design",
+      "detail": "Progressive cinematic direction approved in project discussions; production status unverified.",
+      "evidence": "Director decisions; Combat Bible",
+      "next": "Verify detailed VFX decision record before implementation."
+    },
+    {
+      "team": "Design & VFX",
+      "id": "BALANCE",
+      "title": "Game Balance Studio",
+      "status": "planned",
+      "detail": "Draft dataset, no approved numerical values.",
+      "evidence": "docs/game-balance-studio/README.md",
+      "next": "Director tuning decisions."
+    },
+    {
+      "team": "Design & VFX",
+      "id": "CH1",
+      "title": "Chapter 1 narrative and onboarding",
+      "status": "design",
+      "detail": "Working narrative baseline; private tutorial and quest-based class acquisition.",
+      "evidence": "design/TUTORIAL_AND_SYSTEM.md; project context",
+      "next": "Exact class quest contract and implementation pending.",
+      "targetDue": "2026-12-18"
+    },
+    {
+      "team": "Documentation & QA",
+      "id": "EVN-STD-AI-001",
+      "title": "Agent standards and knowledge workflow",
+      "status": "accepted",
+      "detail": "PR #93 approved; canonical registry and compact assignments.",
+      "evidence": "PR #93; #80",
+      "next": "Obsidian local sync and open #85 not verified."
+    },
+    {
+      "team": "Documentation & QA",
+      "id": "QA",
+      "title": "Independent validation",
+      "status": "blocked",
+      "detail": "Historical audit rejections retained; no concurrent Studio audit.",
+      "evidence": "Active lock; #37–39",
+      "next": "Wait for authorized handoff; live persistence and multiplayer CGA-10.",
+      "targetDue": "2026-12-23"
+    },
+    {
+      "team": "Main Development",
+      "id": "CGA-05",
+      "title": "Ranger and Mage starter class integration",
+      "status": "planned",
+      "detail": "Director-approved three-class initial release scope: Swordsman, Ranger, Mage. Guardian, Assassin and Cleric deferred post-launch; preserve designs and assets.",
+      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
+      "next": "Separate implementation authorization; class quest acquisition unchanged.",
+      "targetDue": "2026-12-14"
+    },
+    {
+      "team": "Main Development",
+      "id": "CGA-06",
+      "title": "Loot, economy and crafting",
+      "status": "planned",
+      "detail": "Future roadmap batch.",
+      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
+      "next": "Separate director authorization required.",
+      "targetDue": "2026-12-18"
+    },
+    {
+      "team": "Main Development",
+      "id": "CGA-07",
+      "title": "Attributes, leveling and skill trees",
+      "status": "planned",
+      "detail": "Future roadmap batch.",
+      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
+      "next": "Separate director authorization required.",
+      "targetDue": "2026-12-18"
+    },
+    {
+      "team": "Main Development",
+      "id": "CGA-08",
+      "title": "Enemy AI and bosses",
+      "status": "planned",
+      "detail": "Future roadmap batch.",
+      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
+      "next": "Separate director authorization required.",
+      "targetDue": "2026-12-18"
+    },
+    {
+      "team": "Main Development",
+      "id": "CGA-09",
+      "title": "Quests and dungeons",
+      "status": "planned",
+      "detail": "Future roadmap batch.",
+      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
+      "next": "Separate director authorization required.",
+      "targetDue": "2026-12-18"
+    },
+    {
+      "team": "Main Development",
+      "id": "CGA-10",
+      "title": "Multiplayer and persistence",
+      "status": "planned",
+      "detail": "Future roadmap batch.",
+      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
+      "next": "Separate director authorization required.",
+      "targetDue": "2026-12-21"
+    },
+    {
+      "team": "Main Development",
+      "id": "CGA-11",
+      "title": "Balancing and Alpha QA",
+      "status": "planned",
+      "detail": "Future roadmap batch.",
+      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
+      "next": "Separate director authorization required.",
+      "targetDue": "2026-12-23"
+    },
+    {
+      "team": "Main Development",
+      "id": "CGA-12",
+      "title": "Resume permanent world",
+      "status": "planned",
+      "detail": "Future roadmap batch.",
+      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
+      "next": "Separate director authorization required."
+    },
+    {
+      "team": "Main Development",
+      "id": "POST-CLASSES",
+      "title": "Guardian, Assassin and Cleric",
+      "status": "deferred",
+      "detail": "Deferred from initial release by director; existing six-class design retained.",
+      "evidence": "Director decision 2026-12-03",
+      "next": "Post-launch scheduling and authorization."
+    },
+    {
+      "team": "Documentation & QA",
+      "id": "ALPHA-XMAS",
+      "title": "Christmas PC Alpha release gate",
+      "status": "planned",
+      "detail": "Director authorizes PC-first three-class Alpha planning, targeting December 23–24, 2026 conditionally. Mobile and controller support and physical validation are deferred until their supported-platform release; desktop responsiveness, live multiplayer/persistence, security, performance, regression and final director approval remain mandatory. Swordsman, Ranger and Mage only at initial release; quest-based class acquisition unchanged. No publication, spending, live persistence activation or Studio ownership transfer authorized. Main Development waits for UI handoff. Dates are targets, not commitments.",
+      "evidence": "Director continuation decision 2026-12-03",
+      "next": "Confirm release content and balance contracts; complete UI handoff, three classes, playable content and production QA.",
+      "targetDue": "2026-12-24"
+    }
+  ],
+  "releaseSchedule": {
+    "title": "Christmas PC Alpha",
+    "targetStart": "2026-12-23",
+    "targetEnd": "2026-12-24",
+    "note": "Director-approved planning deadlines, not guaranteed completion or publication authorization. Release requires all supported-platform production gates. Studio work remains sequential.",
+    "milestones": [
+      {
+        "start": "2026-12-03",
+        "due": "2026-12-06",
+        "title": "UI completion and Studio handoff",
+        "ids": [
+          "UI-D Rev 2.0",
+          "UI-I CP1"
+        ]
+      },
+      {
+        "start": "2026-12-06",
+        "due": "2026-12-10",
+        "title": "Swordsman integration",
+        "ids": [
+          "CGA-04"
+        ]
+      },
+      {
+        "start": "2026-12-10",
+        "due": "2026-12-14",
+        "title": "Ranger and Mage integration",
+        "ids": [
+          "CGA-05"
+        ]
+      },
+      {
+        "start": "2026-12-14",
+        "due": "2026-12-18",
+        "title": "Playable world and Chapter 1",
+        "ids": [
+          "CGA-06",
+          "CGA-07",
+          "CGA-08",
+          "CGA-09",
+          "CH1"
+        ]
+      },
+      {
+        "start": "2026-12-18",
+        "due": "2026-12-21",
+        "title": "Production readiness",
+        "ids": [
+          "CGA-10"
+        ]
+      },
+      {
+        "start": "2026-12-21",
+        "due": "2026-12-23",
+        "title": "Final independent QA",
+        "ids": [
+          "CGA-11",
+          "QA"
+        ]
+      },
+      {
+        "start": "2026-12-23",
+        "due": "2026-12-24",
+        "title": "Conditional public Alpha",
+        "ids": [
+          "ALPHA-XMAS"
+        ]
+      }
+    ]
+  },
+  "currentMilestone": {
+    "phase": "2",
+    "title": "Christmas Gameplay Alpha",
+    "assignmentId": "UI-D Rev 2.0",
+    "nextId": "CGA-04",
+    "summary": "UI Development owns Studio for Arcane Manifestation; Main Development waits for handoff before Swordsman integration.",
+    "target": "2026-12-24"
+  }
+}

@@ -72,3 +72,6 @@ After every checkpoint:
 - No session approves its own work. A build is "approved" only after a recorded director decision; until then it is "pending".
 - After approval, update the approved-build section of `CURRENT_BUILD_STATE.md` and the lock file.
 - Preserve history: no force-pushes, no rewriting or deleting others' records.
+
+## Christmas Alpha platform and release scope — 2026-12-03
+Director authorizes PC-first three-class Alpha planning, targeting December 23–24, 2026 conditionally. Mobile and controller support and physical validation are deferred until their supported-platform release; desktop responsiveness, live multiplayer/persistence, security, performance, regression and final director approval remain mandatory. Swordsman, Ranger and Mage only at initial release; quest-based class acquisition unchanged. No publication, spending, live persistence activation or Studio ownership transfer authorized. Main Development waits for UI handoff. Dates are targets, not commitments.

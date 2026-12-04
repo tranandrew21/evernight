@@ -91,7 +91,7 @@ When a value is missing, hide or stub the feature behind a documented contract a
 Update in the same change:
 - `CURRENT_BUILD_STATE.md` (as pending);
 - `ACTIVE_DEVELOPMENT_LOCK.md`;
-- the roadmap (`api/issues.js`) and the related issues, per `memory/AGENT_RULES.md`;
+- the roadmap (`api/issues.js`, `docs/shared-context/ROADMAP_STATUS.json`) and related issues, per `memory/AGENT_RULES.md`; update the stable workstream item at every assignment, handoff, report, approval or deferral, with evidence and remaining gates;
 - limitations and missing dependencies.
 
 Commit on a branch and open a pull request for director review. No force-pushes; preserve history.
