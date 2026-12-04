@@ -42,10 +42,10 @@
       "team": "Main Development",
       "id": "CGA-04",
       "title": "Swordsman reference class",
-      "status": "blocked",
-      "detail": "Next gameplay assignment; production weapon, armor, animations and class mechanics.",
-      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Studio released to Main Development 2026-12-03 (UI hold); still needs rig fit, asset/animation integration authorization and provisional values.",
+      "status": "review",
+      "detail": "Swordsman equipment integration EVN-CGA04-b01 r1 / v304 / 8f07b030: three-slot schema + migration, WPN-001 + ARM-001 Rev 1.5 imported and registered, runtime rig r2, underarmour/glove appearance, approved AN-LOC locomotion (local registration); 508/509 regression. Implementer-reported, not independently verified or director-accepted.",
+      "evidence": "PR #114; local CGA-04 report",
+      "next": "Director review. Open: item statistics, animation upload approval, Character page left column, E-2 pommel margin; class mechanics and abilities not started.",
       "targetDue": "2026-12-10"
     },
     {
@@ -82,9 +82,9 @@
       "id": "WPN-001 + ARM-001",
       "title": "Swordsman collection",
       "status": "accepted",
-      "detail": "Stage D local export approved; 1024 delivery maps; five legacy armor icons.",
-      "evidence": "PR #71/#72; project context",
-      "next": "Not imported; rounded head fit and three-slot grouping migration."
+      "detail": "Approved WPN-001 Rev 1.0 and ARM-001 Stage D Rev 1.5 three-slot package; 1024 maps and three approved icons.",
+      "evidence": "PR #109; #114 (implementer report, unmerged)",
+      "next": "Imported, registered and integrated in CGA-04 (pending review); deferred defect register unchanged."
     },
     {
       "team": "Weapons & Armor",
@@ -117,10 +117,10 @@
       "team": "Weapons & Armor",
       "id": "EQP-3S",
       "title": "Three armor slots",
-      "status": "design",
+      "status": "review",
       "detail": "Helmet, Chest, Legs approved logical grouping; independent segment meshes retained.",
-      "evidence": "PR #75 director comment",
-      "next": "Migration plan, icons, stats, loot and UI reconciliation; no locked-source changes."
+      "evidence": "PR #109; #114",
+      "next": "Implemented in CGA-04: schema, retired slots/items, load migration, icons; stats and loot pending values."
     },
     {
       "team": "Weapons & Armor",
@@ -129,7 +129,7 @@
       "status": "accepted",
       "detail": "Director-approved reference rig and fidelity standard; r1 preserved.",
       "evidence": "PR #97",
-      "next": "Documentation branch unmerged; helmet revalidation and runtime fit pending."
+      "next": "Runtime EVN_RigVersion r2 in CGA-04 (pending review); reference head mesh differs from the live head mesh (FID-001 parity, report only)."
     },
     {
       "team": "Animation",
@@ -147,7 +147,7 @@
       "status": "accepted",
       "detail": "Authored loops approved for development.",
       "evidence": "PR #91 director comments",
-      "next": "Runtime cadence and body appearance validation."
+      "next": "Exported (PR #112, CGA-L1..L3) and integrated in CGA-04 with local registration; upload not approved; deferred LOC defects unchanged."
     },
     {
       "team": "Animation",
@@ -156,7 +156,7 @@
       "status": "accepted",
       "detail": "14 studs/s authored baseline approved.",
       "evidence": "PR #95 director comments",
-      "next": "LOC2-01/02 deferred; no export."
+      "next": "Exported (PR #112, CGA-L1..L3) and integrated in CGA-04 with local registration; upload not approved; deferred LOC defects unchanged."
     },
     {
       "team": "Animation",
@@ -165,7 +165,7 @@
       "status": "accepted",
       "detail": "24 studs/s authored baseline approved; core unarmed authoring complete.",
       "evidence": "PR #103 director comments; #105",
-      "next": "LOC3-01/02, rear-camera distinction, runtime transitions; no new animation authorized."
+      "next": "Exported (PR #112, CGA-L1..L3) and integrated in CGA-04 with local registration; upload not approved; deferred LOC defects unchanged."
     },
     {
       "team": "Environment & Assets",
@@ -257,7 +257,7 @@
       "status": "planned",
       "detail": "Director-approved three-class initial release scope: Swordsman, Ranger, Mage. Guardian, Assassin and Cleric deferred post-launch; preserve designs and assets.",
       "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate implementation authorization; class quest acquisition unchanged.",
+      "next": "Separate authorization required; proposed Chapter 1 functional baseline before this batch; revised dates not approved.",
       "targetDue": "2026-12-14"
     },
     {
@@ -297,7 +297,7 @@
       "status": "planned",
       "detail": "Future roadmap batch.",
       "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate director authorization required.",
+      "next": "Proposed sequencing: after Swordsman, coordinate quest framework and Chapter 1 greybox with GBX-03/04/05; stable markers and placeholder assets. MQ03/MQ12/Nexus contracts pending; separate authorization required.",
       "targetDue": "2026-12-18"
     },
     {
@@ -343,17 +343,44 @@
       "id": "ALPHA-XMAS",
       "title": "Christmas PC Alpha release gate",
       "status": "planned",
-      "detail": "Director authorizes PC-first three-class Alpha planning, targeting December 23–24, 2026 conditionally. Mobile and controller support and physical validation are deferred until their supported-platform release; desktop responsiveness, live multiplayer/persistence, security, performance, regression and final director approval remain mandatory. Swordsman, Ranger and Mage only at initial release; quest-based class acquisition unchanged. No publication, spending, live persistence activation or Studio ownership transfer authorized. Main Development waits for UI handoff. Dates are targets, not commitments.",
+      "detail": "Director authorizes PC-first three-class Alpha planning, targeting December 23–24, 2026 conditionally. Mobile and controller support and physical validation are deferred until their supported-platform release; desktop responsiveness, live multiplayer/persistence, security, performance, regression and final director approval remain mandatory. Swordsman, Ranger and Mage only at initial release; quest-based class acquisition unchanged. No publication, spending, live persistence activation or Studio ownership transfer authorized. UI handoff completed; CGA-04 submitted for review. Dates are targets, not commitments.",
       "evidence": "Director continuation decision 2026-12-03",
-      "next": "Confirm release content and balance contracts; complete UI handoff, three classes, playable content and production QA.",
+      "next": "Review CGA-04, reconcile proposed Chapter 1-first sequence and dates, complete three classes and production QA.",
       "targetDue": "2026-12-24"
+    },
+    {
+      "team": "Environment & Assets",
+      "id": "GBX-01",
+      "title": "Map 1 documentation and spatial audit",
+      "status": "accepted",
+      "detail": "Director accepted 2026-12-03 as a completed documentation audit (audited main 8305e906); not independent technical validation of the existing Studio world.",
+      "evidence": "design/MAP1_GBX01_AUDIT.md; PR #111; brief PR #110 (unmerged); full technical report local",
+      "next": ""
+    },
+    {
+      "team": "Environment & Assets",
+      "id": "GBX-02",
+      "title": "Map 1 layout decisions",
+      "status": "accepted",
+      "detail": "Director approved 2026-12-03: LD-1 A, LD-2 C (hybrid: Blender layout authority, Roblox native runtime terrain), LD-3 A, LD-4 A, LD-5 A, LD-6 A, LD-7 A, LD-8 A; U-01 B (Aether assessment then player-selected class), U-03 A, U-04 A for spatial planning and greybox only.",
+      "evidence": "design/MAP1_WORLD_SPEC.md; design/MAP1_GBX02_DECISION_PACKAGE.md; PR #111",
+      "next": "Technical preflight complete (read-only extraction, no live-world change). Detailed MQ03, MQ12 and Nexus transfer gameplay contracts pending."
+    },
+    {
+      "team": "Environment & Assets",
+      "id": "GBX-03",
+      "title": "Map 1 master world greybox",
+      "status": "review",
+      "detail": "Director reviewed Stage A r1 2026-12-03 (GBX3-D01-D08: regions provisional, stations preserved, cottage doors for the armoured R15 envelope, marker fixes deferred to GBX-04, lighting inheritance, MQ03 placeholders provisional, E4 via vegetation only, master file designated). Targeted Revision 2 submitted 2026-12-03: ranged training lane re-laid clear of all stations, cottage doors pass the armoured envelope, E4 engagement area +27%, lighting inheritance defined, markers and terrain regression-identical. Blender only; not final Stage A approval.",
+      "evidence": "design/MAP1_GBX03_STAGE_A.md; design/MAP1_WORLD_SPEC.md; PR #113 (stacked on #111, #110); full report, renders and Blender project local",
+      "next": "Director review of r2. Open: domestic doorway module revision for the armoured envelope, side-content lighting availability, vegetation and landmark pass scope. Nexus arrival provisional. GBX-04 not authorized."
     }
   ],
   "releaseSchedule": {
     "title": "Christmas PC Alpha",
     "targetStart": "2026-12-23",
     "targetEnd": "2026-12-24",
-    "note": "Director-approved planning deadlines, not guaranteed completion or publication authorization. Release requires all supported-platform production gates. Studio work remains sequential.",
+    "note": "Director-approved planning deadlines, not guaranteed completion or publication authorization. Release requires all supported-platform production gates. Studio work remains sequential. Chapter 1-first sequencing proposed; existing dates retained pending reconciliation.",
     "milestones": [
       {
         "start": "2026-12-03",
@@ -424,7 +451,7 @@
     "title": "Christmas Gameplay Alpha",
     "assignmentId": "CGA-04",
     "nextId": "CGA-05",
-    "summary": "UI development on hold (UI-D Rev 2.0 r3 accepted as working baseline); Main Development owns Studio and resumes core gameplay, CGA-04 Swordsman next subject to its gates.",
+    "summary": "CGA-04 equipment and local locomotion integration submitted v304 / 8f07b030 (PR #114); director review pending. Map 1 GBX-03 r2 in review (PR #113). Class mechanics not started; proposed Chapter 1-first sequencing pending schedule approval.",
     "target": "2026-12-24"
   }
 }
