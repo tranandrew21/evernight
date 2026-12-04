@@ -84,7 +84,7 @@
       "status": "accepted",
       "detail": "Stage D local export approved; 1024 delivery maps; five legacy armor icons.",
       "evidence": "PR #71/#72; project context",
-      "next": "Not imported. ARM-001 Rev 1.5 (rounded-head helmet, raised face opening, three-slot manifest) director-approved 2026-12-03 (PR #109); Stage D five-item package archived as checkpoint. UV clean-up done and three-slot Stage D Rev 1.5 package exported for Director review 2026-12-03, final three-slot icons Director-approved 2026-12-03; final package verification PASS with findings and CGA-04 handoff prepared, awaiting package approval (PR #109). Asset-ready, not integrated; upload and integration need authorization."
+      "next": "Not imported. ARM-001 Rev 1.5 (rounded-head helmet, raised face opening, three-slot manifest) director-approved 2026-12-03 (PR #109); Stage D five-item package archived as checkpoint. UV clean-up done and three-slot Stage D Rev 1.5 package exported for Director review 2026-12-03, final three-slot icons Director-approved 2026-12-03; final package verification PASS with findings; complete package and CGA-04 handoff Director-approved 2026-12-03 (PR #109). Asset-ready, not integrated; upload and integration need authorization."
     },
     {
       "team": "Weapons & Armor",
@@ -120,7 +120,7 @@
       "status": "accepted",
       "detail": "Helmet, Chest, Legs grouping director-approved 2026-12-03 and supersedes the Hands / Gloves retention amendment (bracers in Chest, boots in Legs, glove look as body texture); independent segment meshes retained. ARM-001 three-slot manifest approved with Rev 1.5.",
       "evidence": "PR #75 director comment; PR #109",
-      "next": "Development: schema, catalogue, icon and persistence mapping under #52; stats, loot and UI reconciliation. ARM-001 three-slot package verified (PASS with findings) with CGA-04 handoff prepared and final icons approved 2026-12-03; asset-ready, awaiting package approval; not integrated."
+      "next": "Development: schema, catalogue, icon and persistence mapping under #52; stats, loot and UI reconciliation. ARM-001 three-slot package verified (PASS with findings) with final icons; complete package and CGA-04 handoff Director-approved 2026-12-03; asset-ready, not integrated."
     },
     {
       "team": "Weapons & Armor",

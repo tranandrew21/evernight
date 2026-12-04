@@ -576,3 +576,5 @@ Director assignment: verify the complete three-slot package and prepare the Deve
 - **Manifest:** the approved three-slot manifest's outdated icon statement is superseded by a status addendum; the manifest itself is unchanged.
 - **Handoff:** one consolidated Development handoff covers paths, files, icons, ownership, mounts, the rounded-head dependency, hair, the three-slot architecture, WPN-001, underarmour ownership under three slots, defects, #52 dependencies and an import / runtime validation sequence.
 - **Readiness:** asset-ready only. Upload, Studio import, registration and integration are not authorized; registration stays blocked on #52.
+
+**Director approval (2026-12-03):** the complete Stage D Rev 1.5 package and the CGA-04 Development handoff are approved. The package is asset-ready for Development. Upload, Studio import, registration and integration still need separate authorization; registration stays blocked on #52, and the live rig version must move to r2 during integration.
