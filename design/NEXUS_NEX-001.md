@@ -6,10 +6,11 @@
 |---|---|
 | Workstream | Environment and Assets (Blender) |
 | Assignment | NEX-001, director assignment of 2026-12-03 |
-| Current stage | **Stage A Revision 4: Master Greybox (Axis proportion correction). Director-approved final greybox baseline; camera validation deferred to Roblox integration.** Rev 2 was conditionally accepted as the architectural and navigation foundation |
-| Next stage | Stage B. Needs director approval; not started |
-| Design gates | NEX-D01 to NEX-D05 approved, with narrative elements subject to lore reconciliation. NEX-D06–D09 approved; D10 in review. See [`NEXUS_DESIGN_GATES.md`](NEXUS_DESIGN_GATES.md) |
-| Source | Editable `.blend`, procedural generator, renders and validation data. They stay in the local project folder (`Assets/NEX-001_Nexus/StageA/`), as other asset sources do. Evidence is not copied into this public repository without director approval |
+| Current stage | **Stage B01: Central Plaza and Aetherian Axis architecture. Submitted for director review; not accepted.** Stage A Revision 4 is the director-approved greybox baseline (camera validation deferred to Roblox integration) |
+| Next stage | B02 (Arrival, Portal, Class). Needs director acceptance of B01 and a separate scoped authorization; not started |
+| Design gates | NEX-D01 to NEX-D10 approved; narrative elements remain subject to lore reconciliation. See [`NEXUS_DESIGN_GATES.md`](NEXUS_DESIGN_GATES.md) |
+| Source | Editable `.blend`, procedural generator, renders and validation data. They stay in the local project folder (`Assets/NEX-001_Nexus/StageA/`, `Assets/NEX-001_Nexus/StageB01/`), as other asset sources do. Evidence is not copied into this public repository without director approval |
+| Visual references | NEX-C01 Aetherian Axis replacement concept, director-approved: [`docs/concept-art/NEX-C01_Aetherian_Axis.png`](../docs/concept-art/NEX-C01_Aetherian_Axis.png). NEX-C02 Central Plaza, director-approved (PR #108). Written dimensions override artwork |
 
 ## 1. Director decisions recorded with this assignment
 
@@ -260,6 +261,7 @@ Still open:
 | 2026-12-03 | Stage A master greybox submitted for director review (this record). Not approved; Stage B not started |
 | 2026-12-03 | Stage A Revision 2 resubmitted after director review: composition and silhouettes revised, ramps, bridges, Portal forecourt and Arrival rear connection added, revalidated. Design gate register added. Not approved; Stage B not started |
 | 2026-12-04 | Stage A Revision 3 submitted. Rev 2 conditionally accepted as the foundation. Axis foundation reconciled with NEX-C01 targets (platform 100, tiered base 70 × 12, column removed, outer ring exactly 200); Arrival–Forge bridge 21.0°; camera-boom blocks 19 → 5; step-free network verified. Not approved; Stage B not started |
+| 2026-12-04 | Stage B01 submitted (Central Plaza and Aetherian Axis architecture, section 8). NEX-C01 replacement registered. Not accepted; B02 not started |
 | 2026-12-04 | Stage A Revision 4 submitted (Axis only): platform 110, pedestal 85 × 20 with monumental stairs, buttresses and an energy well; visual-only energy beam restored as a separate VFX object; Axis 180 / crystal 60 / rings 200 kept. Not approved; Stage B not started |
 
 ## Director acceptance and D10 reconciliation
@@ -272,3 +274,92 @@ NEX-C02 Central Plaza visual reference approved (PR #108 comment 7399871292). Se
 
 ## Director approval — NEX-C01 replacement
 Director approves the latest replacement Aetherian Axis concept as a visual reference. The original reference is unavailable; the replacement satisfies the B01 reference dependency. Written approved dimensions, lore and rig standards override illustrative labels and unapproved narrative in the artwork. B01-only Blender architectural production may proceed under the scoped GOV-04 exception. PNG pending local placement and repository upload by Claude; proposed filename NEX-C01_Aetherian_Axis.png. No other districts, later stages, export, Studio, merge or publication authorized.
+
+## 8. Stage B01 — Central Plaza and Aetherian Axis architecture (submitted for director review)
+
+**Status:** submitted on PR #108; not accepted. Scope is the director's B01-only GOV-04 exception. No other district, no B02–B04, no Stage C materials, no export, no Studio change, no merge.
+
+**References:**
+- **NEX-C01:** the original could not be recovered from local project folders, the vault, archived concepts or earlier session records. The director approved a replacement; it is stored at [`docs/concept-art/NEX-C01_Aetherian_Axis.png`](../docs/concept-art/NEX-C01_Aetherian_Axis.png). Its status label and specification table are illustrative; the approved dimensions, lore and rig standards override them.
+- **NEX-C02:** Central Plaza, director-approved.
+
+**Baseline:** a separate B01 working file was created from the Stage A r4 checkpoint. The r4 checkpoint and every earlier checkpoint, script and validation record are unchanged.
+
+### 8.1 What B01 builds
+
+The 33 r4 greybox objects for the plaza and Axis are replaced by 217 B01 objects. Everything else in the master scene is unchanged.
+
+| Element | B01 |
+|---|---|
+| Plaza paving | Concentric stone courses with jointed flagstones; flush gold courses, an eight-point star inlay and radial ticks; four 15.6-wide processional runners to the stair feet. Every inlay is flush (≤ 0.085) |
+| Ceremonial platform | 110, one 1-stud riser; gold coping and riser band; paved ring |
+| Pedestal | r4 tier massing kept exactly (85 × 20, four 5-stud tiers). Added plinth courses, gold copings, blind Gothic arcading with violet lancet glyphs, paved top, and a balustrade with lantern posts between the stair heads |
+| Stairs | Four 16-wide flights, riser 1, tread 1.5 (r4 positions). Gold nosings, cheek posts, foot newels with lanterns (r4 footprint), head posts |
+| Buttresses | Four diagonal Gothic buttress pavilions inside the r4 envelope, with niches, banners, pinnacles and braziers |
+| Energy well | 18; ribbed gold curb, stepped bowl; eight braziers |
+| Crystal | Faceted, 60 tall (z 102.2–162.2), suspended, origin at its centre |
+| Finial | Floating crown star, z 166–180 (Axis top 180), not attached |
+| Orbital rings | Three gold bands (outer diameters 200 / 165 / 128) with engraved channels, scrollwork, wrapping bands and star ornaments that stay inside the band radius. Each ring is a separate object on its tilted pivot |
+| Energy beam | Visual-only translucent core and halo; not structural, not collidable |
+| Arcades | The seven r 158 arcades on their r4 piers: Gothic pointed arches, colonnettes, balustrade, pinnacles, hanging lanterns. See-through, not a continuous wall |
+| Obelisks | Sixteen at the r4 positions (r 126), instanced |
+| Plaza lanterns | Sixteen at the r4 positions (r 98.5), instanced |
+| Entrance framing | A pair of gate pylons at every plaza road mouth, outside the avenue width, and flush gold thresholds. District layouts unchanged |
+
+**Prepared for Roblox, not implemented:**
+- the crystal, each ring, the finial, the energy well, the well surface, the beam proxy and the brazier flames are separate objects;
+- emissive inscriptions are separate objects with one material;
+- 102 VFX attachment points;
+- hidden simplified collision proxies, one smooth ramp per stair flight;
+- export-group and detail-tier tags on every object.
+
+No Roblox effects, animation or gameplay are implemented. The Axis has no assigned narrative identity and is not identified as a Celestial Anchor.
+
+### 8.2 Validation (Blender geometry only; not runtime validation)
+
+**Locked dimensions:** all 11 hold, measured from the geometry: plaza 200, platform 110, pedestal 85 × 20, Axis 180, crystal 60, outer ring 200, well 18, stairs 16 × 4, rings 3.
+
+| Check | Stage A r4 | B01 |
+|---|---|---|
+| Path samples / obstructed | 4,642 / 18 (Convergence Gate) | 4,642 / 18 (same) |
+| Overhead clearance under 7 | 0 | 0 |
+| Camera-probe blocks | 49 | 25 (5 gate, 20 near the pedestal facing away) |
+| Void edges protected | 1,065 / 1,065 | 1,065 / 1,065 |
+| Axis sightlines | 31 / 38 | 31 / 38 |
+| Step-free network, travel, stairs | Verified | Unchanged |
+
+- The r4 validator was re-run on the r4 checkpoint and reproduces 49. The 24 descending-stair blocks came from the r4 brazier blocks; the slimmer B01 braziers no longer block the Blender probe.
+- **All 49 r4 camera samples remain mandatory Roblox integration tests.** Blender results are not runtime validation.
+
+### 8.3 Performance (NEX-D07 provisional budget)
+
+| | Triangles |
+|---|---|
+| B01 render geometry (111 mesh objects) | 125,878 |
+| Plaza and Axis including the unchanged inner ring | 128,182 of about 180,000 |
+| Collision proxies (hidden) | 3,656 |
+
+- **Largest share:** the three rings, about 48,600 (39%), mostly ring scrollwork and runes. They are the first LOD or trim-sheet candidate.
+- **Materials:** temporary previews only, D06 palette values; 7 preview materials were added. No UVs, textures or bakes.
+- **Instancing:** obelisks, lanterns and pylons are instanced.
+
+### 8.4 Evidence (local, not in this repository)
+
+`Assets/NEX-001_Nexus/StageB01/` holds:
+- **renders:** full Nexus aerial; plaza aerial; player approach from Arrival and from Portal; pedestal close-up; crystal and ring close-up; stair and buttress detail; arcade and obelisk detail; top-down circulation; R15 scale;
+- **comparison sheets:** Stage A r4 vs B01, and NEX-C01 vs B01;
+- validation JSON, scripts, working file and the B01 review checkpoint.
+
+### 8.5 Outstanding items and director decisions
+
+1. Accept or revise B01.
+2. Accept the ring triangle density, or request a lighter treatment now.
+3. Carried forward:
+   - 49 runtime camera samples;
+   - stairs-only pedestal top (ceremonial), with elevators deferred;
+   - Convergence Gate obstruction and seven promenade sightlines (outside B01);
+   - VFX and material placeholders;
+   - unresolved lore;
+   - provisional performance budgets;
+   - GOV-04 outside this exception.
+4. Authorize the next area (B02) after acceptance.

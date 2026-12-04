@@ -148,7 +148,7 @@ The Portal, Class, Forge, Party and Guild rear exits are **stairs only**.
 
 Director approved Revision 4 as final greybox baseline. Camera validation (44 pedestal and 5 gate samples) deferred to Roblox integration.
 
-The NEX-C01 source is not in the repository. The Stage A r4 dimensions above are approved; the missing artwork remains a documentation gap.
+The original NEX-C01 source could not be recovered. The director approved a replacement concept, stored at [`docs/concept-art/NEX-C01_Aetherian_Axis.png`](../docs/concept-art/NEX-C01_Aetherian_Axis.png). The Stage A r4 dimensions above are approved and override the artwork.
 
 **Director-confirmed placements (Stage A Rev 2):**
 - the Founders' Statues at the Arrival road mouth;
@@ -197,6 +197,7 @@ Consolidate D01–D09 and reconcile with canonical lore, Chapter One progression
 
 | Date | Change |
 |---|---|
+| 2026-12-04 | NEX-C01 replacement registered (`docs/concept-art/NEX-C01_Aetherian_Axis.png`). Stage B01 submitted for review (`NEXUS_NEX-001.md` section 8). Gate statuses unchanged |
 | 2026-12-04 | D05 Axis note updated for Stage A Rev 4 (proposal). Gate statuses unchanged |
 | 2026-12-04 | Stage A Rev 3 notes added under D04 (step-free network) and D05 (Axis foundation). Gate statuses unchanged |
 | 2026-12-03 | Created on the NEX-001 review branch (Stage A Revision 2). Records D01–D05 as approved and D06–D10 as pending. Not merged |

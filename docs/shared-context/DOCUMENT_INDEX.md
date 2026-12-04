@@ -93,7 +93,7 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Asset Design Studio and asset bible | `index.html` → `section#gallery` | Draft specifications |
 | Animation Design Studio | `index.html` → `section#animations` | Draft |
 | Village Batch 001 modular contract and asset IDs | Local only (`MISSING_DOCUMENTATION.md` §C) | Released and approved; not in GitHub |
-| Nexus environment record (NEX-001): conventions, master layout, Stage A validation | `design/NEXUS_NEX-001.md` | **Stage A Revision 4 pending director review** (Rev 2 conditionally accepted as the foundation) |
+| Nexus environment record (NEX-001): conventions, master layout, Stage A validation | `design/NEXUS_NEX-001.md` | **Stage B01 (Central Plaza and Axis) submitted for director review**; Stage A Revision 4 approved as the greybox baseline |
 | Nexus design gates NEX-D01 to NEX-D10: titles, status, recorded content | `design/NEXUS_DESIGN_GATES.md` | **D01–D05 approved (narrative subject to lore reconciliation); D06–D10 pending.** On the review branch |
 
 ## Lore and storyline
@@ -107,6 +107,7 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Artwork | Path | Status |
 |---|---|---|
 | UI-I Gameplay HUD: Visual Revision 1.2 | `docs/concept-art/UI-I_REVISION_1.2_REFERENCE.webp` | **Authoritative director reference** (2026-12-02); supersedes 1.0 where they differ |
+| Nexus NEX-C01 Aetherian Axis concept (replacement) | `docs/concept-art/NEX-C01_Aetherian_Axis.png` | **Director-approved replacement** visual reference (2026-12-04); approved written dimensions and lore override the artwork |
 | UI-I Gameplay HUD: Visual Revision 1.0 | `docs/concept-art/UI-I_APPROVED_CONCEPT_v1.0.webp` | Director-approved (Visual Revision 1.0); superseded by 1.2 where they differ |
 | Weapons WPN-001–006, armor ARM-001–006 | `assets/weapons/`, `assets/armor/` | Concepts (approval per item in the Command Center) |
 | Official logo | `assets/branding/Evernight_Logo_Official_v1.png` | **Approved** canonical branding asset |

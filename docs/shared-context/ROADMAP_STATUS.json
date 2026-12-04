@@ -199,9 +199,9 @@
       "id": "NEX-001",
       "title": "Nexus master environment",
       "status": "review",
-      "detail": "Stage A Revision 4 master greybox (Blender only): Rev 2 layout conditionally accepted as foundation; Axis pedestal enlarged to proposed 110 platform / 85 x 20 pedestal with monumental stairs and energy well; visual-only energy beam restored; bridges at 21 degrees or less; step-free network verified. Scoped GOV-04 exception; ARC hold (ENV-09).",
+      "detail": "Stage B01 Central Plaza and Aetherian Axis architecture (Blender only) submitted on Stage A r4 approved baseline: paving, platform, pedestal ornament, stairs, buttresses, energy well, crystal, three rings, visual-only beam, arcades, obelisks, lanterns, entrance framing. Locked dimensions verified; about 128k plaza/Axis triangles of 180k provisional. NEX-C01 replacement approved. B01-only GOV-04 exception; ARC hold (ENV-09).",
       "evidence": "design/NEXUS_NEX-001.md; design/NEXUS_DESIGN_GATES.md; review PR",
-      "next": "Director review of Stage A Revision 4 (Axis proportions); NEX-D06 to D10 pending. Stage B needs approval."
+      "next": "Director review of B01. B02 needs B01 acceptance and separate authorization; 49 camera samples deferred to Roblox integration."
     },
     {
       "team": "Design & VFX",

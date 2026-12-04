@@ -520,3 +520,7 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
   - **Rev 4 (Axis only):** proposed platform about 110, pedestal about 85 × 20 with monumental tiers, stairs and an energy well; visual-only beam restored as a separate VFX element.
   - **Unchanged:** Axis 180, crystal 60, rings 200.
   - **Status:** proportions proposed, not final; Rev 4 submitted, pending.
+- **Stage A acceptance and Stage B01 (2026-12-04):**
+  - **Decisions:** Stage A r4 approved as the final greybox baseline (49 camera samples deferred to Roblox integration); NEX-D06–D10 approved; NEX-C02 Central Plaza approved; B01-only GOV-04 exception granted; the original NEX-C01 was unrecoverable and the director approved a replacement (`docs/concept-art/NEX-C01_Aetherian_Axis.png`).
+  - **B01:** Central Plaza and Aetherian Axis architecture built in Blender on a separate working file; locked dimensions kept; submitted for review (`design/NEXUS_NEX-001.md` section 8).
+  - **Status:** B01 pending director acceptance; B02–B04 not started.

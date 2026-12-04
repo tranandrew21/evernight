@@ -132,29 +132,17 @@ Implementer-reported summary:
 
 **Conditional acceptance follow-ups:** (1) physical MMB lock-on targeting; (2) CHAR-01 appearance on actual R15 at partial armor and equip/unequip, with approved underarmour/fallback assets; (3) two-client disconnect riposte-cleanup retest; (4) independent audit, including server security and zero-offensive-stamina invariants. No P0/P1 accepted and no waived test marked as passed.
 
-## Environment development — NEX-001 Nexus (Stage A Revision 4 pending)
+## Environment development — NEX-001 Nexus (Stage B01 submitted for review)
 
-**NEX-001 Stage A Revision 4: Nexus Master Greybox, Axis proportion correction. Submitted for director review; pending, not approved.** Revision 2 is conditionally accepted as the architectural and navigation foundation. The Rev 3 Axis pedestal was judged undersized, and the energy beam was restored. The workstream works in Blender under the director assignment of 2026-12-03, a scoped exception to GOV-04. It is not exported to Roblox, and Studio is unchanged.
+**NEX-001 Stage B01: Central Plaza and Aetherian Axis architecture. Submitted for director review on PR #108; not accepted.** Stage A Revision 4 is the director-approved greybox baseline. NEX-D01–D10 are approved. The work is in Blender only, under the director's B01-only GOV-04 exception. It is not exported to Roblox, and Studio is unchanged.
 
-- **Records:**
-  - [`design/NEXUS_NEX-001.md`](../../design/NEXUS_NEX-001.md);
-  - the design gates in [`design/NEXUS_DESIGN_GATES.md`](../../design/NEXUS_DESIGN_GATES.md).
-- **Unchanged:**
-  - 800-stud radial city; plaza 200 at the origin; districts and circulation;
-  - Rev 2 massing, bridges and ramps; the Rev 3 21° Arrival–Forge bridge and cross-street fixes.
-- **Rev 4 (Axis only, proposed proportions):**
-  - **Platform and pedestal:** ceremonial platform 110; pedestal 85 × 20 with four tiers, four 16-wide monumental stairs, diagonal buttresses and an energy well.
-  - **Beam:** violet energy beam restored as a separate visual-only VFX object, excluded from collision and navigation.
-  - **Crystal:** still suspended, with no support.
-  - **Invariants:** Axis 180, crystal 60, outer ring 200.
-- **Validation (Blender only):**
-  - 360° circulation around the foundation is clear; the pedestal stairs are clear;
-  - 31 of 38 Axis sightlines clear (every point around the pedestal);
-  - 502 sq studs per player at 50;
-  - step-free network unchanged; 1,065 of 1,065 void edges protected; every service under 30 s.
-- **Camera:** 49 boom-probe blocks: 5 behind the Gate, and 44 next to the 20-stud pedestal (descending its stairs, or within 12 studs facing away). All are logged for Roblox camera validation.
-- **Design gates:** NEX-D01–D05 approved (narrative subject to lore reconciliation); NEX-D06–D10 pending. The NEX-C01 source is not in the repository.
-- **Next:** director review of Revision 4. Stage B needs director approval.
+- **Records:** [`design/NEXUS_NEX-001.md`](../../design/NEXUS_NEX-001.md) section 8; [`design/NEXUS_DESIGN_GATES.md`](../../design/NEXUS_DESIGN_GATES.md); [`design/NEXUS_DESIGN_BIBLE.md`](../../design/NEXUS_DESIGN_BIBLE.md).
+- **References:** NEX-C01 original unrecoverable; the director-approved replacement is [`docs/concept-art/NEX-C01_Aetherian_Axis.png`](../../docs/concept-art/NEX-C01_Aetherian_Axis.png). NEX-C02 Central Plaza approved.
+- **B01 scope built:** plaza paving and inlays, ceremonial platform, four-tier pedestal ornament, four stairs, buttresses, energy well, faceted suspended crystal, floating finial, three detailed orbital rings, visual-only beam, arcades, obelisks, lanterns and plaza-side entrance framing. District layouts unchanged.
+- **Locked dimensions:** all 11 verified from the geometry (plaza 200, platform 110, pedestal 85 × 20, Axis 180, crystal 60, outer ring 200, well 18, stairs 16 × 4, rings 3).
+- **Validation (Blender only):** 4,642 path samples, same 18 Convergence Gate obstructions as r4; no overhead clearance under 7; 1,065 of 1,065 void edges protected; 31 of 38 sightlines; step-free network unchanged. Blender camera-probe blocks 25 (r4: 49). All 49 r4 samples remain mandatory Roblox integration tests.
+- **Performance:** plaza and Axis about 128,200 triangles against the provisional 180,000 allocation; rings are the largest share (39%).
+- **Next:** director review of B01. B02 needs acceptance of B01 and separate authorization.
 
 ## Current development phase
 
