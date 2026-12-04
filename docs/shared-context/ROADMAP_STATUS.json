@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-03",
+  "revision": "2026-12-04",
   "note": "Scoped approvals, authored assets and runtime integration are distinct. Current status is last recorded, not live telemetry. Historical Phase 2 work is retained alongside the active Alpha plan.",
   "items": [
     {
@@ -43,9 +43,9 @@
       "id": "CGA-04",
       "title": "Swordsman reference class",
       "status": "review",
-      "detail": "Swordsman equipment integration EVN-CGA04-b01 r1 / v304 / 8f07b030: three-slot schema + migration, WPN-001 + ARM-001 Rev 1.5 imported and registered, runtime rig r2, underarmour/glove appearance, approved AN-LOC locomotion (local registration); 508/509 regression. Implementer-reported, not independently verified or director-accepted.",
-      "evidence": "PR #114; local CGA-04 report",
-      "next": "Director review. Open: item statistics, animation upload approval, Character page left column, E-2 pommel margin; class mechanics and abilities not started.",
+      "detail": "r4 (CGA-04 Swordsman Ability Implementation, Batch 1) submitted for director review: v319 / 90549568 (159 scripts); Piercing Fang, Crescent Edge, Swordmaster's Focus (status scheduler), Astral Severance + Studio showcase (camera deferred), Resolve generation, per-character cooldowns + Studio-only profile migration; Blade Rush blocked on #86 (BR-01..BR-13). EVN-SWD-ABL-001 r2 director-accepted as the development implementation baseline (initial PvE tuning). Recovery r3 v312 / 8fe2b460 (conditionally accepted); r1 v304 conditionally accepted baseline; r2 v308 audio framework. Implementer-reported tests: 58/58 new ability suite, 610/611 regression; no independent runtime verification.",
+      "evidence": "PR #114 (r1); PR #117 (r2); PR #119 (r3); PR #122 (EVN-SWD-ABL-001 r2); PR #123; design/CGA04_BATCH1_SWORDSMAN_ABILITIES.md; design/SWD_ABILITY_DESIGN_SPEC_PROPOSAL.md; local CGA-04 reports",
+      "next": "Director review of Batch 1 (deviations: short advances on the existing path pending the §4.3 resolver; hyperarmor as posture immunity; SWD-U1 no refund). Blade Rush only after #86 is resolved and BR-01..BR-13 pass. Astral camera needs the UI hold lifted (D-7). AN-SWD animations, production VFX / audio, uploads, live persistence (CGA-10), Chapter 1 (CGA-09) and independent verification (D-13) need separate authorization.",
       "targetDue": "2026-12-10"
     },
     {
@@ -119,7 +119,7 @@
       "title": "Three armor slots",
       "status": "review",
       "detail": "Helmet, Chest, Legs approved logical grouping; independent segment meshes retained.",
-      "evidence": "PR #109; #114",
+      "evidence": "PR #75 director comment",
       "next": "Implemented in CGA-04: schema, retired slots/items, load migration, icons; stats and loot pending values."
     },
     {
@@ -154,9 +154,9 @@
       "id": "AN-LOC-002",
       "title": "Unarmed jog",
       "status": "accepted",
-      "detail": "14 studs/s authored baseline approved.",
+      "detail": "14 studs/s jog baseline approved (PR #95). Director 2026-12-03: rejected as the final default run; superseded for planned runtime integration by AN-LOC-002-r2. Source and approval history retained.",
       "evidence": "PR #95 director comments",
-      "next": "Exported (PR #112, CGA-L1..L3) and integrated in CGA-04 with local registration; upload not approved; deferred LOC defects unchanged."
+      "next": "Superseded by the approved AN-LOC-002-r2 run; kept as a temporary runtime placeholder until the run is exported and integrated."
     },
     {
       "team": "Animation",
@@ -210,7 +210,7 @@
       "status": "design",
       "detail": "Progressive cinematic direction approved in project discussions; production status unverified.",
       "evidence": "Director decisions; Combat Bible",
-      "next": "Verify detailed VFX decision record before implementation."
+      "next": "Recovered decision register in PR #121; reconcile against original approvals before production."
     },
     {
       "team": "Design & VFX",
@@ -343,9 +343,9 @@
       "id": "ALPHA-XMAS",
       "title": "Christmas PC Alpha release gate",
       "status": "planned",
-      "detail": "Director authorizes PC-first three-class Alpha planning, targeting December 23–24, 2026 conditionally. Mobile and controller support and physical validation are deferred until their supported-platform release; desktop responsiveness, live multiplayer/persistence, security, performance, regression and final director approval remain mandatory. Swordsman, Ranger and Mage only at initial release; quest-based class acquisition unchanged. No publication, spending, live persistence activation or Studio ownership transfer authorized. UI handoff completed; CGA-04 submitted for review. Dates are targets, not commitments.",
+      "detail": "Director authorizes PC-first three-class Alpha planning, targeting December 23–24, 2026 conditionally. Mobile and controller support and physical validation are deferred until their supported-platform release; desktop responsiveness, live multiplayer/persistence, security, performance, regression and final director approval remain mandatory. Swordsman, Ranger and Mage only at initial release; quest-based class acquisition unchanged. No publication, spending, live persistence activation or Studio ownership transfer authorized. UI handoff completed; CGA-04 Batch 1 submitted for review. Dates are targets, not commitments.",
       "evidence": "Director continuation decision 2026-12-03",
-      "next": "Review CGA-04, reconcile proposed Chapter 1-first sequence and dates, complete three classes and production QA.",
+      "next": "Review PR #123; resolve #86; complete Ranger and Mage, Blender-first Chapter 1 environment and gameplay, live persistence and independent QA. Schedule at high risk; dates unchanged.",
       "targetDue": "2026-12-24"
     },
     {
@@ -370,22 +370,76 @@
       "team": "Environment & Assets",
       "id": "GBX-03",
       "title": "Map 1 master world greybox",
-      "status": "review",
-      "detail": "Director reviewed Stage A r1 2026-12-03 (GBX3-D01-D08: regions provisional, stations preserved, cottage doors for the armoured R15 envelope, marker fixes deferred to GBX-04, lighting inheritance, MQ03 placeholders provisional, E4 via vegetation only, master file designated). Targeted Revision 2 submitted 2026-12-03: ranged training lane re-laid clear of all stations, cottage doors pass the armoured envelope, E4 engagement area +27%, lighting inheritance defined, markers and terrain regression-identical. Blender only; not final Stage A approval.",
+      "status": "conditional",
+      "detail": "Stage A r2 accepted 2026-12-03 as the functional Blender greybox baseline, subject to downstream technical validation gates (GBX3-A1-A7): north Ranger lane approved; widened cottage doors for greybox clearance only, DOM-009 revision registered; lighting inheritance and pre-departure side-content availability approved; vegetation appearance, canopy transitions, Great Oak silhouette and square vegetation deferred to environment production; remaining defects retained for runtime validation; 55 marker IDs and checkpoints preserved; Nexus arrival provisional. Not a Roblox runtime pass.",
       "evidence": "design/MAP1_GBX03_STAGE_A.md; design/MAP1_WORLD_SPEC.md; PR #113 (stacked on #111, #110); full report, renders and Blender project local",
-      "next": "Director review of r2. Open: domestic doorway module revision for the armoured envelope, side-content lighting availability, vegetation and landmark pass scope. Nexus arrival provisional. GBX-04 not authorized."
+      "next": "GBX-04 gameplay-marker integration (planning authorized). Runtime collision, streaming, camera, lighting and performance at GBX-05. PRs #110, #111, #113 unmerged."
+    },
+    {
+      "team": "Environment & Assets",
+      "id": "GBX-04",
+      "title": "Map 1 gameplay-marker integration",
+      "status": "deferred",
+      "detail": "Stage 4A accepted 2026-12-03 (r3). Stage 4B r1 accepted 2026-12-04 (MAP1-EXPORT-1.0, data contract only). Stage 4C (D01-D04 approved, D05 conditional staging copy) PAUSED 2026-12-04 by the director's Blender-first priority change; import, snapshot, rollback and evaluation tooling, data, checkpoints and evidence preserved. No Studio instance was accessed.",
+      "evidence": "design/MAP1_WORLD_SPEC.md §2f-2h; design/MAP1_GBX04_STAGE_4C_PREFLIGHT.md; design/MAP1_GBX04_STAGE_4B.md; PR #118 (stacked on #113); tooling and data local",
+      "next": "Paused. Resume only with fresh director authorization and a re-check against the then-current build and Studio lock."
+    },
+    {
+      "team": "Environment & Assets",
+      "id": "ENV-M1",
+      "title": "Map 1 Chapter 1 environment (Blender-first)",
+      "status": "review",
+      "detail": "Director priority change 2026-12-04: build the complete Chapter 1 environment in Blender from the accepted 4A r3 master before Studio integration. Plan r1 submitted: asset audit (ARC-001-009 and DOM VB001 reusable; no environment, vegetation or prop library exists), 13 regional packages E01-E13, asset inventory, dependency matrix, milestones M0-M9, overview renders (local). Mass asset production not started.",
+      "evidence": "design/MAP1_ENVIRONMENT_PRODUCTION_PLAN.md; design/MAP1_WORLD_SPEC.md §2h; full plan and renders local; PR #124",
+      "next": "Director review of the plan; then M0 foundations and M1 Gothic ruins re-assembly if authorized. Each region needs director visual approval. No Studio, imports, publishing, Nexus or merges."
+    },
+    {
+      "team": "Animation",
+      "id": "AN-LOC-002-r2",
+      "title": "Default run redesign (replaces jog)",
+      "status": "accepted",
+      "detail": "Newly authored running gait at 14 studs/s (unchanged): 156.5 steps/min, 5.37-stud steps, contact 0.154 s, flight 0.229 s per step; 0 envelope flags on EVN-RIG-R15-r2 with ARM-001 Rev 1.5. Footstep frames R 10 / L 33. Walk, jog and sprint actions unchanged.",
+      "evidence": "PR #120 director approval 2026-12-03",
+      "next": "Approved as the default 14 studs/s run (RUN-1). Next: run export with Footstep markers as a new package revision (RUN-3) and EVT-1 jog-file decision (RUN-4), both awaiting authorization; then Main Development integration. Not exported or uploaded."
+    },
+    {
+      "team": "Animation",
+      "id": "AN-LOC-CGA04",
+      "title": "Unarmed locomotion export and CGA-04 handoff",
+      "status": "accepted",
+      "detail": "Idle, walk, jog (14) and sprint (24) exported as FBX and KeyframeSequence; validated on EVN-RIG-R15-r2 with ARM-001 Rev 1.5 (0 envelope flags, round trip within 4e-6 studs). Approved motion unchanged; not uploaded or imported.",
+      "evidence": "PR #112 director acceptance 2026-12-03",
+      "next": "Delivered to Main Development for CGA-04 import, transitions and runtime validation (unarmoured and ARM-001 Rev 1.5). Priority Core (CGA-L2) and import route .rbxmx KeyframeSequence (CGA-L3), director 2026-12-03. Upload/publishing needs separate approval. AN-SWD-001 Stage C r3 export held. Jog entry to be replaced by the AN-LOC-002-r2 run export after acceptance (walk, idle, sprint unaffected)."
+    },
+    {
+      "team": "Animation",
+      "id": "AN-LOC-EVT",
+      "title": "Locomotion footstep markers and event convention",
+      "status": "review",
+      "detail": "Export r2: Footstep_L / Footstep_R KeyframeMarkers on the measured contact frames of walk, jog and sprint; poses byte-identical to the accepted r1; no audio IDs. EVN-ANIM-EVT-001 Rev 0.1 naming convention drafted with Main Development.",
+      "evidence": "PR #116; PR #120",
+      "next": "Director review (EVT-1 exports, EVT-2 convention); Main Development to verify marker firing and fade gating in Studio. Upload still needs separate approval. The jog markers (9 / 30) do not apply to the AN-LOC-002-r2 run; run markers (R 10 / L 33) need a new export after acceptance."
+    },
+    {
+      "team": "Design & VFX",
+      "id": "CPI-001",
+      "title": "Creative Production Intelligence (animation, VFX, SFX)",
+      "status": "review",
+      "detail": "CPI-001 conditionally approved by the director 2026-12-03. CPI-002 skills implementation submitted at Gate A: evernight-animation v2.0 (artistic execution), evernight-vfx, evernight-sfx, evernight-creative-qa, evernight-ability; shared standards; recovered VFX decision register; third-party skill isolated per folder. Benchmark not started.",
+      "evidence": "PR #121; design/creative-production/CPI-002_GATE_A_SUBMISSION.md",
+      "next": "Gate A decisions A-1 to A-5; then benchmark steps 1-6 toward Gate B (integrated creative review)."
     }
   ],
   "releaseSchedule": {
     "title": "Christmas PC Alpha",
     "targetStart": "2026-12-23",
     "targetEnd": "2026-12-24",
-    "note": "Director-approved planning deadlines, not guaranteed completion or publication authorization. Release requires all supported-platform production gates. Studio work remains sequential. Chapter 1-first sequencing proposed; existing dates retained pending reconciliation.",
+    "note": "Director-approved planning deadlines, not guaranteed completion or publication authorization. Release requires all supported-platform production gates. Studio work remains sequential. Chapter 1-first sequencing proposed; existing dates retained pending reconciliation. December 4 audit: high schedule risk; Blender-first environment and #86 are critical dependencies. Dates unchanged.",
     "milestones": [
       {
         "start": "2026-12-03",
         "due": "2026-12-06",
-        "title": "UI completion and Studio handoff",
+        "title": "UI baseline and completed Studio handoff (remaining UI on hold)",
         "ids": [
           "UI-D Rev 2.0",
           "UI-I CP1"
@@ -451,7 +505,7 @@
     "title": "Christmas Gameplay Alpha",
     "assignmentId": "CGA-04",
     "nextId": "CGA-05",
-    "summary": "CGA-04 equipment and local locomotion integration submitted v304 / 8f07b030 (PR #114); director review pending. Map 1 GBX-03 r2 in review (PR #113). Class mechanics not started; proposed Chapter 1-first sequencing pending schedule approval.",
+    "summary": "CGA-04 Batch 1 Swordsman abilities submitted for director review (v319 / 90549568); Blade Rush blocked on #86; Main Development holds Studio; stopped before Blade Rush, uploads, merges, publishing and Chapter 1. CGA-05 (Ranger, Mage) not started. Map 1 Blender-first plan in review; Stage 4C paused (PR #124).",
     "target": "2026-12-24"
   }
 }
