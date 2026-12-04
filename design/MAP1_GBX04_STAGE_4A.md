@@ -1,9 +1,10 @@
-# Map 1 GBX-04 Stage 4A — gameplay-marker integration (summary, r1 and r2)
+# Map 1 GBX-04 Stage 4A — gameplay-marker integration (summary, r1–r3)
 
 **Status:**
-- **r1** was conditionally accepted as a Blender/data baseline on 2026-12-03. Final acceptance and Stage 4B authorization are on hold.
-- **r2** (targeted) was submitted for director review on 2026-12-03 ([r2 section](#revision-2-targeted-2026-12-03)).
-- Stages 4B and 4C have not started.
+- **r1** was conditionally accepted as a Blender/data baseline on 2026-12-03.
+- **r2** (targeted) was reviewed on 2026-12-03 (G4R2-D01–D06).
+- **Stage 4A is accepted** as the functional Blender and gameplay-marker data baseline (**r3**, 2026-12-03), with the r2-review corrections implemented and regression checks passed ([r3 section](#revision-3-accepted-baseline-2026-12-03)).
+- Stage 4B (export-ready data) was authorized and is submitted for review ([summary](MAP1_GBX04_STAGE_4B.md)). Stage 4C is not authorized.
 **Scope (G4-D01):** Blender master and registry data only. No Studio or Nexus change, quest logic, production asset export, terrain edit or final environment production.
 **Baseline:** GBX-03 Stage A r2 (accepted functional greybox baseline). The r2 Blender project and marker registry v1 are preserved unchanged as read-only checkpoints.
 **Privacy:** coordinates, the world origin offset, internal asset IDs and local paths are kept local, as are the full report, data files, renders and overlays. This page summarizes them.
@@ -186,3 +187,61 @@ All four gate to GBX-05 or encounter and quest implementation.
 3. Choose the CHEST1 option.
 4. Confirm the validation register.
 5. Final Stage 4A acceptance and Stage 4B authorization.
+
+---
+
+## Revision 3 (accepted baseline, 2026-12-03)
+
+### Director decisions on r2 (G4R2-D01–D06)
+
+| ID | Decision | Result |
+|---|---|---|
+| G4R2-D01 | Accept the SQ02b correction C4A-14 | DR-16 closed |
+| G4R2-D02 | E3 option B: move the encounter reservation 6.3 studs from the Forgotten Watchpost and thin the three identified placeholder canopy masses. Preserve the ruin, terrain, paths, quest markers and region boundaries. Validate Ranger and Mage clearance, MQ09 order and chase-boundary chokepoints | Implemented; DR-18 resolved |
+| G4R2-D03 | CHEST1 option 2c, the hidden upper ledge in the Hidden Stream region, with an explicit exception to the 6-stud correction threshold. Original and provisional positions are kept in the correction history. Route and climb to be confirmed with approved movement | Implemented as C4A-15; DR-19 resolved; movement condition recorded (VR-4A-05) |
+| G4R2-D04 | Retain VR-4A-01 to VR-4A-04 | Retained; VR-4A-03 re-derived for option B; VR-4A-05 and VR-4A-06 added |
+| G4R2-D05 | Accept the functional Blender and gameplay-marker data baseline, subject to the corrections and regression checks | Checks pass; accepted baseline checkpointed read-only |
+| G4R2-D06 | Authorize Stage 4B data preparation after those checks pass | Stage 4B r1 submitted ([summary](MAP1_GBX04_STAGE_4B.md)) |
+
+### E3 (option B)
+
+- The reservation moved 6.3 studs within the inherited clearing. Three placeholder canopy masses were removed from the master and archived as reference ghosts; vegetation appearance stays deferred to environment production.
+- The watchpost ruin, terrain, paths, markers and regions are unchanged; no marker lies inside the spawn zone.
+- **Exact clearance check:** the solid-free diameter at the reservation centre is about 59 studs, so the Mage reach (45) fits. A Ranger engagement area of about 61 studs exists 1 stud from the centre, inside the spawn zone, so the Ranger reach (60) fits.
+  - **Correction of r2:** the r2 survey's figure of 62 came from a coarser grid and was slightly optimistic at the exact centre. The exact check supersedes it (VR-4A-06).
+- MQ09 keeps GDB order (clear wolves, stabilise Rowan, rescue signal, entrance); every step is reachable, and Rowan and the MQ09 steps stay inside the territory.
+- Chase-boundary chokepoints: still two.
+
+### CHEST1 (option 2c)
+
+- Correction C4A-15 moves CHEST1 about 41 studs horizontally from its v1 seat to the hidden upper ledge, under the director's explicit threshold exception. The earlier provisional cliff-foot correction (C4A-01) is kept in the log and marked superseded.
+- **Route:** a walking route reaches the ledge with about 37 studs of elevation change and no jump. Its steepest sampled grade (about 34°) stays within the Map 1 greybox walkability limit of 35°.
+- **No approved movement baseline** (jump, step, slope or walk speed) exists in the canonical documents. The route is therefore confirmed for walking under the greybox limit only; runtime confirmation with approved movement is VR-4A-05 (GBX-05).
+
+### Regression (r3)
+
+| Check | Result |
+|---|---|
+| Registry | Pass. 55 IDs in v1 order; 14 moved markers, 15 log entries (one superseded); r1 correction IDs unchanged |
+| Collision, armoured approach, NPC footprints | No failures |
+| Quest traversal | All steps reachable |
+| Scene regression against the r2 checkpoint | Pass. Changes only CHEST1 and its hook, the E3 reservation objects, the thinned canopy object and an E1 territory display fix; additions only the archived canopy references |
+| Scene regression against GBX-03 r2 | Pass |
+
+**Display fix:** territory overlays were drawn at the spawn centre in r1 and r2. They now use the territory centre. The data was always correct.
+
+### Registers
+
+| Item | Status |
+|---|---|
+| DR-14, DR-15, DR-17 | Provisional |
+| DR-16, DR-18, DR-19 | Closed / resolved |
+| VR-4A-01 | E2 ranged clearance — open |
+| VR-4A-02, VR-4A-03 | E1 (one) and E3 (two) chase-boundary chokepoints — open |
+| VR-4A-04 | Provisional placements — provisional |
+| VR-4A-05 | CHEST1 walking route under the greybox limit; no movement baseline — open (GBX-05) |
+| VR-4A-06 | E3 Ranger engagement area 1 stud off the reservation centre — open (GBX-05) |
+
+### Preservation
+
+All 55 story marker IDs, 32 construction reservations, correction logs, source checkpoints and the coordinate conventions are preserved. The GBX-03 r2, registry v1 and Stage 4A r1, r2 and r3 (accepted) checkpoints are read-only and hash-verified.

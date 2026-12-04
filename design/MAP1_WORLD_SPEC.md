@@ -17,7 +17,7 @@ Coordinates, internal place and asset IDs and local paths are kept out of this p
 | GBX-01 documentation audit | **Accepted** by the director 2026-12-03 as a completed documentation audit. Not an independent technical validation of the existing Studio world |
 | GBX-02 layout decisions | **Approved** 2026-12-03 (§2). Technical preflight complete: read-only extraction of the existing Studio world data, no live-world change |
 | GBX-03 master world greybox | Stage A r2 **accepted** by the director 2026-12-03 as the **functional Blender greybox baseline**, subject to downstream technical validation gates (§2b). Not a Roblox runtime pass. Nexus arrival stays provisional ([summary](MAP1_GBX03_STAGE_A.md)) |
-| GBX-04 gameplay-marker integration | Plan decided (§2c). **Stage 4A r1 conditionally accepted** 2026-12-03 as a Blender/data baseline (§2d). **Stage 4A r2** (targeted corrections and spatial evidence) submitted for director review ([summary](MAP1_GBX04_STAGE_4A.md)). Final 4A acceptance, 4B and 4C not authorized |
+| GBX-04 gameplay-marker integration | Plan decided (§2c). **Stage 4A accepted** 2026-12-03 as the functional Blender and gameplay-marker data baseline (r3; §2d–§2e, [summary](MAP1_GBX04_STAGE_4A.md)). **Stage 4B r1** (export-ready data, no Studio) submitted for director review ([summary](MAP1_GBX04_STAGE_4B.md)). 4C not authorized |
 | GBX-05 runtime validation | Not authorized |
 
 ## 2. Director decisions (2026-12-03)
@@ -95,6 +95,21 @@ Stage 4A r1 is **conditionally accepted** as a Blender/data baseline. Final acce
 | G4R1-D06 | Mossling statistics, enemy composition, the E4 enemy identity and other missing balance values are not invented |
 
 Stage 4A r2 was submitted 2026-12-03 for director review.
+
+## 2e. Director review of GBX-04 Stage 4A r2 and Stage 4B authorization (2026-12-03)
+
+| ID | Decision |
+|---|---|
+| G4R2-D01 | SQ02b: correction C4A-14 accepted. DR-16 is closed |
+| G4R2-D02 | E3: option B. The encounter reservation moves 6.3 studs away from the Forgotten Watchpost, and the three identified placeholder canopy masses are thinned. The approved ruin, terrain, pathways, quest markers and region boundaries are preserved. Ranger and Mage engagement clearance, MQ09 order and chase-boundary chokepoints are validated |
+| G4R2-D03 | CHEST1: option 2c, the hidden upper ledge in W-E, with an explicit exception to the usual 6-stud correction threshold. The original and provisional positions are preserved in the correction history. The route and climb are confirmed traversable with approved movement before the marker is final |
+| G4R2-D04 | Validation register VR-4A-01 to VR-4A-04 retained |
+| G4R2-D05 | Stage 4A accepted as the functional Blender and gameplay-marker data baseline, subject to the corrections above and regression checks |
+| G4R2-D06 | Stage 4B authorized: export-ready marker and hook data preparation, only after those checks pass |
+
+All 55 story marker IDs, 32 construction reservations, correction logs, source checkpoints and the authoritative coordinate conventions are preserved. Stage 4B must not invent encounter counts, enemy statistics, quest mechanics, interaction distances or reward values.
+
+**Outcome:** the corrections were implemented and the checks passed (Stage 4A r3, accepted baseline). No approved movement baseline exists yet, so the CHEST1 route is confirmed as a walking route under the greybox walkability limit, with runtime confirmation carried as VR-4A-05. Stage 4B r1 was submitted 2026-12-03 ([summary](MAP1_GBX04_STAGE_4B.md)). Stage 4C (Studio import) requires separate director authorization and coordination with the Studio lock owner; Nexus, quest logic and GBX-05 are not authorized.
 
 ## 3. World structure
 

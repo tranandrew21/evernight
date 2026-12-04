@@ -1,6 +1,6 @@
 # Map 1 GBX-04 gameplay-marker integration plan (summary)
 
-**Status:** plan reviewed by the director 2026-12-03. G4-D01–D07 were decided (`MAP1_WORLD_SPEC.md` §2c), and Stage 4A was authorized for Blender and data only. Stage 4A r1 was **conditionally accepted** (spec §2d), and **Stage 4A r2** (targeted) is submitted for review ([summary](MAP1_GBX04_STAGE_4A.md)). Stages 4B and 4C are not authorized.
+**Status:** plan reviewed by the director 2026-12-03. G4-D01–D07 were decided (`MAP1_WORLD_SPEC.md` §2c), and Stage 4A was authorized for Blender and data only. Stage 4A was **accepted** as the functional Blender and gameplay-marker data baseline (r3, spec §2e; [summary](MAP1_GBX04_STAGE_4A.md)). **Stage 4B r1** (export-ready data, no Studio) is submitted for review ([summary](MAP1_GBX04_STAGE_4B.md)). Stage 4C is not authorized.
 **Baseline:** GBX-03 Stage A r2, accepted as the functional Blender greybox baseline (`MAP1_WORLD_SPEC.md` §2b).
 **Privacy:** coordinates, internal asset IDs, local paths and the full plan are kept local. This page summarizes them.
 
