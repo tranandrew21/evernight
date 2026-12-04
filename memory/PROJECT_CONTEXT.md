@@ -483,3 +483,7 @@ Canonical schedule: `docs/shared-context/ROADMAP_STATUS.json` → `releaseSchedu
 | Dec 23–24 | Conditional public Alpha release |
 
 Dates are planning targets; no release gate waived. Update schedule and linked milestone deadlines together on director-approved changes. No new Studio assignment or publication authorized.
+
+
+## Director decision — ARM-203 Stage B r10 accepted for progression (2026-12-03)
+ARM-203 Stage B geometry **r10** (PR #94 commit `56c6b0e`) is **director-accepted for progression with deferred noncritical polish**, not independently verified, not production-ready, and not an approval for the entire ARM-203 + WPN-203 collection. r9 preserved as checkpoint. Implementer-reported 9,452/9,500 tris; 50 of 59 dagger poses clear; hidden inner pauldron wrap penetration during arm abduction (−0.11/−0.18) and roll tuck (−0.30), plus an approximately 0.014 rest graze. Track geometry and articulation polish in **GitHub issue #106**, before final production-ready/integration acceptance where applicable. Do not describe those collisions as passed. WPN-203 grip decisions D-1/D-2 remain open. Stage C materials require a **separate explicit authorization**. PR #94 remains open/unmerged; no Studio, exports, publication, or other asset changes approved. The current Christmas Alpha timeline and Studio ownership remain unchanged.
