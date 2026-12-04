@@ -567,3 +567,10 @@ Director instruction (2026-12-03): prepare and export the four approved unarmed 
 - **Director acceptance (2026-12-03):** the package was accepted for delivery to Main Development (CGA-L1). Main Development will import the clips, replace the temporary locomotion, wire the transitions and validate unarmoured and with ARM-001 Rev 1.5. Upload, priority layering (A-6) and the import route stay separate decisions; no motion change or defect resolution is authorized.
 - **CGA-L2 (2026-12-03):** the Director set Core priority for all four unarmed locomotion clips ("Yes, use Core"), so Movement and Action clips override them per joint. The import route and upload remain separate decisions.
 - **CGA-L3 (2026-12-03):** the Director chose the `.rbxmx` KeyframeSequence import route ("Use .rbxmx"); the FBX files stay as a fallback. Upload and publishing timing is not decided and still needs separate approval.
+
+## AN-LOC audio event marker amendment submitted (2026-12-03)
+Director instruction: before any upload, add standardized audio event markers to the approved locomotion clips without changing motion, timing, speeds, priorities, loops or checkpoints, and set a reusable event naming convention with Main Development.
+- **Export r2:** `Footstep_L` / `Footstep_R` KeyframeMarkers in the walk, jog and sprint `.rbxmx` files at the measured contact frames: walk 0 / 30 of 60, jog 30 / 9 of 42, sprint 26 / 8 of 36 (first frame on the ground; jog and sprint 10–13 ms after the analytic between-frame touchdown). The idle carries no markers.
+- **Validation:** with the markers removed, r2 is byte-identical to r1; an independent parse shows every keyframe time and pose unchanged. There is exactly one marker per foot per cycle and none on the loop-closing keyframe. `Value` is empty, so there are no audio IDs.
+- **Convention:** EVN-ANIM-EVT-001 Rev 0.1 draft (`design/EVN-ANIM-EVT-001.md`). `Swing` is proposed in place of the draft `SwingFX` / `SwingSFX`.
+- **Pending director decisions:** EVT-1 (accept the r2 exports), EVT-2 (approve the convention). Upload remains a separate approval.
