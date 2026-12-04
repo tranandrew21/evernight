@@ -6,7 +6,7 @@
 |---|---|
 | Status source | Director assignment NEX-001 (2026-12-03), confirmed in the Stage A Revision 2 director review instructions |
 | Gate titles | The "Nexus design tracker" printed on the supplied NEX-D04, NEX-D05 and NEX-D06 concept boards |
-| Board content | Only the D04, D05 and D06 boards were supplied. D01–D03 are recorded from the approved development baseline in the NEX-001 assignment. D07–D10 have no supplied content |
+| Board content | Only the D04, D05 and D06 boards were supplied. D01–D03 are recorded from the approved development baseline in the NEX-001 assignment. D07–D09 subsequently approved through PR discussion; D10 in review |
 | Narrative | Every narrative statement on a board is **subject to lore reconciliation**. This document does not make board narrative canonical |
 
 ## Status summary
@@ -19,10 +19,10 @@
 | NEX-D04 | Layout & Navigation (the board says "Master Layout & Navigation") | **APPROVED** | NEX-001 assignment; D05 board shows "NEX-D04: APPROVED" |
 | NEX-D05 | Axis & Storytelling (the D04 board tracker says "Landmark & Story") | **APPROVED**; narrative subject to lore reconciliation | NEX-001 assignment; D06 board shows "NEX-D05: APPROVED" |
 | NEX-D06 | Materials & Atmosphere | **APPROVED** — Director | NEX-001 assignment; Rev 2 instructions |
-| NEX-D07 | Performance | **PENDING** | No content supplied |
-| NEX-D08 | Release Scope | **PENDING** | No content supplied |
-| NEX-D09 | Production Standards | **PENDING** | No content supplied |
-| NEX-D10 | Final Design Bible | **PENDING** | No content supplied |
+| NEX-D07 | Performance | **APPROVED**, numerical budgets provisional | PR #108 comment 7399652400 |
+| NEX-D08 | Release Scope | **APPROVED**, subject to Design Bible reconciliation | PR #108 comment 7399670109 |
+| NEX-D09 | Production Standards | **APPROVED** | PR #108 comment 7399689896 |
+| NEX-D10 | Final Design Bible | **IN REVIEW** | Consolidation and reconciliation |
 
 Approval of a gate does not authorize any of the following:
 - Roblox export or Studio edits;
@@ -148,7 +148,7 @@ The Portal, Class, Forge, Party and Guild rear exits are **stairs only**.
 
 Director approved Revision 4 as final greybox baseline. Camera validation (44 pedestal and 5 gate samples) deferred to Roblox integration.
 
-The NEX-C01 source is not in the repository, and its dimensions are proposed working targets, not an approved gate.
+The NEX-C01 source is not in the repository. The Stage A r4 dimensions above are approved; the missing artwork remains a documentation gap.
 
 **Director-confirmed placements (Stage A Rev 2):**
 - the Founders' Statues at the Arrival road mouth;
@@ -168,33 +168,30 @@ The NEX-C01 source is not in the repository, and its dimensions are proposed wor
 | Atmosphere states | Standard (default), event (Aether Surge), calm |
 | Render and performance targets | "PC as primary, console-ready"; 50+ players at a stable 60 FPS on PC; tiered LOD and district streaming |
 
-**Conflicts to resolve before approval:**
+**Historical conflicts (see approved resolution below):**
 1. **Platform.** "Console-ready" conflicts with the approved PC-first Alpha. Mobile and controller support are deferred until their supported-platform release (`design/CORE_GAMEPLAY_ALPHA.md`).
-2. **Performance gate.** The performance figures belong to NEX-D07, which is pending. They are not accepted targets.
+2. **Performance gate.** The performance figures belong to NEX-D07, which is now approved with provisional numerical budgets.
 3. **Palette naming.** "Carved Slate" and "Slate Gray" are the same colour, `#555867`.
 
 ### Director-approved D06 resolution
 
 PC-first; mobile and console optimization deferred. Standard atmosphere required at release; Aether Surge and Calm future only. Retain eight-color palette, shared PBR library plus cathedral ivory, reusable trim sheets and UV layouts. Approximate visual distribution 55% dark stone, 20% secondary surfaces, 10% gold, 10% violet, 5% warm accents (guidance only). Ancient sanctuaries use violet/lavender and gold; hunter districts use warm amber/gold, slate, ivory and wood, with orange forge accents and neutral warm training grounds. Permanent dimensional void, no terrestrial day/night cycle. Prioritize readable stairs, entrances and characters. Roblox-native real-time beam, rings, crystal pulse, inscriptions, portals, floating remnants, underside streams, lantern flicker and sparse particles; Blender establishes geometry and references. Performance budgets deferred to D07; console-ready wording superseded. No Stage B, export, Studio or merge authorization.
 
-## NEX-D07: Performance (PENDING)
+## NEX-D07: Performance (APPROVED; provisional numerical budgets)
 
-No content has been supplied, and no target is accepted. The Stage A optimization notes in `NEXUS_NEX-001.md` §6 are inputs to this gate, not decisions.
+60 FPS recommended PC, 30 FPS lower-end goal, 50 players. Provisional 1.5M environment triangles: districts 800k, plaza/Axis 180k, foundations/bridges 150k, secondary landmarks 120k, void 100k, reserve 150k. Shared 2048 architectural textures and trim sheets, 512–1024 ordinary props, 256–512 small/distant details; initial streaming radii 128/256 studs. All numerical budgets subject to Roblox profiling and supported import limits. Master Blender scene, chunked exports, selective LOD, shared materials, client-side decorative VFX, low/medium/high quality tiers. Validate empty, 25 and 50 player sessions, plaza crowd, sprint streaming, memory, camera, collision and void safety.
 
-## NEX-D08: Release Scope (PENDING)
+## NEX-D08: Release Scope (APPROVED; subject to Design Bible reconciliation)
 
-No content has been supplied. The release scope for the Nexus is not decided. The roadmap item WORLD stays deferred to CGA-12.
+Complete all eight districts visually within approved 800-stud footprint; activate Chapter One essential services only. Swordsman, Ranger, Mage at release. Seven proposed service interiors: Arrival, Class, Portal, Guild, Merchant, Forge, Party (Party functionality subject to readiness); outdoor Training. Exterior-only secondary buildings; preserve five sealed expansion access points. Future classes and advanced systems deferred. Christmas target is not a validated schedule. WORLD remains deferred to CGA-12 unless separately authorized.
 
-## NEX-D09: Production Standards (PENDING)
+## NEX-D09: Production Standards (APPROVED)
 
-No content has been supplied. Until it is, Nexus work follows:
-- the existing asset standards;
-- ENV-09 (pending merge), the scope of the ARC hold;
-- the environment-first methodology recorded in `NEXUS_NEX-001.md` §1.
+Environment-first master Blender scene; no mandatory individual ARC production. Stages A greybox, B architecture, C materials/detail, D atmosphere, E optimization/export, F Roblox integration, G acceptance. Each stage requires acceptance and scope authorization. Four detail tiers: hero, service, supporting, scenery. District-level concept references; reconcile concept IDs with earlier register. Organize collections, source, checkpoints, shared materials, scripts, exports, evidence and documentation; preserve existing paths. Claude may decide ordinary geometry, minor details, reuse and optimization within approved scope; Director retains major landmark, layout, identity, scope, stage and merge decisions. B01 Axis/plaza; B02 Arrival/Portal/Class; B03 Guild/Merchant/Forge/Training/Party; B04 bridges/promenade/foundations/void. Actual Blender aerial, player-level, elevation and applicable interior renders, geometry/material counts, validation, defects and checkpoint required. Preserve intermediate checkpoints and local source/full-size evidence. Synchronize GitHub, Brain and Command Center.
 
-## NEX-D10: Final Design Bible (PENDING)
+## NEX-D10: Final Design Bible (IN REVIEW; not approved)
 
-No content has been supplied.
+Consolidate D01–D09 and reconcile with canonical lore, Chapter One progression, Alpha scope, asset standards and GOV-04. Recover NEX-C01 reference and reconcile concept IDs. Resolve elevators scope, facility activation and production authorization separately. Stage A r4 is approved; 49 camera samples deferred to Roblox integration. No merge, Stage B, export or Studio authorization.
 
 ## Change log
 
