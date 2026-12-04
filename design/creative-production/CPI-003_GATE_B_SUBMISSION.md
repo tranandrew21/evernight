@@ -144,7 +144,7 @@ The previews are re-rendered if h6b or o24 change. No agent watched the videos i
 **VFX v2.0 approved for now (2026-12-04).** The director approved the skill overhaul and the combo VFX benchmark "for now": a provisional approval. The decisions requested above stay open, and the shown defaults remain until the director rules on them. Not integrated or uploaded.
 
 
-**VFX v2.1: finisher made to pop (2026-12-04, awaiting director review).** Director note: the third attack did not feel more powerful than the first two. Only hit 3 changed:
+**VFX v2.1: finisher made to pop (2026-12-04; director: "Use v2.1").** Director note: the third attack did not feel more powerful than the first two. Only hit 3 changed:
 - a new finisher crescent (thicker white core, brighter body, wider, held slightly longer);
 - an outer echo crescent replaying the reveal 0.03 s later;
 - a wider halo;
@@ -152,6 +152,6 @@ The previews are re-rendered if h6b or o24 change. No agent watched the videos i
 - a short release glint riding the blade tip at HitStart (a proposed exception for the light-finisher tier);
 - a larger confirmed-hit flash, ring and spark burst.
 
-Hits 1–2 and all v2.0 assets are unchanged. Hit 3 costs 10 Beams, 1 Trail and 4 emitters per play. It still dissipates inside the recovery. No hitstop, shake or global bloom was used, because those need director or CombatDefs values. Not integrated or uploaded.
+Hits 1–2 and all v2.0 assets are unchanged. Hit 3 costs 10 Beams, 1 Trail and 4 emitters per play. It still dissipates inside the recovery. No hitstop, shake or global bloom was used, because those need director or CombatDefs values. The director chose v2.1, so the current set is hits 1–2 from v2.0 and hit 3 from v2.1, and the finisher release glint is accepted for the light-finisher tier. The v2.0 open decisions are still open. Not integrated or uploaded.
 
 Stop: Gate B.
