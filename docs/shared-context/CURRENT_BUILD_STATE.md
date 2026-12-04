@@ -103,7 +103,23 @@ Rev 1.4 stays locked as the blocky-head checkpoint. Export, the UV clean-up pass
     - The revised handoff adds the two replaced MeshParts, the Rev 1.6 texture maps, and the Chest-owned lower-torso belt band, which Development must implement for the 360° belt in game.
     - Import, upload and registration are not authorized.
 ## Director decision — UI development hold (2026-12-03)
-- **ARM-001 Rev 1.7 Valorbound Helmet (2026-12-04; implementer-reported): Stage A plan submitted for Director approval.** A Director-directed helmet redesign from a concept sheet (the concept is kept locally, not in this public repository).
+- **ARM-001 Rev 1.7 Valorbound Helmet: Stage A Director-approved 2026-12-04; Stage B geometry submitted for Director review 2026-12-04 (implementer-reported).**
+  - **Stage A decisions** (all as recommended):
+    - D1 hybrid crown;
+    - D2 rim 4.50 with a flare of at most 0.06;
+    - D3 gold;
+    - D4 "Valorbound Helmet" as the display name; the id stays ARM-001_HELMET;
+    - D5 regions in one atlas;
+    - D6 the concept's steel;
+    - D7 about 1,000 triangles.
+  - **Stage B results:**
+    - 1,036 triangles; manifold; 0 self-intersections;
+    - clearance 0.031 (r2 head) and 0.029 (live head); eyes and mouth 100 % visible in five views;
+    - core poses clean; head motion equal to Rev 1.6 or better (look-up +0.005);
+    - set total 5,364 triangles.
+  - **Proposed deferrals:** D-R17-01 (overhead arms vs fins and band) and D-R17-02.
+  - No UVs, materials, export, Studio, upload or integration.
+- **Stage A record (2026-12-04):** A Director-directed helmet redesign from a concept sheet (the concept is kept locally, not in this public repository).
   - Separate revision; Rev 1.6 and its package stay approved and current, hash-baselined.
   - The runtime is reported to use Rev 1.5 (CGA-04 r1, conditionally accepted).
   - Findings that need Director decisions:

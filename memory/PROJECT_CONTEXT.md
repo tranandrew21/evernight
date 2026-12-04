@@ -674,6 +674,42 @@ Director directive (2026-12-04): begin production of the Valorbound Helmet (an A
 - **Gates:** clearance ≥ 0.020 (target 0.030), 0 inside; eyes and mouth 100 % visible; manifold; core poses with no helmet contact; head motion no worse than Rev 1.6, or reported; concept-view and T-pose renders.
 - **Stopped for Director approval** before modelling. No Studio, upload or integration.
 
+**Director decision (2026-12-04):** Stage A approved and Stage B authorized, with every recommendation:
+- D1 hybrid;
+- D2 as stated;
+- D3 gold;
+- D4 display name "Valorbound Helmet", with any set rename decided separately;
+- D5 regions in one atlas;
+- D6 the concept's steel;
+- D7 about 1,000 triangles.
+
+**Stage B (implementer-reported, submitted for Director review 2026-12-04):**
+- **Construction:** surface of revolution on the r2 head.
+  - The wall is 0.03 off the head and 0.06 thick.
+  - The brow band is a 0.03 step in the profile, z 5.49–5.65.
+  - Elliptical dome: outer apex 5.87; the crown is lifted 0.14.
+  - The face opening is ±40°.
+  - The cheek guards are extruded from the shell itself.
+  - The rear flare is 0.055.
+  - The crest ridge, V crest, temple fins and rear arrowhead are seated 0.003 above the shell's facet planes.
+  - Face regions: steel, dark steel, gold, leather.
+- **Results:**
+  - 1,036 triangles; manifold; 0 self-intersections;
+  - clearance 0.031 / 0.029; eyes and mouth 100 % visible in five views on both heads;
+  - core poses with no helmet contact;
+  - head motion vs Rev 1.6: nod against the plates 0.044 → 0.009, tilt 0.051 → 0.014, look-up 0.026 → 0.031;
+  - hair hide stays mandatory;
+  - set total 5,364.
+- **Proposed deferrals:**
+  - D-R17-01: overhead-arm extremes reach the fins and band; same family as D-R15-11 / D-R16-06.
+  - D-R17-02: look-up +0.005; strap contacts of about 0.004.
+- **Concept differences noted for review:**
+  - lower dome (the approved hybrid);
+  - a straight wall;
+  - the V kept within the band;
+  - flat fins.
+- Stages C and D need authorization.
+
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.
 
