@@ -280,6 +280,7 @@ Still open:
 | 2026-12-04 | B02 d2b submitted (section 9.12.3): interior glow strips on every nave shaft, connected from the gold base to the capital (director feedback); 57,214 triangles. Not accepted |
 | 2026-12-04 | B02 d2c submitted (section 9.12.3): Portal ring rebuilt to the NEX-C03 portal-ring detail (stone body, gold rims, mid-face glow line, seven faceted gold clasps, static vortex surface); D5 dimensions kept; 62,098 triangles. Not accepted |
 | 2026-12-04 | Director accepted the d2c Portal ring as submitted ("Accept"): full ring kept (about 5.5k triangles), static vortex with animation left to Roblox VFX. The rest of d2/d2b and NEX-G01 r3b are still awaiting a decision |
+| 2026-12-04 | Director accepted B02 detail batch d2 and revision d2b, and NEX-G01 r3b, as submitted ("Accept all three"). Built as accepted: corbelled buttress pinnacles; portal-ring studs and the broad front stair out of scope; gate clear width 60, springing 27, axis y 189.5. The stand-in `NEX_POR_EntryArch` stays hidden, not deleted. No Stage C, export or Studio authorised |
 | 2026-12-03 | Stage B01 Revision 3 submitted (Workstream A, section 8.9): radial placement, merged inlays, layered arcades, unified obelisks, staircase classification, craftsmanship audit clean; triangles 264,609 → 248,937 by chord reductions; about 69,000 over the provisional 180,000 (director decision). Not accepted |
 | 2026-12-03 | Stage B01 Revision 2 submitted after director review (section 8.6): integrated buttresses replace pavilions, 8 stair-head lanterns, well braziers removed, continuous facades and stairs, blind arcades, profiled gold, well mechanism, profiled rings, elongated crystal; continuity audit clean. Not accepted; B02 not started |
 | 2026-12-04 | Stage A Revision 4 submitted (Axis only): platform 110, pedestal 85 × 20 with monumental stairs, buttresses and an energy well; visual-only energy beam restored as a separate VFX object; Axis 180 / crystal 60 / rings 200 kept. Not approved; Stage B not started |
@@ -1045,7 +1046,7 @@ The director asked for the banner star emblem on the sanctuary's banners, inside
 - **Gold spire tips:** the top 28 % of every sanctuary spire is now a gold cap that sits over the stone spire. This covers the facade pinnacles, the main and corner tower spires, the aisle rear turret spires and the wing turret spires (10 gold objects, kind trim).
 - **Validation:** the d1 validator re-run gives 42/42 targets, mesh clean and symmetry exact. The coplanar scan shows no new pairs against d1r2. The stacked-surface scan shows no new pairs either; the existing lancet-head and window recesses are by design. Every new star and tip touches its support. The sanctuary now has 54,420 triangles (massing 26,634, trim 14,788, detail 12,998).
 
-#### 9.12.3 Detail batch d2: rear elevation, buttress pinnacles, turret crowns (director chat instruction, 2026-12-04; submitted, not accepted)
+#### 9.12.3 Detail batch d2: rear elevation, buttress pinnacles, turret crowns (director chat instruction, 2026-12-04; d2, d2b and d2c ACCEPTED by the director 2026-12-04)
 
 The director instructed "after this is completed continue with the second detail batch" (after NEX-G01). The scope is the remaining NEX-C03 differences listed for d1. d1r2 stays the baseline; the only massing-adjacent change is that the plinth course ends inside the new rear corner piers.
 
@@ -1079,7 +1080,7 @@ The director instructed "after this is completed continue with the second detail
   2. Pinnacle form: corbelled past the eave (as built) or through a notched eave (a massing change).
   3. Confirm that the studs and the front stair stay out of scope.
 
-**Revision d2b (director chat feedback, 2026-12-04: "there are glow strips missing as well as they need to connect top and bottom"; submitted, not accepted).**
+**Revision d2b (director chat feedback, 2026-12-04: "there are glow strips missing as well as they need to connect top and bottom"; ACCEPTED 2026-12-04).**
 - **Change:** every interior nave shaft now has a violet glow strip that stands on its gold base and runs into its gold capital.
   - This includes the one shaft that had none.
   - On the banner shafts, the strip meets the banner foot and continues above the banner bar into the capital.
@@ -1167,7 +1168,7 @@ The director instructed "after this is completed continue with the second detail
 4. **Position:** the axis moves from y 186 to 189.5 to clear the front parapet.
 5. Retire the hidden Stage A stand-in arch (`NEX_POR_EntryArch`).
 
-### 10.1 Revision r3b: gold continues down (director chat feedback, 2026-12-04; submitted, not accepted)
+### 10.1 Revision r3b: gold continues down (director chat feedback, 2026-12-04; ACCEPTED by the director 2026-12-04 as submitted)
 
 The director's feedback was "the gold should continue down": the arch gold rolls stopped at the springing, where the plinths hid them.
 - **Change:**
