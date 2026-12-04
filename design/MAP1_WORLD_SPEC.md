@@ -17,7 +17,7 @@ Coordinates, internal place and asset IDs and local paths are kept out of this p
 | GBX-01 documentation audit | **Accepted** by the director 2026-12-03 as a completed documentation audit. Not an independent technical validation of the existing Studio world |
 | GBX-02 layout decisions | **Approved** 2026-12-03 (§2). Technical preflight complete: read-only extraction of the existing Studio world data, no live-world change |
 | GBX-03 master world greybox | Stage A r2 **accepted** by the director 2026-12-03 as the **functional Blender greybox baseline**, subject to downstream technical validation gates (§2b). Not a Roblox runtime pass. Nexus arrival stays provisional ([summary](MAP1_GBX03_STAGE_A.md)) |
-| GBX-04 gameplay-marker integration | **Planning only** authorized 2026-12-03. Plan submitted for director review ([plan](MAP1_GBX04_PLAN.md)); implementation not authorized |
+| GBX-04 gameplay-marker integration | Plan decided (§2c). **Stage 4A accepted** 2026-12-03 as the functional Blender and gameplay-marker data baseline (r3; §2d–§2e, [summary](MAP1_GBX04_STAGE_4A.md)). **Stage 4B r1 accepted** 2026-12-04 as the export-ready data baseline (§2f, [summary](MAP1_GBX04_STAGE_4B.md)). **Stage 4C** decisions D01–D04 approved and D05 conditionally approved for an isolated staging copy only (§2g); execution waits for the Main Development coordination gate ([summary](MAP1_GBX04_STAGE_4C_PREFLIGHT.md)) |
 | GBX-05 runtime validation | Not authorized |
 
 ## 2. Director decisions (2026-12-03)
@@ -66,6 +66,92 @@ r2 is accepted as the functional Blender greybox baseline, subject to downstream
 | GBX3-A7 | The Nexus arrival marker, position and facing stay **provisional** until Nexus Development supplies a separately approved arrival contract |
 
 GBX-04 is authorized for **planning only**: no Blender or Studio change, quest logic, production asset import or export, Nexus change or GBX-05 work.
+
+## 2c. Director decisions on the GBX-04 plan (2026-12-03)
+
+| ID | Decision |
+|---|---|
+| G4-D01 | Stage 4A is authorized for Blender and data only |
+| G4-D02 | Bounded hidden-chest and merchant-interaction corrections are approved, with immutable IDs and change logs |
+| G4-D03 | Indoor floor seating on the approved floor reference is approved, with minimal horizontal movement where required |
+| G4-D04 | NPC reservations are approved conditionally. The existing MQ05 Instructor marker represents Aldren Vale. Seren's locations are state-specific appearances of one NPC. The noticeboard is an interactable object |
+| G4-D05 | Placeholder encounter reservations are approved. Sourced Thornwolf values are used, and territory placement is validated against approach routes, overlaps and chokepoints. Unsourced Mossling, E4 and composition fields stay null |
+| G4-D06 | The existing availability rules are approved. MQ11b closes physical access to Map 1 side content. Discoveries and rewards are not permanently deleted or forfeited. The hidden chest follows Map 1 accessibility; repeat-loot behaviour is unresolved |
+| G4-D07 | The village export unit owns the training lane. The distant target's seat area is levelled |
+
+Stage 4A r1 was submitted 2026-12-03 ([summary](MAP1_GBX04_STAGE_4A.md)). Stages 4B and 4C, Studio and Nexus changes, quest implementation, production export and final environment production are not authorized.
+
+## 2d. Director review of GBX-04 Stage 4A r1 (2026-12-03)
+
+Stage 4A r1 is **conditionally accepted** as a Blender/data baseline. Final acceptance and Stage 4B authorization stay on hold pending targeted corrections and spatial evidence. All checkpoints and marker IDs are preserved.
+
+| ID | Decision |
+|---|---|
+| G4R1-D01 | DR-16: minimal correction of SQ02b within 6 studs, to a walkable position that supports the full armoured R15 approach envelope. The Ranger training display does not move. The relocation is logged, the original position preserved, and the registry, collision and quest-reachability tests repeated |
+| G4R1-D02 | DR-18: the approved Forgotten Watchpost geometry is preserved. Nearby E3 locations are surveyed for Swordsman, Ranger and Mage without compromising MQ09's story progression. Moving the reservation is preferred over altering the ruin. No relocation before director review |
+| G4R1-D03 | The CHEST1 cliff-foot seat is provisional. It is compared with an accessible upper-cliff location and any other solution that preserves the discovery experience. No new position is finalized without director approval |
+| G4R1-D04 | DR-14, DR-15 and DR-17 are retained as provisional placements pending gameplay implementation or runtime checks |
+| G4R1-D05 | E2 ranged-clearance testing and the E1/E3 chase-boundary chokepoints are carried into the validation register |
+| G4R1-D06 | Mossling statistics, enemy composition, the E4 enemy identity and other missing balance values are not invented |
+
+Stage 4A r2 was submitted 2026-12-03 for director review.
+
+## 2e. Director review of GBX-04 Stage 4A r2 and Stage 4B authorization (2026-12-03)
+
+| ID | Decision |
+|---|---|
+| G4R2-D01 | SQ02b: correction C4A-14 accepted. DR-16 is closed |
+| G4R2-D02 | E3: option B. The encounter reservation moves 6.3 studs away from the Forgotten Watchpost, and the three identified placeholder canopy masses are thinned. The approved ruin, terrain, pathways, quest markers and region boundaries are preserved. Ranger and Mage engagement clearance, MQ09 order and chase-boundary chokepoints are validated |
+| G4R2-D03 | CHEST1: option 2c, the hidden upper ledge in W-E, with an explicit exception to the usual 6-stud correction threshold. The original and provisional positions are preserved in the correction history. The route and climb are confirmed traversable with approved movement before the marker is final |
+| G4R2-D04 | Validation register VR-4A-01 to VR-4A-04 retained |
+| G4R2-D05 | Stage 4A accepted as the functional Blender and gameplay-marker data baseline, subject to the corrections above and regression checks |
+| G4R2-D06 | Stage 4B authorized: export-ready marker and hook data preparation, only after those checks pass |
+
+All 55 story marker IDs, 32 construction reservations, correction logs, source checkpoints and the authoritative coordinate conventions are preserved. Stage 4B must not invent encounter counts, enemy statistics, quest mechanics, interaction distances or reward values.
+
+**Outcome:** the corrections were implemented and the checks passed (Stage 4A r3, accepted baseline). No approved movement baseline exists yet, so the CHEST1 route is confirmed as a walking route under the greybox walkability limit, with runtime confirmation carried as VR-4A-05. Stage 4B r1 was submitted 2026-12-03 ([summary](MAP1_GBX04_STAGE_4B.md)). Stage 4C (Studio import) requires separate director authorization and coordination with the Studio lock owner; Nexus, quest logic and GBX-05 are not authorized.
+
+## 2f. Stage 4B acceptance and Stage 4C handoff (2026-12-04)
+
+- **Stage 4B r1 is accepted** as the export-ready data baseline.
+- **MAP1-EXPORT-1.0 is approved as the Stage 4C input schema**, subject to Studio compatibility and runtime validation.
+- This accepts the data contract, not the correctness of all gameplay behaviour or Roblox runtime geometry.
+- The passing 52-check validation is recorded as implementer-reported data validation.
+
+**Preserved:**
+- the 55 immutable story marker IDs;
+- all 32 construction reservations;
+- the 9 NPC reservations and the noticeboard;
+- the 55 quest-hook records;
+- the four encounter reservation groups and the 13 export units;
+- all 15 correction-log entries;
+- all 262 intentionally unresolved fields with their gap references;
+- the Stage 4A r3 checkpoint;
+- the transform contract MAP1-XFORM-1.0;
+- the manifest and its deterministic export hashes.
+
+**Stage 4C: preflight and implementation preparation only.**
+- Coordinate with Main Development, the Studio lock owner. Do not access or modify its live session without explicit approval. Request an integration window, and determine whether an isolated staging copy can be used.
+- Prepare an integration plan covering:
+  - source build and manifest verification;
+  - place identity and origin verification;
+  - read-only duplicate comparison;
+  - attribute and CFrame compatibility;
+  - a namespaced additive import into an isolated staging copy;
+  - snapshot and rollback;
+  - idempotent import;
+  - validation of all records;
+  - existing-system conflicts;
+  - safe handling of null dependencies;
+  - runtime tests, keeping 4C placement distinct from GBX-05 acceptance.
+- Open validation requirements stay open: CHEST1 climb and route, E3 off-centre Ranger engagement, E1 and E3 chokepoints, E2 ranged clearance, world-origin alignment, NPC and interaction-camera clearances, and unresolved gameplay dependencies.
+- No fabricated balance or quest values.
+- No import until the director explicitly authorizes 4C execution and the relevant Studio lock is granted.
+- No merges, publishing, Nexus changes, quest mechanics or environment production.
+
+**Outcome:** the Stage 4C preflight was submitted on 2026-12-04 ([summary](MAP1_GBX04_STAGE_4C_PREFLIGHT.md)).
+- Main Development has no window until its CGA-04 Batch 1 checkpoint. It prefers a local-file staging copy, and it identified that the architecture build tool rebuilds the reservations folder, so the namespace goes beside that folder.
+- No Studio access has taken place.
 
 ## 3. World structure
 
@@ -120,3 +206,33 @@ All other quests keep the R3 quest-world mapping summarized in the GBX-01 audit.
 - No Roblox import or export of production geometry.
 - No changes to the active Studio world.
 - Blender inspection never stands in for Roblox runtime validation of collision, streaming, camera or performance. Those belong to GBX-05.
+
+## 2g. Stage 4C authorization (2026-12-04)
+
+| ID | Decision |
+|---|---|
+| 4C-D01 | Approved: staging is a local-file copy created by Main Development, opened as a separate instance |
+| 4C-D02 | Approved: records are identified by `EvnId` in a new namespace placed outside the folder regenerated by the architecture build tool; existing story-marker parts are preserved |
+| 4C-D03 | Approved: encounter centres and radii only; no invented vertical extents |
+| 4C-D04 | Approved: read-only Studio inventory on the staging copy |
+| 4C-D05 | **Conditionally approved:** execution against an isolated Studio staging copy only |
+
+**Coordination gate:**
+- Main Development completes and saves its CGA-04 Batch 1 checkpoint, provides the exact version and fingerprint, and grants a documented integration window.
+- Until then, no Studio instance is listed, opened, read or modified.
+- Main Development then creates the staging copy, and the Map 1 agent uses that copy only.
+
+**Before import (read-only):** verify the target build and place identity, the MAP1-EXPORT-1.0 input hashes, MAP1-XFORM-1.0 and the world origin. Compare the 55 existing story markers and 32 construction reservations. Detect drift, existing IDs and script dependencies. Confirm the namespace location. Stop and request review if a critical comparison fails.
+
+**Staging import:**
+- Import the 138 inert records, identified by `EvnId`, preserving the existing story-marker parts.
+- Create no scripts and activate no gameplay.
+- Import centres and radii only, and keep null fields as unresolved metadata.
+- Verify CFrames and attributes, confirm there are no changes outside the namespace, run the import a second time to prove idempotency, and rehearse rollback.
+
+**Report:** Stage 4C Revision 1. **Stop conditions:** stop after the staging submission. No live development place change, Team Create, publishing, quest implementation, GBX-05, merges or Nexus change without separate authorization.
+
+**Execution state (2026-12-04):**
+- Waiting for the coordination gate. Main Development has been notified.
+- The import, snapshot, rollback and evaluation tooling is prepared and self-tested offline.
+- No Studio instance has been accessed.

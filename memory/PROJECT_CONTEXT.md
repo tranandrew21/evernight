@@ -506,3 +506,41 @@ The director accepted Map 1 GBX-03 Stage A r2 as the functional Blender greybox 
 - the Nexus arrival stays provisional.
 
 GBX-04 was authorized for planning only. The plan (`design/MAP1_GBX04_PLAN.md`) is submitted for director review (G4-D01–D07). PRs #110, #111 and #113 remain unmerged.
+
+## GBX-04 Stage 4A r1 submitted (2026-12-03)
+The director decided the GBX-04 plan (G4-D01–D07, `design/MAP1_WORLD_SPEC.md` §2c) and authorized Stage 4A for Blender and data only. Stage 4A r1 is submitted for review, **not accepted** (`design/MAP1_GBX04_STAGE_4A.md`):
+- marker registry v2: 55 IDs preserved, 13 logged corrections (hidden chest, merchant point, 11 indoor floor seats);
+- 32 construction reservations preserved; region, export-unit, lighting and availability metadata;
+- NPC reservations, hook records without logic, and placeholder encounters; unsourced values null;
+- the coordinate-transform contract MAP1-XFORM-1.0.
+Findings DR-14–DR-18: the E3 clearing fits Cleric reach only, correcting the r2 claim; the SQ02b correction needs authorization. Blender and data validation only. Stages 4B and 4C, Studio and Nexus are not authorized. The Stage 4A PR is stacked on #113; nothing is merged.
+
+## GBX-04 Stage 4A r1 conditionally accepted; r2 submitted (2026-12-03)
+The director conditionally accepted Stage 4A r1 as a Blender/data baseline (G4R1-D01–D06, `design/MAP1_WORLD_SPEC.md` §2d). Final acceptance and Stage 4B are on hold. Targeted r2 is submitted for review:
+- SQ02b corrected 2.49 studs (C4A-14; DR-16 closed);
+- E3 survey: move the reservation about 6 studs from the preserved watchpost, with E4-style placeholder canopy thinning for Ranger reach. Not implemented; awaiting review;
+- CHEST1 options compared, not finalized (DR-19);
+- DR-14, DR-15 and DR-17 provisional;
+- validation register VR-4A-01–04.
+Nothing is merged; PR #118 is stacked on #113.
+
+## GBX-04 Stage 4A accepted; Stage 4B r1 submitted (2026-12-03)
+The director reviewed Stage 4A r2 (G4R2-D01–D06, `design/MAP1_WORLD_SPEC.md` §2e): C4A-14 accepted (DR-16 closed); E3 option B; CHEST1 option 2c with an explicit threshold exception; VR-4A-01–04 retained; 4A accepted subject to corrections and regression; 4B authorized after those checks.
+- Implemented as Stage 4A r3 (accepted baseline, checkpointed read-only): E3 reservation moved 6.3 studs, three placeholder canopy masses thinned; exact check gives Mage at the centre and a Ranger area 1 stud off-centre (r2's grid figure of 62 superseded). CHEST1 C4A-15 (C4A-01 superseded). Regression passes.
+- No approved movement baseline exists: the CHEST1 route is a walking route under the 35° greybox limit; runtime confirmation is VR-4A-05. VR-4A-06 covers the E3 Ranger area.
+- Stage 4B r1 (`design/MAP1_GBX04_STAGE_4B.md`): schema MAP1-EXPORT-1.0; 55 markers, 9 NPCs + noticeboard, 55 hooks, E1–E4 reservations, 13 export units; 52 validation checks pass; 262 null fields mapped to gaps or decisions; no invented values. World origin to be re-confirmed at 4C.
+- Not done: Studio import or placement (4C needs separate authorization and Studio-lock coordination), Nexus, quest logic, GBX-05. Nothing merged; PR #118 is stacked on #113.
+
+## GBX-04 Stage 4B accepted; Stage 4C preflight submitted (2026-12-04)
+The director accepted Stage 4B r1 as the export-ready data baseline and approved MAP1-EXPORT-1.0 as the 4C input schema, subject to Studio compatibility and runtime validation (`design/MAP1_WORLD_SPEC.md` §2f). The 52-check validation is recorded as implementer-reported. All IDs, reservations, records, correction-log entries, the 262 unresolved fields, the 4A r3 checkpoint, the transform contract and the export hashes are preserved.
+- Stage 4C is preflight only (`design/MAP1_GBX04_STAGE_4C_PREFLIGHT.md`). It covers an 11-part integration plan, a 17-item compatibility checklist (9 pass offline, 8 pending Studio), a rollback procedure and the dependency list. The offline preflight passes 15/15.
+- Main Development (lock owner) has no window until its CGA-04 Batch 1 checkpoint. It prefers a local-file staging copy, and the target build is that checkpoint.
+- The architecture build tool rebuilds the reservations folder, so the proposed namespace sits beside it, keyed by `EvnId`; existing story-marker parts stay untouched.
+- No Studio access, import, merge, Nexus change, quest mechanics or environment production. Decisions 4C-D01–D05 are requested.
+
+## GBX-04 Stage 4C authorized (staging only); waiting for the coordination gate (2026-12-04)
+The director approved 4C-D01–D04 and conditionally approved D05 for an isolated Studio staging copy only (`design/MAP1_WORLD_SPEC.md` §2g).
+- **Gate:** Main Development saves its CGA-04 Batch 1 checkpoint, gives the version and fingerprint, and grants a documented window. Until then, no Studio instance is listed, opened, read or modified. Main Development then creates the local-file staging copy; the Map 1 agent uses only that.
+- **Prepared offline:** a payload of 138 inert records (55 markers, 9 NPCs, 1 noticeboard, 4 encounters, 12 encounter volumes, 2 safe respawns, 55 hooks); read-only snapshot, guarded idempotent import and namespace-only rollback scripts; an evaluator self-tested with fault injection.
+- **Next:** read-only preflight, then staging import, verification, idempotency and rollback rehearsal; Stage 4C r1 report.
+- **Excluded:** live place, Team Create, publishing, quests, GBX-05, merges and Nexus.

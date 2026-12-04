@@ -94,7 +94,10 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Map 1 GBX-01 audit summary | `design/MAP1_GBX01_AUDIT.md` | **Accepted** 2026-12-03 as a documentation audit (full technical report local) |
 | Map 1 GBX-02 layout decision package | `design/MAP1_GBX02_DECISION_PACKAGE.md` | Options record; decisions **approved** (see world specification) |
 | Map 1 GBX-03 Stage A master greybox summary | `design/MAP1_GBX03_STAGE_A.md` | **r2 accepted** 2026-12-03 as the functional greybox baseline (GBX3-A1–A7; Blender project, renders and full report local) |
-| Map 1 GBX-04 gameplay-marker integration plan | `design/MAP1_GBX04_PLAN.md` | **Plan submitted for director review** 2026-12-03; planning only (full plan local) |
+| Map 1 GBX-04 gameplay-marker integration plan | `design/MAP1_GBX04_PLAN.md` | Plan **decided** 2026-12-03 (G4-D01–D07, world spec §2c; full plan local) |
+| Map 1 GBX-04 Stage 4A summary | `design/MAP1_GBX04_STAGE_4A.md` | **Accepted** 2026-12-03 as the functional Blender and gameplay-marker data baseline (r3; world spec §2e; full reports, data and renders local) |
+| Map 1 GBX-04 Stage 4B summary | `design/MAP1_GBX04_STAGE_4B.md` | r1 **accepted** 2026-12-04 as the export-ready data baseline; MAP1-EXPORT-1.0 approved as the 4C input schema (data and full report local) |
+| Map 1 GBX-04 Stage 4C preflight summary | `design/MAP1_GBX04_STAGE_4C_PREFLIGHT.md` | Preflight reviewed 2026-12-04: 4C-D01–D04 **approved**, D05 **conditionally approved** (staging copy only); execution waits for the Main Development coordination gate (full plan and tooling local) |
 | Asset Design Studio and asset bible | `index.html` → `section#gallery` | Draft specifications |
 | Animation Design Studio | `index.html` → `section#animations` | Draft |
 | Village Batch 001 modular contract and asset IDs | Local only (`MISSING_DOCUMENTATION.md` §C) | Released and approved; not in GitHub |
