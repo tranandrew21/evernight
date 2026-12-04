@@ -195,6 +195,24 @@
       "next": "Resume only after CGA-11 and director authorization."
     },
     {
+      "team": "Environment & Assets",
+      "id": "GBX-01",
+      "title": "Map 1 documentation and spatial audit",
+      "status": "review",
+      "detail": "Audit submitted 2026-12-03 at main 8305e906: 12 MQ / 5 SQ / 5 HD verified; R3 adopted as starting reference; MQ12 blocked by design; 6 post-R3 findings; 25 open items (7 greybox-blocking). Planning only; no Studio, Blender or asset changes.",
+      "evidence": "design/MAP1_GBX01_AUDIT.md; PR (this change); brief PR #110 (unmerged); full technical report local",
+      "next": "Awaiting director acceptance."
+    },
+    {
+      "team": "Environment & Assets",
+      "id": "GBX-02",
+      "title": "Map 1 layout decisions",
+      "status": "design",
+      "detail": "Decision package submitted for director review: LD-1–LD-8, blocking questions U-01–U-07, non-blocking U-08–U-25, three-class adaptation proposal, terrain workflow comparison, story-marker preservation method. Class acquisition at MQ03 is a proposed direction only; MQ12 remains a placeholder dependency.",
+      "evidence": "design/MAP1_GBX02_DECISION_PACKAGE.md; annotated R3 layout kept local/private",
+      "next": "Pending director layout decisions. GBX-03 Blender greybox needs separate authorization; read-only Studio extraction only with UI Development coordination."
+    },
+    {
       "team": "Design & VFX",
       "id": "COMBAT-001",
       "title": "Combat Design Bible Rev 2.1",

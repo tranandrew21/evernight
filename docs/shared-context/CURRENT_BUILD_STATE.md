@@ -213,3 +213,6 @@ Director conditionally accepted CP2 as working development baseline v239 / 7d0a1
 
 ## Cross-team status reconciliation (2026-12-03)
 CGA-03B r3 v267 / 43aead40 is the accepted gameplay handoff baseline. UI Development holds Studio; PR #104 reports initial visual review v273 / 3cc51772, pending acceptance. Main Development CGA-04 waits for transfer. See ROADMAP_STATUS.json for scoped approvals, open PRs, dependencies and deferred work. Historical latest approved HUD entry above is UI-specific, not the latest gameplay handoff. No Studio edits authorized by reconciliation.
+
+## Map 1 planning (2026-12-03)
+GBX-01 documentation and spatial audit submitted at main `8305e906` (`design/MAP1_GBX01_AUDIT.md`), awaiting director acceptance. GBX-02 layout decision package submitted (`design/MAP1_GBX02_DECISION_PACKAGE.md`), pending director decisions. Planning only: no Studio, Blender, asset or build change; the build state above is unchanged. GBX-03 not authorized; permanent-world hold, Studio lock and export gates remain binding.
