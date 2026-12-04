@@ -498,3 +498,12 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
 - **Design gates:** NEX-D01–D05 approved, with narrative subject to lore reconciliation. D06 is under review and D07–D10 are pending.
 - **Scope:** a scoped exception to GOV-04 for Nexus Stage A in Blender only. It excludes Roblox export, Studio edits, gameplay, final texturing and Stage B.
 - **Stage A master greybox:** submitted for director review, pending (`design/NEXUS_NEX-001.md`). No approval is implied.
+- **Stage A Revision 2 director review (2026-12-03):**
+  - **Confirmed:** 324-stud structural height accepted; the Founders' Statues, the Orrery and the Lower Seal kept in place; the Convergence Gate kept as the Portal terminus.
+  - **Requested:**
+    - an improved gate forecourt with visible bypass lanes;
+    - ramps beside important stairs;
+    - an Arrival rear connection to the promenade;
+    - composition and silhouette revision only.
+  - **Evidence:** renders and the `.blend` stay local.
+  - **Status:** Rev 2 resubmitted, pending. Gates register: `design/NEXUS_DESIGN_GATES.md`.

@@ -132,21 +132,37 @@ Implementer-reported summary:
 
 **Conditional acceptance follow-ups:** (1) physical MMB lock-on targeting; (2) CHAR-01 appearance on actual R15 at partial armor and equip/unequip, with approved underarmour/fallback assets; (3) two-client disconnect riposte-cleanup retest; (4) independent audit, including server security and zero-offensive-stamina invariants. No P0/P1 accepted and no waived test marked as passed.
 
-## Environment development — NEX-001 Nexus (Stage A pending)
+## Environment development — NEX-001 Nexus (Stage A Revision 2 pending)
 
-**NEX-001 Stage A: Nexus Master Greybox. Submitted for director review; pending, not approved.** The Environment and Assets workstream built it in Blender under the director assignment of 2026-12-03, which is a scoped exception to GOV-04. It is not exported to Roblox, and Studio is unchanged.
+**NEX-001 Stage A Revision 2: Nexus Master Greybox. Resubmitted for director review; pending, not approved.** The Environment and Assets workstream built it in Blender under the director assignment of 2026-12-03, a scoped exception to GOV-04. The director accepted r1 as a working foundation and asked for composition changes (Rev 2). It is not exported to Roblox, and Studio is unchanged.
 
-- **Record:** [`design/NEXUS_NEX-001.md`](../../design/NEXUS_NEX-001.md).
-- **Layout:** 800-stud radial city; Central Plaza (200) at the origin; north = Blender +Y (Roblox −Z); eight districts at +8 to +24 and −8; 36 / 20 / 24-stud circulation; 180-stud Aetherian Axis.
+- **Records:**
+  - [`design/NEXUS_NEX-001.md`](../../design/NEXUS_NEX-001.md);
+  - the design gates in [`design/NEXUS_DESIGN_GATES.md`](../../design/NEXUS_DESIGN_GATES.md).
+- **Layout (unchanged):**
+  - 800-stud radial city; Central Plaza (200) at the origin;
+  - north = Blender +Y (Roblox −Z);
+  - eight districts at +8 to +24 and −8;
+  - 36 / 20 / 24-stud circulation; 180-stud Aetherian Axis.
+- **Rev 2 changes:**
+  - **Plaza and Axis:** an open plaza with arcades and obelisks; a stronger Axis.
+  - **Massing:** monumental entry arches; varied Gothic silhouettes with a height gradient; Aetherian and hunter quarters separated.
+  - **Circulation:** 7 terraces; 8 chasm bridges; 11 accessible ramps at 22°.
+  - **Portal Sanctuary:** open forecourt, marked bypass lanes and a cathedral screen.
+  - **Arrival Sanctuary:** a large front arch, and a rear connection to the promenade.
+- **Director decisions (Rev 2 review):**
+  - 324 structural height accepted;
+  - landmark placements retained: the Founders' Statues, the Orrery, the Lower Seal, and the Convergence Gate as the terminus.
 - **Validation (Blender only):**
   - every service under 30 s jogging (at most 25.4 s);
-  - 937 of 937 void edges protected;
-  - all doorways at least 6 × 7;
-  - stair risers 1 stud.
+  - 1,065 of 1,065 void edges protected;
+  - no route overhead under 7;
+  - doorways at least 6 × 10; stair risers 1 stud.
+- **Design gates:** NEX-D01–D05 approved (narrative subject to lore reconciliation); NEX-D06–D10 pending.
 - **Open items:**
-  - total height 324 against a target of about 300;
-  - landmark placements await confirmation;
-  - NEX-D06 is still under review.
+  - Arrival–Forge bridge slope 23.7°;
+  - no rear ramps for the 16- and 24-stud districts;
+  - elevators (D04) not modelled.
 - **Next:** Stage B needs director approval. ARC individual production is on hold (ENV-09).
 
 ## Current development phase

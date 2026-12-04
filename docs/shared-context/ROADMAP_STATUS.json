@@ -199,9 +199,9 @@
       "id": "NEX-001",
       "title": "Nexus master environment",
       "status": "review",
-      "detail": "Stage A master greybox (Blender only): 800-stud radial city, eight districts, 180-stud Axis; services under 30 s jogging; void edges protected. Scoped GOV-04 exception; ARC hold (ENV-09).",
-      "evidence": "design/NEXUS_NEX-001.md; review PR",
-      "next": "Director review of Stage A; height reconciliation (324 vs ~300); landmark placements; NEX-D06. Stage B needs approval."
+      "detail": "Stage A Revision 2 master greybox (Blender only): 800-stud radial city, open plaza, dominant 180-stud Axis, varied Aetherian and hunter massing, bridges, 22-degree ramps, Arrival rear link; services under 30 s jogging; void edges protected. 324 height and landmark placements director-confirmed. Scoped GOV-04 exception; ARC hold (ENV-09).",
+      "evidence": "design/NEXUS_NEX-001.md; design/NEXUS_DESIGN_GATES.md; review PR",
+      "next": "Director review of Stage A Revision 2; NEX-D06 to D10 pending. Stage B needs approval."
     },
     {
       "team": "Design & VFX",
