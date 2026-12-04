@@ -1430,3 +1430,100 @@ Checkpoint `NEX001_Nexus_ArrivalC04_SubmissionCheckpoint_r1.blend`. Renders A01�
 Still deferred to later stages, unchanged: the floor star inlay, vegetation, lanterns, lighting and VFX.
 
 No Stage C, export or Studio work is authorised.
+
+## 13. Arrival District finalization (submitted for director review, 2026-12-04; not accepted)
+
+**Director instruction (2026-12-04):**
+- finalize the Arrival District around NEX-C04;
+- ensure clean connections to the existing pathways, stairs and bridges;
+- remove unnecessary placeholder structures;
+- preserve open space for Stage C landscaping;
+- validate geometry, accessibility, R15 scale and district alignment.
+
+**Stage C is not started.**
+
+### 13.1 Removed (deleted from the working model, not hidden)
+All of these were already hidden as superseded in NEX-C04 r3b:
+- `NEX_ARR_SanctuaryHall`, `NEX_ARR_ArrivalDais`, `NEX_ARR_ApproachPylons`, `NEX_ARR_EntryArch`;
+- the terraces `NEX_ARR_Terrace_L2` and `R2`;
+- the placeholder lamps `NEX_PROP_Lamp_071`–`082`.
+
+The generator source `NEX_CIR_ARR_Approach` stays hidden. The proposal copy, carrying the accepted ramp-head fix, is the live geometry.
+
+The audit finds no placeholder object left in the district.
+
+### 13.2 Preserved
+- NEX-C04 r3b (section 12.10) and the NEX-G01 r3c reuse (section 10.2), unchanged.
+- **Routes:**
+  - the avenue (|x| < 18);
+  - the cross street (y −252..−272) with both bridges (ARR–FRG east, TRN–ARR west);
+  - the front approach (stairs and the step-free ramp);
+  - the rear stairs and ramp to the outer promenade;
+  - the parapets and the platform.
+- **Status tags:** six objects carry "final – Arrival District finalization": the approach copy, the parapets, the avenue, both bridges and the platform.
+
+### 13.3 Stage C landscaping reserves (empty; annotation outlines only, at G + 0.4, shown only in the plan render)
+
+| Reserve | Area (sq studs) | Outline (W side; E mirrored) |
+|---|---|---|
+| FrontGarden W / E | 885 each | beside the avenue, between the G01 gate and the cross street: x 23–55, y −206..−236 |
+| SideCourt W / E | 1,409 each | outside the wing arcades, beside the pavilion: x 49–86, y −280..−324 |
+
+- **Empty check:** no geometry samples inside any reserve.
+- The C04 R15 scale-reference figures are review aids, not geometry, and are excluded.
+
+### 13.4 Connections, stairs and perimeter
+- **New (6 objects, 216 triangles, all manifold):**
+  - **Stair cheek walls** on both sides of the front and rear stairs, x ±17.9..±20.6. Each wall rises 3.0 above the stair line and has gold coping. They close the open stair sides and the stair–ramp slot.
+  - **A ramp-head corner pier with a gold cap** at (−28.8, −178). It closes the open corner where a player could step off the commons onto the lower ramp wall.
+- **Perimeter:**
+  - 688 open edge cells were checked. This audit, unlike section 11.4, also tests falls onto a lower walkable floor.
+  - **0 unprotected drops**; there were 15 before the cheeks and the pier.
+- **Connections:** the commons, both approaches, the cross street and both bridges, and the outer promenade are continuous in the flood fill.
+
+### 13.5 Accessibility audit (Blender ray grid at 1 stud, x ±100, y −385..−125)
+- **Method:**
+  - R15 ceiling clearance 5.64 and body radius 0.6.
+  - The flood fill starts from the commons (y −140).
+  - Step-free means a rise of no more than 0.45 per stud; any route means a rise of no more than 1.05.
+- **Cells:** 40,968 walkable; 39,608 reachable by any route; 38,065 step-free.
+- **21 named destinations, all reachable:** all are step-free except the G01 gate centre, which stands on the Stage A stairs; the ramp is the step-free alternative.
+- **C04 validator:**
+  - 0 own defects;
+  - symmetry 0.047;
+  - only intended embeds;
+  - 8 coplanar pairs, all inherited from Stage A, none new.
+
+### 13.6 Alignment
+- The spawn (0, −295) and the fast-travel node (0, −262) lie on x = 0.
+- **Off-axis by design:**
+  - the parapets and the approach, because of the west-only Stage A ramp;
+  - the single west corner pier.
+- **Bridges:** the bounding boxes of the bridge mirror pair differ by 7.16, because they land in districts at different heights (Stage A).
+
+### 13.7 Triangles and files
+- **District total:** **19,888** triangles:
+  - C04 build, including the approach copy and the R15 references: 17,694;
+  - finalization additions: 216;
+  - Stage A parapets, bridges, platform and avenue: 1,978.
+- **Checkpoint:** `NEX001_Nexus_ArrivalDistrict_Final_SubmissionCheckpoint_r1.blend` (local only).
+- **Renders (local, actual Blender renders):**
+  - D01: aerial, front-right;
+  - D02: plan with the reserves;
+  - D03: player level, from the commons through the gate;
+  - D04, D05: side-court aerials;
+  - D06: rear aerial;
+  - D07: front garden;
+  - D08: ramp head and stair cheeks;
+  - D09: rear stairs;
+  - D10: cross street to the FRG bridge.
+- **Before/after sheets:** against the accepted r3b checkpoint, with the same cameras.
+
+### 13.8 Director decisions requested
+1. Accept the Arrival District finalization, or list corrections.
+2. Accept the four Stage C reserves (13.3).
+3. Accept the stair cheek walls and the ramp-head corner pier. They change the Stage A circulation edges, in the approach proposal copy only.
+4. Confirm the deletion of the superseded Stage A placeholders. They remain in the r3b and earlier checkpoints.
+5. **Portal District:** the section 11.4 audit did not test falls onto a lower floor, so its approach probably has the same open stair sides. Should the same fix be applied there?
+
+No Stage C, export or Studio work is authorised.
