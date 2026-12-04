@@ -197,6 +197,7 @@ Consolidate D01–D09 and reconcile with canonical lore, Chapter One progression
 
 | Date | Change |
 |---|---|
+| 2026-12-04 | Stage B02 r1 rejected; Revision 2 simplified massing submitted (`NEXUS_NEX-001.md` sections 9.7 and 9.8). For B02, NEX-C03 governs the architecture and Stage A the placement and circulation. Gate statuses unchanged |
 | 2026-12-03 | Stage B02 Portal Sanctuary r1 submitted (`NEXUS_NEX-001.md` section 9); NEX-C03 PNG registered. Gate statuses unchanged |
 | 2026-12-03 | Stage B01 Revision 3 submitted (`NEXUS_NEX-001.md` section 8.9). Gate statuses unchanged |
 | 2026-12-03 | Stage B01 critical geometry distortion correction submitted within Revision 3 (`NEXUS_NEX-001.md` section 8.8). Gate statuses unchanged |

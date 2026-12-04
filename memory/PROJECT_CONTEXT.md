@@ -546,8 +546,14 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
   - **Scope:** the parallel production directive extended GOV-04 to the Portal Sanctuary architecture only. NEX-C03 registered at `docs/concept-art/NEX-C03_Portal_Sanctuary.png`.
   - **Layout:** director decision "forecourt sanctuary": Gate kept at r 318 in the rear chamber; rear door onto the Stage A rear stairs; Stage A pathways preserved.
   - **Validation:** buried-surface scan B02 = 0; 22 / 22 route targets; 37,572 triangles.
-  - **Open:** director decisions on proportion and Gate size (Stage A vs concept), the rear Stage A towers and the side wings.
-  - **Status:** submitted on PR #108; not accepted. See `design/NEXUS_NEX-001.md` section 9.
+  - **Status:** **rejected by the director (2026-12-04)**: insufficient resemblance to NEX-C03. Preserved as a rejected checkpoint.
+- **Stage B02 Revision 2 simplified massing submitted (2026-12-04):**
+  - **Authority:** NEX-C03 governs the architecture; Stage A governs placement and circulation.
+  - **Result:** concept front proportions matched within 2 %.
+  - **Proposals:** Gate ring 24 (Stage A about 57); dormant portals moved into the wing halls.
+  - **Validation:** 26 / 26 route targets.
+  - **Open:** depth decision, Gate size, portal position, plinth height and silhouette approval before detailing.
+  - **Status:** submitted on PR #108; not accepted. See `design/NEXUS_NEX-001.md` sections 9.7 and 9.8.
 
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.

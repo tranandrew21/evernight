@@ -94,7 +94,7 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Asset Design Studio and asset bible | `index.html` → `section#gallery` | Draft specifications |
 | Animation Design Studio | `index.html` → `section#animations` | Draft |
 | Village Batch 001 modular contract and asset IDs | Local only (`MISSING_DOCUMENTATION.md` §C) | Released and approved; not in GitHub |
-| Nexus environment record (NEX-001): conventions, master layout, Stage A validation | `design/NEXUS_NEX-001.md` | **Stage B01 Revision 2 (Central Plaza and Axis) accepted**; Revision 3 in review (sections 8.8 and 8.9); Stage B02 Portal Sanctuary r1 in review (section 9); Stage A Revision 4 approved as the greybox baseline |
+| Nexus environment record (NEX-001): conventions, master layout, Stage A validation | `design/NEXUS_NEX-001.md` | **Stage B01 Revision 2 (Central Plaza and Axis) accepted**; Revision 3 in review (sections 8.8 and 8.9); Stage B02 r1 rejected, Revision 2 massing in review (sections 9.7 and 9.8); Stage A Revision 4 approved as the greybox baseline |
 | Nexus design gates NEX-D01 to NEX-D10: titles, status, recorded content | `design/NEXUS_DESIGN_GATES.md` | **D01–D05 approved (narrative subject to lore reconciliation); D06–D10 pending.** On the review branch |
 
 ## Lore and storyline

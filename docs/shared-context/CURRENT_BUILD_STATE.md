@@ -245,7 +245,7 @@ Implementer-reported summary:
 
 **Conditional acceptance follow-ups:** (1) physical MMB lock-on targeting; (2) CHAR-01 appearance on actual R15 at partial armor and equip/unequip, with approved underarmour/fallback assets; (3) two-client disconnect riposte-cleanup retest; (4) independent audit, including server security and zero-offensive-stamina invariants. No P0/P1 accepted and no waived test marked as passed.
 
-## Environment development — NEX-001 Nexus (Stage B01 Revision 2 accepted; Revision 3 and B02 Portal Sanctuary r1 in review)
+## Environment development — NEX-001 Nexus (Stage B01 Revision 2 accepted; Revision 3 and B02 Revision 2 massing in review)
 
 **NEX-001 Stage B01: Central Plaza and Aetherian Axis architecture. The director required revision of r1; Revision 2 accepted by the director on 2026-12-03 as the B01 architecture baseline (PR #108, not merged).** Stage A Revision 4 is the director-approved greybox baseline. NEX-D01–D10 are approved. The work is in Blender only, under the director's B01-only GOV-04 exception. It is not exported to Roblox, and Studio is unchanged.
 
@@ -275,9 +275,20 @@ Implementer-reported summary:
   - **Layout:** director decision "forecourt sanctuary" (Stage A forecourt zone; Gate stays at r 318 in the rear chamber; rear door onto the Stage A rear stairs). All Stage A pathways preserved; final detailing of shared paths stays with B04.
   - **Build:** open nested-arch entrance with step-free ramps; single-level nave; vault; front and rear towers; ceremonial platform; Gate as separate components with an energy-surface proxy; modular kit; collision proxies. Separate working file, nothing integrated.
   - **Validation (Blender only):** buried-surface scan B02 = 0; mesh checks clean; mirror-exact; 22 / 22 route targets (step-free to the Gate platform, aisles, ambulatory and both dormant portals); 37,572 triangles against the D07 guide of about 100,000.
-  - **Decisions requested:** overall proportion and Gate size (Stage A vs concept), rear Stage A towers, side wings.
-  - **Status:** not accepted.
-- **Next:** director review of Revision 3 and of B02 r1 (separate packages). The Arrival and Class sanctuaries are not authorized. No Stage C, export or Studio work.
+  - **Status:** **rejected by the director (2026-12-04)**; preserved as a rejected development checkpoint.
+- **Stage B02 Revision 2 simplified massing submitted (2026-12-04; `design/NEXUS_NEX-001.md` sections 9.7 and 9.8):**
+  - **Authority:** NEX-C03 governs the sanctuary's appearance, silhouette and proportions; Stage A governs placement and circulation. Stage A placeholder heights are no longer mandatory.
+  - **Massing:** broad symmetrical front (W 149), matching the concept's front proportions within 2 %:
+    - straight gable over three nested pointed arches;
+    - two integrated primary towers;
+    - lower arcade wings with turrets;
+    - layered pitched roofs;
+    - 3-bay single-level nave; rear exit kept. Rear towers removed.
+  - **Proposed Stage A changes (director approval required):** Gate ring about 57 → 24 (NEX-C03 interior proportion); dormant portals (±54, 288) → (±67, 295) into the wing halls.
+  - **Validation (Blender only):** 26 / 26 route targets; mesh checks clean; mirror-exact.
+  - **Decisions requested:** depth (concept implies about twice the 66–68 available), Gate size, portal position, plinth height, silhouette approval.
+  - **Status:** not accepted; no detailing.
+- **Next:** director review of Revision 3 and of the B02 Revision 2 massing (separate packages). The Arrival and Class sanctuaries are not authorized. No Stage C, export or Studio work.
 
 ## Current development phase
 
