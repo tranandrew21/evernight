@@ -15,8 +15,8 @@ Coordinates, internal place and asset IDs and local paths are kept out of this p
 | Gate | Status |
 |---|---|
 | GBX-01 documentation audit | **Accepted** by the director 2026-12-03 as a completed documentation audit. Not an independent technical validation of the existing Studio world |
-| GBX-02 layout decisions | **Approved** 2026-12-03 (§2). Technical preflight outstanding: the read-only extraction of the existing Studio world data |
-| GBX-03 master world greybox | **Authorized**: Stage A Revision 1, Blender greybox only. Stops at director review |
+| GBX-02 layout decisions | **Approved** 2026-12-03 (§2). Technical preflight complete: read-only extraction of the existing Studio world data, no live-world change |
+| GBX-03 master world greybox | Stage A Revision 1 **submitted for director review** 2026-12-03 ([summary](MAP1_GBX03_STAGE_A.md)). Blender greybox only. Nexus arrival ID is a placeholder pending director / Nexus Development |
 | GBX-04 gameplay markers / GBX-05 runtime validation | Not authorized |
 
 ## 2. Director decisions (2026-12-03)

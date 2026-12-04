@@ -210,16 +210,16 @@
       "status": "accepted",
       "detail": "Director approved 2026-12-03: LD-1 A, LD-2 C (hybrid: Blender layout authority, Roblox native runtime terrain), LD-3 A, LD-4 A, LD-5 A, LD-6 A, LD-7 A, LD-8 A; U-01 B (Aether assessment then player-selected class), U-03 A, U-04 A for spatial planning and greybox only.",
       "evidence": "design/MAP1_WORLD_SPEC.md; design/MAP1_GBX02_DECISION_PACKAGE.md; PR #111",
-      "next": "Technical preflight outstanding (read-only Studio data extraction). Detailed MQ03, MQ12 and Nexus transfer gameplay contracts pending."
+      "next": "Technical preflight complete (read-only extraction, no live-world change). Detailed MQ03, MQ12 and Nexus transfer gameplay contracts pending."
     },
     {
       "team": "Environment & Assets",
       "id": "GBX-03",
       "title": "Map 1 master world greybox",
-      "status": "active",
-      "detail": "Authorized 2026-12-03: Stage A Revision 1, unified Chapter 1 master Blender greybox (ten regions plus scenery ring, terrain-data contract, 55 preserved story markers, static fracture spaces). Blender only; no Studio changes, Roblox import/export, final art, quest mechanics or Nexus transfer.",
-      "evidence": "design/MAP1_WORLD_SPEC.md",
-      "next": "Preflight: coordinated read-only extraction with the Studio lock owner, then Stage A r1 submission for director review."
+      "status": "review",
+      "detail": "Stage A r1 submitted 2026-12-03 for director review: unified Chapter 1 master Blender greybox (ten regions plus scenery ring, terrain-data contract, 12 enterable village structures, MQ03-MQ05 spaces, Whisperwood routes and clearings, static Sanctuary spaces, 55 preserved story markers in a versioned registry). Blender inspection only; no Studio change, Roblox import/export, final art, quest mechanics or Nexus transfer.",
+      "evidence": "design/MAP1_GBX03_STAGE_A.md; design/MAP1_WORLD_SPEC.md; full report, renders and Blender project local",
+      "next": "Director review and decisions (region boundaries, training courtyard layout, marker re-seating, MQ03 placeholders, master file designation). Nexus arrival ID pending. GBX-04 not authorized."
     },
     {
       "team": "Design & VFX",
