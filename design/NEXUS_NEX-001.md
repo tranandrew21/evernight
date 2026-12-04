@@ -273,6 +273,7 @@ Still open:
 | 2026-12-04 | Director confirmed D6-B (rear stairs stay removed, rear closed, detour accepted; **D6 gate closed**) and the revised D8 width 133.2 (section 9.11). The g2 corrections remain under review; no detailing until D9 permission |
 | 2026-12-04 | Director accepted the g2 correction pass (section 9.11) as the B02 massing baseline and granted D9 permission: detailed architectural construction of the Portal Sanctuary begins (detail pass d1). No materials/PBR stage, export, Studio or merge |
 | 2026-12-04 | B02 detail pass d1 submitted (section 9.12): NEX-C03 detail set (gold arch rims and archivolts, lancet tower windows, string courses, rear-window tracery, buttresses, plinth, ridge caps, interior glow strips, floor lines, nosings). Corrections: turret 1.0 proud of the wing end wall with the roof stopping at the turret (director feedback); visible coplanar overlaps removed. 42/42 targets; 53,338 triangles. Not accepted |
+| 2026-12-04 | B02 detail revision d1r2 submitted (section 9.12.1), after director feedback: facade and rear gables raised into parapets standing 0.45 above the roof; roof and facade gold joined into one connected network (ridge caps into copings, wing-gable ridges and barges, pier caps, tower bands). 42/42 targets; 53,868 triangles. Not accepted |
 | 2026-12-03 | Stage B01 Revision 3 submitted (Workstream A, section 8.9): radial placement, merged inlays, layered arcades, unified obelisks, staircase classification, craftsmanship audit clean; triangles 264,609 → 248,937 by chord reductions; about 69,000 over the provisional 180,000 (director decision). Not accepted |
 | 2026-12-03 | Stage B01 Revision 2 submitted after director review (section 8.6): integrated buttresses replace pavilions, 8 stair-head lanterns, well braziers removed, continuous facades and stairs, blind arcades, profiled gold, well mechanism, profiled rings, elongated crystal; continuity audit clean. Not accepted; B02 not started |
 | 2026-12-04 | Stage A Revision 4 submitted (Axis only): platform 110, pedestal 85 × 20 with monumental stairs, buttresses and an energy well; visual-only energy beam restored as a separate VFX object; Axis 180 / crystal 60 / rings 200 kept. Not approved; Stage B not started |
@@ -531,7 +532,7 @@ Director accepts latest single-level production concept sheet. Open Gothic entra
 
 Repository placement (recorded 2026-12-03, not part of the director's text above): [`docs/concept-art/NEX-C03_Portal_Sanctuary.png`](../docs/concept-art/NEX-C03_Portal_Sanctuary.png).
 
-## 9. Stage B02 — Portal Sanctuary architecture (r1 rejected; Revision 2 conditionally approved as massing; g1 accepted with corrections; g2 accepted; detail pass d1 submitted)
+## 9. Stage B02 — Portal Sanctuary architecture (r1 rejected; Revision 2 conditionally approved as massing; g1 accepted with corrections; g2 accepted; detail pass d1 submitted, revision d1r2)
 
 **Status: r1 rejected by the director on 2026-12-04 (section 9.7). Revision 2 simplified massing (section 9.8) was followed the same day by the director's full-footprint revision directive. The Revision 2 full-footprint massing (section 9.9) received conditional massing approval (D1–D9); the g1 refinement (section 9.10) was accepted with corrections; g2 (section 9.11) is accepted as the massing baseline and D9 detailing is authorised; detail pass d1 in progress.** PR #108 is not merged. Sections 9.1 to 9.6 record r1.
 
@@ -992,4 +993,38 @@ Then permission for detailed construction (D9).
 1. Accept d1, or list corrections.
 2. Accept the turret and wing-roof correction.
 3. Choose between a d2 detail batch and moving toward Stage C when it is authorised.
+
+#### 9.12.1 Revision d1r2: parapet gables and connected gold (submitted, not accepted)
+
+The director's chat feedback (2026-12-04) asked for a facade standing on the top of the roof, and for the gold ornament on the roofs and all sides to be connected geometrically. In d1 the front-block roof rose above the facade gable rakes and piers, and the nave roof overhung the rear gable.
+
+**Parapet gables:**
+- **Facade gable:** raised to eave 64.03 and apex 83.65, so its rake runs 0.45 above the front-block roof at the same pitch and screens the roof end across its width.
+- **Facade piers:** raised to 64.6, with the pinnacles lifted on top.
+- **Facade copings:** a gold coping on the front and on the back edge of the gable top, with stone between them.
+- **Rear gable:** raised 0.45 above the body roof (eave 53.65, ridge 65.65). The nave roof now ends inside it (y 335.4).
+
+**Connected gold:**
+- **Ridges:** every roof ridge cap runs into a gable coping.
+- **Front-block rear gable:** a gold frame (foot flashing and edge strips) links its coping to the nave ridge.
+- **Wing cross gables:** gold ridge caps and barge copings. A gold band over the nave roof carries both wing ridges into the nave ridge.
+- **Facade:** the tower string courses are fused with gold pier caps that run into the facade copings.
+- **Tower window rims:** these join the lower and upper courses.
+- **Result:** the roof and facade gold is one connected network of 12 objects. Opening rims stay as separate frames, as in NEX-C03.
+
+**Validation:**
+- 42/42 targets; mesh clean; symmetry exact.
+- No new coplanar overlaps. One new stacked-surface tie, which is hidden.
+- 53,868 triangles.
+
+**Evidence (local only):**
+- checkpoint d1r2, with d1 preserved;
+- close-ups D07–D09;
+- a d1 vs d1r2 comparison sheet;
+- the report's section 8.
+
+**Director decisions requested:**
+1. Accept d1r2, or list corrections.
+2. Accept the facade gable at the roof pitch (apex 83.65), or keep a steeper gable at the original 84 apex.
+3. Keep opening rims as separate frames, or tie them into continuous bands.
 
