@@ -174,7 +174,7 @@
       "status": "accepted",
       "detail": "Idle, walk, jog (14) and sprint (24) exported as FBX and KeyframeSequence; validated on EVN-RIG-R15-r2 with ARM-001 Rev 1.5 (0 envelope flags, round trip within 4e-6 studs). Approved motion unchanged; not uploaded or imported.",
       "evidence": "PR #112 director acceptance 2026-12-03",
-      "next": "Delivered to Main Development for CGA-04 import, transitions and runtime validation (unarmoured and ARM-001 Rev 1.5). Priority layering (A-6), import route and upload need separate decisions. AN-SWD-001 Stage C r3 export held."
+      "next": "Delivered to Main Development for CGA-04 import, transitions and runtime validation (unarmoured and ARM-001 Rev 1.5). Priority Core (CGA-L2, director 2026-12-03). Import route and upload need separate decisions. AN-SWD-001 Stage C r3 export held."
     },
     {
       "team": "Environment & Assets",
