@@ -528,7 +528,8 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
   - **Director review:** B01 revision required (R2-01 to R2-11); composition, dimensions, floor patterns, circulation and arcades preserved.
   - **R2:** pavilions replaced by integrated Gothic buttresses; 8 upper lanterns at the stair heads; well braziers removed; continuous tier facades, parapets and cheek walls; seamless stairs (landing slab, foot apron); blind arcades replace windows; profiled gold; well as a recessed ring mechanism; profiled rings; elongated crystal at 60 studs.
   - **Audit:** new Blender continuity audit, 0 floating parts, 0 z-fighting, 0 stair holes or deviations, 0 wall gaps; locked dimensions unchanged.
-  - **Status:** B01 R2 submitted, pending director acceptance (PR #108, not merged); B02–B04 not started.
+  - **Status:** B01 R2 submitted on PR #108.
+- **Stage B01 Revision 2 accepted (2026-12-03):** the director accepted R2 as submitted (8 stair-head lanterns, lantern-free foot newels) as the B01 architecture baseline. PR #108 not merged; B02–B04 not authorized; no Stage C, export or Studio work.
 
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.

@@ -245,9 +245,9 @@ Implementer-reported summary:
 
 **Conditional acceptance follow-ups:** (1) physical MMB lock-on targeting; (2) CHAR-01 appearance on actual R15 at partial armor and equip/unequip, with approved underarmour/fallback assets; (3) two-client disconnect riposte-cleanup retest; (4) independent audit, including server security and zero-offensive-stamina invariants. No P0/P1 accepted and no waived test marked as passed.
 
-## Environment development — NEX-001 Nexus (Stage B01 Revision 2 submitted for review)
+## Environment development — NEX-001 Nexus (Stage B01 Revision 2 accepted)
 
-**NEX-001 Stage B01: Central Plaza and Aetherian Axis architecture. The director required revision of r1; Revision 2 submitted on PR #108; not accepted.** Stage A Revision 4 is the director-approved greybox baseline. NEX-D01–D10 are approved. The work is in Blender only, under the director's B01-only GOV-04 exception. It is not exported to Roblox, and Studio is unchanged.
+**NEX-001 Stage B01: Central Plaza and Aetherian Axis architecture. The director required revision of r1; Revision 2 accepted by the director on 2026-12-03 as the B01 architecture baseline (PR #108, not merged).** Stage A Revision 4 is the director-approved greybox baseline. NEX-D01–D10 are approved. The work is in Blender only, under the director's B01-only GOV-04 exception. It is not exported to Roblox, and Studio is unchanged.
 
 - **Records:** [`design/NEXUS_NEX-001.md`](../../design/NEXUS_NEX-001.md) section 8; [`design/NEXUS_DESIGN_GATES.md`](../../design/NEXUS_DESIGN_GATES.md); [`design/NEXUS_DESIGN_BIBLE.md`](../../design/NEXUS_DESIGN_BIBLE.md).
 - **References:** NEX-C01 original unrecoverable; the director-approved replacement is [`docs/concept-art/NEX-C01_Aetherian_Axis.png`](../../docs/concept-art/NEX-C01_Aetherian_Axis.png). NEX-C02 Central Plaza approved.
@@ -256,7 +256,7 @@ Implementer-reported summary:
 - **Locked dimensions:** all 11 verified from the geometry (plaza 200, platform 110, pedestal 85 × 20, Axis 180, crystal 60, outer ring 200, well 18, stairs 16 × 4, rings 3).
 - **Validation (Blender only):** 4,642 path samples, same 18 Convergence Gate obstructions as r4; no overhead clearance under 7; 1,065 of 1,065 void edges protected; 31 of 38 sightlines; step-free network unchanged. Blender camera-probe blocks 17 (r1 25, r4 49). All 49 r4 samples remain mandatory Roblox integration tests.
 - **Performance:** plaza and Axis about 148,800 triangles (r1 128,200) against the provisional 180,000 allocation.
-- **Next:** director review of B01 Revision 2. B02 needs acceptance of B01 and separate authorization.
+- **Next:** B02 needs separate director authorization; none has been given. No Stage C, export or Studio work.
 
 ## Current development phase
 

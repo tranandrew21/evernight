@@ -262,6 +262,7 @@ Still open:
 | 2026-12-03 | Stage A Revision 2 resubmitted after director review: composition and silhouettes revised, ramps, bridges, Portal forecourt and Arrival rear connection added, revalidated. Design gate register added. Not approved; Stage B not started |
 | 2026-12-04 | Stage A Revision 3 submitted. Rev 2 conditionally accepted as the foundation. Axis foundation reconciled with NEX-C01 targets (platform 100, tiered base 70 × 12, column removed, outer ring exactly 200); Arrival–Forge bridge 21.0°; camera-boom blocks 19 → 5; step-free network verified. Not approved; Stage B not started |
 | 2026-12-04 | Stage B01 submitted (Central Plaza and Aetherian Axis architecture, section 8). NEX-C01 replacement registered. Not accepted; B02 not started |
+| 2026-12-03 | Stage B01 Revision 2 accepted by the director as submitted (section 8.7). B02 not started and not authorized |
 | 2026-12-03 | Stage B01 Revision 2 submitted after director review (section 8.6): integrated buttresses replace pavilions, 8 stair-head lanterns, well braziers removed, continuous facades and stairs, blind arcades, profiled gold, well mechanism, profiled rings, elongated crystal; continuity audit clean. Not accepted; B02 not started |
 | 2026-12-04 | Stage A Revision 4 submitted (Axis only): platform 110, pedestal 85 × 20 with monumental stairs, buttresses and an energy well; visual-only energy beam restored as a separate VFX object; Axis 180 / crystal 60 / rings 200 kept. Not approved; Stage B not started |
 
@@ -276,9 +277,9 @@ NEX-C02 Central Plaza visual reference approved (PR #108 comment 7399871292). Se
 ## Director approval — NEX-C01 replacement
 Director approves the latest replacement Aetherian Axis concept as a visual reference. The original reference is unavailable; the replacement satisfies the B01 reference dependency. Written approved dimensions, lore and rig standards override illustrative labels and unapproved narrative in the artwork. B01-only Blender architectural production may proceed under the scoped GOV-04 exception. PNG pending local placement and repository upload by Claude; proposed filename NEX-C01_Aetherian_Axis.png. No other districts, later stages, export, Studio, merge or publication authorized.
 
-## 8. Stage B01 — Central Plaza and Aetherian Axis architecture (Revision 2 submitted for director review)
+## 8. Stage B01 — Central Plaza and Aetherian Axis architecture (Revision 2 accepted)
 
-**Status:** r1 reviewed by the director (revision required); Revision 2 submitted on PR #108 (section 8.6); not accepted. Scope is the director's B01-only GOV-04 exception. No other district, no B02–B04, no Stage C materials, no export, no Studio change, no merge.
+**Status:** r1 reviewed by the director (revision required); Revision 2 (section 8.6) **accepted by the director on 2026-12-03** as the B01 architecture baseline. B02 is not authorized. Scope is the director's B01-only GOV-04 exception. No other district, no B02–B04, no Stage C materials, no export, no Studio change, no merge.
 
 **References:**
 - **NEX-C01:** the original could not be recovered from local project folders, the vault, archived concepts or earlier session records. The director approved a replacement; it is stored at [`docs/concept-art/NEX-C01_Aetherian_Axis.png`](../docs/concept-art/NEX-C01_Aetherian_Axis.png). Its status label and specification table are illustrative; the approved dimensions, lore and rig standards override them.
@@ -392,3 +393,18 @@ The director reviewed B01 r1 and required revision (B01-R2-01 to R2-11). The pla
 **Evidence (local, not in this repository):** r1 vs R2 comparison at identical cameras, plaza aerial, pedestal, upper platform and well, stair upper and lower connections, parapet and pillar junctions, rings and crystal, player-level approaches, neutral-lighting geometry renders, audit and validation records, and the R2 review checkpoint.
 
 **Director decisions:** accept or revise B01 R2; confirm lantern-free foot newels; authorize B02 after acceptance. Items carried from 8.5 are unchanged.
+
+### 8.7 Director acceptance (2026-12-03)
+
+The director accepted B01 Revision 2 as submitted. It is the Central Plaza and Aetherian Axis architecture baseline for later stages.
+
+- **Accepted as submitted:** exactly 8 upper-pedestal lanterns at the stair heads, with lantern-free foot newels ending in stone finials.
+- **Preserved:** the B01 r1 checkpoint, the Stage A r4 baseline and all earlier checkpoints, unchanged.
+- **Not authorized by this acceptance:** B02 or any other district, Stage C materials, final lighting, VFX production, export, Roblox Studio integration, or merging the review PR.
+- **Carried forward:**
+  - the 49 Stage A camera samples, as mandatory Roblox integration tests;
+  - the stairs-only pedestal top;
+  - the Convergence Gate obstruction and promenade sightlines;
+  - ring density, to review again at Stage E;
+  - temporary materials and VFX;
+  - the provisional Map 1 arrival contract.
