@@ -226,9 +226,9 @@
       "id": "GBX-04",
       "title": "Map 1 gameplay-marker integration",
       "status": "review",
-      "detail": "Plan decisions G4-D01-D07 recorded 2026-12-03; Stage 4A (Blender and data only) authorized. Stage 4A r1 submitted for director review, not accepted: marker registry v2 (55 IDs preserved, 13 logged corrections: hidden chest, merchant point, 11 indoor floor seats); 32 construction reservations preserved; region, export-unit, lighting and availability metadata; 9 NPC reservations plus noticeboard object; quest-hook records without logic; placeholder encounter reservations (sourced Thornwolf values; Mossling, E4 and compositions null); coordinate-transform contract MAP1-XFORM-1.0 with round-trip tests. Findings DR-14-DR-18 (E3 clearing fits Cleric reach only; SQ02b correction needs authorization). Blender/data validation only; not a Roblox runtime pass.",
-      "evidence": "design/MAP1_GBX04_STAGE_4A.md; design/MAP1_WORLD_SPEC.md §2c; design/MAP1_GBX04_PLAN.md; new PR stacked on #113; full report, data, renders and Blender project local",
-      "next": "Director review of Stage 4A r1 (DR-16 SQ02b, DR-18 E3, encounter values GAP-01-03/13/14). Stages 4B and 4C, Studio, Nexus, quest implementation and GBX-05 not authorized. PRs #110, #111, #113 unmerged."
+      "detail": "Plan decisions G4-D01-D07 recorded; Stage 4A (Blender and data only) r1 conditionally accepted 2026-12-03 as a Blender/data baseline (G4R1-D01-D06); final acceptance and 4B on hold. Stage 4A r2 (targeted) submitted for director review: SQ02b corrected 2.49 studs (C4A-14, DR-16 closed; armoured approach within a +/-10 degree window); E3 survey (DR-18) recommends moving the reservation about 6 studs from the preserved watchpost with E4-style placeholder canopy thinning for Ranger reach (not implemented); CHEST1 placement options compared (not finalized, DR-19); DR-14/15/17 provisional; validation register VR-4A-01-04 (E2 ranged clearance, E1/E3 chokepoints). 55 marker IDs and 32 construction reservations preserved. Blender/data validation only; not a Roblox runtime pass.",
+      "evidence": "design/MAP1_GBX04_STAGE_4A.md; design/MAP1_WORLD_SPEC.md §2c-2d; design/MAP1_GBX04_PLAN.md; PR #118 (stacked on #113); full reports, data, renders and Blender project local",
+      "next": "Director review of Stage 4A r2 (C4A-14, E3 placement, CHEST1 option, validation register). Final 4A acceptance, Stages 4B and 4C, Studio, Nexus, quest implementation and GBX-05 not authorized. PRs #110, #111, #113, #118 unmerged."
     },
     {
       "team": "Design & VFX",

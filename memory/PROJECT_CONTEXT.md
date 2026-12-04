@@ -514,3 +514,12 @@ The director decided the GBX-04 plan (G4-D01–D07, `design/MAP1_WORLD_SPEC.md` 
 - NPC reservations, hook records without logic, and placeholder encounters; unsourced values null;
 - the coordinate-transform contract MAP1-XFORM-1.0.
 Findings DR-14–DR-18: the E3 clearing fits Cleric reach only, correcting the r2 claim; the SQ02b correction needs authorization. Blender and data validation only. Stages 4B and 4C, Studio and Nexus are not authorized. The Stage 4A PR is stacked on #113; nothing is merged.
+
+## GBX-04 Stage 4A r1 conditionally accepted; r2 submitted (2026-12-03)
+The director conditionally accepted Stage 4A r1 as a Blender/data baseline (G4R1-D01–D06, `design/MAP1_WORLD_SPEC.md` §2d). Final acceptance and Stage 4B are on hold. Targeted r2 is submitted for review:
+- SQ02b corrected 2.49 studs (C4A-14; DR-16 closed);
+- E3 survey: move the reservation about 6 studs from the preserved watchpost, with E4-style placeholder canopy thinning for Ranger reach. Not implemented; awaiting review;
+- CHEST1 options compared, not finalized (DR-19);
+- DR-14, DR-15 and DR-17 provisional;
+- validation register VR-4A-01–04.
+Nothing is merged; PR #118 is stacked on #113.

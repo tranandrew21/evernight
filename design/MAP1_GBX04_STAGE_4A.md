@@ -1,6 +1,9 @@
-# Map 1 GBX-04 Stage 4A — gameplay-marker integration, Revision 1 (summary)
+# Map 1 GBX-04 Stage 4A — gameplay-marker integration (summary, r1 and r2)
 
-**Status:** Stage 4A r1 submitted for director review, 2026-12-03. **Not accepted.** Stages 4B and 4C have not started.
+**Status:**
+- **r1** was conditionally accepted as a Blender/data baseline on 2026-12-03. Final acceptance and Stage 4B authorization are on hold.
+- **r2** (targeted) was submitted for director review on 2026-12-03 ([r2 section](#revision-2-targeted-2026-12-03)).
+- Stages 4B and 4C have not started.
 **Scope (G4-D01):** Blender master and registry data only. No Studio or Nexus change, quest logic, production asset export, terrain edit or final environment production.
 **Baseline:** GBX-03 Stage A r2 (accepted functional greybox baseline). The r2 Blender project and marker registry v1 are preserved unchanged as read-only checkpoints.
 **Privacy:** coordinates, the world origin offset, internal asset IDs and local paths are kept local, as are the full report, data files, renders and overlays. This page summarizes them.
@@ -90,3 +93,96 @@ No Roblox collision, streaming, camera, lighting or performance validation has b
 4. DR-14, DR-15, DR-17: accept as recorded, or schedule for 4C.
 5. Supply the encounter values before 4B.
 6. Authorize Stage 4B.
+
+---
+
+## Revision 2 (targeted, 2026-12-03)
+
+### Director decisions on r1 (G4R1-D01–D06)
+
+| ID | Decision |
+|---|---|
+| G4R1-D01 | DR-16: minimal correction of SQ02b within 6 studs, to a walkable position that supports the full armoured R15 approach envelope. The Ranger training display is not moved. The move is logged, the original position kept, and the tests rerun |
+| G4R1-D02 | DR-18: the approved Forgotten Watchpost is preserved. Nearby E3 locations are surveyed for Swordsman, Ranger and Mage without compromising MQ09, preferring to move the reservation over altering the ruin. No relocation before director review |
+| G4R1-D03 | CHEST1's cliff-foot seat is provisional. Compare it with an accessible upper-cliff location and other options; no new position is finalized |
+| G4R1-D04 | DR-14, DR-15 and DR-17 are retained as provisional placements pending gameplay implementation or runtime checks |
+| G4R1-D05 | E2 ranged clearance and the E1/E3 chase-boundary chokepoints are carried into the validation register |
+| G4R1-D06 | No invented Mossling statistics, composition, E4 identity or other balance values |
+
+### SQ02b correction (DR-16, closed)
+
+- SQ02b moved **2.49 studs** (correction C4A-14). It is now walkable and clear of every fixture and wall, and the armoured envelope fits over a continuous ±10° approach window.
+- A 1.47-stud point fitted only one exact yaw and was rejected.
+- The display is unchanged. The r1 correction IDs C4A-01 to C4A-13 are unchanged.
+- Regression passes:
+  - the registry (55 IDs; 14 logged moves);
+  - collision and armoured checks (no failures in 2D or in Blender);
+  - SQ02, SQ03 and SQ05 reachability (SQ02 path lengths unchanged);
+  - main-quest traversal (unchanged);
+  - the scene diff against the r1 checkpoint (only SQ02b and its approach envelope changed).
+
+### E3 combat-area survey (DR-18) — proposal, not implemented
+
+**Method:**
+- The engagement disc is walkable, in-region and solid-free at character height, with eye-height sightlines past terrain and the ruin.
+- Classes are measured against the provisional basic reach.
+- The sourced Thornwolf territory and detection values are used.
+- MQ09 continuity follows the GDB order: clear wolves, stabilise Rowan, rescue signal, entrance.
+- The survey also checks safe approach and respawn, chase-boundary chokepoints, and required marker, region or terrain changes.
+- 901 nearby centres were assessed.
+
+**Findings:**
+- The current reservation's engagement disc is **50** studs, limited by the ruin edge. Mage and Cleric fit; Ranger does not.
+  - This refines r1, which measured from a point closer to the ruin.
+- No nearby site reaches the Ranger reach under the current **placeholder canopy**.
+- Ranger clearance therefore needs the same placeholder-canopy thinning already used for E4 in GBX-03 r2. Vegetation appearance remains deferred to environment production.
+
+**Recommendation.** Move the E3 reservation about 6 studs away from the ruin, within the inherited clearing:
+- Mage fits without thinning, and Ranger fits after thinning three placeholder canopy masses.
+- The watchpost, terrain, paths, regions and markers stay unchanged.
+- Rowan and the MQ09 steps stay inside the wolves' territory, in GDB order. The quest path grows by about 17 studs.
+- The chokepoint count is unchanged at two.
+
+**Alternative.** A site about 73 studs east separates the fight from Rowan and has one chokepoint.
+
+### CHEST1 placement comparison — not finalized
+
+| Option | Change from the v1 seat | Notes |
+|---|---|---|
+| 1. Current cliff foot (provisional) | 3.5 horizontal, 19.5 down | Accessible, but visible from many route points |
+| 2a. Nearest upper ledge | about 29 horizontal, 30 up | Walkable but isolated; no access today |
+| 2b. Nearest reachable upper point (Ravine crossings region) | about 30 horizontal, same height | Region changes |
+| 2c. Nearest reachable upper point (same region) | about 41 horizontal, 10 up | Path from the village matches the current one; hidden from every route sightline |
+| 3. Keep the v1 seat on an authored ledge | none | Needs new greybox geometry and an access path at a later authorized stage |
+
+Registry v2 keeps option 1 until the director chooses.
+
+### Defect and validation registers
+
+| Item | Status |
+|---|---|
+| DR-14, DR-15, DR-17 | Provisional |
+| DR-16 | Closed |
+| DR-18 | Survey submitted |
+| DR-19 (new) | The CHEST1 provisional seat loses the intended elevated discovery; options submitted |
+
+The validation register adds:
+- VR-4A-01: E2 ranged clearance;
+- VR-4A-02 and VR-4A-03: the E1 and E3 chase-boundary chokepoints;
+- VR-4A-04: the provisional placements.
+
+All four gate to GBX-05 or encounter and quest implementation.
+
+### Preservation
+
+- All 55 marker IDs and 32 construction reservations are preserved.
+- The GBX-03 r2, registry v1 and Stage 4A r1 checkpoints are kept read-only and hash-verified.
+- The master holds no E3 or chest proposal objects.
+
+### Decisions requested (r2)
+
+1. Accept C4A-14.
+2. Choose the E3 placement.
+3. Choose the CHEST1 option.
+4. Confirm the validation register.
+5. Final Stage 4A acceptance and Stage 4B authorization.

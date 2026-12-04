@@ -17,7 +17,7 @@ Coordinates, internal place and asset IDs and local paths are kept out of this p
 | GBX-01 documentation audit | **Accepted** by the director 2026-12-03 as a completed documentation audit. Not an independent technical validation of the existing Studio world |
 | GBX-02 layout decisions | **Approved** 2026-12-03 (§2). Technical preflight complete: read-only extraction of the existing Studio world data, no live-world change |
 | GBX-03 master world greybox | Stage A r2 **accepted** by the director 2026-12-03 as the **functional Blender greybox baseline**, subject to downstream technical validation gates (§2b). Not a Roblox runtime pass. Nexus arrival stays provisional ([summary](MAP1_GBX03_STAGE_A.md)) |
-| GBX-04 gameplay-marker integration | Plan reviewed. **Stage 4A** (Blender and data) authorized 2026-12-03 (§2c). **Stage 4A r1 submitted** for director review ([summary](MAP1_GBX04_STAGE_4A.md)); not accepted. Stages 4B and 4C not authorized |
+| GBX-04 gameplay-marker integration | Plan decided (§2c). **Stage 4A r1 conditionally accepted** 2026-12-03 as a Blender/data baseline (§2d). **Stage 4A r2** (targeted corrections and spatial evidence) submitted for director review ([summary](MAP1_GBX04_STAGE_4A.md)). Final 4A acceptance, 4B and 4C not authorized |
 | GBX-05 runtime validation | Not authorized |
 
 ## 2. Director decisions (2026-12-03)
@@ -80,6 +80,21 @@ GBX-04 is authorized for **planning only**: no Blender or Studio change, quest l
 | G4-D07 | The village export unit owns the training lane. The distant target's seat area is levelled |
 
 Stage 4A r1 was submitted 2026-12-03 ([summary](MAP1_GBX04_STAGE_4A.md)). Stages 4B and 4C, Studio and Nexus changes, quest implementation, production export and final environment production are not authorized.
+
+## 2d. Director review of GBX-04 Stage 4A r1 (2026-12-03)
+
+Stage 4A r1 is **conditionally accepted** as a Blender/data baseline. Final acceptance and Stage 4B authorization stay on hold pending targeted corrections and spatial evidence. All checkpoints and marker IDs are preserved.
+
+| ID | Decision |
+|---|---|
+| G4R1-D01 | DR-16: minimal correction of SQ02b within 6 studs, to a walkable position that supports the full armoured R15 approach envelope. The Ranger training display does not move. The relocation is logged, the original position preserved, and the registry, collision and quest-reachability tests repeated |
+| G4R1-D02 | DR-18: the approved Forgotten Watchpost geometry is preserved. Nearby E3 locations are surveyed for Swordsman, Ranger and Mage without compromising MQ09's story progression. Moving the reservation is preferred over altering the ruin. No relocation before director review |
+| G4R1-D03 | The CHEST1 cliff-foot seat is provisional. It is compared with an accessible upper-cliff location and any other solution that preserves the discovery experience. No new position is finalized without director approval |
+| G4R1-D04 | DR-14, DR-15 and DR-17 are retained as provisional placements pending gameplay implementation or runtime checks |
+| G4R1-D05 | E2 ranged-clearance testing and the E1/E3 chase-boundary chokepoints are carried into the validation register |
+| G4R1-D06 | Mossling statistics, enemy composition, the E4 enemy identity and other missing balance values are not invented |
+
+Stage 4A r2 was submitted 2026-12-03 for director review.
 
 ## 3. World structure
 
