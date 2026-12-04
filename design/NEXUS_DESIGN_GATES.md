@@ -6,7 +6,7 @@
 |---|---|
 | Status source | Director assignment NEX-001 (2026-12-03), confirmed in the Stage A Revision 2 director review instructions |
 | Gate titles | The "Nexus design tracker" printed on the supplied NEX-D04, NEX-D05 and NEX-D06 concept boards |
-| Board content | Only the D04, D05 and D06 boards were supplied. D01–D03 are recorded from the approved development baseline in the NEX-001 assignment. D07–D09 subsequently approved through PR discussion; D10 in review |
+| Board content | Only the D04, D05 and D06 boards were supplied. D01–D03 are recorded from the approved development baseline in the NEX-001 assignment. D07–D09 subsequently approved through PR discussion; D10 approved |
 | Narrative | Every narrative statement on a board is **subject to lore reconciliation**. This document does not make board narrative canonical |
 
 ## Status summary
@@ -22,7 +22,7 @@
 | NEX-D07 | Performance | **APPROVED**, numerical budgets provisional | PR #108 comment 7399652400 |
 | NEX-D08 | Release Scope | **APPROVED**, subject to Design Bible reconciliation | PR #108 comment 7399670109 |
 | NEX-D09 | Production Standards | **APPROVED** | PR #108 comment 7399689896 |
-| NEX-D10 | Final Design Bible | **IN REVIEW** | Consolidation and reconciliation |
+| NEX-D10 | Final Design Bible | **APPROVED** | Director approval in PR #108 |
 
 Approval of a gate does not authorize any of the following:
 - Roblox export or Studio edits;
@@ -189,7 +189,7 @@ Complete all eight districts visually within approved 800-stud footprint; activa
 
 Environment-first master Blender scene; no mandatory individual ARC production. Stages A greybox, B architecture, C materials/detail, D atmosphere, E optimization/export, F Roblox integration, G acceptance. Each stage requires acceptance and scope authorization. Four detail tiers: hero, service, supporting, scenery. District-level concept references; reconcile concept IDs with earlier register. Organize collections, source, checkpoints, shared materials, scripts, exports, evidence and documentation; preserve existing paths. Claude may decide ordinary geometry, minor details, reuse and optimization within approved scope; Director retains major landmark, layout, identity, scope, stage and merge decisions. B01 Axis/plaza; B02 Arrival/Portal/Class; B03 Guild/Merchant/Forge/Training/Party; B04 bridges/promenade/foundations/void. Actual Blender aerial, player-level, elevation and applicable interior renders, geometry/material counts, validation, defects and checkpoint required. Preserve intermediate checkpoints and local source/full-size evidence. Synchronize GitHub, Brain and Command Center.
 
-## NEX-D10: Final Design Bible (IN REVIEW; not approved)
+## NEX-D10: Final Design Bible (APPROVED)
 
 Consolidate D01–D09 and reconcile with canonical lore, Chapter One progression, Alpha scope, asset standards and GOV-04. Recover NEX-C01 reference and reconcile concept IDs. Resolve elevators scope, facility activation and production authorization separately. Stage A r4 is approved; 49 camera samples deferred to Roblox integration. No merge, Stage B, export or Studio authorization.
 
@@ -200,3 +200,6 @@ Consolidate D01–D09 and reconcile with canonical lore, Chapter One progression
 | 2026-12-04 | D05 Axis note updated for Stage A Rev 4 (proposal). Gate statuses unchanged |
 | 2026-12-04 | Stage A Rev 3 notes added under D04 (step-free network) and D05 (Axis foundation). Gate statuses unchanged |
 | 2026-12-03 | Created on the NEX-001 review branch (Stage A Revision 2). Records D01–D05 as approved and D06–D10 as pending. Not merged |
+
+## Final Director decision — D10
+D01–D10 approved. D10 reconciled baseline at 27e7082 accepted; operational elevators deferred until after initial release, step-free routes preserved. NEX-C02 concept development only is next. NEX-C01 recovery or approved replacement required before B01; unresolved narrative assignments, 49 camera samples, provisional profiling budgets and GOV-04 remain. No merge, Stage B, export or Studio authorization.
