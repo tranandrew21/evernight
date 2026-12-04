@@ -96,7 +96,7 @@ Rev 1.4 stays locked as the blocky-head checkpoint. Export, the UV clean-up pass
   - Helmet icon re-rendered with the unchanged icon standard (the setup reproduces the approved Rev 1.5 icon). Chest and Legs icons kept: the belt change alters 0.07 % of the Chest icon's pixels.
   - Three FBX files, 33 MeshParts, 5,424 / 6,000 triangles. Reimport is exact. Legs identical to Rev 1.5; Chest identical except the belt; helmet replaced. Mount positions unchanged.
   - Texture maps differ from Rev 1.5 only inside the new helmet's atlas area.
-  - **Final verification and CGA-04 handoff revision (2026-12-03; implementer-reported): submitted for Director review.**
+  - **Final verification and CGA-04 handoff revision (2026-12-03; implementer-reported): Director-approved 2026-12-03.** ARM-001 Rev 1.6 is asset-ready, not integrated.
     - Result: PASS with findings. The delivered files reproduce the approved sources exactly, and the helmet clearance and face visibility hold on both heads.
     - The pose suite on the delivered helmet matches the source; core poses have no helmet contact; the weapon-to-helmet contact in the Swordsman diagonal improves.
     - Findings carried as deferred: overhead arm extremes and small head-motion contacts (D-R16-06), and the live rig version (r1).

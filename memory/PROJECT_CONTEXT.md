@@ -638,6 +638,8 @@ Director authorization (2026-12-03): run the final package verification and writ
 - Protected files, Rev 1.5 sources and the archived Rev 1.5 package unchanged.
 - **Stopped for Director review.** Import, upload, registration and integration not authorized.
 
+**Director approval (2026-12-03):** the final verification and the revised CGA-04 handoff are approved. ARM-001 Rev 1.6 (Stage D Rev 1.6 package) is asset-ready and not integrated; import, upload, registration and integration each still need authorization.
+
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.
 
