@@ -88,6 +88,6 @@ Still open: CPI-B13 (VFX-D02…D09 wording), B14, B15, B17 (marker names, with #
 **Director review of the VFX and SFX (2026-12-04), both on hold:**
 - **VFX (B-4):** the effect should not follow the exact direction of the authored slash; the VFX will be built mainly in Roblox (runtime effects through the existing VFX controller) rather than as an offline crescent laid on the blade path.
 - **SFX (B-5):** the synthesized swing does not sound like a sword slash.
-- Next: the following attack in COMBAT-001, the Swordsman **Reverse slash** (0.42 s, 100 % ATK, reference advance 0.45 stud). COMBAT-001 gives its total duration only, not its windup, active and recovery windows (gap, put to the director).
+- Next: the following attack in COMBAT-001, the Swordsman **Reverse slash** (0.42 s, 100 % ATK, reference advance 0.45 stud). COMBAT-001 gives its total duration only; **the director set its phases on 2026-12-04: windup 0–120 ms, active 120–220 ms, recovery 220–420 ms**, and gave the motion brief: from the combat idle, drop the sword toward the left hip while loading hips and torso; hip-led strike rising across the forward space from low-left to high-right; natural follow-through; recover into combat idle ready for the third attack; distinct from the opening slash; animation only (no VFX, SFX, uploads or asset changes). Internal candidate r6 sent for the director's review with multi-angle, gameplay-camera and Opening → Reverse combo previews.
 
 Stop: Gate B.
