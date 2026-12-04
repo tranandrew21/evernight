@@ -35,6 +35,8 @@ Nothing below has been filled in. Each gap waits for a director or design decisi
 | Shared-theme Crimson value | `UI.Theme` vs UI-I spec | **Conflict:** theme `#8B1E3F`, spec `#9B1E3F` (HUD uses the spec value). Revision 1.2 directs that the shared token is not changed in this pass | Director decision: align the shared theme or not |
 | Weapon stance (draw / sheathe) runtime state | COMBAT-001 Rev 2.1 (X = draw) | **Implementer-reported in CGA-03 Checkpoint 1 (conditional L1 acceptance):** authoritative X draw / sheathe; the HUD stance indicator is live. Toggle time is a fixture | Director value for toggle time |
 | System Menu Character page level / XP | System Menu vs server | **Observed discrepancy, logged as BUG-UI-002** (UI-I r2 testing): after server-granted XP the HUD and server showed level 3 while the Character page showed level 1, XP 0 / 80. Not investigated | Deferred System Menu bug backlog (issue #36) |
+| WPN-001 / ARM-001 item statistics and rarity (CGA-04) | Game Design Bible, balance dataset (DRAFT), asset records | **Absent (approved).** The items are registered with no stat bonuses; rarity Common is provisional presentation. Swordsman class combat values come from COMBAT-001 as before | Director / balance values for starter equipment |
+| Animation upload for AN-LOC clips (CGA-04) | PR #112 | **Not approved.** The clips are imported and registered locally (Studio playtests only); live servers fall back to the engine default locomotion | Director upload approval |
 
 ## B. Data outside the repository
 

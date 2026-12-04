@@ -557,3 +557,17 @@ The director accepted EVN-UID2-b01 r3 / Studio v296 / fingerprint 9d5eba38 (147 
 
 ## Combat Bible Rev 2.1 — director reconciliation (2026-12-03)
 Director approved COM-D01-A (Z/C consumables, no dedicated target switching), COM-D05-B (six-class design roster, Mage staff/cloth magical DPS, Cleric scepter), and Rev 2.1 design across 15 chapters. Ranged attack and ability distances authorized as provisional development baselines; balancing deferred. Canonical full text: `docs/game-design-bible/COMBAT_DESIGN_BIBLE.md`; master index updated. Evidence: `05f49b0`, `8613b7d`, `d337e37`, `f2a2b8e`. Initial Alpha remains Swordsman/Ranger/Mage only; other three deferred. No new Studio assignment or publication authorized. Game Balance Studio final dataset reconciliation and local Obsidian verification pending.
+
+## CGA-04 Swordsman equipment integration submitted for director review (2026-12-04)
+Main Development submitted **EVN-CGA04-b01 r1 / Studio v304 / `8f07b030` (149 scripts)** on the UI-D Rev 2.0 r3 working baseline v296 / `9d5eba38` (recovery checkpoint). Switches saved off; not published; no live persistence. **Pending; implementer-reported, not independently verified.**
+
+- **Uploads (authorized, free):** 17 (4 models, 13 images); asset ids recorded locally.
+- **Three-slot standard:** Helmet / Chest / Legs. #52's 2026-12-02 Gloves amendment is superseded. Gloves and Boots slots retired; idempotent load migration (retired items absorbed, not duplicated).
+- **Registered:** WPN-001 and ARM-001 Rev 1.5 Helmet / Chest / Legs (33 MeshParts, 5,502 tris, manifest mounts). No item statistics (none approved); rarity Common provisional.
+- **Runtime rig:** EVN-RIG-R15-r2.
+- **Appearance:** underarmour and glove look from the approved Stage C Shirt / Pants templates; helmet hides hair.
+- **Locomotion (scope amendment; CGA-L1 / L2 / L3 on PR #112):** the four approved unarmed clips imported from `.rbxmx` (Core) replace the default idle / walk / run; speed-matched playback, the walk never stretched, handoff fades. Registered locally only (upload not approved).
+- **Tests:** 508 / 509 (Cga04Tests 28 / 28). The only failure is the intermittent #86 test C2-07b.
+- **Open:** item statistics, animation upload approval, Character page left column, WPN-001 E-2 pommel margin, Pants layer covering the LowerTorso, FID-001 reference-head parity, deferred animation and equipment defects, multiplayer replication.
+
+Work has stopped for review. Main Development holds Studio.
