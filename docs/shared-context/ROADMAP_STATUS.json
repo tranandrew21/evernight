@@ -195,6 +195,15 @@
       "next": "Resume only after CGA-11 and director authorization."
     },
     {
+      "team": "Environment & Assets",
+      "id": "NEX-001",
+      "title": "Nexus master environment",
+      "status": "review",
+      "detail": "Stage A master greybox (Blender only): 800-stud radial city, eight districts, 180-stud Axis; services under 30 s jogging; void edges protected. Scoped GOV-04 exception; ARC hold (ENV-09).",
+      "evidence": "design/NEXUS_NEX-001.md; review PR",
+      "next": "Director review of Stage A; height reconciliation (324 vs ~300); landmark placements; NEX-D06. Stage B needs approval."
+    },
+    {
       "team": "Design & VFX",
       "id": "COMBAT-001",
       "title": "Combat Design Bible Rev 2.1",

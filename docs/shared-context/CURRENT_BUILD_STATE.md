@@ -132,6 +132,23 @@ Implementer-reported summary:
 
 **Conditional acceptance follow-ups:** (1) physical MMB lock-on targeting; (2) CHAR-01 appearance on actual R15 at partial armor and equip/unequip, with approved underarmour/fallback assets; (3) two-client disconnect riposte-cleanup retest; (4) independent audit, including server security and zero-offensive-stamina invariants. No P0/P1 accepted and no waived test marked as passed.
 
+## Environment development — NEX-001 Nexus (Stage A pending)
+
+**NEX-001 Stage A: Nexus Master Greybox. Submitted for director review; pending, not approved.** The Environment and Assets workstream built it in Blender under the director assignment of 2026-12-03, which is a scoped exception to GOV-04. It is not exported to Roblox, and Studio is unchanged.
+
+- **Record:** [`design/NEXUS_NEX-001.md`](../../design/NEXUS_NEX-001.md).
+- **Layout:** 800-stud radial city; Central Plaza (200) at the origin; north = Blender +Y (Roblox −Z); eight districts at +8 to +24 and −8; 36 / 20 / 24-stud circulation; 180-stud Aetherian Axis.
+- **Validation (Blender only):**
+  - every service under 30 s jogging (at most 25.4 s);
+  - 937 of 937 void edges protected;
+  - all doorways at least 6 × 7;
+  - stair risers 1 stud.
+- **Open items:**
+  - total height 324 against a target of about 300;
+  - landmark placements await confirmation;
+  - NEX-D06 is still under review.
+- **Next:** Stage B needs director approval. ARC individual production is on hold (ENV-09).
+
 ## Current development phase
 
 Core Gameplay Alpha (gameplay-first pivot, approved 2026-12-02). Sequence (`api/issues.js`): CGA-03 shared combat (CGA-03A Rev 2.1 approved; consolidated DEV-01 #69 and CHAR-01 #73 authorized), CGA-04 Swordsman, CGA-05 remaining classes, CGA-06 loot / economy, CGA-07 progression, CGA-08 enemies / bosses, CGA-09 quests / dungeons, CGA-10 multiplayer / persistence, CGA-11 Alpha QA, CGA-12 resume world production after approval. Permanent map production is paused.

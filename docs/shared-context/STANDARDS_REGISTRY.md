@@ -114,6 +114,7 @@ The single index of permanent production standards. **Every standard has one can
 | ENV-06 | Village Batch 001 modular contract (dimensions, junctions, asset IDs) | Assets, Dev | LOCAL-ONLY, APPROVED | `local: Assets/VILLAGE_BATCH_001/MODULAR_CONTRACT.md` | — | VB001 r2 acceptance |
 | ENV-07 | ARC prefix policy: only `Confirmed` prefixes selectable; ARC hold released for ordinary construction | Assets, Dev | APPROVED | `PROJECT_CONTEXT` → ARC integration director decision; APS | — | ARC v90 decision |
 | ENV-08 | World decisions R3 D-01 to D-17 and D18 to D22 (asset- and world-specific, not universal) | Dev, Assets | APPROVED (asset / world) | `design/PHASE_2_2_1_R3_DECISIONS.md`; `PROJECT_CONTEXT` → D18–D22 | — | R3 approval |
+| ENV-09 | Environment-first production for the Nexus: one cohesive environment, stage-level approval gates, procedural and shared geometry allowed, never one combined mesh. Individual ARC asset production on hold; ARC reuse not required. Narrows ENV-07 for Nexus work | Assets (Environment) | PENDING MERGE (director assignment recorded) | `design/NEXUS_NEX-001.md` §1 | — | NEX-001 assignment (2026-12-03) |
 
 ## 9. VFX
 

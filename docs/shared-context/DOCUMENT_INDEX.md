@@ -93,6 +93,7 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Asset Design Studio and asset bible | `index.html` → `section#gallery` | Draft specifications |
 | Animation Design Studio | `index.html` → `section#animations` | Draft |
 | Village Batch 001 modular contract and asset IDs | Local only (`MISSING_DOCUMENTATION.md` §C) | Released and approved; not in GitHub |
+| Nexus environment record (NEX-001): conventions, master layout, Stage A validation | `design/NEXUS_NEX-001.md` | **Stage A pending director review** |
 
 ## Lore and storyline
 

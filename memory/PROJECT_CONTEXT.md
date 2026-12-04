@@ -483,3 +483,18 @@ Canonical schedule: `docs/shared-context/ROADMAP_STATUS.json` → `releaseSchedu
 | Dec 23–24 | Conditional public Alpha release |
 
 Dates are planning targets; no release gate waived. Update schedule and linked milestone deadlines together on director-approved changes. No new Studio assignment or publication authorized.
+
+## Nexus environment-first production — NEX-001 (2026-12-03)
+The director assigned NEX-001: the complete Nexus environment ("The Last Crossroads, Void Edition") built in Blender, with an 800 × 800-stud footprint that supersedes the earlier 1,200-stud concept figure.
+
+- **Environment-first production approved:**
+  - one cohesive environment with stage-level approval gates;
+  - procedural and shared geometry allowed;
+  - never a single combined mesh.
+- **ARC production hold:**
+  - individual ARC asset production is not resumed;
+  - ARC reuse is not required;
+  - existing ARC assets are preserved (registry ENV-09).
+- **Design gates:** NEX-D01–D05 approved, with narrative subject to lore reconciliation. D06 is under review and D07–D10 are pending.
+- **Scope:** a scoped exception to GOV-04 for Nexus Stage A in Blender only. It excludes Roblox export, Studio edits, gameplay, final texturing and Stage B.
+- **Stage A master greybox:** submitted for director review, pending (`design/NEXUS_NEX-001.md`). No approval is implied.

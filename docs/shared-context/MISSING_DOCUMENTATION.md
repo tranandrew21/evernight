@@ -32,6 +32,7 @@ Nothing below has been filled in. Each gap waits for a director or design decisi
 | Chat channels (guild, party) | everything | Guilds and parties are a "proposed future system" | UI-I HUD-07 (General only) |
 | Quest categories (Main / Side) | `Config.Quests` | **Absent:** the implemented quest has no category | UI-I HUD-06 shows it under a neutral "Quests" heading |
 | Illustrated world / minimap art | everything | **Absent** | UI-I HUD-04 uses a schematic of authoritative zone bounds |
+| Nexus design decision records NEX-D01 to NEX-D10 | design docs, `memory/PROJECT_CONTEXT.md`, `index.html` | **Absent from the repository.** Concept boards for D04–D06 were supplied in the NEX-001 assignment, which states D01–D05 approved (narrative subject to lore reconciliation), D06 under review and D07–D10 pending. Their text and values are not recorded here | NEX-001 Stage B; Nexus lore reconciliation |
 | Shared-theme Crimson value | `UI.Theme` vs UI-I spec | **Conflict:** theme `#8B1E3F`, spec `#9B1E3F` (HUD uses the spec value). Revision 1.2 directs that the shared token is not changed in this pass | Director decision: align the shared theme or not |
 | Weapon stance (draw / sheathe) runtime state | COMBAT-001 Rev 2.1 (X = draw) | **Implementer-reported in CGA-03 Checkpoint 1 (conditional L1 acceptance):** authoritative X draw / sheathe; the HUD stance indicator is live. Toggle time is a fixture | Director value for toggle time |
 | System Menu Character page level / XP | System Menu vs server | **Observed discrepancy, logged as BUG-UI-002** (UI-I r2 testing): after server-granted XP the HUD and server showed level 3 while the Character page showed level 1, XP 0 / 80. Not investigated | Deferred System Menu bug backlog (issue #36) |
@@ -56,6 +57,7 @@ The Studio Development sessions keep detailed records in the local project folde
 | `Assets/VILLAGE_BATCH_001/` | `MODULAR_CONTRACT.md`, backlog, release registry, Roblox asset IDs |
 | `Assets/ARM-001_SwordsmanRecruitSet/Rev_1.0/` | ARM-001 source .blend files, textures, review renders, final icon masters, and internal reports: geometry and movement validation, texture and material, defect register, Development appearance handoff, final icon report, deliverable manifest, review packages |
 | `Assets/EVN_EQUIPMENT_PRODUCTION_STANDARD.md` | Full Asset Team equipment production standard. Its director-approved rules are summarized in `design/EVN-EQP-STD-001.md` |
+| `Assets/NEX-001_Nexus/StageA/` | NEX-001 Stage A editable `.blend` and review checkpoint, procedural generator, render, validation and comparison scripts, ten review renders, concept comparison sheets, validation data, Stage A report |
 | `Assets/Evernight_Library/EVN_*_STANDARD.md` | Four approved permanent asset standards: artistic texturing, bake isolation, isolated visual inspection, shared-atlas baking. Registry ENV-01 to ENV-04 indexes them; text not in GitHub (EVN-STD-AI-001, DEC-05) |
 | `EVERNIGHT_ASSET_STANDARDS.md` and `Development/Documentation/EVERNIGHT_ASSET_STANDARDS.md` | Technical asset standards (Phase 2.1.5), mixed approved / proposed. **Two divergent copies** (registry ENV-05, DEC-06) |
 
