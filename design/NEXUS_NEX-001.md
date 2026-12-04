@@ -1265,7 +1265,7 @@ The director asked that "the gates going into the districts should display banne
 2. Accept the Stage C reserve outlines (six areas, 11.3).
 3. **Rear corners:** keep the 1-stud base-apron step (landscaping only), or have Stage C add a short ramp.
 
-## 12. NEX-C04 Arrival Sanctuary (r1 returned; r2 superseded by concept v2; r3 revised to r3b and submitted for review, 2026-12-04; not accepted)
+## 12. NEX-C04 Arrival Sanctuary (r1 returned; r2 superseded by concept v2; r3b ACCEPTED by the director 2026-12-04)
 
 **Director instruction (2026-12-04):** begin the Arrival Sanctuary architecture in Blender from the NEX-C04 concept and the existing Nexus production standards: Gothic silhouette, central spire, open archways, curved colonnades and suspended crystal; one accessible arrival level with clear circulation toward the Central Plaza; approved district dimensions and routes preserved; no excess lanterns, filler buildings or portals. Vegetation, final materials, lighting and VFX are deferred. Concept dimensions and gameplay labels are illustrative; this Bible governs. **Director feedback during the build (implemented):** gold arch ornaments on both faces of the curved colonnade walls, and the NEX-G01 gate reused as the Arrival gate to the Central Axis.
 
@@ -1391,7 +1391,7 @@ Checkpoint `NEX001_Nexus_ArrivalC04_SubmissionCheckpoint_r1.blend`. Renders A01â
 7. The G01 r3c change (banners on both faces) to the accepted r3b baseline, applied to the Portal gate and its Arrival reuse.
 8. The ramp-head fix (12.3) and the deferrals above.
 
-### 12.10 Revision r3b (director feedback on r3; submitted 2026-12-04; not accepted)
+### 12.10 Revision r3b (director feedback on r3; ACCEPTED by the director 2026-12-04 as submitted)
 **Director feedback (2026-12-04):** "remove the front pillar and walls and angle the rear pillar to geometrically align with the wall".
 - **Removed:**
   - the front half of the oval rim: the low balustrade, its posts and both cheek pedestals;
@@ -1420,3 +1420,12 @@ Checkpoint `NEX001_Nexus_ArrivalC04_SubmissionCheckpoint_r1.blend`. Renders A01â
 **Evidence (local only):** checkpoint `NEX001_Nexus_ArrivalC04_SubmissionCheckpoint_r3b.blend`; renders A01â€“A20 and P01; concept v2 comparison sheets. The r3 evidence is archived.
 
 **Decisions:** as 12.9. Item 1 becomes "accept r3b, or list corrections".
+
+**Director decision (2026-12-04): "Accept r3b".** r3b is the NEX-C04 Arrival Sanctuary architecture baseline, as built. This covers the single level with no raised podium, the 24-clear entrance, the three 9-clear rear arches, the crystal tip at h 68.3 and terraces L2/R2 hidden.
+
+Still open, because the acceptance did not address them explicitly:
+- NEX-G01 r3c as the Portal gate baseline (10.2; r3b uses the r3c copy);
+- the ramp-head fix (12.3);
+- the deferrals (the floor star inlay, vegetation, lanterns, lighting and VFX stay deferred).
+
+No Stage C, export or Studio work is authorised.
