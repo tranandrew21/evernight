@@ -480,3 +480,23 @@ UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual re
 - D1–D15 await the director.
 
 This is a visual review milestone, not Checkpoint 1. UI Development holds Studio and has stopped pending review.
+
+## UI-D Rev 2.0 consolidated visual correction submitted (2026-12-03)
+UI Development submitted the consolidated visual correction and the navigation & summoning circle refinement for UI-D Rev 2.0 (#100) as EVN-UID2-b01 r2 / Studio v285 / fingerprint a5018bb0 (147 scripts). It supersedes the r1 initial visual review (v273 / 3cc51772, the recovery point).
+
+**What changed:**
+- Director artwork imported under the controlled-import authorization, validated, palette-corrected where needed, and registered in UI.Theme.Assets.SystemMenu. Asset IDs are kept in the local manifest only.
+- Navigation bar container: five-piece, undistorted, 825 × 142, larger sigils, labels at full size.
+- Thin divider with 17.5 px clearance at 1920 × 1080.
+- Transparent section frames.
+- Static summoning circle anchored at the feet, with separate animated aura layers.
+- Preview scaling fixed: constant camera through equipment changes.
+- Animated outer border overlays.
+- Reduced motion now resumes live.
+
+**Implementer-reported tests:**
+- Audit 168/168 (24 sub-pages × 7 resolutions) and a 41-step resize sweep.
+- Leak test, 60 FPS.
+- Regression 479/480 (one order-dependent failure that passes 47/47 alone).
+
+This is a visual review milestone, not Checkpoint 1. UI Development holds Studio and has stopped pending director review. Remaining pages are not redesigned until the framework is approved.
