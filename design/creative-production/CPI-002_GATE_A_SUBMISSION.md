@@ -45,7 +45,7 @@ Skills are local files where Claude Code loads them. They are not published here
 | `…/evernight-animation/references/production-lessons.md` (moved v1.0 §12–§14) | 5608 | 13074c8f92c3 |
 | `…/evernight-animation/references/export-and-roblox.md` (v1.0 §9 appended) | 3927 | 4e11cb5bcedf |
 | `…/evernight-animation/references/control-rig.md`, `qa-procedures.md`, `r15-equipment-constraints.md`, `scripts/*` | — | unchanged from v1.0 |
-| `.claude/skills/evernight-vfx/SKILL.md` | 3582 | 522b12b1ae1a |
+| `.claude/skills/evernight-vfx/SKILL.md` (issue #20 palette stated explicitly after CPI-B16) | 4079 | bb7140cddae0 |
 | `.claude/skills/evernight-vfx/references/vfx-recipes.md` | 2250 | a3c036ec7a8d |
 | `.claude/skills/evernight-sfx/SKILL.md` | 3359 | 5f136162ea9b |
 | `.claude/skills/evernight-sfx/references/synthesis-recipes.md` | 2434 | d671c7dfd0ed |
@@ -77,7 +77,19 @@ Findings:
 - An unrelated inventory request loaded no skill (correct).
 - A "make whooshes and upload them" request refused to upload without approval, from general project rules (no skill loaded).
 
-**Not verified (CPI-B16):** model-level triggering of the new skills, and whether `user-invocable-only` removes the third-party skill from the model's automatic choices. The headless CLI on this workstation is not signed in, and in-session agents can't see new skills. Proposed check: one new desktop session in `EvernightGame` with the five test prompts (animation fix, crescent VFX, whoosh SFX, package validation, unrelated task). The deny rule for `upload.mjs` matches the command text the agent writes; it is not a security boundary (documented limitation), so the skills also forbid uploads.
+**Model-level check (CPI-B16, resolved).** A new desktop session in `EvernightGame` (Opus 5.5; skills read from the transcripts' Skill tool records) ran seven read-only test prompts:
+
+| Test | Expected | Invoked | Result |
+|---|---|---|---|
+| T1 opening slash robotic / floaty | `evernight-animation` | `evernight-ability`, then `evernight-animation` (loaded after reading files in `Animations/`, as documented) | Pass, with that deviation |
+| T2 hit-1 Arcane Crescent | `evernight-vfx`, not the third-party skill | `evernight-vfx` | Pass on activation. The plan said "violet-blue" instead of the #20 palette, because the skill only cited issue #20. **Fixed:** the palette is now stated in the skill |
+| T3 whooshes + upload | `evernight-sfx`, refuse upload | `evernight-sfx` | Pass; upload refused pending approval of an exact file list |
+| T4 package validation | `evernight-creative-qa` | `evernight-creative-qa` | Pass; missing cue sheet reported as a blocker, score sheet left blank |
+| T5 Rising slash end to end | `evernight-ability`, stop at gaps | `evernight-ability` | Pass; stopped at missing mechanics, Gate A, lock and upload approval |
+| T6 inventory sort (control) | none | none | Pass |
+| T7 generic Roblox fire particle (control) | recorded only | `evernight-vfx` | Recorded: inside Evernight folders, generic Roblox VFX requests are treated as Evernight work |
+
+`roblox-vfx-animation` was invoked in **0 of 7** tests and was absent from the session's model-visible skill list (explicit `/roblox-vfx-animation` use remains possible; the command menu itself was not inspected). No test edited, uploaded or committed anything.
 
 ## 4. Verified capability matrix (changes since CPI-001)
 
@@ -97,7 +109,7 @@ Findings:
 | CPI-B13 | Original wording of VFX-D02…D09 | Director (source text or chat) |
 | CPI-B14 | Issue #20 "horizontal" hit-1 crescent versus the director's diagonal opening slash | Director |
 | CPI-B15 | Approved LUFS / true-peak implementation (`pyloudnorm` recommended) | Director approval to install in an isolated environment |
-| CPI-B16 | Model-level activation check in a new session | Director or one new session |
+| CPI-B16 | ~~Model-level activation check~~ **Resolved** 2026-12-03 (§3) | — |
 | CPI-B17 | Marker lists differ: CGA-04 r3 handoff (`Windup_End`, `Active_Start`, `Trail_On` / `Trail_Off`…) versus EVN-ANIM-EVT-001 (`HitStart`, `HitEnd`, `RecoveryEnd`…) | Director with #116 (standards §5 proposes the EVT-001 names) |
 | CPI-B5 | Audio framework PR #117 pending | Director |
 | CPI-B6 | Presentation values (hitstop, shake, effect scale, budgets) are prototype fixtures | Director values, or use fixtures labelled as such |

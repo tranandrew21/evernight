@@ -7,7 +7,7 @@
 - **Shared rules:** `design/creative-production/CREATIVE_PRODUCTION_STANDARDS.md` (authority, hard limits, perception, gates A/B/C, cue sheets, semantic markers, VFX and SFX rules).
 - **Checks:** `design/creative-production/CPI-001_QUALITY_FRAMEWORK.md`.
 - **VFX decisions:** `design/creative-production/VFX_DECISION_REGISTER.md` (VFX-D01-C directions recovered; D02…D09 wording missing).
-- **Skills (local project folders):** `evernight-animation` v2.0 (Animations), `evernight-vfx`, `evernight-sfx`, `evernight-creative-qa`, `evernight-ability` (project root). The third-party `roblox-vfx-animation` skill is user-invocable only in the Evernight folders.
+- **Skills (local project folders):** `evernight-animation` v2.0 (Animations), `evernight-vfx`, `evernight-sfx`, `evernight-creative-qa`, `evernight-ability` (project root). The third-party `roblox-vfx-animation` skill is user-invocable only in the Evernight folders (model-level check: invoked in 0 of 7 tests).
 
 ## Key rules
 
@@ -22,4 +22,4 @@ Swordsman opening slash, authored from scratch; Stage C r3 stays unchanged as th
 
 ## Open
 
-CPI-B13 (VFX-D02…D09 wording), B14 (#20 "horizontal" vs diagonal slash), B15 (LUFS implementation approval), B16 (model-level skill check in a new session), B17 (marker names with #116).
+CPI-B13 (VFX-D02…D09 wording), B14 (#20 "horizontal" vs diagonal slash), B15 (LUFS implementation approval), B17 (marker names with #116).
