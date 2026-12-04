@@ -67,6 +67,40 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 ## Pending approval
 
+**EVN-CGA04-b01 r1: CGA-04 Swordsman equipment integration (with the locomotion scope amendment).** **Submitted for director review (2026-12-04). Pending.** Implementer-reported, not independently verified. Built on the UI-D Rev 2.0 r3 working baseline v296 / `9d5eba38` (recovery checkpoint).
+
+| Item | Value |
+|---|---|
+| Studio version | **v304** |
+| Script fingerprint | **`8f07b030`** (149 scripts: + `Tests.Cga04Tests`, + `Controllers.Locomotion`) |
+| Assets | 17 free uploads under the CGA-04 authorization (4 models: WPN-001, ARM-001 Helmet / Chest / Legs; 13 images: 8 PBR maps, 3 icons, 2 underarmour templates); WPN-001 icon reused. Asset ids in the local registration manifest, not in this public repository. Asset manifest v2 `57516d18` unchanged |
+| Recovery | v296 / `9d5eba38` |
+| State | Development switches saved off. Not published. No live persistence |
+
+Implementer-reported summary:
+- **Three-slot standard (#52 reconciled):** armour slots are Helmet / Chest / Legs. Bracers belong to Chest, gloves are a body texture, and boots belong to Legs. The Gloves and Boots slots and the ARM-001 Hands / Boots items are retired.
+- **Migration:** backward-compatible, idempotent load migration. Retired items become their absorbing item (absorbed, not duplicated, when already owned); retired-slot equipment moves to Chest / Legs when it fits, otherwise it is unequipped and kept. No saved data referenced the retired items.
+- **Registered:** WPN-001 Ashbound Longsword (two-handed, Swordsman) and ARM-001 Rev 1.5 Helmet / Chest / Legs.
+  - Built from the approved packages after hash pre-flight: 33 armour MeshParts, 5,502 tris, sizes matching the manifest, EVN-EQP-ATT-r2 mounts, shared 1024 PBR set.
+  - **No item statistics** (none approved; balance dataset is DRAFT). Rarity Common is provisional.
+- **Runtime rig:** synchronized to **EVN-RIG-R15-r2** (`EVN_RigVersion` r2 on every rig; D-R15-09 resolved). Live rounded head; helmet leaves eyes and mouth fully visible.
+- **Appearance:** equipment-driven underarmour and glove look from the approved Stage C Shirt / Pants templates (Chest → gambeson, sleeves, glove; Legs → trousers, boots). Restored on unequip; never saved. The helmet hides hair (mandatory Hide) and restores it on unequip.
+- **Locomotion (amendment; CGA-L1 / L2 / L3):**
+  - The four approved unarmed clips were imported from `.rbxmx` (Loop, Core) and replace the default idle / walk / run.
+  - Clip chosen by actual speed; rate = speed ÷ authored speed; the walk is never stretched into a jog; handoff fade times; jump / fall / climb / swim stay default.
+  - Validated with real keyboard input, unarmoured and armoured: jog 1.000 at 14, sprint 1.000 at 24, block-walk 2.5 at 7, dodge holds, jump hands off.
+  - **Clips are registered locally (Studio); upload is not yet approved**, so live servers fall back to the default animations.
+- **Tests:** **508 / 509** in one session (new Cga04Tests 28 / 28). The one failure is the intermittent #86 test C2-07b; #86 stays open.
+- **Open:**
+  - item statistics;
+  - animation upload approval;
+  - Character page left column after the slot retirement (UI follow-up);
+  - WPN-001 E-2 pommel-margin mesh check;
+  - Pants layer covering the LowerTorso;
+  - r2 reference head vs live head mesh (FID-001 parity, report only);
+  - deferred animation and equipment defects;
+  - multiplayer replication (CGA-10).
+
 **EVN-UID2-b01 r3: UI-D Rev 2.0 arcane visual refinement + proportion & arcane effect refinement** (System Menu framework + Character page; issue #100). Submitted for director visual review on 2026-12-03, then **director-accepted the same day as the working System Menu development baseline under the UI development hold** (see the decision above). **Not Checkpoint 1; not Production Ready.** Implementer-reported, not independently verified.
 
 | Item | Value |

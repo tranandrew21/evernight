@@ -42,10 +42,10 @@
       "team": "Main Development",
       "id": "CGA-04",
       "title": "Swordsman reference class",
-      "status": "blocked",
-      "detail": "Next gameplay assignment; production weapon, armor, animations and class mechanics.",
-      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Studio released to Main Development 2026-12-03 (UI hold); still needs rig fit, asset/animation integration authorization and provisional values.",
+      "status": "review",
+      "detail": "Swordsman equipment integration EVN-CGA04-b01 r1 / v304 / 8f07b030: three-slot schema + migration, WPN-001 + ARM-001 Rev 1.5 imported and registered, runtime rig r2, underarmour/glove appearance, approved AN-LOC locomotion (local registration); 508/509 regression.",
+      "evidence": "PR #114; local CGA-04 report",
+      "next": "Director review. Open: item statistics, animation upload approval, Character page left column, E-2 pommel margin; class mechanics and abilities not started.",
       "targetDue": "2026-12-10"
     },
     {
@@ -84,7 +84,7 @@
       "status": "accepted",
       "detail": "Stage D local export approved; 1024 delivery maps; five legacy armor icons.",
       "evidence": "PR #71/#72; project context",
-      "next": "Not imported; rounded head fit and three-slot grouping migration."
+      "next": "Imported, registered and integrated in CGA-04 (pending review); deferred defect register unchanged."
     },
     {
       "team": "Weapons & Armor",
@@ -117,10 +117,10 @@
       "team": "Weapons & Armor",
       "id": "EQP-3S",
       "title": "Three armor slots",
-      "status": "design",
+      "status": "review",
       "detail": "Helmet, Chest, Legs approved logical grouping; independent segment meshes retained.",
       "evidence": "PR #75 director comment",
-      "next": "Migration plan, icons, stats, loot and UI reconciliation; no locked-source changes."
+      "next": "Implemented in CGA-04: schema, retired slots/items, load migration, icons; stats and loot pending values."
     },
     {
       "team": "Weapons & Armor",
@@ -129,7 +129,7 @@
       "status": "accepted",
       "detail": "Director-approved reference rig and fidelity standard; r1 preserved.",
       "evidence": "PR #97",
-      "next": "Documentation branch unmerged; helmet revalidation and runtime fit pending."
+      "next": "Runtime EVN_RigVersion r2 in CGA-04 (pending review); reference head mesh differs from the live head mesh (FID-001 parity, report only)."
     },
     {
       "team": "Animation",
@@ -147,7 +147,7 @@
       "status": "accepted",
       "detail": "Authored loops approved for development.",
       "evidence": "PR #91 director comments",
-      "next": "Runtime cadence and body appearance validation."
+      "next": "Exported (PR #112, CGA-L1..L3) and integrated in CGA-04 with local registration; upload not approved; deferred LOC defects unchanged."
     },
     {
       "team": "Animation",
@@ -156,7 +156,7 @@
       "status": "accepted",
       "detail": "14 studs/s authored baseline approved.",
       "evidence": "PR #95 director comments",
-      "next": "LOC2-01/02 deferred; no export."
+      "next": "Exported (PR #112, CGA-L1..L3) and integrated in CGA-04 with local registration; upload not approved; deferred LOC defects unchanged."
     },
     {
       "team": "Animation",
@@ -165,7 +165,7 @@
       "status": "accepted",
       "detail": "24 studs/s authored baseline approved; core unarmed authoring complete.",
       "evidence": "PR #103 director comments; #105",
-      "next": "LOC3-01/02, rear-camera distinction, runtime transitions; no new animation authorized."
+      "next": "Exported (PR #112, CGA-L1..L3) and integrated in CGA-04 with local registration; upload not approved; deferred LOC defects unchanged."
     },
     {
       "team": "Environment & Assets",
