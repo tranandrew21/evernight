@@ -203,3 +203,7 @@ Consolidate D01–D09 and reconcile with canonical lore, Chapter One progression
 
 ## Final Director decision — D10
 D01–D10 approved. D10 reconciled baseline at 27e7082 accepted; operational elevators deferred until after initial release, step-free routes preserved. NEX-C02 concept development only is next. NEX-C01 recovery or approved replacement required before B01; unresolved narrative assignments, 49 camera samples, provisional profiling budgets and GOV-04 remain. No merge, Stage B, export or Studio authorization.
+
+## Director decision — D10
+
+Director approves reconciled NEX-D10 and defers operational elevators until after initial release. Preserve step-free routes and all production dependencies, including NEX-C01 recovery or approved replacement, camera validation, provisional performance budgets and GOV-04. NEX-C02 Central Plaza concept development only is authorized. No merge, Stage B, export or Studio authorization.
