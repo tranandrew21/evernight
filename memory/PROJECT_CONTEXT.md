@@ -1,6 +1,10 @@
 # Evernight project context
 Original Roblox action MMORPG inspired by SAO and Solo Leveling. Creative director: user; project manager: ChatGPT; Development Claude: Studio; Design Claude: Blender; Codex: independent auditor.
 Active milestone: Phase 2.2.1 planning. Phase 2.1 director accepted EVN-2.1.0-rc2, fingerprint 394f33c0, reported v68; Audit 005 rejection retained, #43 deferred to 2.2. ARC-001 conditional approval. ARC-002 integration accepted by Creative Director on 2026-12-01; available for Phase 2.2.1 planning. Verify actual integrated revision, dimensions, asset IDs and checkpoint; independent verification not established by this acceptance.
+
+## Director clarification — rounded R15 head (2026-12-03)
+The Director confirms the character head changed from blocky to rounded. The rounded classic R15 head is the authoritative target for future asset fitting, not the obsolete blocky head proxy. This is a geometry change as well as the previously reported CGA-03B face/hair correction (r3 v267, fingerprint 43aead40). Development reports unchanged head dimensions, attachments, wrap cage, body proportions, joints and animation contracts; exact rounded mesh and Blender parity are not independently verified. Development must supply the current authoritative head/rig reference to Asset and Animation Production, with revision identification and fit evidence. Revalidate ARM-001 and ARM-002 helmets on non-destructive copies; use the rounded reference for ARM-003–006 hoods, masks and helmets. Hold new headwear fitting until reference synchronization; no automatic remodelling, source unlock, Guardian hold release, Studio edits or export authorized. Preserve prior checkpoints and record fit defects separately. This clarification does not grant final CGA-03B acceptance.
+
 ## Approved tutorial design
 Lumen's Rest and Whisperwood are a private solo, semi-open tutorial region, target 35–45 minutes (50–60 completionist). Compact settlement, only story-required interiors and services. Catastrophic narrative climax and mysterious hidden System manifestation, then one-way departure to Nexus, permanent multiplayer hub. No normal return. Persist completion per character. Permanent housing, marketplace, major guild services and developed districts belong to Nexus, not tutorial.
 Public progression recognized in-world; hidden player-exclusive System layer in personal narrative. Specific powers, dialogue, event, mechanics and balance pending story/design review. No automatic advanced class awakening approved.
@@ -652,4 +656,39 @@ Existing violations are recorded without reopening anything: ARM-001 (front + ba
 - 9,452 / 9,500 tris. WPN-203 50/59 unchanged. r9 is preserved.
 
 **Status: r10 pending director review; Stage C not started.**
+
+## Director roadmap reconciliation and continuous tracking (2026-12-03)
+Director requests project-wide brain audit, current assignments, completed/approved work and continuous roadmap updates on every approval. Canonical GitHub reconciliation covers 35 stable milestone IDs across seven workstream groups in `docs/shared-context/ROADMAP_STATUS.json`, surfaced in Command Center via authenticated `api/issues.js` and `index.html`. Source review: main context/build/lock/index, roadmap, issues and PR search, detailed PRs #75/#90/#91/#94/#95/#97/#103/#104/#105 and director comments. Branch-only approvals recorded without merging held PRs. UI retains Studio (#100, PR #104 initial review v273 reported); Main Development waits for handoff before CGA-04. Preserve historical approvals, scope and audit failures. Mandatory per-event synchronization added to CLAUDE.md and AGENT_RULES.md. Source register validated (35 unique IDs, valid statuses, API/UI wiring); browser/deployment and local Obsidian sync not independently verified. Local-only files and unreported work remain outside audit coverage. No Studio, Blender, asset uploads or game publication authorized.
+
+## Initial release class scope — 2026-12-03
+Director reduces initial starter roster to Swordsman, Ranger and Mage. Guardian, Assassin and Cleric deferred post-launch; preserve existing designs and assets. Quest-based class acquisition unchanged. Christmas target remains conditional; no production standards waived, no new Studio assignment authorized.
+
+## Christmas Alpha platform and release scope — 2026-12-03
+Director authorizes PC-first three-class Alpha planning, targeting December 23–24, 2026 conditionally. Mobile and controller support and physical validation are deferred until their supported-platform release; desktop responsiveness, live multiplayer/persistence, security, performance, regression and final director approval remain mandatory. Swordsman, Ranger and Mage only at initial release; quest-based class acquisition unchanged. No publication, spending, live persistence activation or Studio ownership transfer authorized. Main Development waits for UI handoff. Dates are targets, not commitments.
+
+## Christmas Alpha target deadlines — director approved 2026-12-03
+Canonical schedule: `docs/shared-context/ROADMAP_STATUS.json` → `releaseSchedule`.
+
+| Target date (2026) | Milestone |
+|---|---|
+| Dec 6 | UI completion and Studio handoff |
+| Dec 10 | Swordsman integration |
+| Dec 14 | Ranger and Mage integration |
+| Dec 18 | Playable world and Chapter 1 |
+| Dec 21 | Production readiness |
+| Dec 23 | Final independent QA |
+| Dec 23–24 | Conditional public Alpha release |
+
+Dates are planning targets; no release gate waived. Update schedule and linked milestone deadlines together on director-approved changes. No new Studio assignment or publication authorized.
+
+## Void Reaver collection — director development hold (2026-12-03)
+**Director decisions (2026-12-03):**
+- ARM-203 Stage B r10 is accepted as the current development baseline, with deferred revisions (#106). This is not release acceptance, independent QA or permission to merge PR #94.
+- The entire Void Reaver collection (ARM-203 + WPN-203) is on indefinite development hold.
+- Do not begin Stage C, further geometry revisions, exports or integration.
+- Production priority moves to the Swordsman, Ranger and Mage release requirements of the Christmas Alpha roadmap (Assassin is deferred post-launch).
+
+**Preserved:** all source files, checkpoints r3.1–r10 and review evidence (local, not in this public repository).
+**Backlog (kept open):** #106 pauldron inner-wrap articulation polish (abduction −0.11 / −0.18, dodge-roll −0.30, rest −0.014); r6 shoulder-corner top cover (T-pose −0.241); deep elbow flexion −0.145; head-nod grazes; leg guards rebuild to EVN-EQP-STD-002 Rev 1.2; C-2, C-3; WPN-203 D-1 / D-2.
+**Resume:** only by explicit director authorization.
 

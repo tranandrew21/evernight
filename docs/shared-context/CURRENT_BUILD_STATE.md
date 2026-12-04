@@ -4,6 +4,10 @@
 
 Every implementer report below is *implementer-reported*. Director acceptance is stated where it was given; independent verification is not established unless stated.
 
+
+## Director clarification — rounded R15 head (2026-12-03)
+The Director confirms the character head changed from blocky to rounded. The rounded classic R15 head is the authoritative target for future asset fitting, not the obsolete blocky head proxy. This is a geometry change as well as the previously reported CGA-03B face/hair correction (r3 v267, fingerprint 43aead40). Development reports unchanged head dimensions, attachments, wrap cage, body proportions, joints and animation contracts; exact rounded mesh and Blender parity are not independently verified. Development must supply the current authoritative head/rig reference to Asset and Animation Production, with revision identification and fit evidence. Revalidate ARM-001 and ARM-002 helmets on non-destructive copies; use the rounded reference for ARM-003–006 hoods, masks and helmets. Hold new headwear fitting until reference synchronization; no automatic remodelling, source unlock, Guardian hold release, Studio edits or export authorized. Preserve prior checkpoints and record fit defects separately. CGA-03B r3 acceptance is separately recorded in PROJECT_CONTEXT and merged PR #96.
+
 ## Latest approved build
 
 | Item | Value |
@@ -48,7 +52,7 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 ## Pending approval
 
-**EVN-CGA03B-b01 r3: CGA-03B Character Creation & Selection (target L2 Visually Complete).** **Submitted for final director acceptance (2026-12-03). Pending.** Implementer-reported, not independently verified. Built on the conditionally accepted CGA-03 CP2 baseline v239 / `7d0a1c70`. r2 (v264 / `6d6f6ab0`) was conditionally director-accepted for continued development; r3 is the authorized face cleanup on it. r1 (v259 / `87738318`) is superseded.
+**EVN-CGA03B-b01 r3: CGA-03B Character Creation & Selection (target L2 Visually Complete).** **Director-accepted for development (2026-12-03), PR #96 merged.** Implementer-reported, not independently verified. Built on the conditionally accepted CGA-03 CP2 baseline v239 / `7d0a1c70`. r2 (v264 / `6d6f6ab0`) was conditionally director-accepted for continued development; r3 is the authorized face cleanup on it. r1 (v259 / `87738318`) is superseded.
 
 | Item | Value |
 |---|---|
@@ -61,7 +65,7 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 Implementer-reported summary:
 - **Flow:** the approved title screen and main menu are reused. Title → Main Menu → Character Selection → Character Creation (when the account has none) → World Entry. Built from the approved UI framework in the existing panel layout; no redesign.
 - **Creator (simplified, CC-D01 revised):**
-  - pages Name / Body (type A / B, 8 skin tones) / Hair (13 styles, 4 colours) / Face (8);
+  - pages Name / Body (type A / B, 8 skin tones) / Hair (13 styles, 4 colours) / Face (default only);
   - interactive drag-to-rotate 3D preview;
   - server-validated names (format, duplicates, text filter).
 - **No class at creation** (binding director correction, `memory/PROJECT_CONTEXT.md`):
@@ -79,7 +83,7 @@ Implementer-reported summary:
 - **Clothing (CHAR-01):** original classic shirt and pants captured at creation and shown in previews and in the world. Default clothing is a fallback only. Incompatible accessories and body packages are not applied.
 - **Saved-location restore:** the last valid standing position is restored on spawn (bounds, walkable ground and core-clearance checks); otherwise the normal spawn is used.
 - **Session-only profiles:** when saving is unavailable, selection explains it and disables create / enter. A Studio-only development route remains.
-- **Tests (r3):** **480 / 481** (character-creation suite 30 / 30, including the rig head contract and the default-face whitelist); the one failure is the intermittent #86 test C2-07b (#86 stays open in the combat backlog). r2: 479 / 480; r1: 478 / 478. Existing tests were updated for the classless rule (justified in the local report). The #86 residual test C2-07b passed in this run but is intermittent; #86 stays open. Two-client suites not run (multiplayer deferred).
+- **Tests (r3):** **480 / 481** (character-creation suite 30 / 30, including the rig head contract and the default-face whitelist); the one failure is the intermittent #86 test C2-07b (#86 stays open in the combat backlog). r2: 479 / 480; r1: 478 / 478. Existing tests were updated for the classless rule (justified in the local report). The #86 residual failed in r3 and is intermittent; #86 stays open. Two-client suites not run (multiplayer deferred).
 - **Performance (Studio client, simulated):** preview update 0.17 ms median.
 - **Visual evidence:** re-shot with 3D rendering active in r2: creator, selection, world entry and helmet hair modes.
 - **Limitations:** production helmet fit checks are deferred to CGA-04 (director, r3). There is no in-game route back to character selection in the approved UI. No approved Chapter 1 class-acquisition quest contract exists. Classless combat values are prototype fixtures.
@@ -128,7 +132,7 @@ Implementer-reported summary:
 
 **Conditional acceptance follow-ups:** (1) physical MMB lock-on targeting; (2) CHAR-01 appearance on actual R15 at partial armor and equip/unequip, with approved underarmour/fallback assets; (3) two-client disconnect riposte-cleanup retest; (4) independent audit, including server security and zero-offensive-stamina invariants. No P0/P1 accepted and no waived test marked as passed.
 
-**Void Reaver collection (Blender only; no build, Studio or manifest change):** ARM-203 Void Reaver Set and WPN-203 Void Reaver Dagger (Assassin, Transcendent) combined Stage A + B geometry submitted 2026-12-02. ARM-203 Stage B r1 not approved, r2 rejected, r3 + r3.1 reviewed with a targeted refinement requested; geometry refinement r4 (full fitted mask shell, closer tapered hood, rear mantle and front gorget, layered pauldrons, thin even energy strips); breastplate reconstruction r5 (one continuous fitted torso shell; Backplate merged); final geometry refinement r6 (master arm energy pattern below the pauldrons, shell completed over the torso top, rear corners recontoured, deeper hood overhang, longer Y stem); r7 belt attachment (belt rebuilt as a continuous 360 deg shell under a flared breastplate skirt; breastplate + belt = one Chest item of two rigid parts); r8 shoulder cap (flat slab replaced by a ridged cap wrapped to the breastplate); r9 arm bands + pauldron wrap (both arm bands level and front-sized all round, upper band shortened for elbow flexion); **r10 pauldron layers wrapped 360 deg like the energy band (16 meshes, 9,452 / 9,500 tris) submitted 2026-12-03, pending** director review; new EVN-EQP-STD-002 Rev 1.2 Unified Armor Shell Construction (pending merge); Stage C not started. Director exception: ARM-203 torso side armour overrides the zero-clearance rule (concealed at-rest overlaps recorded). Open decisions: D-1 (dagger handle section versus R15 hand depth), D-2 (grip orientation), C-2 (inner-leg band caps), C-3 (hood flare and pauldron height versus the strict T-pose helmet-clearance rule). See `memory/PROJECT_CONTEXT.md` → Void Reaver combined Stage A+B.
+**Void Reaver collection (Blender only; no build, Studio or manifest change):** ARM-203 Void Reaver Set and WPN-203 Void Reaver Dagger (Assassin, Transcendent) combined Stage A + B geometry submitted 2026-12-02. ARM-203 Stage B r1 not approved, r2 rejected, r3 + r3.1 reviewed with a targeted refinement requested; geometry refinement r4 (full fitted mask shell, closer tapered hood, rear mantle and front gorget, layered pauldrons, thin even energy strips); breastplate reconstruction r5 (one continuous fitted torso shell; Backplate merged); final geometry refinement r6 (master arm energy pattern below the pauldrons, shell completed over the torso top, rear corners recontoured, deeper hood overhang, longer Y stem); r7 belt attachment (belt rebuilt as a continuous 360 deg shell under a flared breastplate skirt; breastplate + belt = one Chest item of two rigid parts); r8 shoulder cap (flat slab replaced by a ridged cap wrapped to the breastplate); r9 arm bands + pauldron wrap (both arm bands level and front-sized all round, upper band shortened for elbow flexion); r10 pauldron layers wrapped 360 deg like the energy band (16 meshes, 9,452 / 9,500 tris); **r10 accepted 2026-12-03 as the current development baseline with deferred revisions (#106); entire Void Reaver collection on indefinite director development hold** (no Stage C, geometry revisions, exports or integration; sources, checkpoints and evidence preserved; open defects and decisions kept in the backlog); new EVN-EQP-STD-002 Rev 1.2 Unified Armor Shell Construction (pending merge). Director exception: ARM-203 torso side armour overrides the zero-clearance rule (concealed at-rest overlaps recorded). Open decisions: D-1 (dagger handle section versus R15 hand depth), D-2 (grip orientation), C-2 (inner-leg band caps), C-3 (hood flare and pauldron height versus the strict T-pose helmet-clearance rule). See `memory/PROJECT_CONTEXT.md` → Void Reaver combined Stage A+B.
 
 ## Current development phase
 
@@ -208,3 +212,6 @@ See [`MISSING_DOCUMENTATION.md`](MISSING_DOCUMENTATION.md). The ones blocking ac
 
 ## Director CP2 disposition
 Director conditionally accepted CP2 as working development baseline v239 / 7d0a1c70 (141 scripts); not full L2 or final CGA-03 acceptance. #86 residual C2-07b remains failing; #88/#89 corrections accepted for development, independent verification pending; #69 F8 and MMB basic functionality director verified; #73 assets pending. Two-client tests deferred until CGA-10 multiplayer. All five issues remain open. No new Studio assignment authorized.
+
+## Cross-team status reconciliation (2026-12-03)
+CGA-03B r3 v267 / 43aead40 is the accepted gameplay handoff baseline. UI Development holds Studio; PR #104 reports initial visual review v273 / 3cc51772, pending acceptance. Main Development CGA-04 waits for transfer. See ROADMAP_STATUS.json for scoped approvals, open PRs, dependencies and deferred work. Historical latest approved HUD entry above is UI-specific, not the latest gameplay handoff. No Studio edits authorized by reconciliation.

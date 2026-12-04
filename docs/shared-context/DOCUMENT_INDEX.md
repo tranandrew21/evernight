@@ -21,6 +21,7 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Missing documentation register | `docs/shared-context/MISSING_DOCUMENTATION.md` | Gaps and local-only records | Canonical (director-approved 2026-12-02) | 2026-12-02 | — |
 | Project context and decision register | `memory/PROJECT_CONTEXT.md` | Director decisions, newest at the end | **Approved record** | continuous | — |
 | Agent rules | `memory/AGENT_RULES.md` | Roles, completion tracking, roadmap synchronization | **Approved** | — | — |
+| Cross-team milestone status | `docs/shared-context/ROADMAP_STATUS.json` | Command Center workstreams, scoped acceptance, current assignments and dependencies | Canonical status register (director-authorized reconciliation) | continuous | approval records, PRs, active lock |
 | Development roadmap and task status | `api/issues.js` (Command Center roadmap) + GitHub issues | Authoritative development status (per `memory/AGENT_RULES.md`) | **Approved record** | continuous | — |
 | Accelerated Production Standard | `design/ACCELERATED_PRODUCTION_STANDARD.md` | Workflow and cadence | **Approved** v1.0 | v1.0 | — |
 | Standards registry | `docs/shared-context/STANDARDS_REGISTRY.md` | Index of every permanent standard: ID, status, one canonical location | **Director-approved** 2026-12-02 (PR #93) | 1.0 | this index |
@@ -54,7 +55,7 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Document | Path | Status |
 |---|---|---|
 | UI-I Gameplay HUD specification | `docs/ui-ux/UI-I_GAMEPLAY_HUD_SPEC.md` | **Director-approved design**, Visual Revision 1.0 as amended by **Visual Revision 1.2** (2026-12-02), with the placeholder amendment and director implementation decisions; mandatory layout corrections / permanent spacing standard; Checkpoint 1 **director-approved 2026-12-02** (EVN-UII-b01 r3) |
-| UI-D Rev 2.0: Arcane Manifestation (System Menu redesign) | `docs/ui-ux/UI-D_REV2_ARCANE_MANIFESTATION.md`; issue #100 | **Director-authorized** 2026-12-03 (initial implementation); plan prepared; **awaiting Studio handoff**. Concept art held locally pending publication confirmation |
+| UI-D Rev 2.0: Arcane Manifestation (System Menu redesign) | `docs/ui-ux/UI-D_REV2_ARCANE_MANIFESTATION.md`; issue #100 | **Director-authorized** 2026-12-03 (initial implementation); plan prepared; **Studio transferred; initial visual review submitted in PR #104**. Concept art held locally pending publication confirmation |
 | System Menu QoL and responsive layout pass (QOL-UI-001–005, BUG-UI-001) | GitHub issue #36 → "Approved System Menu QoL & Responsive Layout Pass" | **Approved** backlog; QOL-UI-001 to 005, BUG-UI-001 and BUG-UI-002 **folded into UI-D Rev 2.0** (#100) |
 | Unified UI overhaul | GitHub issue #36 | Task; palette provisional |
 | System Menu | GitHub issue #33 | Implemented (UI-D, approved L1) |
