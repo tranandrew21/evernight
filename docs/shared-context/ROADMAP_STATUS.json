@@ -42,10 +42,10 @@
       "team": "Main Development",
       "id": "CGA-04",
       "title": "Swordsman reference class",
-      "status": "conditional",
-      "detail": "r1 v304 / 8f07b030 conditionally accepted as the working equipment + locomotion baseline (not full CGA-04). r2 v308 / 05f17ea0: runtime audio event framework (markers, surfaces, spatial, equipment, variation/volume, blend-safe dedupe, missing-asset safety; placeholder bindings); 522/523.",
-      "evidence": "PR #114 (r1); CGA-04 r2 audio PR; local CGA-04 reports",
-      "next": "Director review of r2. Revised audio-marker exports (PR #116) -> import, validate, then animation upload with separate approval; item statistics; production audio.",
+      "status": "review",
+      "detail": "r3 v312 / 8fe2b460: Swordsman reference class on the shared engine (AbilityDefs + AbilityService + CombatService \"Ability\" intent, HUD provider, placeholder VFX/SFX); Bible-only values (kit ids, unlocks 3/5/8/12/15, Astral Severance 75 s + full Resolve); signature effects unspecified and refused; SwordsmanTests 30/30; 552/553. r1 v304 conditionally accepted baseline; r2 v308 audio framework.",
+      "evidence": "PR #114 (r1); PR #117 (r2); CGA-04 r3 PR; design/CGA04_SWORDSMAN_REFERENCE_CLASS.md; local CGA-04 reports",
+      "next": "Director review of r3. Swordsman ability specifications (SWD-D1..D10); AN-SWD combat/ability animations; VFX Bible; production audio; animation uploads after the revised marker exports (PR #116). Chapter 1 planning in design/CHAPTER1_DEPENDENCY_INVENTORY.md (no implementation).",
       "targetDue": "2026-12-10"
     },
     {
@@ -424,7 +424,7 @@
     "title": "Christmas Gameplay Alpha",
     "assignmentId": "CGA-04",
     "nextId": "CGA-05",
-    "summary": "UI development on hold (UI-D Rev 2.0 r3 accepted as working baseline); Main Development owns Studio and resumes core gameplay, CGA-04 Swordsman next subject to its gates.",
+    "summary": "CGA-04 r3 Swordsman reference class submitted for director review (v312 / 8fe2b460); Main Development holds Studio; stopped before Chapter 1 implementation. CGA-05 (Ranger, Mage) not started.",
     "target": "2026-12-24"
   }
 }

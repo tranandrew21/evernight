@@ -583,3 +583,14 @@ Main Development submitted **EVN-CGA04-b01 r2 / v308 / `05f17ea0`** (153 scripts
 - Placeholder bindings only; no uploads.
 - Regression 522 / 523; the only failure is C2-07b.
 - **Pending; implementer-reported.**
+
+## CGA-04 r3 Swordsman reference class (2026-12-04)
+Director continuation assignment: complete the Swordsman reference class from approved specifications, without inventing values, then stop before Chapter 1 implementation.
+
+Main Development submitted **EVN-CGA04-b01 r3 / v312 / `8fe2b460`** (156 scripts). Recovery: r2 v308 / `05f17ea0`.
+- **Spec audit:** the Combat Design Bible names the four Swordsman signature abilities but gives no mechanics. No passives are named. Astral Severance has only its 75 s cooldown and full-Resolve cost. No VFX Bible exists.
+- **Built:** a data-driven ability system on the shared combat engine (`Combat.AbilityDefs`, `Services.AbilityService`, CombatService intent "Ability"), a live HUD provider, placeholder VFX and audio, and ClassRegistry v2 (Swordsman only).
+- **Unspecified abilities are refused at runtime.** Studio-only fixtures prove the pipeline.
+- **Tests:** SwordsmanTests 30 / 30; regression 552 / 553 (C2-07b, #86 open).
+- **Records:** `design/CGA04_SWORDSMAN_REFERENCE_CLASS.md` (decisions SWD-D1–D10, placeholder registry, handoffs) and `design/CHAPTER1_DEPENDENCY_INVENTORY.md` (planning only).
+- **Pending; implementer-reported.** No uploads, merges or publishing. Ranger and Mage not started.

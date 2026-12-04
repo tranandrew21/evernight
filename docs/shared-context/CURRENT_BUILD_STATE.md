@@ -67,7 +67,14 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 ## Pending approval
 
-**EVN-CGA04-b01 r2: CGA-04 runtime audio event framework.** **Submitted for director review (2026-12-04). Pending.** Implementer-reported, not independently verified. v308 / `05f17ea0` (153 scripts; switches off; not published; **no uploads, no new audio assets**). Recovery: r1 v304 / `8f07b030`.
+**EVN-CGA04-b01 r3: CGA-04 Swordsman reference class.** **Submitted for director review (2026-12-04). Pending.** Implementer-reported, not independently verified. v312 / `8fe2b460` (156 scripts; switches off; not published; **no uploads**). Recovery: r2 v308 / `05f17ea0`. Record: `design/CGA04_SWORDSMAN_REFERENCE_CLASS.md`.
+- **Ability system on the shared engine:** `Combat.AbilityDefs` (data), `Services.AbilityService` (rules), CombatService intent `"Ability"` (same validate → commit → phases → swept strike → replicate pipeline), live HUD Abilities provider (keys 1–4, R), placeholder VFX, `Ability.Cast` placeholder audio.
+- **Bible values only:** Swordsman kit ids (Piercing Fang, Crescent Edge, Blade Rush, Swordmaster's Focus, Astral Severance), unlocks 3 / 5 / 8 / 12 / ultimate 15, Astral Severance 75 s + full Resolve, Resolve 5, longsword only, zero offensive stamina.
+- **Signature-ability and ultimate effects are unspecified:** the server refuses them (`unspecified`) and the HUD shows "specification pending". The pipeline is proven with Studio-only fixtures. Assumption: class level = character level.
+- **Tests:** SwordsmanTests 30 / 30 (unlocks, weapon family, cooldowns surviving respawn, full-resource ultimate, windup cancellation, server-only damage). Live key presses confirmed HUD, VFX and audio. **Regression 552 / 553**; the only failure is C2-07b (#86, open).
+- **Planning only:** department handoffs and `design/CHAPTER1_DEPENDENCY_INVENTORY.md`. Chapter 1 implementation not started.
+
+**EVN-CGA04-b01 r2: CGA-04 runtime audio event framework.** **Basis of the director's continuation assignment (2026-12-04); recovery checkpoint for r3.** Implementer-reported, not independently verified. v308 / `05f17ea0` (153 scripts; switches off; not published; **no uploads, no new audio assets**). Recovery: r1 v304 / `8f07b030`.
 - **Framework:** `Shared.AudioCatalog` (data), `Shared.AudioCore` (pure logic), `Controllers.AudioEvents` (client runtime); `Controllers.Sound` is now a façade over it.
 - **Capabilities:**
   - animation marker listeners (draft EVN-ANIM-EVT-001 `Footstep_L` / `Footstep_R` accepted);
