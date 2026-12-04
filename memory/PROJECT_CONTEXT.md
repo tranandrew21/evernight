@@ -540,6 +540,7 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
 - **Stage B01 Revision 3 submitted (2026-12-03, Workstream A):**
   - **R3-01 to R3-06:** radial placement; merged inlays; layered arcades; unified obelisks; staircase classification (Stage A placeholders); craftsmanship audit clean.
   - **Triangles:** 264,609 → 248,937 by chord reductions only; the remaining overage of about 69,000 is a director decision.
+  - **Radial alignment correction (added):** a plaza-wide audit from the plaza centre corrected systematic entrance markings at all eight entrances (centreline-parallel frame lines, octagram strips clipped at the runners, overlapping stars removed). 248,621 triangles.
   - **Status:** submitted on PR #108; not accepted. See `design/NEXUS_NEX-001.md` section 8.9.
 
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)

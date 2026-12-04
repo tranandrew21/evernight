@@ -264,6 +264,7 @@ Still open:
 | 2026-12-04 | Stage B01 submitted (Central Plaza and Aetherian Axis architecture, section 8). NEX-C01 replacement registered. Not accepted; B02 not started |
 | 2026-12-03 | Stage B01 Revision 2 accepted by the director as submitted (section 8.7). B02 not started and not authorized |
 | 2026-12-03 | Stage B01 critical geometry distortion correction (Revision 3 in progress, section 8.8): root cause stacked solids with hidden faces 0.02–0.3 behind visible ones; layers integrated by exact boolean union; buried-surface scan B01 hits about 193,000 → 0; audit clean. Submitted for review; not accepted; B02 not started |
+| 2026-12-03 | Stage B01 Revision 3 radial alignment correction added (section 8.9): entrance-mouth ticks replaced by centreline-parallel frame lines at all eight entrances, octagram strips clipped at the runners, overlapping runner-axis stars removed; placements exact; 248,621 triangles. Not accepted |
 | 2026-12-03 | Stage B01 Revision 3 submitted (Workstream A, section 8.9): radial placement, merged inlays, layered arcades, unified obelisks, staircase classification, craftsmanship audit clean; triangles 264,609 → 248,937 by chord reductions; about 69,000 over the provisional 180,000 (director decision). Not accepted |
 | 2026-12-03 | Stage B01 Revision 2 submitted after director review (section 8.6): integrated buttresses replace pavilions, 8 stair-head lanterns, well braziers removed, continuous facades and stairs, blind arcades, profiled gold, well mechanism, profiled rings, elongated crystal; continuity audit clean. Not accepted; B02 not started |
 | 2026-12-04 | Stage A Revision 4 submitted (Axis only): platform 110, pedestal 85 × 20 with monumental stairs, buttresses and an energy well; visual-only energy beam restored as a separate VFX object; Axis 180 / crystal 60 / rings 200 kept. Not approved; Stage B not started |
@@ -498,6 +499,24 @@ The director reported widespread visual distortion consistent with severe z-figh
 - The distortion before/after set.
 - Report: `Assets/NEX-001_Nexus/StageB01R3/NEX001_STAGE_B01R3_REPORT.md`.
 
+
+**Radial alignment correction (director directive, added to Revision 3, 2026-12-03).**
+- **Audit.** The whole Central Plaza was audited against a common origin, the plaza centre, and the eight district axes. All eight entrances were compared top-down in their own district frames.
+- **Systematic findings, identical at every entrance, corrected in the generator:**
+  - **Splayed radial gold ticks inside each entrance mouth** (16 instances). They were replaced by entrance frame lines parallel to the avenue centreline, on the gate-pylon lines.
+  - **Octagram strips crossing the processional runners diagonally.** They are now clipped at the runner side faces.
+  - **Octagram stars overlapping the runner stars** (4 instances). They were removed on the runner axes.
+- **Unchanged.** The threshold bars, centred threshold stars and gate pylons were already perpendicular, centred and mirror-exact.
+- **Results:**
+  - **Placement.** Pylon, obelisk and lantern radius spread is 0. Rotation error is 0°: pylons and obelisks are aligned to the avenue, and lanterns are radial. Left/right offset error is 0. The gold rings lie on circles about the origin, within 0.023 studs (the chord sag).
+  - **Symmetry.** Same-class entrances match at raster-noise level. The mirror residue halves with each doubling of render resolution, so it is rasterisation noise.
+  - **Integrity.** The audit is clean and the buried-surface scan shows B01 = 0.
+  - **Triangles:** 248,621.
+- **Evidence (local):**
+  - a true top-down orthographic plate with radial construction guides covering all eight entrances;
+  - an entrance before/after sheet;
+  - all R3 renders regenerated.
+- **Submission checkpoint.** A new checkpoint becomes the submission. The earlier checkpoints are preserved.
 
 ## Director approval — NEX-C03 Portal Sanctuary
 Director accepts latest single-level production concept sheet. Open Gothic entrance, unobstructed central hall, rear interior Convergence Gate, no upper floor or balcony, sparse lanterns. Dark front elevation must not be interpreted as a wall. Illustrative floor plan and exploded view are not validated geometry; approved Stage A dimensions, accessibility and D06 palette govern. Concept approval only; B01 R3 acceptance and separate scoped B02 Portal Sanctuary authorization remain required. PNG placement/upload pending. No merge, export or Studio changes.

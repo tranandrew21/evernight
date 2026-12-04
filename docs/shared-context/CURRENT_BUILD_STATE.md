@@ -265,6 +265,10 @@ Implementer-reported summary:
   - **Staircases:** district approach stairs classified as Stage A placeholders for the district packages.
   - **Audit:** craftsmanship audit and buried-surface scan clean.
   - **Triangles:** 248,937 after chord reductions, about 69,000 over the provisional 180,000 (director decision).
+  - **Radial alignment correction (added):**
+    - **Audit:** a plaza-wide audit from the plaza centre covering all eight entrances.
+    - **Fixes:** entrance-mouth ticks replaced by frame lines parallel to each avenue's centreline; octagram strips clipped at the runners; overlapping stars removed.
+    - **Result:** placements exact; 248,621 triangles.
   - **Status:** not accepted.
 - **Next:** director review of the distortion correction and the rest of Revision 3. B02 (Portal Sanctuary) is not started and needs separate director authorization. No Stage C, export or Studio work.
 
