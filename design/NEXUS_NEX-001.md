@@ -265,3 +265,7 @@ Still open:
 ## Director acceptance and D10 reconciliation
 
 Stage A r4 approved; 49 camera probe blocks deferred to Roblox integration (24 descending pedestal stairs, 20 nearby facing away, five behind Gate). Historical submission entries above remain historical. No Stage B, export, Studio or merge authorization. See [consolidated Nexus Bible](NEXUS_DESIGN_BIBLE.md) for release and narrative boundaries.
+
+## Director authorization — B01 scoped GOV-04 exception
+
+NEX-C02 Central Plaza visual reference approved (PR #108 comment 7399871292). Sequential area-by-area concept and implementation review replaces advance approval of all district concepts. Director grants conditional GOV-04 exception solely for NEX-001 Stage B01 Central Plaza and Axis Blender architecture. Before geometry edits, recover and verify original NEX-C01 or obtain explicit Director approval of a replacement; if unavailable stop at reference recovery and report. Preserve Stage A r4 checkpoint, approved dimensions, step-free network, deferred elevators, 49 runtime camera checks, provisional budgets, unresolved lore and all other dependencies. No other districts, Stage C, export, Studio, merge or publication. Submit B01 evidence and stop for Director acceptance. All earlier blanket Stage B holds remain in effect outside this exception.
