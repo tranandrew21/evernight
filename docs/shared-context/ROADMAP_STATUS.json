@@ -108,10 +108,10 @@
       "team": "Weapons & Armor",
       "id": "ARM-203 + WPN-203",
       "title": "Void Reaver collection",
-      "status": "review",
-      "detail": "Combined Stage A+B submitted; further geometry feedback in local work not independently verified.",
-      "evidence": "PR #94",
-      "next": "Grip and visual acceptance, rounded-head fit; no Stage C approval recorded."
+      "status": "deferred",
+      "detail": "Director hold: ARM-203 r10 accepted as working geometry baseline; entire Void Reaver collection paused.",
+      "evidence": "PR #94; #106; director decision 2026-12-03",
+      "next": "Resume only by explicit director authorization. Stage C not authorized; pauldron polish #106 and WPN-203 grip decisions remain open."
     },
     {
       "team": "Weapons & Armor",
