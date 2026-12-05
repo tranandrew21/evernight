@@ -431,3 +431,18 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 - Submitted for visual approval.
 
 **Acceptance (director, 2026-12-04; world spec §2af):** Unfading Flame monument r2 accepted as submitted; accepted master checkpointed locally.
+
+## 18. Lumen's Rest environment dressing: r1 submitted (2026-12-04)
+
+**Brief (director; world spec §2ag):** the final village dressing pass in the master, reusing approved assets and instancing repeated geometry, with every accepted building, marker, NPC, plot and route preserved.
+
+**Method:**
+- Ground surfacing is generated in one pass on a fine grid aligned with the terrain grid: the road and lanes follow the route ribbons as rounded shapes, and the plaza and dirt yards follow the existing terrain paint with smoothed edges. Each layer sits just above the terrain and follows its drawn triangulation.
+- Raised items are placed by a deterministic rule set: clear of routes, walkable surfacing, building plots, gameplay volumes (hook envelopes, NPC, festival-lantern and training reservations), the range keep-outs and the monument apron; a clash test against existing buildings; each item seated on the lowest terrain sample of its footprint.
+- Walk-blocking collision is a set of oriented boxes per category; grass, flowers, bushes and target faces do not collide.
+
+**Result:** about 35.3k triangles as placed; all repeated items instanced; no new materials. Full regression passes; hook, reservation, line-of-fire, door and route clearances measured clear; no floating; no z-fighting in the new kit; normals and UVs clean.
+
+**Open:** D1–D7 (world spec §2ag).
+
+**Package (local):** design sheet, measurements, audits and 23 review renders (aerial, plaza, streets, building surroundings, practice range). Submitted for visual approval.

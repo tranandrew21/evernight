@@ -610,6 +610,21 @@ Studio and 4C remain paused.
 - **Still open:** budget use, dimensions, bronze/gold finish, banner emblem, planter style, plaza tile pattern and radius, extra ornamentation, plaque text, stair width and banner count.
 - **Next:** the next asset awaits director direction. Studio and 4C remain paused.
 
+## 2ag. Lumen's Rest environment dressing r1 submitted (2026-12-04)
+
+**Director brief, 2026-12-04:** the final dressing pass for Lumen's Rest in the Blender master: paths, dirt lanes and plaza paving; fences, low walls, lanterns and benches; working props; vegetation; practice-range equipment for the Swordsman, Ranger and Mage trials. Reuse approved assets, instance repeated geometry, keep every accepted building, marker, NPC, plot and route, keep R15 movement and camera clearance, no redesign and no gameplay systems.
+- **Built (ENV-M1 LRD r1):**
+  - ground surfacing in three non-overlapping layers: plaza flagstones following the painted square (with a hole for the monument apron), a cobbled main road to the Old Ward Gate, and dirt lanes and yards; rounded outlines replace the blocky terrain paint, and each surface follows the drawn terrain;
+  - 18 street lanterns, 6 benches, 35 post-and-rail fence spans, 8 low fieldstone wall spans along the gate road;
+  - barrels and crates (approved COT-001 meshes), sack piles, firewood, produce baskets and hand carts, clustered by building;
+  - 46 trees, bushes (including the approved COT-001 shrubs), grass tufts and flower clumps;
+  - a real gathering tree with a ring bench inside the placeholder envelope; the placeholders are hidden, not deleted;
+  - practice range: training dummies and sword racks (Swordsman), target faces, bales, stands and a bow rack (Ranger), focus stones and a lectern (Mage), a yard fence and spectator benches.
+- **Budget:** about 35.3k triangles as placed; every repeated item is an instance of one mesh.
+- **Validation:** full regression passes; no clash with accepted buildings; hook envelopes, NPC reservations, festival-lantern reservations, the MQ05 line of fire and door approaches stay clear; no floating items; walk-blocking collision stays off the routes; no z-fighting in the new kit; existing approved materials only.
+- **Open (D1–D7):** foliage colour, surfacing delivery in Studio (terrain paint or flush meshes), density, gathering-tree form, the elevated 40 target sitting above its seat pad, greybox station pads left undressed, extra props (well, signpost, awnings).
+- **Status:** submitted for director review; checkpointed locally. Whisperwood Forest waits for approval. Studio and 4C remain paused.
+
 ## 3. World structure
 
 | Region | Name | Role |
