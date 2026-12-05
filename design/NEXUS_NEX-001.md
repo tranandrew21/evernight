@@ -1890,6 +1890,18 @@ Director: "Develop the shared Nexus PBR material library using the approved D06 
 - From now on: only one wall parapet per corner.
 - Audit of the existing bridge corners: each of the 16 bridge/district corners carries at most one pier.
 
+### 18.4b Portal changed and spinning (PROPOSED, director note)
+- Director: "change the portal and animate it so that it spins".
+- **New material:** the Portal Sanctuary gate's portal surface now uses `NEXL_PortalVortex`, the 12th library material, in place of Arcane Crystal.
+  - Texture: one non-tiling 1024² disc from the D06 palette, with spiral arms, a dark centre eye and a bright rim.
+  - UVs: its own planar disc UV layer.
+  - The mesh and its transform are untouched.
+- **Spin:**
+  - Two layers of the texture counter-rotate: one turn per 8 s, and one turn per 14.5 s in reverse.
+  - Driven by frame-based shader drivers, so the object never moves.
+- **Roblox:** UVs cannot animate there, so in game this would be two stacked disc MeshParts rotated on the client (scripted later).
+- **Status:** test file only. Evidence (a still and an 8-second spin video) is kept locally.
+
 ### 18.5 Known limitations
 - Curved surfaces: on vault webs, arches and spires, the per-face projection breaks the texture between faces. Stage C needs trim sheets or strip/cylindrical unwraps.
 - Trim sheets are not made yet.
@@ -1901,5 +1913,6 @@ Director: "Develop the shared Nexus PBR material library using the approved D06 
 2. D07 2048 versus the Roblox 1024 limit (proposal: 1024).
 3. Trim sheets and the curved-surface UV approach for Stage C.
 4. Accept the facade gable roofing (18.3) for the working file.
+5. Accept the vortex portal and its spin speeds (18.4b).
 
 No Stage C production, export or Studio work is authorised.
