@@ -84,7 +84,7 @@
       "status": "accepted",
       "detail": "Stage D export accepted; ARM-001 Rev 1.5 rounded-head helmet and three-slot icons approved; reported imported, registered and integrated in CGA-04 r1 (17 free uploads), conditionally accepted development baseline. ARM-001 Valorbound Rev 2.1 (5,216 tris, continuous belt, Shirt/Pants under-armour maps) Stage C/D package and handoff director-approved Dec 4, superseding Rev 2.0; replacement not uploaded, registered or integrated. Full pose sweep and reimport reported passed; large-motion contacts deferred.",
       "evidence": "PR #71/#72/#109/#114/#117",
-      "next": "Coordinate authorized Rev 2.1 replacement, body texture placement, runtime fit, catalogue/icon mapping and independent QA; older Rev 1.5 remains recorded runtime baseline."
+      "next": "Coordinate authorized Rev 2.1 replacement, body texture placement, runtime fit, catalogue/icon mapping and independent QA; older Rev 1.5 remains recorded runtime baseline. Historical asset milestones: Rev 1.6 belt and helmet refinements approved; Rev 1.7 helmet, Rev 1.8 Chest, Rev 1.9 Legs Stage B accepted; Rev 2.0 Stage C/D approved, superseded by Rev 2.1. Rev 2.1 with continuous 360° belt and Shirt/Pants maps is asset-ready and handoff-approved, not yet uploaded or integrated."
     },
     {
       "team": "Weapons & Armor",
