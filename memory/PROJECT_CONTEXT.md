@@ -603,6 +603,9 @@ The director accepted ENV-M0 and approved the standards: cottage budget 30k tris
 - **Director:** inn r1 accepted as submitted; the refinement pass is cancelled. Architecture, furnishings, seven guest rooms, four dormers, signage, overhangs, concept adaptations and clearances accepted. 45k-tri inn budget approved. HD02 left unresolved. Accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2o).
 - **Next:** the Hunter Association (Association outpost, MQ03). Construction waits for its concept art. 4C paused; no Studio.
 
+## C1 infirmary integrated in the master (2026-12-04)
+- **Director:** integrate the healer's house as accepted. C1 r2.2 appended unchanged from the accepted study under one pivot on plot C1 (geometry identical), about 14.3k triangles; greybox hidden; no clashes; all regression checks pass; checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2ac). Healer NPC and marker still need a director decision.
+
 ## Finn's house = COT-001 on C3 (2026-12-04)
 - **Director:** Finn's house uses the accepted COT-001 cottage: the C3 placement (Finn's garden house). Tagged in the master; no new geometry; Finn's reservation and SQ04 approach clear; regression passes (`design/MAP1_WORLD_SPEC.md` §2ab).
 

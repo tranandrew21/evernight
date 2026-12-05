@@ -521,6 +521,10 @@ Studio and 4C remain paused.
 
 **Director, 2026-12-04:** Finn's house uses the accepted COT-001 cottage. It is the C3 placement (Finn's garden house in the production plan), which already carries the COT-001 instance with the garden-side fences. No new building or geometry; the C3 cottage is tagged as Finn Bellwyn's house in the master. Finn's reservation stands in the garden beside the cottage, and it and the SQ04 approach are clear of the cottage. Full regression passes. Studio and 4C remain paused.
 
+## 2ac. C1 infirmary integrated in the master (2026-12-04)
+
+**Director, 2026-12-04:** integrate the healer's house as accepted. The accepted C1 r2.2 (§2m: non-enterable, exterior healer station under the porch, closed decorative doors, interior archived) is now in the Map 1 master on plot C1, unchanged. Its production objects were appended from the accepted study copy under one root pivot; the geometry matches the accepted study. About 14.3k triangles. The C1 greybox is hidden in place. No intersection with neighbouring buildings, hooks or NPC reservations; full regression passes; integrated master checkpointed locally. **Not placed:** the healer NPC and its station marker, which still need a director decision (no healer is defined in the design data). Studio and 4C remain paused.
+
 ## 3. World structure
 
 | Region | Name | Role |

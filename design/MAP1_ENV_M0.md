@@ -361,3 +361,23 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 **Package (local):** design sheet, measurements and 30 review renders (perspectives from both sides, aerial, village context, R15-scale views, orthographic elevations and plan, close-ups of the arch, gate leaves and hinges, tower jetty, roof junctions, ruined wall and shore, banner and lantern, passage impost).
 
 **Acceptance (director, 2026-12-04; world spec §2aa):** Old Ward Gate r1 accepted as submitted; accepted master checkpointed locally.
+
+## 16. C1 infirmary: integrated in the master (2026-12-04)
+
+**Brief:** world spec §2ac. Integrate the accepted C1 r2.2 (§8) into the master, as accepted.
+
+**Method:** the 38 production objects (exterior, roof, openings, wall-head closure, porch and healer-station props, collision, LOD1) are appended from the accepted study copy and parented to one root pivot at the plot centre. No geometry, material or design change; world-space geometry matches the accepted study. The preview light, scale figures and the proposed healer-station marker are not integrated.
+
+| Measure | Result |
+|---|---|
+| Visual triangles | About 14.3k (budget 30k); largest object 2.2k |
+| Geometry vs accepted study | Identical (vertex deviation below 0.00001) |
+| Neighbours, hooks, NPC reservations | No intersections |
+| Z-fighting | Only buried or resting coplanar faces; none visible in close-ups |
+| Regression | All checks pass, including R-LIB (the leftover study-library reference from the append was removed) |
+
+**Superseded greybox:** the C1 shell, roof and collision are hidden in place and tagged, never deleted.
+
+**Open:** the healer NPC and its station marker (director decision; no healer is defined in the design data).
+
+**Package (local):** integration notes in the C1 r2.2 sheet, measurements and 18 renders from the master; integrated master checkpointed locally.
