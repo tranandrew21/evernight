@@ -537,3 +537,17 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 **Result:** with W-A, about 16,000 instances and about 1,300 trees, about 1.08M LOD0 triangles if nothing used LOD. The ravine and the V-G strip are not placed.
 
 **Package (local):** placement sheet, per-region data, and player-height and aerial renders. **Accepted** by the director 2026-12-05 as submitted; accepted checkpoint saved locally.
+
+## 24. Whisperwood WF-03 r1: Great Oak landmark submitted (2026-12-05)
+
+**Brief (director; world spec §2aq):** the Great Oak landmark in W-C, replacing only its placeholder trunk and crown.
+
+**Method:**
+- A scripted, idempotent build in the style of the accepted Lumen's Rest tree design.
+- A unique faceted trunk with buttress ribs and twist; one shared root mesh (seven roots); one shared forked-limb mesh (eight limbs); 32 reused Lumen's Rest oak crown masses; moss pads from the WF-01 bark atlas moss cell.
+- LOD1 and LOD2 share the position; a simplified box collision set.
+- A dedicated MQ08 clearance check over all LODs and collision.
+
+**Result:** about 7.5k / 3.0k / 0.5k triangles (LOD0 / LOD1 / LOD2), five unique LOD0 meshes and no new materials. The full regression passes.
+
+**Package (local):** design sheet, data, and elevation, aerial, player-height and close-up renders. Submitted for visual approval.

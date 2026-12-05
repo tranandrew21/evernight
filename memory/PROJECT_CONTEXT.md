@@ -603,6 +603,10 @@ The director accepted ENV-M0 and approved the standards: cottage budget 30k tris
 - **Director:** inn r1 accepted as submitted; the refinement pass is cancelled. Architecture, furnishings, seven guest rooms, four dormers, signage, overhangs, concept adaptations and clearances accepted. 45k-tri inn budget approved. HD02 left unresolved. Accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2o).
 - **Next:** the Hunter Association (Association outpost, MQ03). Construction waits for its concept art. 4C paused; no Studio.
 
+## Whisperwood WF-03 Great Oak r1 submitted (2026-12-05)
+- **Director brief:** Great Oak landmark in W-C, replacing only the placeholder trunk and crown (`design/MAP1_WORLD_SPEC.md` §2aq).
+- **r1:** Lumen's Rest tree style at landmark scale, about 56 studs tall. Shared root, limb and crown meshes; about 7.5k / 3.0k / 0.5k triangles; simplified collision. MQ08 clearances and regression pass. Awaiting visual approval; Studio and 4C paused.
+
 ## Whisperwood forest placement accepted (2026-12-05)
 - **Director:** W-B to W-F r1 approved (`design/MAP1_WORLD_SPEC.md` §2ap). With W-A, the whole forest placement is accepted; accepted master checkpointed locally. Open: density, canopy edges, Great Oak landmark, ravine and V-G dressing, Roblox budgets. Next awaits director direction; Studio and 4C paused.
 

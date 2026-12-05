@@ -822,7 +822,38 @@ Preserve Lumen's Rest and the Whisperwood greybox, don't replace the forest or i
 - dressing for the ravine and the V-G strip;
 - Roblox budgets, LOD and streaming, which need Studio.
 
-**Next:** awaits director direction. Studio and 4C remain paused.
+**Next:** the Great Oak landmark (§2aq). Studio and 4C remain paused.
+
+## 2aq. Whisperwood WF-03 r1: Great Oak landmark submitted (2026-12-05)
+
+**Director brief, 2026-12-05:** an ancient, enormous oak for W-C. It should have:
+- a broad canopy, a massive twisting trunk, exposed roots, thick branching and subtle moss;
+- the established tree design and approved forest materials;
+- a welcoming but mysterious MQ08 clearing;
+- reusable branches, LODs and simplified collision.
+
+Replace only the placeholder trunk and crown. No effects, mechanics or other structures.
+
+**r1:**
+- **Design:** the accepted Lumen's Rest tree design at landmark scale, about 56 studs tall with a crown about 55 studs across, within the placeholder footprint and the forest's glade margin.
+  - The trunk is massive and twisting, with buttress ribs.
+  - Seven exposed roots avoid the north sector, which holds MQ08c and its camera reservation.
+  - Eight forked limbs carry a broad canopy of reused Lumen's Rest oak crown masses.
+  - There are subtle moss pads.
+- **Reuse:** one shared root mesh, one shared limb mesh, the reused Lumen's Rest crown mesh and one moss-pad mesh. Only the trunk is unique.
+- **Materials:** approved materials only (Lumen's Rest bark and foliage, plus the WF-01 bark atlas moss cell). No new material.
+- **Triangles:** about 7.5k at LOD0, 3.0k at LOD1 and 0.5k at LOD2.
+- **Collision:** a trunk box and four low, walkable root boxes.
+- **Preserved:** the placeholder trunk and crown are hidden in place, not deleted. The W-C forest placement, terrain, paths, markers, encounter areas and reservations are unchanged.
+- **Validation:** a dedicated check finds no geometry in the MQ08c camera reservation, the MQ08 approach volumes or the validation walk, near the MQ08 markers, or over routes. The full regression passes. The master is checkpointed locally before and after.
+
+**Open:**
+- overall scale;
+- the amount of moss;
+- LOD distances and Studio delivery;
+- MQ08 clearing dressing.
+
+**Status:** submitted for director visual approval. Studio and 4C remain paused.
 
 ## 3. World structure
 
