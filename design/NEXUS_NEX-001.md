@@ -1930,8 +1930,20 @@ Director: "Develop the shared Nexus PBR material library using the approved D06 
 - **Open:** the foundation underside reads as block masonry; a rock material is not in the D06 library.
 - This is still the texture test file, not the working file.
 
+### 18.4d r2b: shape-following UVs (2026-12-04)
+- Director: "the side textures are not straight. Also all textures should wrap according to the object ... the circle the textures should go in one direction but they should go in a circle".
+- **Change:** the texture coordinates of all 535 textured objects now follow each object's shape. Materials and geometry are untouched; the geometry hash is unchanged.
+  - **Detected as curved:** 49 objects curve about the Nexus centre (rings, promenade, rim and district parapets, plaza floor and arcades, the Axis well, the foundation ring), plus the 8 bridges. 128 objects have round parts (towers, drums, finials, the Axis rings), mapped about their own axis. Straight architecture keeps the planar mapping.
+  - **Walls on a circle:** courses run round the ring and stay level. Closed rings have a whole number of tiles round the circumference, so they have no seam.
+  - **Ring floors, decks and copings:** paving and copings run round the circle. Each face uses its own radius, so there is no shear. A flat texture cannot cover a ring exactly, so the scale across wide ring faces drifts by up to 12 %, by design.
+  - **Bridges:** the deck paving follows the arc and the slope. On the side walls the courses run exactly parallel to the deck and copings, the joints are plumb, and texel density is exact. The three steep bridges therefore show a visible shear on their ramps.
+- **Validation:**
+  - Texel density: 99.7 % of the area within 5 % of 64 px/stud and 100 % within 12 %, excluding the Stage A platform undersides.
+  - Only 0.3 % of the area stretches past 1.2 (the steep bridge ramps). Flips: 4 zero-area slivers, as in r2.
+- **Evidence:** before/after bridge renders plus ring, plaza and Axis-ring renders, kept locally.
+
 ### 18.5 Known limitations
-- Curved surfaces: on vault webs, arches and spires, the per-face projection breaks the texture between faces. Stage C needs trim sheets or strip/cylindrical unwraps.
+- Curved surfaces: rings, arcs, bridges and round parts now follow their shape (18.4d). Vault webs, arch intrados and spires still use the per-face projection; Stage C needs trim sheets or strip unwraps for them.
 - Trim sheets are not made yet.
 - Texture size: D07 sets 2048, but the SurfaceAppearance docs state a Roblox map limit of 1024. Re-verify at Stage E, together with MeshPart UV wrap beyond 0–1.
 - Emissive strengths are starting values and have not been tuned.
@@ -1943,5 +1955,6 @@ Director: "Develop the shared Nexus PBR material library using the approved D06 
 4. Accept the facade gable roofing (18.3) for the working file.
 5. ~~Accept the vortex portal and its spin speeds (18.4b).~~ Accepted 2026-12-04.
 6. Accept the r2 texturing of the gates and permanent structures (18.4c). Add a rock material for the foundation underside?
+7. Accept the r2b shape-following UVs (18.4d), including the sheared courses on the steep bridge ramps.
 
 No Stage C production, export or Studio work is authorised.
