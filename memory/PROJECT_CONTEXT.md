@@ -841,6 +841,20 @@ Director directive (2026-12-04): "continue all stages now for all gear", authori
 
 **Director decision (2026-12-04):** "Approve Rev 2.0": the textures, icons, hip-panel appearance and the package are approved. The Rev 2.0 package is now the current ARM-001 package and supersedes Rev 1.6, which is kept as an archived checkpoint. The pose sweep finding stays open. A CGA-04 handoff revision is next. No Studio, import, upload, registration or integration.
 
+## ARM-001 Rev 2.1 Valorbound starting-armour package (2026-12-04)
+
+Director requests after the Rev 2.0 approval: a real 360° belt ("Real 360° belt", accepting about 0.03 overlap with the resting arms); the blue under-armour delivered as body textures ("Body texture maps"); and all checks plus a handoff so ARM-001 can replace the old starting armour.
+
+**Implementer-reported:**
+- A copy of the approved Rev 2.0 file; Rev 2.0 stays frozen.
+- The belt is one closed loop (set 5,216 triangles); the other 14 meshes are unchanged.
+- Shirt / Pants templates carry the under-armour, inner arcs and hip panels.
+- The atlas was re-baked at the same density; all texture checks pass.
+- The full QA pose sweep ran, closing D-R18-04 / D-R19-02; the large-motion findings go to production animation.
+- Package with body templates and a CGA-04 handoff for replacing the starting armour; reimport identical; protected sets unchanged.
+
+**Status:** awaiting Director review. No Studio, import, upload, registration or integration.
+
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.
 

@@ -103,6 +103,12 @@ Rev 1.4 stays locked as the blocky-head checkpoint. Export, the UV clean-up pass
     - The revised handoff adds the two replaced MeshParts, the Rev 1.6 texture maps, and the Chest-owned lower-torso belt band, which Development must implement for the 360° belt in game.
     - Import, upload and registration are not authorized.
 ## Director decision — UI development hold (2026-12-03)
+- **ARM-001 Rev 2.1 Valorbound starting-armour package, 2026-12-04. Awaiting Director review.** The Director asked for a belt that truly wraps 360°, the blue under-armour as body textures, and all checks plus a handoff so the Valorbound set can replace the Rev 1.6 starting armour. The work ran in a copy of the approved Rev 2.0 file, so the Rev 2.0 package stays frozen.
+  - **Closed belt (implementer-reported):** one continuous leather loop around the lower torso replaces the front-and-back belt (set 5,216 triangles). As directed, it passes about 0.02 into the resting arms, like the accepted side plates.
+  - **Body textures:** Shirt and Pants templates carry the navy under-layer, inner-arc completions, leather hands and soles, and the hip panels. Development must verify placement in Studio.
+  - **Validation (implementer-reported):** the atlas was re-baked at the same density, and all texture checks pass. The full QA pose sweep has now run on the final set, closing the open sweep finding. Large-motion contacts are recorded for production animation.
+  - **Package and handoff:** a three-slot package (15 MeshParts) with body templates, icons and manifest. Reimport is identical; every protected and approved set is unchanged. A CGA-04 handoff is prepared for replacing the starting armour.
+  - No Studio import, upload, registration or integration.
 - **ARM-001 Rev 2.0 Valorbound set: Stage C (materials) and Stage D (export) for the Helmet, Chestplate and Greaves, 2026-12-04. Director-approved 2026-12-04 ("Approve Rev 2.0"); the Rev 2.0 package is now the current ARM-001 package, superseding Rev 1.6 (kept as an archived checkpoint).** Authorized by the Director ("continue all stages now for all gear"). The work ran in a new Rev 2.0 working file, a copy of the approved Rev 1.9 file, so the Rev 1.7–1.9 files stay frozen and the geometry is unchanged.
   - **Stage C (implementer-reported):**
     - one shared 1024 SurfaceAppearance atlas at 85 px/stud, baked from a procedural Valorbound material;
