@@ -420,3 +420,12 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
   - orthographic elevations and plan;
   - close-ups of the brazier, emblem, supports, stair and plaque, banner, lantern, planter and platform;
   - four dusk views with a render-only flame preview.
+
+**Revision r2 (director, 2026-12-04; world spec §2ae):**
+- r1 was approved, then revised to stairs on all four sides with two lanterns at each.
+- The four stairs are cut into the platform, with the tiers lowered and notched.
+- Eight newel lantern posts carry eight banners.
+- About 8.5k triangles as placed.
+- No clashes; no visible z-fighting or inverted faces; all regression checks pass.
+- 27 new review renders.
+- Submitted for visual approval.

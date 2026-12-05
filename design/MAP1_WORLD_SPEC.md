@@ -574,6 +574,28 @@ Studio and 4C remain paused.
 
 Studio and 4C remain paused.
 
+## 2ae. Unfading Flame monument r2: four stairs (2026-12-04)
+
+**Director, 2026-12-04:** r1 approved, then revised: stairs on all four sides, with two lanterns at each.
+
+**r2 (submitted for visual approval):**
+- **Stairs:** four identical stairs (one master plus three instances) cut into the platform, so none projects past the first tier. This keeps the west side clear of the MQ02a approach envelope.
+- **Platform:** the tiers are lowered to make room for the stairs, and tiers 1 and 2 are notched at each stair.
+- **Lanterns:** eight newel lantern posts, two flanking each stair, each with a lantern and a tower-emblem banner on its outward face.
+- **Planters:** four, centred on the diagonal faces.
+- **Unchanged design:** the pedestal, emblem pillar, curved iron supports, brazier and flame attachment, set down with the platform. The proportions stay within the concept ranges.
+- **Budget:** about 8.5k triangles as placed (structure about 3.4k, props about 5.2k), inside the 6k–10k target.
+- **Validation:**
+  - no intersection with hooks, NPC reservations or neighbouring buildings;
+  - markers unchanged;
+  - no visible z-fighting or inverted faces;
+  - full regression passes.
+- **The r1 approval** is recorded in a local checkpoint.
+
+**Open:** the r1 items (budget use, dimensions, bronze/gold finish, banner emblem, planter style, plaza tiles and radius, ornamentation, plaque text), plus stair width and banner count.
+
+Studio and 4C remain paused.
+
 ## 3. World structure
 
 | Region | Name | Role |
