@@ -472,7 +472,7 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 
 **Accepted:** r1.1 accepted by the director 2026-12-04 (world spec §2aj); accepted master checkpointed locally. D1–D7 remain open.
 
-## 20. Whisperwood Forest WF-01: vegetation and natural-asset library r1 submitted (2026-12-04)
+## 20. Whisperwood Forest WF-01: vegetation and natural-asset library r1 submitted (2026-12-04; superseded by r2, §21)
 
 **Brief (director; world spec §2ak):** a reusable Whisperwood vegetation and natural-asset library in the master, before any large-scale forest placement.
 
@@ -493,3 +493,21 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 **Open:** D1–D7 (world spec §2ak). Vegetation budgets are proposals.
 
 **Package (local):** design sheet with the material and performance report, texture sheet, data, orthographic and close-up family sheets, LOD comparisons, and player-height and aerial test-scene renders. Submitted for visual approval.
+
+
+## 21. Whisperwood Forest WF-01 r2: Lumen's Rest assets reused (2026-12-04)
+
+**Direction (director; world spec §2al):** reuse the Lumen's Rest assets.
+
+**Method:**
+- The library links the accepted Lumen's Rest kit mesh data (oak, pine, young tree, bush, COT-001 shrub, grass tuft, flower clumps), so every forest instance shares the village meshes and M1E materials.
+- The 18 r1 entries the kit covers are hidden and tagged superseded, not deleted.
+- The r1 deadwood uses the Lumen's Rest bark material and the r1 rocks a material instance of the TX-approved rock set, with UVs re-projected at the M1E texel scale.
+- Ferns and debris keep the WF-01 atlases.
+
+**Result:**
+- 27 active entries, about 7.0k LOD0 triangles.
+- A separate test scene of about 1,140 instances, about 72k triangles if all drew at LOD0.
+- The full regression passes.
+
+**Package (local):** r2 design sheet, data, and family and test-scene renders. Submitted for visual approval.

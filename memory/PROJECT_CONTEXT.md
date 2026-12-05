@@ -603,6 +603,10 @@ The director accepted ENV-M0 and approved the standards: cottage budget 30k tris
 - **Director:** inn r1 accepted as submitted; the refinement pass is cancelled. Architecture, furnishings, seven guest rooms, four dormers, signage, overhangs, concept adaptations and clearances accepted. 45k-tri inn budget approved. HD02 left unresolved. Accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2o).
 - **Next:** the Hunter Association (Association outpost, MQ03). Construction waits for its concept art. 4C paused; no Studio.
 
+## Whisperwood WF-01 r2 submitted: Lumen's Rest assets reused (2026-12-04)
+- **Director:** reuse the Lumen's Rest assets (`design/MAP1_WORLD_SPEC.md` §2al).
+- **r2:** the Lumen's Rest kit meshes are linked for trees, bushes, shrubs, grass and flowers. The 18 r1 entries they replace are hidden as superseded. r1 deadwood and rocks use Lumen's Rest materials; ferns and debris keep the WF-01 atlases. Test scene about 72k triangles; regression passes. Awaiting visual approval; Studio and 4C paused.
+
 ## Whisperwood WF-01 vegetation library r1 submitted (2026-12-04)
 - **Director brief:** reusable Whisperwood vegetation and natural-asset library in the master before large-scale placement; preserve Lumen's Rest and the greybox; no encounters (`design/MAP1_WORLD_SPEC.md` §2ak).
 - **r1:** 37 original procedural assets with LODs; three atlas materials; collision on trunks, logs, stumps and rocks only; separate rule-placed test scene; regression passes. Open D1–D7. Awaiting visual approval; Studio and 4C paused.

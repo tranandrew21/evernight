@@ -684,7 +684,7 @@ Studio and 4C remain paused.
   - Studio delivery and baking.
 - **Next:** Whisperwood Forest awaits director direction. Studio and 4C remain paused.
 
-## 2ak. Whisperwood Forest WF-01 r1: vegetation and natural-asset library submitted (2026-12-04)
+## 2ak. Whisperwood Forest WF-01 r1: vegetation and natural-asset library submitted (2026-12-04; superseded by r2, §2al)
 
 **Director brief, 2026-12-04:** begin the Whisperwood vegetation and natural-asset library in the accepted master. It should cover:
 - reusable trees with organic trunks, branching silhouettes, bark and layered foliage;
@@ -716,6 +716,35 @@ Preserve Lumen's Rest and the Whisperwood greybox, don't replace the forest or i
 - the full-forest placement approach;
 - leaf cards versus hulls at distance;
 - Studio delivery.
+
+**Status:** superseded by r2 (§2al). Originally submitted for director visual approval before large-scale forest placement. Studio and 4C remain paused.
+
+## 2al. Whisperwood Forest WF-01 r2: Lumen's Rest assets reused (2026-12-04)
+
+**Director direction on r1, 2026-12-04:** reuse the assets used for Lumen's Rest.
+
+**r2:**
+- **Lumen's Rest kit reused:** the library now links the same accepted mesh data as the Lumen's Rest dressing. No new geometry was made for these assets:
+  - the oak, pine and young-tree kits;
+  - the bush kit and the COT-001 shrub;
+  - the grass tuft and the blue and cream flower clumps.
+  - They keep their approved M1E materials (bark, foliage, pine needles, grass blade, petals).
+  - In the test scene, oaks and pines are scaled up to about 1.6–1.7 so the forest reads taller than the village. The young tree's crown sits below armoured R15 height, so it is kept off routes.
+- **r1 assets superseded:** the r1 procedural trees, conifers, bushes, grass, flowers and leaf ground cover (18 entries) are hidden and tagged as superseded. Nothing was deleted.
+- **Gap assets retextured:** Lumen's Rest has no deadwood or rocks.
+  - The r1 snag, logs, stumps, roots and branch pile now use the Lumen's Rest bark material.
+  - The r1 rocks use a material instance of the TX-approved rock texture set.
+  - UVs were re-projected at the Lumen's Rest texel scale. The r1 moss and end-grain detail are gone.
+  - Ferns, leaf litter, twigs and mushrooms keep the WF-01 atlases, because Lumen's Rest has no equivalent.
+- **Library:** 27 active entries, about 7.0k LOD0 triangles in total.
+- **Test scene:** a separate file, the same patch and placement rules as r1. It has about 1,140 instances and about 72k triangles if all drew at LOD0 (r1: about 259k), from 32 unique meshes.
+- **Validation:** the full regression passes. The master and test scene are checkpointed locally, and the r1 package is kept.
+
+**Open:**
+- whether the three Lumen's Rest tree meshes are enough for the whole forest, or more variants in the same style are needed;
+- keep or replace the WF-01 atlases for ferns and debris;
+- keep or remodel the r1 deadwood and rocks;
+- collision, placement approach, LOD distances and Studio delivery, as in r1.
 
 **Status:** submitted for director visual approval before large-scale forest placement. Studio and 4C remain paused.
 
