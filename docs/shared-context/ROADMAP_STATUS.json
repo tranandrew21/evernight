@@ -274,9 +274,9 @@
       "id": "CGA-07",
       "title": "Attributes, leveling and skill trees",
       "status": "design",
-      "detail": "DESIGN PHASE started by the director (2026-12-04). Proposal EVN-PRG-001 r1 (PROPOSED, not approved): XP curve 60·L²+55 (MaxLevel 30, Alpha content cap 15, ≈5 h active play to 15); enemy XP 15+10L × tier with level-difference modifier and 10 % eligibility (fixes F2); quest XP by size; six attributes with class profiles for all six planned classes (60 base, 3 growth / level, 2 free points / level); Swordsman reference build keeps DamageFor / MaxHealthFor parity so the approved equipment budget stays valid; skill points from level 10, ranks ×1.10 / ×1.20; respec free below 10, then 50 × level gold. Decisions P1–P14. Swordsman is the only class authorized for implementation (CGA-05 deferred). Design only: no Studio changes; build stays at E4 v369.",
-      "evidence": "design/CGA07_PROGRESSION_DESIGN_PROPOSAL.md; docs/game-balance-studio/proposals/EVN-PRG-001-r1.json; automation/check-progression-dataset.js; design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Director review of EVN-PRG-001 r1 and decisions P1–P14. Implementation (stages P1–P4, Swordsman only) needs separate director authorization.",
+      "detail": "DESIGN PHASE started by the director (2026-12-04). r1 (EVN-PRG-001 r1) received a design review on PR #135 (COMMENT: revisions recommended; items 1-6). EVN-PRG-001 r2 (PROPOSED; addresses the PR #135 design review): private Alpha level cap 5, development cap 15, data cap 30; 60·L²+55 curve kept as provisional baseline for future content; Chapter 1 validated with canonical quest XP (1,100 main; level 3 at MQ07 in every kill scenario, main path level 4, completionist level 5); DEX / VIT comparison (recommended D-A 0.1 pp crit per DEX + V-B 3 HP per VIT, Swordsman parity kept); XP migration, allocation, ranks (Focus / Astral not rankable), respec and kill-transaction XP specified; decisions P1–P14 with recommendations. Six-class data, Swordsman the only class authorized for implementation (CGA-05 deferred). Design only: no Studio changes; build stays at E4 v369. Security gates unchanged: CGA-10 incl. 400 ms, BR-09, #86, CGA-06 multiplayer security and persistence validation.",
+      "evidence": "design/CGA07_PROGRESSION_DESIGN_PROPOSAL.md (r2); docs/game-balance-studio/proposals/EVN-PRG-001-r2.json (r1 JSON kept); automation/check-progression-dataset.js; PR #135 review; design/CHAPTER1_DEPENDENCY_INVENTORY.md; design/CORE_GAMEPLAY_ALPHA.md",
+      "next": "Director review of EVN-PRG-001 r2 and decisions P1–P14. Implementation (stages P1–P4, Swordsman only) needs separate director authorization.",
       "targetDue": "2026-12-18"
     },
     {
@@ -503,7 +503,7 @@
     "title": "Christmas Gameplay Alpha",
     "assignmentId": "CGA-07",
     "nextId": "CGA-08",
-    "summary": "CGA-06 E4 v369 / 4deb09c8 APPROVED after the director's functional economy playtest (PR #134 comment); CGA-06 implementation complete with final balancing, production item assets, multiplayer security and persistence validation outstanding. CGA-07 progression design phase: EVN-PRG-001 r1 submitted for director review (design only, Swordsman the only implementation class). Swordsman r8 conditionally approved; CGA-05 deferred. Main holds Studio; no merges, publication or live persistence. D10 private Swordsman-only Dec 23–24 and January three-class public Alpha recorded in PR #130.",
+    "summary": "CGA-06 E4 v369 / 4deb09c8 APPROVED after the director's functional economy playtest (PR #134 comment); CGA-06 implementation complete with final balancing, production item assets, multiplayer security and persistence validation outstanding. CGA-07 progression design phase: EVN-PRG-001 r2 (private Alpha cap 5; PR #135 review addressed) submitted for director review (design only, Swordsman the only implementation class). Swordsman r8 conditionally approved; CGA-05 deferred. Main holds Studio; no merges, publication or live persistence. D10 private Swordsman-only Dec 23–24 and January three-class public Alpha recorded in PR #130.",
     "target": "2026-12-24"
   }
 }
