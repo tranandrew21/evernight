@@ -853,7 +853,13 @@ Replace only the placeholder trunk and crown. No effects, mechanics or other str
 - LOD distances and Studio delivery;
 - MQ08 clearing dressing.
 
-**Status:** submitted for director visual approval. Studio and 4C remain paused.
+**r1.1 (director, 2026-12-05: connect the branches to the trunk geometrically):**
+- Every limb now starts on the trunk's centre line, with its base buried inside the trunk, and swells into a branch collar where it leaves the bark. The trunk top tapers into the limb cluster. The two uppermost limbs were lowered slightly.
+- At LOD0 and LOD1, every limb's base ring lies inside the trunk mesh.
+- Triangles are about 7.8k / 3.2k / 0.5k.
+- MQ08 clearances and the full regression pass, and the master is checkpointed locally.
+
+**Status:** r1.1 submitted for director visual approval. Studio and 4C remain paused.
 
 ## 3. World structure
 

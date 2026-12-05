@@ -551,3 +551,5 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 **Result:** about 7.5k / 3.0k / 0.5k triangles (LOD0 / LOD1 / LOD2), five unique LOD0 meshes and no new materials. The full regression passes.
 
 **Package (local):** design sheet, data, and elevation, aerial, player-height and close-up renders. Submitted for visual approval.
+
+**r1.1:** the limbs are connected to the trunk geometrically. Each base is buried at the trunk axis and flares into a branch collar, and the trunk top tapers into the limbs. Every LOD0/LOD1 limb base ring lies inside the trunk. Regression passes; limb-joint close-ups added.
