@@ -1,6 +1,6 @@
 # CGA-06 E3: crafting and salvage (checkpoint record)
 
-**Status:** **E3 checkpoint submitted for director review.** Implementer-reported; not independently verified. Not merged, published or uploaded. No live persistence.
+**Status:** **E3 checkpoint APPROVED by the director (2026-12-04); E4 authorized.** E3-D1 (alchemy bench placement) remains open. Implementer-reported; not independently verified. Not merged, published or uploaded. No live persistence.
 **Date:** 2026-12-04. **Author:** Main Development.
 **Authority:** EVN-ECO-001 r1, approved as proposed (D1–D11, director 2026-12-04). See `design/CGA06_LOOT_ECONOMY_CRAFTING_PROPOSAL.md` §7, §8 and §10 stage E3, and decision D9.
 **Previous checkpoint:** the director approved the E2 checkpoint on 2026-12-04 (`design/CGA06_E2_CHECKPOINT.md`).
