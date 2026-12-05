@@ -14,7 +14,14 @@ const fail = (m) => errors.push(m);
 const ATTRS = ['STR', 'DEX', 'VIT', 'INT', 'AGI', 'WIS'];
 
 if (p.revision !== 'r2') fail('expected revision r2');
-if (!/^PROPOSED/.test(p.status)) fail('status must stay PROPOSED until the director approves');
+if (!/^(PROPOSED|APPROVED)/.test(p.status)) fail('status must be PROPOSED or APPROVED');
+// v0.3.0: the approved values live in the dataset and must equal the proposal.
+const ds = JSON.parse(fs.readFileSync(path.join(root, 'docs/game-balance-studio/evernight-balance.json'), 'utf8'));
+const base = ds.directorAuthorizedDevelopmentBaselines && ds.directorAuthorizedDevelopmentBaselines.progression;
+if (/^APPROVED/.test(p.status)) {
+  if (!base) fail('approved proposal but no dataset progression baseline');
+  else for (const k of ['caps', 'progression', 'xpRewards', 'attributes', 'skills', 'levels']) if (JSON.stringify(base[k]) !== JSON.stringify(p[k])) fail('dataset progression.' + k + ' differs from the proposal');
+}
 
 // Implemented development curves the Swordsman reference build must match.
 const damageFor = (L) => 12 + 1.5 * (L - 1);

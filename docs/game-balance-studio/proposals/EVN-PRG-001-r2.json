@@ -2,7 +2,7 @@
   "id": "EVN-PRG-001",
   "revision": "r2",
   "supersedes": "r1 (proposals/EVN-PRG-001-r1.json, kept for history)",
-  "status": "PROPOSED - for director review; not approved for implementation",
+  "status": "APPROVED - director approved EVN-PRG-001 r2, P1-P14 as recommended, including the PR #135 implementation safeguards (EVN-CYCLE-02 authorization, 2026-12-04). Values copied to evernight-balance.json directorAuthorizedDevelopmentBaselines.progression (v0.3.0). Initial tuning values, not final balance.",
   "date": "2026-12-04",
   "design": "design/CGA07_PROGRESSION_DESIGN_PROPOSAL.md",
   "reviewAddressed": "PR #135 design review (2026-12-04) items 1-6",
