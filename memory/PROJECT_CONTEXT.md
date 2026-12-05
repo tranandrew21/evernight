@@ -604,6 +604,7 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
   - **Director:** "the side walkways should be circular to match the circular center axis".
   - **Change:** the eight district-to-district bridges are bent onto circular arcs concentric with the Central Axis (r 252–272); cross-section, slope and landings are kept; the straight originals are hidden (reversible).
   - **Checks:** same as the originals.
+  - **r1b:** the Arrival–Forge arc corrected; all eight arcs are exactly concentric with the Central Axis.
   - **Open:** whether the district cross streets should also become circular.
 - **District entrance gate rollout r1 (section 16): ACCEPTED by the director 2026-12-04 ("Accept both").** Open questions remain: gate size on the diagonal flights; whether the hidden placeholders stay hidden.
   - **Director:** "i need those entrance gates from the other two districts on all districts".

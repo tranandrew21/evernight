@@ -341,6 +341,7 @@ Implementer-reported summary:
 - **Circular side walkways r1 submitted 2026-12-04 (section 17; not accepted):** on the director's instruction ("the side walkways should be circular to match the circular center axis") the eight district-to-district bridges are bent from straight chords onto circular arcs concentric with the Central Axis (r 252–272).
   - Cross-section, slope and end landings are kept; the straight originals are hidden, so the change can be undone.
   - The checks match the originals: the same end embeds and the same walk results.
+  - r1b (same day): the Arrival–Forge arc corrected; all eight arcs are now exactly concentric with the Central Axis.
   - Decision requested: whether the district cross streets should also become circular.
 - **Next:**
   - Director review of the circular side walkways r1, B01 Revision 3 and the Portal District finalization. NEX-C05 r1c and the gate rollout r1 are accepted. Still open: the later Class district layout, the gate size on the diagonal flights, and whether the placeholders hidden for the gates stay hidden.

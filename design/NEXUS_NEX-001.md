@@ -1800,8 +1800,15 @@ No Stage C, export or Studio work is authorised.
   - The two Portal bridges end at the Portal wing doors, outside the test window. The straight originals give the identical result.
 - **Kept locally:** the renders (each bridge, each junction, aerials and plan, before and after), the scripts, the validation data and the checkpoint.
 
+### 17.2b r1b concentricity correction (2026-12-04)
+- **Director question:** "is it curved correctly to match the curve angle of the center?"
+- **Measured in r1:** seven bridges were exactly concentric with the Nexus centre. Arrival–Forge was off by up to about 1.8 studs: an extra Arrival-end piece skewed its arc span.
+- **r1b fix:** each bridge's arc is now derived from its long deck and parapet edges only.
+- **Result:** all eight bridges share identical face radii about the centre (inner parapet r 251.8–253.4, deck r 254–270, outer parapet r 270.6–272.2), so every arc follows the Central Axis rings.
+- **Checks:** 0 non-manifold edges; clipping and walk results unchanged; about 15k triangles.
+
 ### 17.3 Decisions requested
-1. Accept the circular side walkways r1, or list corrections.
+1. Accept the circular side walkways r1b, or list corrections.
 2. The district cross streets (inside each district) are still straight, so the ring alternates between arcs and straight segments. Should they also be made circular, as one continuous ring?
 
 No Stage C, export or Studio work is authorised.
