@@ -242,7 +242,7 @@ Hits 1–2 and all v2.0 assets are unchanged. Hit 3 costs 10 Beams, 1 Trail and 
 - **Perception:** no agent listened. The roughness measure is a proxy for clicks, not a quality judgement.
 - Not integrated or uploaded.
 
-**SFX v3.0: impact sounds, `Combat.Hit` (2026-12-04, awaiting director listening).** Director: "actually continue with impact sounds".
+**SFX v3.0: impact sounds, `Combat.Hit` (2026-12-04; approved by the director: "Approve the hits").** Director: "actually continue with impact sounds".
 - **Sources:** four more CC0 packs, downloaded with the director's approval ("Yes, all four"): Still North Media weapon-on-weapon impacts (two archives), Independent.nu hits and punches, and qubodup wet-towel slaps (CC0 per the author's page, which overrides an older notice inside the archive). The source register stays local.
 - **Trigger:** confirmed-only. Each file starts on the server-confirmed hit, and its contact lands 6 ms later. The current runtime framework has one `Combat.Hit` event, so splitting light and heavy is a Gate C wiring decision.
 - **Build:** two weights, three variants each:
@@ -255,7 +255,7 @@ Hits 1–2 and all v2.0 assets are unchanged. Hit 3 costs 10 Beams, 1 Trail and 
   - the heavy hit's energy below 120 Hz was cut from 34–39 % to 24–33 % for small speakers.
 - **Measurements:** roughness 0.20–0.31 (reference A 0.28–0.30); no clipped samples. In the muxed videos each hit's contact lands on the illustrative confirmed-hit moment of the VFX v2.1 renders (0.187 / 0.478 / 0.987 s in the combo).
 - **Review package:** the audition (hits alone, each with its swing, the full combo, and the combo without and then with hits); videos of the combo (gameplay and three-quarter views) and of hit 3.
-- **Decisions requested:** approve the hits or give notes; the hit's level against the swing; two bindings (light and heavy) or one.
+- **Director decision (2026-12-04): "Approve the hits".** The light and heavy hits are the Swordsman `Combat.Hit` sounds. Still open: the hit level against the swing, and two bindings (light and heavy) or one, at Gate C.
 - **Perception:** no agent listened.
 - Not integrated or uploaded.
 
