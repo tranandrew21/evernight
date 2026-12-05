@@ -1930,7 +1930,7 @@ Director: "Develop the shared Nexus PBR material library using the approved D06 
 - **Open:** the foundation underside reads as block masonry; a rock material is not in the D06 library.
 - This is still the texture test file, not the working file.
 
-### 18.4d r2b: shape-following UVs (2026-12-04)
+### 18.4d r2b: shape-following UVs (2026-12-04): ACCEPTED by the director 2026-12-04
 - Director: "the side textures are not straight. Also all textures should wrap according to the object ... the circle the textures should go in one direction but they should go in a circle".
 - **Change:** the texture coordinates of all 535 textured objects now follow each object's shape. Materials and geometry are untouched; the geometry hash is unchanged.
   - **Detected as curved:** 49 objects curve about the Nexus centre (rings, promenade, rim and district parapets, plaza floor and arcades, the Axis well, the foundation ring), plus the 8 bridges. 128 objects have round parts (towers, drums, finials, the Axis rings), mapped about their own axis. Straight architecture keeps the planar mapping.
@@ -1946,6 +1946,7 @@ Director: "Develop the shared Nexus PBR material library using the approved D06 
   - Every face is checked against the triangulation, so none is mirrored or folded. The flat sides of towers and spires keep exact density.
   - Validation: 99.5 % of the area within 5 % of 64 px/stud, 100 % within 12 %; 0.4 % past a stretch of 1.2. The only flips are zero-area slivers. The geometry hash is unchanged.
 - **Evidence:** before/after bridge renders plus ring, plaza and Axis-ring renders, kept locally.
+- **Status:** ACCEPTED by the director 2026-12-04 ("Accept r2b"), with revision 2 and the sheared side courses on the steep bridge ramps. It is the UV baseline for the textured Nexus; an accepted checkpoint is saved locally.
 
 ### 18.5 Known limitations
 - Curved surfaces: rings, arcs, bridges and round parts now follow their shape (18.4d). Vault webs, arch intrados and spires still use the per-face projection; Stage C needs trim sheets or strip unwraps for them.
@@ -1960,6 +1961,6 @@ Director: "Develop the shared Nexus PBR material library using the approved D06 
 4. Accept the facade gable roofing (18.3) for the working file.
 5. ~~Accept the vortex portal and its spin speeds (18.4b).~~ Accepted 2026-12-04.
 6. Accept the r2 texturing of the gates and permanent structures (18.4c). Add a rock material for the foundation underside?
-7. Accept the r2b shape-following UVs (18.4d), including the sheared courses on the steep bridge ramps.
+7. ~~Accept the r2b shape-following UVs (18.4d), including the sheared courses on the steep bridge ramps.~~ ACCEPTED 2026-12-04.
 
 No Stage C production, export or Studio work is authorised.
