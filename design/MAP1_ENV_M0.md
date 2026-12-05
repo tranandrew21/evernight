@@ -467,3 +467,5 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 **Open:** D1–D7 (world spec §2ai).
 
 **Package (local):** design sheet, texture library and contact sheet, measurements, and 27 review renders with a before set and an infirmary before/after check. Submitted for visual approval.
+
+**r1.1 (2026-12-04):** infirmary z-fighting corrected. The 24 C1 plaster-infill faces flush with timber faces (end walls and upper window reveals) are recessed 0.08 studs. The re-audit is clear for that pair and the regression passes. Checkpointed locally (world spec §2ai.1).

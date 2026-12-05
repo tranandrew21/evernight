@@ -652,6 +652,15 @@ Studio and 4C remain paused.
 - **Open (D1–D7):** palette and tile sizes, foliage cards, sign paint, display racks, the coplanar instructor pad (pre-existing), Whisperwood placeholders (out of scope), Studio delivery and baking.
 - **Status:** submitted for director visual approval; checkpointed locally. Studio and 4C remain paused.
 
+### 2ai.1 r1.1: infirmary z-fighting correction (2026-12-04)
+
+- **Report:** the director saw z-fighting on the C1 infirmary, which also looked untextured in the viewport.
+- **Cause:** 24 plaster-infill faces sat flush, facing the same way, with timber-frame faces: four at the end-wall panels and twenty at the upper window reveals. This came from the accepted C1 geometry.
+- **Fix:** those faces now sit 0.08 studs behind the timber. Nothing else changed.
+- **Check:** the re-audit no longer reports the plaster/timber overlap, and the full regression passes. Checkpointed locally as r1.1.
+- **Textures:** the infirmary uses exactly the same approved materials as the other buildings. In Blender's Solid view, every building's procedural materials appear as flat colours; the textures show in Material Preview or a rendered view. No renders were made, per the director.
+- **Status:** r1.1 submitted for visual approval.
+
 ## 3. World structure
 
 | Region | Name | Role |
