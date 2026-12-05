@@ -1656,7 +1656,7 @@ No Stage C, export or Studio work is authorised.
 No Stage C, export or Studio work is authorised.
 
 
-## 15. NEX-C05 The Ascendant Sanctum (Awakening Hall) r1b (submitted for director review, 2026-12-04; not accepted)
+## 15. NEX-C05 The Ascendant Sanctum (Awakening Hall) r1b, r1c (r1c submitted for director review, 2026-12-04; not accepted)
 
 **Director instruction (2026-12-04):** replace the former Class Sanctuary with the Awakening Hall from the revised concept, `docs/concept-art/NEX-C05_Ascendant_Sanctum.webp`.
 - **Required:**
@@ -1728,6 +1728,51 @@ No Stage C, export or Studio work is authorised.
 ### 15.5 Decisions requested
 1. Accept r1b, or list corrections. Scale, placement and proportion are the main points to confirm.
 2. Should the cleared Class district get a later layout pass, or stay an open plaza around the hall?
-3. Keep the district entry arch, or hide it too?
+3. ~~Keep the district entry arch, or hide it too?~~ Answered by section 16: the NEX-G01 gate replaces it.
+
+### 15.6 r1c (submitted 2026-12-04)
+- **Director:** "push it back towards the back a little bit".
+- **Change:** the hall centre moves from u 260 to u 272; the footprint is now u 224–320.
+- **Unchanged:** scale, floor, the hidden set and all of 15.2.
+- **Checks pass again:**
+  - no unexpected clipping; 0 visible z-fighting;
+  - flush step-free entry (0.2 rise);
+  - the front forecourt (from the new district gate), both sides, the rear court and the rear stair head are step-free; the rear walkway is about 17 studs wide.
+- **Decisions requested:** accept r1c, or list corrections; the later Class district layout (15.5, item 2).
 
 No Stage C, export, Studio or gameplay work is authorised.
+
+## 16. District entrance gate rollout r1 (submitted for director review, 2026-12-04; not accepted)
+
+**Director instruction (2026-12-04):** "a map wide change is i need those entrance gates from the other two districts on all districts".
+
+### 16.1 Change
+- **Placement.** The accepted NEX-G01 gate (r3b, banners on both faces r3c) stands at the Portal and Arrival entrances, on the district axis at r 189.5 over the front stair head. The same gate is now placed at the other six district entrances.
+
+  | District | Axis | Platform level |
+  |---|---|---|
+  | MER | 0° | 8 |
+  | CLS | 45° | 24 |
+  | GLD | 135° | 24 |
+  | PTY | 180° | 16 |
+  | TRN | 225° | 8 |
+  | FRG | 315° | 16 |
+
+- **Method.** Every copy is a linked duplicate of the Portal gate (shared meshes), rotated onto the district axis and set at 0.4 below the platform level. Every district entrance now carries one gate design; a change to NEX-G01 updates them all.
+  - Same size everywhere: clear width 60.
+  - About 19k triangles placed.
+- **Hidden** (superseded and reversible):
+  - the six Stage A district entry arches;
+  - the Stage A placeholder buildings the gate towers or banners would cut through: two each in MER, PTY, GLD, TRN and FRG, with their turrets.
+
+### 16.2 Validation
+- **Clipping:** no intersection except the platform embed, which is identical to the accepted Portal gate.
+- **Coplanar:** 0 same-facing coplanar overlaps.
+- **R15 walk-through:** from each new gate's front stair head through the gate into the district, every one of the six passes, with a measured clear width of 59 (nominal 60), the same as Portal. Arrival is not comparable, because its stairs descend through the gate (section 13).
+- **Kept locally:** the renders (a view of each gate and two Nexus aerials, before and after), the scripts, the validation data and the checkpoint.
+
+### 16.3 Decisions requested
+1. Accept the gate rollout, or list corrections. For example: one size everywhere, or scaled to the narrower diagonal flights?
+2. Should the placeholder buildings hidden for the gates stay hidden until each district's own finalization?
+
+No Stage C, export or Studio work is authorised.

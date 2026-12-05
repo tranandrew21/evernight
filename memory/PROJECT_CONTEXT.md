@@ -598,7 +598,13 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
   - **Building:** octagonal Gothic hall with towers, portal and double doors, halo, one apex crystal, a 16-rib vault, and the gold Awakening monument on a 3-tier platform.
   - **Locked interaction:** placeholder only, with no unlock values and no class selection.
   - **Checks:** clean; flush step-free entry. About 17.8k triangles.
-  - **Decisions requested:** accept or correct; the later Class district layout; keep or hide the entry arch.
+  - **Decisions requested:** accept or correct; the later Class district layout. The entry-arch question is answered by section 16.
+  - **r1c (15.6):** director: "push it back towards the back a little bit". Centre u 260 → 272; checks pass again.
+- **District entrance gate rollout r1 (section 16): submitted 2026-12-04, not accepted.**
+  - **Director:** "i need those entrance gates from the other two districts on all districts".
+  - **Change:** the accepted NEX-G01 gate (Portal, Arrival) is placed, as linked duplicates, at the MER, CLS, GLD, PTY, TRN and FRG entrances (r 189.5, at platform level). The Stage A entry arches and the clashing placeholder buildings are hidden; this can be undone.
+  - **Checks:** clean; the walk-through passes, clear width 59.
+  - **Decisions requested:** accept; gate size on the diagonal flights; whether the hidden placeholders stay hidden.
   - **r1 returned, r2 submitted (section 12.8):** director: "it does not match the concept". r2 follows the NEX-C04 views: steep gabled frontispiece (three receding orders, 24-clear door, diamond crystal), slender banner towers, crossing spire to h 82 with crystal finial to h 96.5 and a halo ring r 35, oval arrival court with deep curved colonnades and straight wings with end towers, NEX-G01 as the court gate; terraces L2/R2 hidden (decision requested); 21,248 triangles. Not accepted.
   - **Status:** submitted on PR #108; not accepted. See `design/NEXUS_NEX-001.md` section 9.11.
 

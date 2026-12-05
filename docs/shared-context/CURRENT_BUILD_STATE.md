@@ -333,8 +333,13 @@ Implementer-reported summary:
   - **Locked interaction:** the Awakening interaction is a locked marker only; no unlock values are invented and there is no class selection.
   - **Checks:** clean; 0 visible z-fighting. The floor is flush (0.2 rise), and the hall, the rear stair head and every side are step-free; the platform tiers are reached by steps.
   - **Budget:** about 17.8k triangles.
+- **NEX-C05 r1c submitted 2026-12-04 (section 15.6):** on the director's instruction ("push it back towards the back a little bit") the hall moves 12 studs toward the rear (centre u 272). Checks pass again; the rear stair head stays step-free.
+- **District entrance gate rollout r1 submitted 2026-12-04 (section 16; not accepted):** on the director's instruction ("i need those entrance gates from the other two districts on all districts") the accepted NEX-G01 gate from the Portal and Arrival entrances is placed at the six other district entrances (MER, CLS, GLD, PTY, TRN, FRG).
+  - Each is a linked duplicate set to the district's axis and platform level.
+  - The Stage A entry arches and the placeholder buildings that clashed with the gates (two each in five districts) are hidden; this can be undone.
+  - No unexpected clipping and 0 coplanar overlaps; the walk through every new gate passes, with a measured clear width of 59.
 - **Next:**
-  - Director review of NEX-C05 r1b, B01 Revision 3 and the Portal District finalization.
+  - Director review of NEX-C05 r1c, the gate rollout r1, B01 Revision 3 and the Portal District finalization.
   - Already accepted: Arrival District finalization r2c; Nexus-wide staircase finalization r1; NEX-C04 r3b, G01 r3c and the Arrival ramp-head fix.
   - No Stage C, export, Studio or gameplay work is authorised.
 
