@@ -82,9 +82,9 @@
       "id": "WPN-001 + ARM-001",
       "title": "Swordsman collection",
       "status": "accepted",
-      "detail": "Stage D export accepted; ARM-001 Rev 1.5 rounded-head helmet and three-slot icons approved; reported imported, registered and integrated in CGA-04 r1 (17 free uploads), conditionally accepted development baseline.",
+      "detail": "Stage D export accepted; ARM-001 Rev 1.5 rounded-head helmet and three-slot icons approved; reported imported, registered and integrated in CGA-04 r1 (17 free uploads), conditionally accepted development baseline. ARM-001 Valorbound Rev 2.1 (5,216 tris, continuous belt, Shirt/Pants under-armour maps) Stage C/D package and handoff director-approved Dec 4, superseding Rev 2.0; replacement not uploaded, registered or integrated. Full pose sweep and reimport reported passed; large-motion contacts deferred.",
       "evidence": "PR #71/#72/#109/#114/#117",
-      "next": "Director runtime fit/playtest; production stat values, remaining defects and independent QA pending."
+      "next": "Coordinate authorized Rev 2.1 replacement, body texture placement, runtime fit, catalogue/icon mapping and independent QA; older Rev 1.5 remains recorded runtime baseline."
     },
     {
       "team": "Weapons & Armor",
@@ -274,9 +274,9 @@
       "id": "CGA-07",
       "title": "Attributes, leveling and skill trees",
       "status": "review",
-      "detail": "EVN-PRG-001 r2 submitted for director review 2026-12-04 (PR #135 head 91de225); design only, no implementation or Studio changes. Director direction: private Alpha cap 5, development testing 15, data cap 30; five-hour L15 curve provisional for future content. r2 proposes DEX 0.1 pp, VIT 3 HP with reference parity, versioned XP migration, atomic XP rewards, canonical provisional Chapter 1 XP, no private Alpha skill points. P1–P14 awaiting final approval; dataset v0.2.0 draft. Swordsman only authorized.",
-      "evidence": "PR #135; design/CGA07_PROGRESSION_DESIGN_PROPOSAL.md (r2); docs/game-balance-studio/proposals/EVN-PRG-001-r2.json; PR #135 comment 7430452435",
-      "next": "Director review of r2 and P1–P14; implementation requires explicit authorization. Reassess dates against CGA-08/09 content and CGA-10/11 release gates.",
+      "detail": "EVN-PRG-001 r2 submitted for director review 2026-12-04 (PR #135 head 91de225); design only, no implementation or Studio changes. Director direction: private Alpha cap 5, development testing 15, data cap 30; five-hour L15 curve provisional for future content. r2 proposes DEX 0.1 pp, VIT 3 HP with reference parity, versioned XP migration, atomic XP rewards, canonical provisional Chapter 1 XP, no private Alpha skill points. P1–P14 awaiting final approval; dataset v0.2.0 draft. Swordsman only authorized. Follow-up COMMENT review 6200029517 recommends director sign-off with reward recovery, server-gated development controls and normalized XP migration safeguards; not approval. Proposed EVN-CYCLE-02 would combine CGA-07–09 with internal checkpoints and consolidated playtest; authorization not confirmed.",
+      "evidence": "PR #135; design/CGA07_PROGRESSION_DESIGN_PROPOSAL.md (r2); docs/game-balance-studio/proposals/EVN-PRG-001-r2.json; PR #135 comment 7430452435; PR #135 review 6200029517",
+      "next": "Confirm director authorization for r2 and proposed consolidated cycle; preserve existing release gates and dates pending dependency review.",
       "targetDue": "2026-12-18"
     },
     {
@@ -286,7 +286,7 @@
       "status": "planned",
       "detail": "Future roadmap batch.",
       "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate director authorization required.",
+      "next": "Proposed EVN-CYCLE-02 scope; no implementation authorization confirmed. Separate director authorization required.",
       "targetDue": "2026-12-18"
     },
     {
@@ -296,7 +296,7 @@
       "status": "planned",
       "detail": "Future roadmap batch.",
       "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate director authorization required.",
+      "next": "Proposed EVN-CYCLE-02 scope; no implementation authorization confirmed. Separate director authorization required.",
       "targetDue": "2026-12-18"
     },
     {
@@ -424,9 +424,9 @@
       "id": "ENV-MAP1-PROD",
       "title": "Map 1 environment production",
       "status": "active",
-      "detail": "Blender-first environment production active; PR #124 records plan r2 and M0 accepted; C1 infirmary r2.2 accepted and integrated into Blender master; Bellwyn Inn, Hunter Association, Garrick Blacksmith, Merchant Stall, Watchtower, COT-001 r1.1, Old Ward Gate r1 and Unfading Flame r2 accepted. Finn house uses COT-001 on C3. All Blender checks implementer-reported; no Studio integration or export verified. Watchtower position provisional. Custom Map 1 geometry; approved material reuse permitted.",
-      "evidence": "PR #124; design/MAP1_WORLD_SPEC.md §2h–2af; design/MAP1_ENV_M0.md §9–17; Map 1 team chat",
-      "next": "Director next asset direction; healer NPC/station, HD02 prop, class trial state and marker assignments, material/dressing decisions outstanding. GBX-04 4C paused pending fresh authorization."
+      "detail": "Blender-first environment production active; PR #124 records plan r2 and M0 accepted; C1 infirmary r2.2 accepted and integrated into Blender master; Bellwyn Inn, Hunter Association, Garrick Blacksmith, Merchant Stall, Watchtower, COT-001 r1.1, Old Ward Gate r1 and Unfading Flame r2 accepted. Finn house uses COT-001 on C3. All Blender checks implementer-reported; no Studio integration or export verified. Watchtower position provisional. Custom Map 1 geometry; approved material reuse permitted. Lumen's Rest dressing and texturing r1.1 director-accepted Dec 4; 19 texture sets, infirmary z-fighting corrected. Whisperwood WF-01 r1 library submitted for review (37 assets, LOD1/2, three atlases, isolated ~1,265-instance test scene); master greybox unchanged. PR #124 open/unmerged.",
+      "evidence": "PR #124; design/MAP1_WORLD_SPEC.md §2h–2af; design/MAP1_ENV_M0.md §9–17; Map 1 team chat; PR #124 head 3d9b64b; world spec §2ag–2ak; ENV_M0 §18–20",
+      "next": "Review WF-01 r1 before large-scale placement; D1–D7 open; Studio delivery/baking and 4C paused. Director next asset direction; healer NPC/station, HD02 prop, class trial state and marker assignments, material/dressing decisions outstanding. GBX-04 4C paused pending fresh authorization."
     }
   ],
   "releaseSchedule": {
@@ -503,7 +503,7 @@
     "title": "Christmas Gameplay Alpha",
     "assignmentId": "CGA-07",
     "nextId": "CGA-08",
-    "summary": "CGA-06 E1–E4 implementation complete and director-approved; E4 v369 / 4deb09c8 (849/849 implementer-reported, director functional playtest accepted; independent QA outstanding). CGA-07 EVN-PRG-001 r2 in design review PR #135, implementation not authorized. Private Alpha cap 5, dev 15, data 30; future L15 pacing provisional. Swordsman r8 conditional; CGA-05 deferred. D10 private Swordsman-only Dec 23–24 and January three-class public Alpha recorded in PR #130 director decision comment; original chat approval not independently recovered. Main holds Studio; no merges, publication or live persistence authorized.",
+    "summary": "CGA-06 E1–E4 implementation complete and director-approved; E4 v369 / 4deb09c8 (849/849 implementer-reported, director functional playtest accepted; independent QA outstanding). CGA-07 EVN-PRG-001 r2 in design review PR #135, implementation not authorized. Private Alpha cap 5, dev 15, data 30; future L15 pacing provisional. Swordsman r8 conditional; CGA-05 deferred. D10 private Swordsman-only Dec 23–24 and January three-class public Alpha recorded in PR #130 director decision comment; original chat approval not independently recovered. Main holds Studio; no merges, publication or live persistence authorized. r2 follow-up review recommends sign-off with safeguards; consolidated CGA-07–09 cycle proposed, not confirmed authorized.",
     "target": "2026-12-24"
   }
 }
