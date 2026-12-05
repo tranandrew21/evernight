@@ -1,5 +1,14 @@
 # UI-D Rev 2.0: Arcane Manifestation (System Menu redesign)
 
+> **ON HOLD (director decision, 2026-12-03):** **EVN-UID2-b01 r3 / v296 / `9d5eba38`** is accepted as the **working System Menu development baseline**. Further UI development is paused to prioritize core gameplay; Studio is released to Main Development. This is not Checkpoint 1 and not Production Ready. The deferred backlog for resuming is §12.
+>
+> **Implementation status (2026-12-03):** Studio was transferred to UI Development (PR #102). The initial visual review (Phases A + B: shared framework + Character page) is **submitted for director review** as **EVN-UID2-b01 r1 / v273 / `3cc51772`**. It uses native stand-ins for all UIA assets (none received), the provisional D9 slot positions, a centred crest (0.00 px) and the scoped overrides D1–D5. **Update r3 (2026-12-03):** r2 is superseded by the arcane visual refinement and the proportion & arcane effect refinement, **submitted for director review** as **EVN-UID2-b01 r3 / v296 / `9d5eba38`**.
+  - The shell is 66 × 80 % and the outer frame is the nine-sliced section-frame artwork with an orbiting border highlight.
+  - The summoning system is procedural: the rear rune ring and a perspective floor circle come from one rune specification, with shared spin and illumination. The director's floor-circle and aura artwork are removed from the interface but kept registered.
+  - The preview is about 10 % smaller and the close button 25 % larger.
+
+**Update (2026-12-03):** r1 is superseded by the consolidated visual correction and the navigation & summoning circle refinement, **submitted for director review** as **EVN-UID2-b01 r2 / v285 / `a5018bb0`**. Director-supplied artwork replaces the stand-ins for the section frames, background, aura, navigation bar and summoning circle. The rear rune ring stays native (no artwork supplied). The table below records the plan as written before implementation.
+
 | Item | Value |
 |---|---|
 | Workstream | UI Development: **UI-D Rev 2.0, Arcane Manifestation** (issue #100) |
@@ -392,3 +401,28 @@ No competing registry is created.
 4. Obtain the individual UIA PNG files (§8); confirm UIA-013 and the silhouette source; register the concept in `docs/concept-art/` once the director confirms it may be public; get upload authorization for the textures.
 5. Director confirmation of the equipment-position mapping (D9).
 6. Baseline screenshots of the current menu for the before / after comparison.
+
+## 12. Hold status and deferred backlog (2026-12-03)
+
+**Working baseline:** EVN-UID2-b01 r3 / v296 / `9d5eba38` (147 scripts). Recovery: r2 v285 / `a5018bb0`; r1 v273 / `3cc51772`; CGA-03B r3 v267 / `43aead40`.
+
+**Implemented and preserved (r3):**
+- 66 × 80 % shell; nine-sliced section-frame outer frame with an orbiting border highlight that clears the crest, close button and navigation;
+- navigation bar with six sigils, thin divider, transparent section frames;
+- procedural summoning system: rear rune ring and perspective floor circle from one rune specification, synchronised spin and illumination, sparks, motes and feet glow; reduced motion supported;
+- Character page: 29 / 40 / 31 columns, pinned Detailed Stats, character preview with constant camera through equipment changes, rotation;
+- close button 62 units anchored to the frame interior; responsive sub-tab widths;
+- the earlier QOL-UI-001 to 003, BUG-UI-001 and BUG-UI-002 fixes.
+
+Deferred UI-D Rev 2.0 work (preserved for resumption; each item needs a new director instruction):
+- **Remaining page redesigns:** Inventory (seven sub-pages; QOL-UI-004 sidebar and button sizing, QOL-UI-005 grid icon and slot sizes), Map (including the mouse-wheel camera-zoom bug), Quests, Social, Settings. These currently show the UI-D v1 content inside the Rev 2.0 framework.
+- **Aesthetic refinements:** any further frame, orbit, summoning-system, typography or animation polish; the D9 equipment-slot positions (still provisional); possible reuse of the registered but unused floor-circle and aura artwork.
+- **Mobile and device development:** touch layout, controller navigation, real-device performance and memory, phone and tablet aspect ratios.
+- **Outstanding defects and validation:**
+  - Inventory text renders at 8.25 px at 1280 × 720 (pre-existing; fixed only with the Inventory redesign);
+  - the Character list scrolls at 1280 × 720 (Gold below the fold; scrolling by design, to revisit with the page pass);
+  - physical controller, mobile and real-device validation not done;
+  - independent verification of r3 not established;
+  - remaining #36 items not folded into the first milestone (UI-B title-screen subtitle);
+  - known test residuals outside UI: ItemSystemLiveTests P3 (order-dependent; passes alone) and CombatCP2Tests C2-07b (#86).
+- **Resume point:** open Studio only after the lock records a transfer to UI Development; verify fingerprint `9d5eba38` (or a later recorded baseline) first; local evidence and the asset manifest (UID-R2-ASSETS-r3) are in the local project folder `Development/Phase Reports/UI-D Rev 2.0 Arcane Manifestation/` and `Assets/UI/SystemMenu_R2/`.
