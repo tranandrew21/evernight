@@ -552,4 +552,4 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 
 **Package (local):** design sheet, data, and elevation, aerial, player-height and close-up renders. Submitted for visual approval.
 
-**r1.1:** the limbs are connected to the trunk geometrically. Each base is buried at the trunk axis and flares into a branch collar, and the trunk top tapers into the limbs. Every LOD0/LOD1 limb base ring lies inside the trunk. Regression passes; limb-joint close-ups added.
+**r1.1:** the limbs are connected to the trunk geometrically. Each base is buried at the trunk axis and flares into a branch collar, and the trunk top tapers into the limbs. Every LOD0/LOD1 limb base ring lies inside the trunk. Regression passes; limb-joint close-ups added. **Accepted** by the director 2026-12-05 as submitted (world spec §2ar); accepted checkpoint saved locally.

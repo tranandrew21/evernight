@@ -859,7 +859,19 @@ Replace only the placeholder trunk and crown. No effects, mechanics or other str
 - Triangles are about 7.8k / 3.2k / 0.5k.
 - MQ08 clearances and the full regression pass, and the master is checkpointed locally.
 
-**Status:** r1.1 submitted for director visual approval. Studio and 4C remain paused.
+**Status:** accepted 2026-12-05 (§2ar).
+
+## 2ar. Whisperwood WF-03 Great Oak r1.1 accepted (2026-12-05)
+
+**Director:** r1.1 approved as submitted. The Great Oak, with its limbs connected to the trunk, is the accepted W-C landmark in the Blender master. The accepted master is checkpointed locally and is identical to the submission.
+
+**Still open:**
+- overall scale and the amount of moss (kept as submitted unless the director revisits them);
+- LOD switch distances and Studio delivery, which need Studio;
+- MQ08 clearing dressing;
+- the r1 notes: open root tips at the ground and faint trunk banding near the base.
+
+**Next:** awaits director direction. Studio and 4C remain paused.
 
 ## 3. World structure
 
