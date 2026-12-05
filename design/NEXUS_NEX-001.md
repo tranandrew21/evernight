@@ -1807,8 +1807,20 @@ No Stage C, export or Studio work is authorised.
 - **Result:** all eight bridges share identical face radii about the centre (inner parapet r 251.8–253.4, deck r 254–270, outer parapet r 270.6–272.2), so every arc follows the Central Axis rings.
 - **Checks:** 0 non-manifold edges; clipping and walk results unchanged; about 15k triangles.
 
+### 17.2c r1c junction fit (2026-12-04)
+- **Director:** "make sure the bridges connect properly and intersect properly with walls".
+- **Measured** at all 16 bridge ends against the district platforms and parapets (platform side walls radial at axis ±16.5°).
+- **Fixed:**
+  1. Cross-street paving corners overhung the platform edge by about 0.2° and poked through the sloping decks (up to 0.29). They are pulled back to the platform wall.
+  2. The bridge ends ran about 0.4 stud past the district parapet copings. They now stop inside the district parapet line, with no coplanar end faces.
+  3. The bridge copings sat 0.04 above the district copings. They are lowered so the district coping caps them by 0.05 (no z-fighting).
+  4. The Arrival parapet end pier stood on the Arrival–Forge deck. It is tucked inside the bridge parapet.
+- **Kept as designed:** the 0.1 threshold step and the district end piers (newels) at the inner corners.
+- **Reversible:** the district-side vertex edits store their original coordinates.
+- **Checks:** 0 non-manifold edges; nothing above any deck except the newels; coplanar faces at baseline; walk results unchanged.
+
 ### 17.3 Decisions requested
-1. Accept the circular side walkways r1b, or list corrections.
+1. Accept the circular side walkways r1c, or list corrections.
 2. The district cross streets (inside each district) are still straight, so the ring alternates between arcs and straight segments. Should they also be made circular, as one continuous ring?
 
 No Stage C, export or Studio work is authorised.

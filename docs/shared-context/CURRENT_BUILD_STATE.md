@@ -342,6 +342,7 @@ Implementer-reported summary:
   - Cross-section, slope and end landings are kept; the straight originals are hidden, so the change can be undone.
   - The checks match the originals: the same end embeds and the same walk results.
   - r1b (same day): the Arrival–Forge arc corrected; all eight arcs are now exactly concentric with the Central Axis.
+  - r1c (same day): bridge-to-district junctions fitted: avenue overhangs trimmed, bridge ends stop inside the district parapets, copings capped by 0.05, and the Arrival pier tucked in.
   - Decision requested: whether the district cross streets should also become circular.
 - **Next:**
   - Director review of the circular side walkways r1, B01 Revision 3 and the Portal District finalization. NEX-C05 r1c and the gate rollout r1 are accepted. Still open: the later Class district layout, the gate size on the diagonal flights, and whether the placeholders hidden for the gates stay hidden.
