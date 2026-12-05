@@ -525,6 +525,55 @@ Studio and 4C remain paused.
 
 **Director, 2026-12-04:** integrate the healer's house as accepted. The accepted C1 r2.2 (§2m: non-enterable, exterior healer station under the porch, closed decorative doors, interior archived) is now in the Map 1 master on plot C1, unchanged. Its production objects were appended from the accepted study copy under one root pivot; the geometry matches the accepted study. About 14.3k triangles. The C1 greybox is hidden in place. No intersection with neighbouring buildings, hooks or NPC reservations; full regression passes; integrated master checkpointed locally. **Not placed:** the healer NPC and its station marker, which still need a director decision (no healer is defined in the design data). Studio and 4C remain paused.
 
+## 2ad. Unfading Flame monument r1 submitted (2026-12-04)
+
+**Director brief, 2026-12-04:** build the Unfading Flame monument in Lumen's Rest from the concept sheet.
+- **Must keep:** the octagonal stone platform, central pedestal, curved supports and ceremonial brazier.
+- **Materials:** reuse approved stone, timber and metal.
+- **Budget:** 6,000–10,000 triangles.
+- **Keep intact:** all MQ02 markers, interaction areas and village routes.
+- **Props:** lanterns, banners and planters as separate reusable assets.
+- **Flame:** an attachment point only; the flame VFX comes later in Studio.
+- **Footprint:** fit the existing square without expanding it, and do not modify accepted buildings.
+
+**Built (r1, submitted for visual approval):**
+- **Placement:** in the existing flame-monument reservation on the village square, with the front stair facing the HD01 inspection approach.
+- **Structure:**
+  - a three-tier octagonal fieldstone platform with slab caps;
+  - a raked front stair;
+  - an octagonal pedestal drum carrying a blank iron plaque for HD01;
+  - a chamfered stone pillar with a diamond emblem on each face;
+  - four slender curved iron supports, standing clear of the pillar and tied back to it;
+  - a lathed iron brazier with an ember bed;
+  - a flush flagstone apron with a kerb.
+- **Proportions:** the pillar is 45% of the height and the brazier 17%, as on the concept sheet.
+- **Props:** five lantern pillars with post lanterns, four tower-emblem banners and four planters, each a separate pivot with shared-mesh instances.
+- **Flame:** a flame attachment Empty sits over the ember bed. There is no flame geometry in the master.
+- **Budget:** about 6.4k triangles as placed (structure about 2.8k, props about 3.6k).
+- **Materials:** existing approved instances and concept materials only.
+- **Collision and LOD:** simplified box collision and a hidden LOD1.
+
+**Adaptations to confirm:**
+- Raised geometry stays inside the square's MQ02a approach envelope edge, so the platform is smaller than the reservation and the apron fills the rest.
+- Five lantern pillars instead of four, because the stair takes the south position.
+- Planters sit on the diagonal faces.
+- The supports are in iron.
+- Bronze and gold are not approved materials, so the metal is iron for now.
+
+**Validation:** no intersection with hooks, NPC reservations or neighbouring buildings; markers unchanged; no visible z-fighting or inverted faces; full regression passes.
+
+**Open:**
+- budget use;
+- dimensions;
+- bronze/gold finish;
+- banner emblem;
+- planter style;
+- plaza tile pattern and radius;
+- extra ornamentation;
+- plaque text.
+
+Studio and 4C remain paused.
+
 ## 3. World structure
 
 | Region | Name | Role |

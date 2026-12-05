@@ -381,3 +381,42 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 **Open:** the healer NPC and its station marker (director decision; no healer is defined in the design data).
 
 **Package (local):** integration notes in the C1 r2.2 sheet, measurements and 18 renders from the master; integrated master checkpointed locally.
+
+## 17. Unfading Flame monument: r1 submitted (2026-12-04)
+
+**Brief:** world spec §2ad. Build the monument from the concept sheet in the existing square reservation.
+
+**Method:**
+- Built in the master by one script from the C1-integrated checkpoint.
+- Props are built once and instanced through shared meshes. Each prop has its own pivot and slot tag.
+- A flame attachment Empty is tagged for later Studio VFX.
+
+| Measure | Result |
+|---|---|
+| Visual triangles | About 6.4k as placed: structure about 2.8k, props about 3.6k (target 6k–10k) |
+| Proportions | Pillar 45% and brazier 17% of the overall height (concept: 40–50% and 15–25%) |
+| Footprint | Inside the reservation; raised parts clear of the MQ02a approach envelope; flush apron to the reservation edge margin |
+| Hooks, NPC reservations, neighbours | No intersections; MQ02 and HD01 markers unchanged |
+| Z-fighting and normals | No visible coplanar pairs; no inverted faces |
+| Collision | 22 simplified boxes (the brazier box is overhead and not walk-blocking); LOD1 hidden |
+| Regression | All checks pass |
+
+**Materials:** approved stone (rubble, quoin, slab), iron, boards and glass instances, plus the existing banner, linen and herb concept materials. One new flat charcoal concept material is used for the ember lumps. Bronze and gold are not approved, so the metal is iron.
+
+**Open:**
+- visual approval;
+- budget use and dimensions;
+- bronze/gold finish;
+- banner emblem;
+- planter style;
+- plaza tile pattern and radius;
+- ornamentation;
+- plaque text.
+
+**Package (local):**
+- design sheet, measurements and audits;
+- 27 review renders:
+  - perspectives, aerial, square and road context, R15 scale;
+  - orthographic elevations and plan;
+  - close-ups of the brazier, emblem, supports, stair and plaque, banner, lantern, planter and platform;
+  - four dusk views with a render-only flame preview.
