@@ -1946,6 +1946,11 @@ Director: "Develop the shared Nexus PBR material library using the approved D06 
   - Every face is checked against the triangulation, so none is mirrored or folded. The flat sides of towers and spires keep exact density.
   - Validation: 99.5 % of the area within 5 % of 64 px/stud, 100 % within 12 %; 0.4 % past a stretch of 1.2. The only flips are zero-area slivers. The geometry hash is unchanged.
 - **Evidence:** before/after bridge renders plus ring, plaza and Axis-ring renders, kept locally.
+- **Revision 3 (after acceptance, SUBMITTED 2026-12-04).** Director, on the plaza floor beside the Axis stairs: "theres texture issues here and the walkway doesnt connect, make it connect".
+  - Plaza paving: each floor cell used its own radius, so the joints jumped from cell to cell. Every paving ring now uses one radius, so the joints line up across all its cells.
+  - Radial walkways: the pieces where the walkways cross the gold rings were mapped round the circle and the rest straight, so the walkway broke at each crossing. Each walkway is now one continuous straight strip.
+  - Two-tone floor: the darker cells used a near-plain stone and read as blank patches. They now use the same polished paving with a darker tint (`NEXL_PolishedStone_Shade`). In Roblox this is the same MaterialVariant on darker-coloured parts, so no new textures. This is a material proposal for the director.
+  - Validation: 99.2 % within 5 % of 64 px/stud, 100 % within 12 %; the geometry is unchanged.
 - **Status:** ACCEPTED by the director 2026-12-04 ("Accept r2b"), with revision 2 and the sheared side courses on the steep bridge ramps. It is the UV baseline for the textured Nexus; an accepted checkpoint is saved locally.
 
 ### 18.5 Known limitations
