@@ -603,6 +603,9 @@ The director accepted ENV-M0 and approved the standards: cottage budget 30k tris
 - **Director:** inn r1 accepted as submitted; the refinement pass is cancelled. Architecture, furnishings, seven guest rooms, four dormers, signage, overhangs, concept adaptations and clearances accepted. 45k-tri inn budget approved. HD02 left unresolved. Accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2o).
 - **Next:** the Hunter Association (Association outpost, MQ03). Construction waits for its concept art. 4C paused; no Studio.
 
+## Unfading Flame monument accepted (2026-12-04)
+- **Director:** r2 (four stairs, eight newel lanterns) accepted as submitted (`design/MAP1_WORLD_SPEC.md` §2af): about 8.5k triangles, iron finish, flame attachment for later Studio VFX. Accepted master checkpointed locally. Open: budget use, dimensions, bronze/gold, emblem, planter style, plaza tiles, ornamentation, plaque text, stair width, banner count. Next asset awaits director direction; Studio and 4C paused.
+
 ## Unfading Flame monument r2: four stairs (2026-12-04)
 - **Director:** r1 approved, then revised: steps on all four sides with two lanterns each (`design/MAP1_WORLD_SPEC.md` §2ae). r2: four stairs cut into a lowered, notched platform (west stays clear of MQ02a); eight newel lanterns and banners; about 8.5k triangles; regression passes. Awaiting visual approval.
 

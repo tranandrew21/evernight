@@ -429,3 +429,5 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 - No clashes; no visible z-fighting or inverted faces; all regression checks pass.
 - 27 new review renders.
 - Submitted for visual approval.
+
+**Acceptance (director, 2026-12-04; world spec §2af):** Unfading Flame monument r2 accepted as submitted; accepted master checkpointed locally.

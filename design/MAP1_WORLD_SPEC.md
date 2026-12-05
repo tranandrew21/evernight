@@ -596,6 +596,20 @@ Studio and 4C remain paused.
 
 Studio and 4C remain paused.
 
+## 2af. Unfading Flame monument acceptance (2026-12-04)
+
+**Director, 2026-12-04:** Unfading Flame monument r2 accepted as submitted (§2ae).
+- **Accepted with the build:**
+  - four stairs cut into the lowered, notched platform;
+  - eight newel lantern posts with tower-emblem banners;
+  - four planters on the diagonals;
+  - the pedestal, emblem pillar, curved iron supports and brazier;
+  - the flame attachment point for later Studio VFX;
+  - about 8.5k triangles, iron metal finish.
+- **Validation:** full regression passes; the accepted master is checkpointed locally.
+- **Still open:** budget use, dimensions, bronze/gold finish, banner emblem, planter style, plaza tile pattern and radius, extra ornamentation, plaque text, stair width and banner count.
+- **Next:** the next asset awaits director direction. Studio and 4C remain paused.
+
 ## 3. World structure
 
 | Region | Name | Role |
