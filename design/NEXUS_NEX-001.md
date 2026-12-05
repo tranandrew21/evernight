@@ -1779,3 +1779,29 @@ No Stage C, export, Studio or gameplay work is authorised.
 **Director decision (2026-12-04, "Accept both"): ACCEPTED.** Every district entrance now carries the NEX-G01 gate, one shared design. Questions 1 and 2 above remain open.
 
 No Stage C, export or Studio work is authorised.
+
+## 17. Circular side walkways r1 (submitted for director review, 2026-12-04; not accepted)
+
+**Director instruction (2026-12-04):** "the side walkways should be circular to match the circular center axis".
+
+### 17.1 Change
+- **Before:** the eight Stage A side walkways, the bridges between neighbouring districts, were straight chords across the cross-street band (r 252–272).
+- **After:** each is now a circular arc on that band, concentric with the Nexus centre and the Central Axis.
+- **Method:** each bridge is sliced along its length and mapped from its straight frame onto the arc: position along the span becomes the angle, offset across it becomes the radius about r 262, and the height is unchanged.
+- **Kept as they were:** the cross-section (16-wide deck, parapets with gold coping), the deck slope between platform levels, the arch ribs and spine, and the end landings.
+- **Hidden:** the straight originals, tagged superseded and reversible.
+- **Budget:** about 15k triangles, all closed solids.
+
+### 17.2 Validation
+- **Clipping:** no intersection except the end embeds into the platforms, parapets and avenues, which are the same as the straight originals.
+- **Coplanar:** the shared faces are buried: the end landings lie on the radial platform side walls under the deck ends, and the Arrival pad undersides rest on the avenue.
+- **R15 walk along each arc:**
+  - Six bridges pass, as before, with a minimum width of 15 (12 at PTY–TRN).
+  - The two Portal bridges end at the Portal wing doors, outside the test window. The straight originals give the identical result.
+- **Kept locally:** the renders (each bridge, each junction, aerials and plan, before and after), the scripts, the validation data and the checkpoint.
+
+### 17.3 Decisions requested
+1. Accept the circular side walkways r1, or list corrections.
+2. The district cross streets (inside each district) are still straight, so the ring alternates between arcs and straight segments. Should they also be made circular, as one continuous ring?
+
+No Stage C, export or Studio work is authorised.

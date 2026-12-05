@@ -338,8 +338,12 @@ Implementer-reported summary:
   - Each is a linked duplicate set to the district's axis and platform level.
   - The Stage A entry arches and the placeholder buildings that clashed with the gates (two each in five districts) are hidden; this can be undone.
   - No unexpected clipping and 0 coplanar overlaps; the walk through every new gate passes, with a measured clear width of 59.
+- **Circular side walkways r1 submitted 2026-12-04 (section 17; not accepted):** on the director's instruction ("the side walkways should be circular to match the circular center axis") the eight district-to-district bridges are bent from straight chords onto circular arcs concentric with the Central Axis (r 252–272).
+  - Cross-section, slope and end landings are kept; the straight originals are hidden, so the change can be undone.
+  - The checks match the originals: the same end embeds and the same walk results.
+  - Decision requested: whether the district cross streets should also become circular.
 - **Next:**
-  - Director review of B01 Revision 3 and the Portal District finalization. NEX-C05 r1c and the gate rollout r1 are accepted. Still open: the later Class district layout, the gate size on the diagonal flights, and whether the placeholders hidden for the gates stay hidden.
+  - Director review of the circular side walkways r1, B01 Revision 3 and the Portal District finalization. NEX-C05 r1c and the gate rollout r1 are accepted. Still open: the later Class district layout, the gate size on the diagonal flights, and whether the placeholders hidden for the gates stay hidden.
   - Already accepted: Arrival District finalization r2c; Nexus-wide staircase finalization r1; NEX-C04 r3b, G01 r3c and the Arrival ramp-head fix.
   - No Stage C, export, Studio or gameplay work is authorised.
 

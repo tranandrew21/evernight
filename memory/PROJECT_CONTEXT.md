@@ -600,6 +600,11 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
   - **Checks:** clean; flush step-free entry. About 17.8k triangles.
   - **Decisions requested:** accept or correct; the later Class district layout. The entry-arch question is answered by section 16.
   - **r1c (15.6):** director: "push it back towards the back a little bit". Centre u 260 → 272; checks pass again. **ACCEPTED by the director 2026-12-04 ("Accept both")** as the NEX-C05 architecture baseline.
+- **Circular side walkways r1 (section 17): submitted 2026-12-04, not accepted.**
+  - **Director:** "the side walkways should be circular to match the circular center axis".
+  - **Change:** the eight district-to-district bridges are bent onto circular arcs concentric with the Central Axis (r 252–272); cross-section, slope and landings are kept; the straight originals are hidden (reversible).
+  - **Checks:** same as the originals.
+  - **Open:** whether the district cross streets should also become circular.
 - **District entrance gate rollout r1 (section 16): ACCEPTED by the director 2026-12-04 ("Accept both").** Open questions remain: gate size on the diagonal flights; whether the hidden placeholders stay hidden.
   - **Director:** "i need those entrance gates from the other two districts on all districts".
   - **Change:** the accepted NEX-G01 gate (Portal, Arrival) is placed, as linked duplicates, at the MER, CLS, GLD, PTY, TRN and FRG entrances (r 189.5, at platform level). The Stage A entry arches and the clashing placeholder buildings are hidden; this can be undone.
