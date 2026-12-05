@@ -839,7 +839,7 @@ Director directive (2026-12-04): "continue all stages now for all gear", authori
 - The full QA pose sweep was not run, per Director instruction (D-R18-04 / D-R19-02); D-R19-01 remains.
 - The Rev 1.6 package stays current until approval.
 
-**Stopped for Director review.** No Studio, import, upload, registration or integration.
+**Director decision (2026-12-04):** "Approve Rev 2.0": the textures, icons, hip-panel appearance and the package are approved. The Rev 2.0 package is now the current ARM-001 package and supersedes Rev 1.6, which is kept as an archived checkpoint. The pose sweep finding stays open. A CGA-04 handoff revision is next. No Studio, import, upload, registration or integration.
 
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.

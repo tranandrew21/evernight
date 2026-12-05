@@ -40,7 +40,7 @@ ARM-001–006 concept stage; final fit blocked. Proposed rigid modular 3D geomet
 - **Rev 1.9 Valorbound Greaves (Stage A and Stage B Director-approved 2026-12-04; separate revision Rev 1.9):** a Legs redesign from the Director's concept, built from scratch. The one Legs item includes the thigh guards, knee guards, greaves and boots.
   - **360° straps:** the thigh, knee and calf straps, greave and boot wrap the front, outer side and back to end caps just short of the inner-leg contact plane (the legs touch at the centre line). The inner arc is completed by Legs-owned body appearance in each component's own material, so strap coverage is continuous through 360°.
   - No inner-thigh armour geometry and no hanging cloth. Target at most 1,800 triangles; built at 1,400.
-- **Valorbound set Stage C/D (Rev 2.0, 2026-12-04, awaiting Director review):** the three items share one 1024 atlas at 85 px/stud. Body appearance owned by a slot (inner arcs, navy under-layer, hip panels) is delivered as a per-body-part specification in the package manifest: base colour, bands with heights relative to the body-part centre, a face condition, and panels with borders.
+- **Valorbound set Stage C/D (Rev 2.0, Director-approved 2026-12-04):** the three items share one 1024 atlas at 85 px/stud. Body appearance owned by a slot (inner arcs, navy under-layer, hip panels) is delivered as a per-body-part specification in the package manifest: base colour, bands with heights relative to the body-part centre, a face condition, and panels with borders.
 
 **Rules for all armour sets, established from ARM-001:**
 - **Coverage hierarchy.** Use steel on suitable segment surfaces, leather where plates would restrict movement, and quilted underarmour at articulation zones.
