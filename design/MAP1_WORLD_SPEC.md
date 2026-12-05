@@ -719,7 +719,7 @@ Preserve Lumen's Rest and the Whisperwood greybox, don't replace the forest or i
 
 **Status:** superseded by r2 (§2al). Originally submitted for director visual approval before large-scale forest placement. Studio and 4C remain paused.
 
-## 2al. Whisperwood Forest WF-01 r2: Lumen's Rest assets reused (2026-12-04)
+## 2al. Whisperwood Forest WF-01 r2: Lumen's Rest assets reused (2026-12-04; accepted 2026-12-05, §2am)
 
 **Director direction on r1, 2026-12-04:** reuse the assets used for Lumen's Rest.
 
@@ -746,7 +746,15 @@ Preserve Lumen's Rest and the Whisperwood greybox, don't replace the forest or i
 - keep or remodel the r1 deadwood and rocks;
 - collision, placement approach, LOD distances and Studio delivery, as in r1.
 
-**Status:** submitted for director visual approval before large-scale forest placement. Studio and 4C remain paused.
+**Status:** accepted 2026-12-05 (§2am).
+
+## 2am. Whisperwood Forest WF-01 r2 accepted (2026-12-05)
+
+**Director:** r2 approved as submitted. The Whisperwood library now reuses the Lumen's Rest kit, with r1 deadwood and rocks in Lumen's Rest materials and the WF-01 atlases for ferns and debris. The accepted master and test scene are checkpointed locally; they are identical to the submission.
+
+**Still open:** tree variety beyond the three Lumen's Rest meshes, the fern and debris atlases, a deadwood and rock remodel, collision, the placement approach, LOD distances and Studio delivery.
+
+**Next:** large-scale forest placement awaits director direction. Studio and 4C remain paused.
 
 ## 3. World structure
 

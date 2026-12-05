@@ -495,7 +495,7 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 **Package (local):** design sheet with the material and performance report, texture sheet, data, orthographic and close-up family sheets, LOD comparisons, and player-height and aerial test-scene renders. Submitted for visual approval.
 
 
-## 21. Whisperwood Forest WF-01 r2: Lumen's Rest assets reused (2026-12-04)
+## 21. Whisperwood Forest WF-01 r2: Lumen's Rest assets reused (2026-12-04; accepted 2026-12-05, world spec §2am)
 
 **Direction (director; world spec §2al):** reuse the Lumen's Rest assets.
 
@@ -510,4 +510,4 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 - A separate test scene of about 1,140 instances, about 72k triangles if all drew at LOD0.
 - The full regression passes.
 
-**Package (local):** r2 design sheet, data, and family and test-scene renders. Submitted for visual approval.
+**Package (local):** r2 design sheet, data, and family and test-scene renders. **Accepted** by the director 2026-12-05 as submitted; accepted checkpoint saved locally.
