@@ -449,7 +449,7 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 
 **Acceptance (director, 2026-12-04; world spec §2ah):** Lumen's Rest environment dressing r1 accepted as submitted; accepted master checkpointed locally.
 
-## 19. Lumen's Rest complete texturing pass: r1 submitted (2026-12-04)
+## 19. Lumen's Rest complete texturing pass: r1.1 accepted (2026-12-04)
 
 **Brief (director; world spec §2ai):** complete the texturing of Lumen's Rest in the master, reusing the approved materials and creating new textures only where none were approved.
 
@@ -469,3 +469,5 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 **Package (local):** design sheet, texture library and contact sheet, measurements, and 27 review renders with a before set and an infirmary before/after check. Submitted for visual approval.
 
 **r1.1 (2026-12-04):** infirmary z-fighting corrected. The 24 C1 plaster-infill faces flush with timber faces (end walls and upper window reveals) are recessed 0.08 studs. The re-audit is clear for that pair and the regression passes. Checkpointed locally (world spec §2ai.1).
+
+**Accepted:** r1.1 accepted by the director 2026-12-04 (world spec §2aj); accepted master checkpointed locally. D1–D7 remain open.

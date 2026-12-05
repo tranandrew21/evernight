@@ -603,6 +603,9 @@ The director accepted ENV-M0 and approved the standards: cottage budget 30k tris
 - **Director:** inn r1 accepted as submitted; the refinement pass is cancelled. Architecture, furnishings, seven guest rooms, four dormers, signage, overhangs, concept adaptations and clearances accepted. 45k-tri inn budget approved. HD02 left unresolved. Accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2o).
 - **Next:** the Hunter Association (Association outpost, MQ03). Construction waits for its concept art. 4C paused; no Studio.
 
+## Lumen's Rest texturing pass accepted (2026-12-04)
+- **Director:** r1.1 accepted (`design/MAP1_WORLD_SPEC.md` §2aj). This is r1 plus the infirmary plaster/timber z-fighting correction (§2ai.1). Accepted master checkpointed locally. Open D1–D7. Whisperwood Forest awaits director direction; Studio and 4C paused.
+
 ## Lumen's Rest texturing pass r1 submitted (2026-12-04)
 - **Director brief:** complete texturing of Lumen's Rest in the master; reuse approved materials; new seamless Roblox-ready textures for terrain and nature; no placeholders (`design/MAP1_WORLD_SPEC.md` §2ai).
 - **r1:** 19 new environment texture sets; shared terrain blend shader with natural transitions; placeholders replaced; range greybox in approved stone and boards; materials 72 to 45; regression passes. Open D1–D7. Awaiting visual approval; Studio and 4C paused.

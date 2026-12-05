@@ -661,6 +661,29 @@ Studio and 4C remain paused.
 - **Textures:** the infirmary uses exactly the same approved materials as the other buildings. In Blender's Solid view, every building's procedural materials appear as flat colours; the textures show in Material Preview or a rendered view. No renders were made, per the director.
 - **Status:** r1.1 submitted for visual approval.
 
+## 2aj. Lumen's Rest complete texturing pass acceptance (2026-12-04)
+
+**Director, 2026-12-04:** Lumen's Rest texturing r1.1 accepted (§2ai, with the infirmary z-fighting correction in §2ai.1).
+- **Accepted with the build:**
+  - approved procedural materials kept on buildings and interiors;
+  - 19 new seamless environment texture sets (Color, Normal, Roughness);
+  - the shared terrain blend shader with natural transitions;
+  - soft lane and road edges;
+  - placeholders replaced;
+  - range and display greybox in approved stone and boards;
+  - visible materials reduced from 72 to 45;
+  - the infirmary plaster recess.
+- **Validation:** the full regression passes. The accepted master is checkpointed locally.
+- **Still open (D1–D7):**
+  - palette and tile sizes;
+  - foliage cards;
+  - sign paint;
+  - display racks;
+  - the coplanar instructor pad;
+  - Whisperwood placeholders;
+  - Studio delivery and baking.
+- **Next:** Whisperwood Forest awaits director direction. Studio and 4C remain paused.
+
 ## 3. World structure
 
 | Region | Name | Role |
