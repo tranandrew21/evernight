@@ -27,7 +27,7 @@
 | MQ06 Beyond the Village Walls | V → Old Ward Gate → Lower Whisperwood | Travel, investigation, gathering | Gathering (2.4.1 Batch 7) not built |
 | MQ07 Teeth in the Thicket | Lower Whisperwood (E1) | Thornwolf encounter | Thornwolf detection 25 / territory 60 sourced; composition null |
 | MQ08 The Forest Remembers | Mossling Grove → Great Oak (E2) | Mossling encounter, cinematic | Mossling values and "defend" format null (U-14) |
-| MQ09 The Missing Patrol | Upper Whisperwood, Watchpost (E3) | Thornwolf encounter, NPC Rowan | Composition null; E3 clearing fits melee only (DR-18) |
+| MQ09 The Missing Patrol | Upper Whisperwood, Watchpost (E3) | Thornwolf encounter, NPC Rowan | Composition null. E3 clearing: DR-18 resolved by GBX-04 decision G4R2-D02 (option B: reservation moved 6.3 studs from the Watchpost, three placeholder canopy masses thinned; Ranger and Mage clearance validated; Map 1 PR #118, unmerged). Corrected 2026-12-04 |
 | MQ10 The Door That Should Not Exist | Sanctuary forecourt | Ordered activation Flame → Reflection → Void (D-08) | No puzzle logic specified |
 | MQ11 What Was Left Behind | Sanctuary inner chamber | Point of no return (MQ11b closes side content) | Warning presentation open (U-17) |
 | MQ12 The Unwritten | Sanctuary → Nexus departure | Remembrance, Erasure, Displacement, System manifestation, transfer | **Blocked by design** (D-10 concept only) |
@@ -74,7 +74,7 @@ Rule (Map 1 LD-8 A, GBX-04): gameplay logic references stable ids only, never mo
 2. Encounter values: Mossling statistics, compositions, E4 enemy, respawn rules (U-15).
 3. MQ08 "defend" format (U-14) and the MQ01 interaction type (U-21).
 4. Approved quest XP and reward values (balance).
-5. Swordsman ability specifications (SWD-D1–D3), if the MQ05 training uses abilities.
+5. Swordsman abilities: EVN-SWD-ABL-001 r2 is the accepted development baseline and Batch 1 (r4) implements Fang, Crescent, Focus and Astral (pending review). Blade Rush is blocked on #86. Chapter 1 sequencing (first ability at level 3, Astral at 15) still needs the MQ03 contract and quest XP (SWD-U7).
 6. Ranger and Mage starter weapons and class kits (CGA-05), for the three-class MQ03–MQ05.
 7. MQ12 mechanics and the Nexus arrival and transfer contract.
 8. Authorization for Chapter 1 implementation (CGA-09) and for any permanent world edit.

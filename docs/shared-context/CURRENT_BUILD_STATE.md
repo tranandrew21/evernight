@@ -1,6 +1,6 @@
 # Current build state
 
-**Last updated:** 2026-12-03. Roblox universe 10780128562, place 107134714408974. **The game has never been published.**
+**Last updated:** 2026-12-04. Roblox universe 10780128562, place 107134714408974. **The game has never been published.**
 
 Every implementer report below is *implementer-reported*. Director acceptance is stated where it was given; independent verification is not established unless stated.
 
@@ -67,8 +67,26 @@ Previous approved baseline (CGA-02 r2, v187 / `c95115d0`):
 
 ## Pending approval
 
+**EVN-CGA04-b01 r4: CGA-04 Swordsman Ability Implementation, Batch 1.** **Submitted for director review (2026-12-04). Pending.** Implementer-reported, not independently verified. Studio **v319 / `90549568`** (159 scripts; switches saved off; not published; **no uploads**; live persistence not activated; System Menu and camera settings unchanged). Recovery: r3 v312 / `8fe2b460`. Record: `design/CGA04_BATCH1_SWORDSMAN_ABILITIES.md`. Basis: the director accepted EVN-SWD-ABL-001 r2 as the development implementation baseline (values = initial PvE tuning).
+- **Implemented and tested:**
+  - Piercing Fang (line, first target only, +1 Resolve on posture break) and Crescent Edge (240° arc, up to 8 targets);
+  - Swordmaster's Focus (2 Resolve; 8 s +15 % crit / +20 % basic posture) on the new `StatusService` scheduler (replace-not-stack; cleared on death, respawn and character change);
+  - Astral Severance (full Resolve, 75 s, +50 % vs broken, hyperarmor 0–1.05 s as posture immunity, early cancel ≤ 0.30 s);
+  - a Studio-only Astral showcase (Development Grounds only, isolated cooldowns, no profile writes, camera deferred);
+  - Resolve generation (+1 per qualifying strike token, duplicates refused, no decay; reset on death and character change; unchanged by swaps);
+  - per-character cooldowns by ability id with a versioned profile record and migration (`Extensions.Abilities` v1, future-safe), written in Studio only.
+- **Still blocked:** **Blade Rush** (server `blocked`, HUD Unavailable) until #86 is resolved and BR-01–BR-13 pass. Not waived. **#86 stays open** (C2-07b still fails).
+- **Deferred:**
+  - Astral camera (needs the System Menu setting; UI on hold);
+  - the §4.3 movement resolver (with Blade Rush; Fang and Astral use the existing short-advance path, a deviation for review);
+  - production VFX, audio and animations (placeholders; upload holds unchanged);
+  - live persistence (CGA-10);
+  - passives and tree, Awakening, Chapter 1 integration, balance, independent verification.
+- **Engine fix:** a pre-existing chain-end race could reset a combo when the next input arrived in the frame after an action ended, so finishers could miss their Resolve. Fixed in CombatService.
+- **Tests:** SwordsmanAbilityTests **58 / 58** (new); SwordsmanTests 30 / 30 and CombatTests 53 / 53 (updated to the r2 contract). **Regression 610 / 611**; the only failure is C2-07b (#86).
+
 **EVN-CGA04-b01 r3: CGA-04 Swordsman reference class.** **Conditionally director-accepted (2026-12-04) as the working Swordsman ability-system development checkpoint; not class completion, ability approval, production readiness or merge authorization.** r2 v308 / `05f17ea0` is preserved as the recovery checkpoint.
-- **Design reconciliation (no Studio edits):** the Swordsman Ability Design Specification EVN-SWD-ABL-001 (`design/SWD_ABILITY_DESIGN_SPEC_PROPOSAL.md`). The director reviewed r1 (Director Review r1, 2026-12-04): **design direction accepted for refinement; not authorized for implementation**. **r2** applies the twelve amendments and is **submitted for director review**. Contents: director-direction values tagged [DD] as initial PvE tuning baselines; Blade Rush collision design against #86; Resolve reset rules; per-character cooldown persistence; Chapter 1 MQ03–MQ05 sequencing; decision matrix; Alpha scope; implementation dependency report. The missing VFX D01–D09 records are an archival gap (approved VFX direction preserved; no record manufactured).
+- **Design reconciliation:** the Swordsman Ability Design Specification EVN-SWD-ABL-001 (`design/SWD_ABILITY_DESIGN_SPEC_PROPOSAL.md`). r1 direction accepted for refinement (Director Review r1). **r2 director-accepted (2026-12-04) as the development implementation baseline** (values = initial PvE tuning); implemented in Batch 1 (r4, above). Contents: director-direction values tagged [DD] as initial PvE tuning baselines; Blade Rush collision design against #86; Resolve reset rules; per-character cooldown persistence; Chapter 1 MQ03–MQ05 sequencing; decision matrix; Alpha scope; implementation dependency report. The missing VFX D01–D09 records are an archival gap (approved VFX direction preserved; no record manufactured).
 
 r3 as submitted: Implementer-reported, not independently verified. v312 / `8fe2b460` (156 scripts; switches off; not published; **no uploads**). Recovery: r2 v308 / `05f17ea0`. Record: `design/CGA04_SWORDSMAN_REFERENCE_CLASS.md`.
 - **Ability system on the shared engine:** `Combat.AbilityDefs` (data), `Services.AbilityService` (rules), CombatService intent `"Ability"` (same validate → commit → phases → swept strike → replicate pipeline), live HUD Abilities provider (keys 1–4, R), placeholder VFX, `Ability.Cast` placeholder audio.

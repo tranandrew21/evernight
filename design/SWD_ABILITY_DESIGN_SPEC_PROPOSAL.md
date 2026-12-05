@@ -1,6 +1,6 @@
 # EVN-SWD-ABL-001: Swordsman Ability Design Specification (r2)
 
-**Status:** **r2, revised after Director Review r1. Submitted for director review. Not authorized for implementation.** The director accepted the r1 design direction for refinement (2026-12-04) and issued twelve review amendments, which this revision applies. No mechanic is implemented. Studio, assets and animations are untouched.
+**Status:** **r2, director-accepted (2026-12-04) as the development implementation baseline**, with every numerical value treated as an initial PvE tuning value subject to later balancing. Approved requirements and deferred items are preserved as written. Implementation: CGA-04 Batch 1 (EVN-CGA04-b01 r4, `design/CGA04_BATCH1_SWORDSMAN_ABILITIES.md`, pending director review). Blade Rush stays blocked until #86 is resolved and BR-01–BR-13 pass. History: r1 direction accepted for refinement; r2 applied the twelve Director Review r1 amendments.
 **Date:** 2026-12-04. **Author:** Main Development (Claude).
 **Assignments:**
 - "CGA-04 r3 — Director Decision and Design Reconciliation" (r1);
@@ -440,11 +440,11 @@ r1's example ranks and modifiers are withdrawn and should not be read as baselin
 
 ## 11. Implementation dependency report
 
-Nothing below is authorized. Each item lists what must exist before that part can be built.
+Each item lists what must exist before that part can be built. **Batch 1 status (2026-12-04, pending review):** D-2 (except Rush multi-strike), D-3, D-4 (scheduler; HUD row as data provider only), D-5 and D-6 (Studio dev / test only) implemented; D-1, D-7–D-13 open.
 
 | Id | Dependency | Blocks | Owner | State |
 |---|---|---|---|---|
-| **D-0** | **Director implementation authorization** for EVN-SWD-ABL-001 (or parts of it) and a lock entry | Everything | Director | Not given |
+| **D-0** | **Director implementation authorization** for EVN-SWD-ABL-001 (or parts of it) and a lock entry | Everything | Director | **Given 2026-12-04** (CGA-04 Batch 1; Blade Rush excluded) |
 | **D-1** | **#86 residual root cause** (C2-07b) fixed or explicitly waived; shared movement resolver (§4.3) | Blade Rush; also Piercing Fang and Astral advances through the new resolver | Main Development; director | Open |
 | D-2 | Hit geometries: line box (Fang), arc (Crescent), box sized per action (Astral); multi-strike actions (Rush) | All signatures | Main Development | Not started; r3 has the swept-strike pipeline |
 | D-3 | Hyperarmor window and the posture-broken damage bonus | Astral Severance | Main Development | Not started |

@@ -43,9 +43,9 @@
       "id": "CGA-04",
       "title": "Swordsman reference class",
       "status": "review",
-      "detail": "r3 v312 / 8fe2b460 conditionally accepted (2026-12-04) as the working Swordsman ability-system checkpoint; recovery v308 / 05f17ea0. EVN-SWD-ABL-001: r1 design direction accepted for refinement (Director Review r1), not authorized for implementation; r2 submitted for director review (Studio not edited). r1 v304 conditionally accepted baseline; r2 v308 audio framework.",
-      "evidence": "PR #114 (r1); PR #117 (r2); PR #119 (r3); design/CGA04_SWORDSMAN_REFERENCE_CLASS.md; design/SWD_ABILITY_DESIGN_SPEC_PROPOSAL.md; local CGA-04 reports",
-      "next": "Director review of EVN-SWD-ABL-001 r2 (decision matrix §12: SWD-D2 camera, D7 Resolve resets, D8 cooldown persistence, D10 Chapter 1 proposals, D11 Blade Rush collision; SWD-U1/U6/U7). Implementation needs separate authorization; Blade Rush also needs the #86 residual fixed or waived (D-1). AN-SWD animations; production audio; animation uploads after the revised marker exports.",
+      "detail": "r4 (CGA-04 Swordsman Ability Implementation, Batch 1) submitted for director review: v319 / 90549568 (159 scripts); Piercing Fang, Crescent Edge, Swordmaster's Focus (status scheduler), Astral Severance + Studio showcase (camera deferred), Resolve generation, per-character cooldowns + Studio-only profile migration; Blade Rush blocked on #86 (BR-01..BR-13). EVN-SWD-ABL-001 r2 director-accepted as the development implementation baseline (initial PvE tuning). Recovery r3 v312 / 8fe2b460 (conditionally accepted); r1 v304 conditionally accepted baseline; r2 v308 audio framework.",
+      "evidence": "PR #114 (r1); PR #117 (r2); PR #119 (r3); PR #122 (EVN-SWD-ABL-001 r2); Batch 1 review PR; design/CGA04_BATCH1_SWORDSMAN_ABILITIES.md; design/SWD_ABILITY_DESIGN_SPEC_PROPOSAL.md; local CGA-04 reports",
+      "next": "Director review of Batch 1 (deviations: short advances on the existing path pending the §4.3 resolver; hyperarmor as posture immunity; SWD-U1 no refund). Blade Rush only after #86 is resolved and BR-01..BR-13 pass. Astral camera needs the UI hold lifted (D-7). AN-SWD animations, production VFX / audio, uploads, live persistence (CGA-10), Chapter 1 (CGA-09) and independent verification (D-13) need separate authorization.",
       "targetDue": "2026-12-10"
     },
     {
@@ -424,7 +424,7 @@
     "title": "Christmas Gameplay Alpha",
     "assignmentId": "CGA-04",
     "nextId": "CGA-05",
-    "summary": "CGA-04 r3 Swordsman reference class submitted for director review (v312 / 8fe2b460); Main Development holds Studio; stopped before Chapter 1 implementation. CGA-05 (Ranger, Mage) not started.",
+    "summary": "CGA-04 Batch 1 Swordsman abilities submitted for director review (v319 / 90549568); Blade Rush blocked on #86; Main Development holds Studio; stopped before Blade Rush, uploads, merges, publishing and Chapter 1. CGA-05 (Ranger, Mage) not started.",
     "target": "2026-12-24"
   }
 }
