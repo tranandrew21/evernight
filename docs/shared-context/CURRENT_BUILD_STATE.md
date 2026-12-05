@@ -103,7 +103,7 @@ Rev 1.4 stays locked as the blocky-head checkpoint. Export, the UV clean-up pass
     - The revised handoff adds the two replaced MeshParts, the Rev 1.6 texture maps, and the Chest-owned lower-torso belt band, which Development must implement for the 360° belt in game.
     - Import, upload and registration are not authorized.
 ## Director decision — UI development hold (2026-12-03)
-- **ARM-001 Rev 1.9 Valorbound Greaves: Stage A and Stage B (geometry) done 2026-12-04; stopped for Director review; Stage C not authorized.** A Director-directed Legs redesign from a concept sheet, built from scratch (the concept is kept locally). The Director authorized Stage B directly after Stage A.
+- **ARM-001 Rev 1.9 Valorbound Greaves: Stage B (geometry) Director-approved 2026-12-04 ("Approve both"; decisions G1–G8 stand as applied); Stage C not authorized.** A Director-directed Legs redesign from a concept sheet, built from scratch (the concept is kept locally). The Director authorized Stage B directly after Stage A.
   - **Build (implementer-reported):** one Legs item that includes the boots; 6 MeshParts, 1,400 triangles (target at most 1,800). Per leg: a thigh guard (outer plate and 360° strap), a greave (with knee strap, pointed knee cop, calf strap and buckle) and a boot.
   - **Rules:** no inner-thigh armour or hanging cloth. The inner arcs are Legs-owned appearance, and the concept's hip panels are planned as Stage C appearance.
   - **Validation (implementer-reported):** geometry clean; nothing inside any body at rest. Rigid knee, ankle and hip flexion are body-level, except one marginal knee angle (D-R19-01). The full pose sweep was not run, per Director instruction (D-R19-02).
@@ -112,7 +112,7 @@ Rev 1.4 stays locked as the blocky-head checkpoint. Export, the UV clean-up pass
 - **ARM-001 Rev 1.8 Valorbound Chestplate: Stage A and Stage B (geometry) Director-approved 2026-12-04; Stage C not yet authorized.** Stage B was approved at 2,596 triangles (over the 2,200 target) after two rounds of Director feedback: emblem, top straps, plate definition, curving in to the neck.
   - **After approval (Director-directed, 2026-12-04):**
     - the older armour was removed from the chest working file, keeping the Valorbound Helmet;
-    - real side plates were added, joined to the front and back plates on all sides (2,700 triangles). Their overlap with the arms at rest was accepted (D-R18-05). They await Director review.
+    - real side plates were added, joined to the front and back plates on all sides (2,700 triangles). Their overlap with the arms at rest was accepted (D-R18-05). The side plates were Director-approved 2026-12-04 ("Approve both").
   - **Pose validation:** the full pose sweep was not re-run on the final geometry, per Director instruction (D-R18-04).
 - **ARM-001 Rev 1.8 Valorbound Chestplate, Stage A record (Director-approved 2026-12-04).** A Director-directed Chest redesign from a concept sheet, built from scratch (the concept is kept locally).
   - **Director decisions:**

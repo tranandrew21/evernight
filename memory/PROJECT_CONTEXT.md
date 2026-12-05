@@ -780,10 +780,10 @@ Director directive (2026-12-04): begin production of the Valorbound Chestplate (
 - **Side plates:** "the chest plate side of the bodies still doesnt have anything". The Director chose real side plates and asked to "make them connect on all sides".
   - Steel side plates with gold trims sit on the torso sides, joined to the breastplate and backplate. The bracer and mounting-band ends moved out to clear them.
   - Chest item 2,700 triangles.
-  - At rest they pass up to 0.031 studs into the arms, which rest flush on the torso. The Director accepted this (D-R18-05). The side plates await Director review.
+  - At rest they pass up to 0.031 studs into the arms, which rest flush on the torso. The Director accepted this (D-R18-05). **The side plates were Director-approved on 2026-12-04 ("Approve both").**
 - **Pose validation:** the full sweep was not re-run, per Director instruction (D-R18-04).
 
-## ARM-001 Rev 1.9 Valorbound Greaves — Stage A and B, stopped for Director review (2026-12-04)
+## ARM-001 Rev 1.9 Valorbound Greaves — Stage A and B, Stage B Director-approved (2026-12-04)
 
 Director directive (2026-12-04): begin production of the Valorbound Greaves (an ARM-001 redesign) from the Director's concept sheet.
 - Official R15 rig in strict T-pose; match the Valorbound helmet and chestplate.
@@ -814,6 +814,8 @@ Director directive (2026-12-04): begin production of the Valorbound Greaves (an 
 - **Open by design:** inner-arc appearance (D-R19-03) and hip panels (D-R19-04), both for Stage C.
 - **Integrity:** every protected and approved baseline is unchanged. The chest baseline was re-taken after the Director-directed side plates.
 - **Stopped for Director review.** Stage C and D are not authorized. No Studio, upload or integration.
+
+**Director decision (2026-12-04):** "Approve both": the Greaves Stage B geometry and the chest side plates are approved. G1–G8 stand as applied, including the amended G8. Stage C (materials, UVs, appearance maps) needs explicit authorization.
 
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.
