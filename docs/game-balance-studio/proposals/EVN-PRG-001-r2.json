@@ -1,0 +1,2019 @@
+{
+  "id": "EVN-PRG-001",
+  "revision": "r2",
+  "supersedes": "r1 (proposals/EVN-PRG-001-r1.json, kept for history)",
+  "status": "PROPOSED - for director review; not approved for implementation",
+  "date": "2026-12-04",
+  "design": "design/CGA07_PROGRESSION_DESIGN_PROPOSAL.md",
+  "reviewAddressed": "PR #135 design review (2026-12-04) items 1-6",
+  "units": "Crit chance values are percentage points (pp) added to the 5 % base; posture, stamina-regeneration and healing bonuses are percent changes of the base value.",
+  "caps": {
+    "dataMaxLevel": 30,
+    "developmentTestCap": 15,
+    "privateAlphaCap": 5,
+    "capRule": "XP accrues until total XP = XPToReach(activeCap + 1) - 1 (the bar fills but no level is gained); further XP is not granted and not stored",
+    "source": "director direction 2026-12-04 (private Alpha cap 5; level 15 development testing; 30 long term)"
+  },
+  "progression": {
+    "xpToNext": "60 * level^2 + 55",
+    "status": "provisional baseline for future content (director direction)",
+    "pacingAssumptions": "future same-level content: 90 kills / h + 1.5 Standard quests / h; does NOT describe the private Alpha",
+    "table": [
+      {
+        "level": 1,
+        "xpToNext": 115,
+        "cumulativeToNext": 115,
+        "devCurveXpToNext": 80,
+        "sameLevelKillXP": 25,
+        "minutes": 3.0,
+        "cumulativeHours": 0.05
+      },
+      {
+        "level": 2,
+        "xpToNext": 295,
+        "cumulativeToNext": 410,
+        "devCurveXpToNext": 234,
+        "sameLevelKillXP": 35,
+        "minutes": 5.4,
+        "cumulativeHours": 0.14
+      },
+      {
+        "level": 3,
+        "xpToNext": 595,
+        "cumulativeToNext": 1005,
+        "devCurveXpToNext": 439,
+        "sameLevelKillXP": 45,
+        "minutes": 8.4,
+        "cumulativeHours": 0.28
+      },
+      {
+        "level": 4,
+        "xpToNext": 1015,
+        "cumulativeToNext": 2020,
+        "devCurveXpToNext": 685,
+        "sameLevelKillXP": 55,
+        "minutes": 11.4,
+        "cumulativeHours": 0.47
+      },
+      {
+        "level": 5,
+        "xpToNext": 1555,
+        "cumulativeToNext": 3575,
+        "devCurveXpToNext": 969,
+        "sameLevelKillXP": 65,
+        "minutes": 14.5,
+        "cumulativeHours": 0.71
+      },
+      {
+        "level": 6,
+        "xpToNext": 2215,
+        "cumulativeToNext": 5790,
+        "devCurveXpToNext": 1285,
+        "sameLevelKillXP": 75,
+        "minutes": 17.5,
+        "cumulativeHours": 1.0
+      },
+      {
+        "level": 7,
+        "xpToNext": 2995,
+        "cumulativeToNext": 8785,
+        "devCurveXpToNext": 1633,
+        "sameLevelKillXP": 85,
+        "minutes": 20.5,
+        "cumulativeHours": 1.35
+      },
+      {
+        "level": 8,
+        "xpToNext": 3895,
+        "cumulativeToNext": 12680,
+        "devCurveXpToNext": 2008,
+        "sameLevelKillXP": 95,
+        "minutes": 23.3,
+        "cumulativeHours": 1.73
+      },
+      {
+        "level": 9,
+        "xpToNext": 4915,
+        "cumulativeToNext": 17595,
+        "devCurveXpToNext": 2410,
+        "sameLevelKillXP": 105,
+        "minutes": 26.1,
+        "cumulativeHours": 2.17
+      },
+      {
+        "level": 10,
+        "xpToNext": 6055,
+        "cumulativeToNext": 23650,
+        "devCurveXpToNext": 2838,
+        "sameLevelKillXP": 115,
+        "minutes": 28.8,
+        "cumulativeHours": 2.65
+      },
+      {
+        "level": 11,
+        "xpToNext": 7315,
+        "cumulativeToNext": 30965,
+        "devCurveXpToNext": 3290,
+        "sameLevelKillXP": 125,
+        "minutes": 31.4,
+        "cumulativeHours": 3.17
+      },
+      {
+        "level": 12,
+        "xpToNext": 8695,
+        "cumulativeToNext": 39660,
+        "devCurveXpToNext": 3765,
+        "sameLevelKillXP": 135,
+        "minutes": 33.9,
+        "cumulativeHours": 3.74
+      },
+      {
+        "level": 13,
+        "xpToNext": 10195,
+        "cumulativeToNext": 49855,
+        "devCurveXpToNext": 4262,
+        "sameLevelKillXP": 145,
+        "minutes": 36.3,
+        "cumulativeHours": 4.34
+      },
+      {
+        "level": 14,
+        "xpToNext": 11815,
+        "cumulativeToNext": 61670,
+        "devCurveXpToNext": 4781,
+        "sameLevelKillXP": 155,
+        "minutes": 38.6,
+        "cumulativeHours": 4.98
+      },
+      {
+        "level": 15,
+        "xpToNext": 13555,
+        "cumulativeToNext": 75225,
+        "devCurveXpToNext": 5321,
+        "sameLevelKillXP": 165,
+        "minutes": 40.8,
+        "cumulativeHours": 5.66
+      },
+      {
+        "level": 16,
+        "xpToNext": 15415,
+        "cumulativeToNext": 90640,
+        "devCurveXpToNext": 5881,
+        "sameLevelKillXP": 175,
+        "minutes": 43.0,
+        "cumulativeHours": 6.38
+      },
+      {
+        "level": 17,
+        "xpToNext": 17395,
+        "cumulativeToNext": 108035,
+        "devCurveXpToNext": 6460,
+        "sameLevelKillXP": 185,
+        "minutes": 45.0,
+        "cumulativeHours": 7.13
+      },
+      {
+        "level": 18,
+        "xpToNext": 19495,
+        "cumulativeToNext": 127530,
+        "devCurveXpToNext": 7059,
+        "sameLevelKillXP": 195,
+        "minutes": 47.1,
+        "cumulativeHours": 7.91
+      },
+      {
+        "level": 19,
+        "xpToNext": 21715,
+        "cumulativeToNext": 149245,
+        "devCurveXpToNext": 7676,
+        "sameLevelKillXP": 205,
+        "minutes": 49.0,
+        "cumulativeHours": 8.73
+      },
+      {
+        "level": 20,
+        "xpToNext": 24055,
+        "cumulativeToNext": 173300,
+        "devCurveXpToNext": 8311,
+        "sameLevelKillXP": 215,
+        "minutes": 50.9,
+        "cumulativeHours": 9.58
+      },
+      {
+        "level": 21,
+        "xpToNext": 26515,
+        "cumulativeToNext": 199815,
+        "devCurveXpToNext": 8964,
+        "sameLevelKillXP": 225,
+        "minutes": 52.7,
+        "cumulativeHours": 10.46
+      },
+      {
+        "level": 22,
+        "xpToNext": 29095,
+        "cumulativeToNext": 228910,
+        "devCurveXpToNext": 9634,
+        "sameLevelKillXP": 235,
+        "minutes": 54.4,
+        "cumulativeHours": 11.36
+      },
+      {
+        "level": 23,
+        "xpToNext": 31795,
+        "cumulativeToNext": 260705,
+        "devCurveXpToNext": 10322,
+        "sameLevelKillXP": 245,
+        "minutes": 56.2,
+        "cumulativeHours": 12.3
+      },
+      {
+        "level": 24,
+        "xpToNext": 34615,
+        "cumulativeToNext": 295320,
+        "devCurveXpToNext": 11025,
+        "sameLevelKillXP": 255,
+        "minutes": 57.8,
+        "cumulativeHours": 13.26
+      },
+      {
+        "level": 25,
+        "xpToNext": 37555,
+        "cumulativeToNext": 332875,
+        "devCurveXpToNext": 11746,
+        "sameLevelKillXP": 265,
+        "minutes": 59.4,
+        "cumulativeHours": 14.25
+      },
+      {
+        "level": 26,
+        "xpToNext": 40615,
+        "cumulativeToNext": 373490,
+        "devCurveXpToNext": 12482,
+        "sameLevelKillXP": 275,
+        "minutes": 61.0,
+        "cumulativeHours": 15.27
+      },
+      {
+        "level": 27,
+        "xpToNext": 43795,
+        "cumulativeToNext": 417285,
+        "devCurveXpToNext": 13234,
+        "sameLevelKillXP": 285,
+        "minutes": 62.5,
+        "cumulativeHours": 16.31
+      },
+      {
+        "level": 28,
+        "xpToNext": 47095,
+        "cumulativeToNext": 464380,
+        "devCurveXpToNext": 14001,
+        "sameLevelKillXP": 295,
+        "minutes": 63.9,
+        "cumulativeHours": 17.38
+      },
+      {
+        "level": 29,
+        "xpToNext": 50515,
+        "cumulativeToNext": 514895,
+        "devCurveXpToNext": 14784,
+        "sameLevelKillXP": 305,
+        "minutes": 65.3,
+        "cumulativeHours": 18.46
+      }
+    ],
+    "contentRequiredAbove5": [
+      {
+        "band": "B2 (levels 5-10)",
+        "xpNeeded": 15575,
+        "enemyLevels": "5-10",
+        "sameLevelKills": 88,
+        "standardQuests": 10,
+        "hoursModel": 1.7
+      },
+      {
+        "band": "B3 (levels 10-15)",
+        "xpNeeded": 44075,
+        "enemyLevels": "10-15",
+        "sameLevelKills": 161,
+        "standardQuests": 10,
+        "hoursModel": 2.82
+      }
+    ],
+    "staleEnemyXP": [
+      {
+        "enemy": "Thornwolf",
+        "enemyLevel": 2,
+        "playerLevel": 5,
+        "xp": 25,
+        "sameLevelXP": 65
+      },
+      {
+        "enemy": "Thornwolf",
+        "enemyLevel": 2,
+        "playerLevel": 6,
+        "xp": 25,
+        "sameLevelXP": 75
+      },
+      {
+        "enemy": "Thornwolf",
+        "enemyLevel": 2,
+        "playerLevel": 8,
+        "xp": 11,
+        "sameLevelXP": 95
+      },
+      {
+        "enemy": "Thornwolf",
+        "enemyLevel": 2,
+        "playerLevel": 10,
+        "xp": 4,
+        "sameLevelXP": 115
+      },
+      {
+        "enemy": "Thornwolf",
+        "enemyLevel": 2,
+        "playerLevel": 11,
+        "xp": 4,
+        "sameLevelXP": 125
+      },
+      {
+        "enemy": "Thornwolf",
+        "enemyLevel": 2,
+        "playerLevel": 15,
+        "xp": 4,
+        "sameLevelXP": 165
+      },
+      {
+        "enemy": "Mossling",
+        "enemyLevel": 3,
+        "playerLevel": 5,
+        "xp": 60,
+        "sameLevelXP": 65
+      },
+      {
+        "enemy": "Mossling",
+        "enemyLevel": 3,
+        "playerLevel": 6,
+        "xp": 42,
+        "sameLevelXP": 75
+      },
+      {
+        "enemy": "Mossling",
+        "enemyLevel": 3,
+        "playerLevel": 8,
+        "xp": 18,
+        "sameLevelXP": 95
+      },
+      {
+        "enemy": "Mossling",
+        "enemyLevel": 3,
+        "playerLevel": 10,
+        "xp": 18,
+        "sameLevelXP": 115
+      },
+      {
+        "enemy": "Mossling",
+        "enemyLevel": 3,
+        "playerLevel": 11,
+        "xp": 6,
+        "sameLevelXP": 125
+      },
+      {
+        "enemy": "Mossling",
+        "enemyLevel": 3,
+        "playerLevel": 15,
+        "xp": 6,
+        "sameLevelXP": 165
+      }
+    ]
+  },
+  "xpRewards": {
+    "killXP": "floor(((15 + 10 * enemyLevel) * tierPercent * levelDifferencePercent + 5000) / 10000) - integer arithmetic, half rounds up",
+    "tierPercent": {
+      "Normal": 100,
+      "Heavy": 133,
+      "Elite": 300,
+      "Boss": 1000
+    },
+    "tierMultiplier": {
+      "Normal": 1.0,
+      "Heavy": 1.33,
+      "Elite": 3.0,
+      "Boss": 10.0
+    },
+    "levelDifference": [
+      {
+        "enemyVsPlayer": "<= -8",
+        "mult": 0.1
+      },
+      {
+        "enemyVsPlayer": "-7..-5",
+        "mult": 0.3
+      },
+      {
+        "enemyVsPlayer": "-4..-3",
+        "mult": 0.7
+      },
+      {
+        "enemyVsPlayer": "-2..+2",
+        "mult": 1.0
+      },
+      {
+        "enemyVsPlayer": "+3",
+        "mult": 1.1
+      },
+      {
+        "enemyVsPlayer": "+4",
+        "mult": 1.2
+      },
+      {
+        "enemyVsPlayer": ">= +5",
+        "mult": 1.3
+      }
+    ],
+    "eligibility": ">= 10 % of enemy MaxHealth dealt or killing blow (same as loot); full personal XP; party rules CGA-10",
+    "currentEnemies": {
+      "Thornwolf": {
+        "level": 2,
+        "tier": "Normal",
+        "xp": 35
+      },
+      "Mossling": {
+        "level": 3,
+        "tier": "Heavy",
+        "xp": 60
+      }
+    },
+    "questXP": {
+      "chapter1": "canonical provisional values (Game Design Bible Chapter 1: main 1,100; optional 300; discoveries 100), unchanged",
+      "futureContent": "round5(size * XPToNext(questLevel)); Small 0.10, Standard 0.25, Major 0.60; side quests 60 %",
+      "FirstSteps": "development prototype quest stays 250 XP / 50 gold until retired by the Chapter 1 quest registry (CGA-09); any change needs explicit director approval"
+    },
+    "chapter1": {
+      "scenarios": {
+        "Low": {
+          "Thornwolf": 3,
+          "Mossling": 2,
+          "SQ05": 1
+        },
+        "Mid": {
+          "Thornwolf": 4,
+          "Mossling": 3,
+          "SQ05": 2
+        },
+        "High": {
+          "Thornwolf": 6,
+          "Mossling": 4,
+          "SQ05": 3
+        }
+      },
+      "results": {
+        "Low": {
+          "rows": [
+            {
+              "quest": "CH01-MQ01",
+              "title": "A New Morning",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 40,
+              "cumulativeXP": 40,
+              "levelAfter": 1
+            },
+            {
+              "quest": "CH01-MQ02",
+              "title": "Where the Lanterns Burn",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 50,
+              "cumulativeXP": 90,
+              "levelAfter": 1
+            },
+            {
+              "quest": "CH01-MQ03",
+              "title": "The Hunter's Oath",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 60,
+              "cumulativeXP": 150,
+              "levelAfter": 2
+            },
+            {
+              "quest": "CH01-MQ04",
+              "title": "A Hunter's First Weapon",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 50,
+              "cumulativeXP": 200,
+              "levelAfter": 2
+            },
+            {
+              "quest": "CH01-MQ05",
+              "title": "The Weight of a Weapon",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 100,
+              "cumulativeXP": 300,
+              "levelAfter": 2
+            },
+            {
+              "quest": "CH01-MQ06",
+              "title": "Beyond the Village Walls",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 70,
+              "cumulativeXP": 370,
+              "levelAfter": 2
+            },
+            {
+              "quest": "CH01-MQ07",
+              "title": "Teeth in the Thicket",
+              "encounter": "E1 Thornwolf",
+              "kills": 3,
+              "killXP": 105,
+              "questXP": 90,
+              "cumulativeXP": 565,
+              "levelAfter": 3
+            },
+            {
+              "quest": "CH01-MQ08",
+              "title": "The Forest Remembers",
+              "encounter": "E2 Mossling",
+              "kills": 2,
+              "killXP": 120,
+              "questXP": 100,
+              "cumulativeXP": 785,
+              "levelAfter": 3
+            },
+            {
+              "quest": "CH01-MQ09",
+              "title": "The Missing Patrol",
+              "encounter": "E3 Thornwolf",
+              "kills": 3,
+              "killXP": 105,
+              "questXP": 110,
+              "cumulativeXP": 1000,
+              "levelAfter": 3
+            },
+            {
+              "quest": "CH01-MQ10",
+              "title": "The Door That Should Not Exist",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 80,
+              "cumulativeXP": 1080,
+              "levelAfter": 4
+            },
+            {
+              "quest": "CH01-MQ11",
+              "title": "What Was Left Behind",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 100,
+              "cumulativeXP": 1180,
+              "levelAfter": 4
+            },
+            {
+              "quest": "CH01-MQ12",
+              "title": "The Unwritten",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 250,
+              "cumulativeXP": 1430,
+              "levelAfter": 4
+            }
+          ],
+          "mainPathXP": 1430,
+          "mainPathLevel": 4,
+          "completionistXP": 1865,
+          "completionistLevel": 4,
+          "levelAtMQ07": 3
+        },
+        "Mid": {
+          "rows": [
+            {
+              "quest": "CH01-MQ01",
+              "title": "A New Morning",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 40,
+              "cumulativeXP": 40,
+              "levelAfter": 1
+            },
+            {
+              "quest": "CH01-MQ02",
+              "title": "Where the Lanterns Burn",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 50,
+              "cumulativeXP": 90,
+              "levelAfter": 1
+            },
+            {
+              "quest": "CH01-MQ03",
+              "title": "The Hunter's Oath",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 60,
+              "cumulativeXP": 150,
+              "levelAfter": 2
+            },
+            {
+              "quest": "CH01-MQ04",
+              "title": "A Hunter's First Weapon",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 50,
+              "cumulativeXP": 200,
+              "levelAfter": 2
+            },
+            {
+              "quest": "CH01-MQ05",
+              "title": "The Weight of a Weapon",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 100,
+              "cumulativeXP": 300,
+              "levelAfter": 2
+            },
+            {
+              "quest": "CH01-MQ06",
+              "title": "Beyond the Village Walls",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 70,
+              "cumulativeXP": 370,
+              "levelAfter": 2
+            },
+            {
+              "quest": "CH01-MQ07",
+              "title": "Teeth in the Thicket",
+              "encounter": "E1 Thornwolf",
+              "kills": 4,
+              "killXP": 140,
+              "questXP": 90,
+              "cumulativeXP": 600,
+              "levelAfter": 3
+            },
+            {
+              "quest": "CH01-MQ08",
+              "title": "The Forest Remembers",
+              "encounter": "E2 Mossling",
+              "kills": 3,
+              "killXP": 180,
+              "questXP": 100,
+              "cumulativeXP": 880,
+              "levelAfter": 3
+            },
+            {
+              "quest": "CH01-MQ09",
+              "title": "The Missing Patrol",
+              "encounter": "E3 Thornwolf",
+              "kills": 4,
+              "killXP": 140,
+              "questXP": 110,
+              "cumulativeXP": 1130,
+              "levelAfter": 4
+            },
+            {
+              "quest": "CH01-MQ10",
+              "title": "The Door That Should Not Exist",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 80,
+              "cumulativeXP": 1210,
+              "levelAfter": 4
+            },
+            {
+              "quest": "CH01-MQ11",
+              "title": "What Was Left Behind",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 100,
+              "cumulativeXP": 1310,
+              "levelAfter": 4
+            },
+            {
+              "quest": "CH01-MQ12",
+              "title": "The Unwritten",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 250,
+              "cumulativeXP": 1560,
+              "levelAfter": 4
+            }
+          ],
+          "mainPathXP": 1560,
+          "mainPathLevel": 4,
+          "completionistXP": 2030,
+          "completionistLevel": 5,
+          "levelAtMQ07": 3
+        },
+        "High": {
+          "rows": [
+            {
+              "quest": "CH01-MQ01",
+              "title": "A New Morning",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 40,
+              "cumulativeXP": 40,
+              "levelAfter": 1
+            },
+            {
+              "quest": "CH01-MQ02",
+              "title": "Where the Lanterns Burn",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 50,
+              "cumulativeXP": 90,
+              "levelAfter": 1
+            },
+            {
+              "quest": "CH01-MQ03",
+              "title": "The Hunter's Oath",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 60,
+              "cumulativeXP": 150,
+              "levelAfter": 2
+            },
+            {
+              "quest": "CH01-MQ04",
+              "title": "A Hunter's First Weapon",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 50,
+              "cumulativeXP": 200,
+              "levelAfter": 2
+            },
+            {
+              "quest": "CH01-MQ05",
+              "title": "The Weight of a Weapon",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 100,
+              "cumulativeXP": 300,
+              "levelAfter": 2
+            },
+            {
+              "quest": "CH01-MQ06",
+              "title": "Beyond the Village Walls",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 70,
+              "cumulativeXP": 370,
+              "levelAfter": 2
+            },
+            {
+              "quest": "CH01-MQ07",
+              "title": "Teeth in the Thicket",
+              "encounter": "E1 Thornwolf",
+              "kills": 6,
+              "killXP": 210,
+              "questXP": 90,
+              "cumulativeXP": 670,
+              "levelAfter": 3
+            },
+            {
+              "quest": "CH01-MQ08",
+              "title": "The Forest Remembers",
+              "encounter": "E2 Mossling",
+              "kills": 4,
+              "killXP": 240,
+              "questXP": 100,
+              "cumulativeXP": 1010,
+              "levelAfter": 4
+            },
+            {
+              "quest": "CH01-MQ09",
+              "title": "The Missing Patrol",
+              "encounter": "E3 Thornwolf",
+              "kills": 6,
+              "killXP": 210,
+              "questXP": 110,
+              "cumulativeXP": 1330,
+              "levelAfter": 4
+            },
+            {
+              "quest": "CH01-MQ10",
+              "title": "The Door That Should Not Exist",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 80,
+              "cumulativeXP": 1410,
+              "levelAfter": 4
+            },
+            {
+              "quest": "CH01-MQ11",
+              "title": "What Was Left Behind",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 100,
+              "cumulativeXP": 1510,
+              "levelAfter": 4
+            },
+            {
+              "quest": "CH01-MQ12",
+              "title": "The Unwritten",
+              "encounter": "-",
+              "kills": 0,
+              "killXP": 0,
+              "questXP": 250,
+              "cumulativeXP": 1760,
+              "levelAfter": 4
+            }
+          ],
+          "mainPathXP": 1760,
+          "mainPathLevel": 4,
+          "completionistXP": 2265,
+          "completionistLevel": 5,
+          "levelAtMQ07": 3
+        }
+      },
+      "zeroKills": {
+        "mainPathXP": 1100,
+        "mainPathLevel": 4,
+        "completionistXP": 1500,
+        "completionistLevel": 4,
+        "levelAfterMQ07QuestOnly": 3
+      },
+      "source": "index.html #chapter-01 (provisional quest XP) + design/CHAPTER1_DEPENDENCY_INVENTORY.md (compositions null, Mossling values null)"
+    }
+  },
+  "attributes": {
+    "list": [
+      "STR",
+      "DEX",
+      "VIT",
+      "INT",
+      "AGI",
+      "WIS"
+    ],
+    "baseTotal": 60,
+    "classGrowthPerLevel": 3,
+    "freePointsPerLevel": 2,
+    "classes": {
+      "swordsman": {
+        "name": "Swordsman",
+        "role": "Balanced melee DPS",
+        "authorized": true,
+        "base": {
+          "STR": 14,
+          "DEX": 10,
+          "VIT": 12,
+          "INT": 6,
+          "AGI": 10,
+          "WIS": 8
+        },
+        "growth": {
+          "STR": 1.0,
+          "DEX": 0.5,
+          "VIT": 1.0,
+          "INT": 0,
+          "AGI": 0.5,
+          "WIS": 0
+        },
+        "damageAttr": "STR",
+        "damageType": "Physical",
+        "reference": {
+          "STR": 1,
+          "DEX": 1
+        }
+      },
+      "guardian": {
+        "name": "Guardian",
+        "role": "Tank and protection",
+        "authorized": false,
+        "base": {
+          "STR": 12,
+          "DEX": 6,
+          "VIT": 16,
+          "INT": 6,
+          "AGI": 8,
+          "WIS": 12
+        },
+        "growth": {
+          "STR": 1.0,
+          "DEX": 0,
+          "VIT": 1.5,
+          "INT": 0,
+          "AGI": 0,
+          "WIS": 0.5
+        },
+        "damageAttr": "STR",
+        "damageType": "Physical",
+        "reference": {
+          "VIT": 1,
+          "STR": 1
+        }
+      },
+      "assassin": {
+        "name": "Assassin",
+        "role": "Burst DPS and mobility",
+        "authorized": false,
+        "base": {
+          "STR": 8,
+          "DEX": 14,
+          "VIT": 8,
+          "INT": 6,
+          "AGI": 16,
+          "WIS": 8
+        },
+        "growth": {
+          "STR": 0.5,
+          "DEX": 1.0,
+          "VIT": 0.5,
+          "INT": 0,
+          "AGI": 1.0,
+          "WIS": 0
+        },
+        "damageAttr": "DEX",
+        "damageType": "Physical",
+        "reference": {
+          "DEX": 1,
+          "AGI": 1
+        }
+      },
+      "mage": {
+        "name": "Mage",
+        "role": "Magical ranged DPS",
+        "authorized": false,
+        "base": {
+          "STR": 6,
+          "DEX": 8,
+          "VIT": 8,
+          "INT": 14,
+          "AGI": 10,
+          "WIS": 14
+        },
+        "growth": {
+          "STR": 0,
+          "DEX": 0,
+          "VIT": 0.5,
+          "INT": 1.0,
+          "AGI": 0.5,
+          "WIS": 1.0
+        },
+        "damageAttr": "INT",
+        "damageType": "Magical",
+        "reference": {
+          "INT": 1,
+          "WIS": 1
+        }
+      },
+      "ranger": {
+        "name": "Ranger",
+        "role": "Physical ranged DPS",
+        "authorized": false,
+        "base": {
+          "STR": 8,
+          "DEX": 14,
+          "VIT": 10,
+          "INT": 6,
+          "AGI": 14,
+          "WIS": 8
+        },
+        "growth": {
+          "STR": 0.5,
+          "DEX": 1.0,
+          "VIT": 0.5,
+          "INT": 0,
+          "AGI": 1.0,
+          "WIS": 0
+        },
+        "damageAttr": "DEX",
+        "damageType": "Physical",
+        "reference": {
+          "DEX": 1,
+          "AGI": 1
+        }
+      },
+      "cleric": {
+        "name": "Cleric",
+        "role": "Healing and support",
+        "authorized": false,
+        "base": {
+          "STR": 6,
+          "DEX": 6,
+          "VIT": 12,
+          "INT": 12,
+          "AGI": 8,
+          "WIS": 16
+        },
+        "growth": {
+          "STR": 0,
+          "DEX": 0,
+          "VIT": 1.0,
+          "INT": 0.5,
+          "AGI": 0.5,
+          "WIS": 1.0
+        },
+        "damageAttr": "INT",
+        "damageType": "Magical",
+        "reference": {
+          "WIS": 1,
+          "VIT": 1
+        }
+      }
+    },
+    "dexOptions": {
+      "D-A": "+0.1 pp crit chance per DEX above 10",
+      "D-B": "+0.2 pp crit chance per DEX above 10"
+    },
+    "vitOptions": {
+      "V-A": "MaxHealth = 52 + 8(L-1) + 4 VIT",
+      "V-B": "MaxHealth = 64 + 9(L-1) + 3 VIT"
+    },
+    "recommended": [
+      "D-A",
+      "V-B"
+    ],
+    "otherConversions": {
+      "levelPower": "5 + 0.5 (L-1)",
+      "PhysicalAttack": "levelPower + 0.5 * STR (DEX for Assassin / Ranger)",
+      "MagicalAttack": "levelPower + 0.5 * INT",
+      "Posture": "+0.5 % per STR above 10, cap +30 %",
+      "StaminaRegen": "+0.5 % per AGI above 10, cap +20 %",
+      "Healing": "+1 % per WIS above 10",
+      "MagicalDefense": "0.5 * WIS",
+      "MaxStamina": "unchanged",
+      "MaxMana": "unchanged (MP-D7)",
+      "MovementSpeed": "no attribute source"
+    },
+    "sensitivitySummary": [
+      {
+        "level": 5,
+        "option": "D-A + V-A",
+        "refCritPct": 5.6,
+        "refExpectedDamageVsBuild": 0.3,
+        "allSTR": 108.9,
+        "allDEX": 91.1,
+        "allDEXcrit": 6.0,
+        "allVITsurvival": 121.6,
+        "allVIToffence": 90.7,
+        "recommended": false
+      },
+      {
+        "level": 5,
+        "option": "D-A + V-B",
+        "refCritPct": 5.6,
+        "refExpectedDamageVsBuild": 0.3,
+        "allSTR": 108.9,
+        "allDEX": 91.1,
+        "allDEXcrit": 6.0,
+        "allVITsurvival": 116.2,
+        "allVIToffence": 90.7,
+        "recommended": true
+      },
+      {
+        "level": 5,
+        "option": "D-B + V-A",
+        "refCritPct": 6.2,
+        "refExpectedDamageVsBuild": 0.6,
+        "allSTR": 108.7,
+        "allDEX": 91.3,
+        "allDEXcrit": 7.0,
+        "allVITsurvival": 121.6,
+        "allVIToffence": 90.6,
+        "recommended": false
+      },
+      {
+        "level": 5,
+        "option": "D-B + V-B",
+        "refCritPct": 6.2,
+        "refExpectedDamageVsBuild": 0.6,
+        "allSTR": 108.7,
+        "allDEX": 91.3,
+        "allDEXcrit": 7.0,
+        "allVITsurvival": 116.2,
+        "allVIToffence": 90.6,
+        "recommended": false
+      },
+      {
+        "level": 15,
+        "option": "D-A + V-A",
+        "refCritPct": 7.1,
+        "refExpectedDamageVsBuild": 1.05,
+        "allSTR": 115.9,
+        "allDEX": 83.9,
+        "allDEXcrit": 8.5,
+        "allVITsurvival": 141.8,
+        "allVIToffence": 82.8,
+        "recommended": false
+      },
+      {
+        "level": 15,
+        "option": "D-A + V-B",
+        "refCritPct": 7.1,
+        "refExpectedDamageVsBuild": 1.05,
+        "allSTR": 115.9,
+        "allDEX": 83.9,
+        "allDEXcrit": 8.5,
+        "allVITsurvival": 131.3,
+        "allVIToffence": 82.8,
+        "recommended": true
+      },
+      {
+        "level": 15,
+        "option": "D-B + V-A",
+        "refCritPct": 9.2,
+        "refExpectedDamageVsBuild": 2.1,
+        "allSTR": 115.1,
+        "allDEX": 84.4,
+        "allDEXcrit": 12.0,
+        "allVITsurvival": 141.8,
+        "allVIToffence": 82.2,
+        "recommended": false
+      },
+      {
+        "level": 15,
+        "option": "D-B + V-B",
+        "refCritPct": 9.2,
+        "refExpectedDamageVsBuild": 2.1,
+        "allSTR": 115.1,
+        "allDEX": 84.4,
+        "allDEXcrit": 12.0,
+        "allVITsurvival": 131.3,
+        "allVIToffence": 82.2,
+        "recommended": false
+      }
+    ],
+    "sensitivity": {
+      "L5 D-A V-A": [
+        {
+          "build": "Reference (1 STR + 1 DEX)",
+          "STR": 22,
+          "DEX": 16,
+          "VIT": 16,
+          "attack": 22.0,
+          "critPct": 5.6,
+          "maxHealth": 148,
+          "offenceIndex": 100.0,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All STR",
+          "STR": 26,
+          "DEX": 12,
+          "VIT": 16,
+          "attack": 24.0,
+          "critPct": 5.2,
+          "maxHealth": 148,
+          "offenceIndex": 108.9,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All DEX",
+          "STR": 18,
+          "DEX": 20,
+          "VIT": 16,
+          "attack": 20.0,
+          "critPct": 6.0,
+          "maxHealth": 148,
+          "offenceIndex": 91.1,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All VIT",
+          "STR": 18,
+          "DEX": 12,
+          "VIT": 24,
+          "attack": 20.0,
+          "critPct": 5.2,
+          "maxHealth": 180,
+          "offenceIndex": 90.7,
+          "survivalIndex": 121.6
+        },
+        {
+          "build": "STR + VIT",
+          "STR": 22,
+          "DEX": 12,
+          "VIT": 20,
+          "attack": 22.0,
+          "critPct": 5.2,
+          "maxHealth": 164,
+          "offenceIndex": 99.8,
+          "survivalIndex": 110.8
+        }
+      ],
+      "L5 D-A V-B": [
+        {
+          "build": "Reference (1 STR + 1 DEX)",
+          "STR": 22,
+          "DEX": 16,
+          "VIT": 16,
+          "attack": 22.0,
+          "critPct": 5.6,
+          "maxHealth": 148,
+          "offenceIndex": 100.0,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All STR",
+          "STR": 26,
+          "DEX": 12,
+          "VIT": 16,
+          "attack": 24.0,
+          "critPct": 5.2,
+          "maxHealth": 148,
+          "offenceIndex": 108.9,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All DEX",
+          "STR": 18,
+          "DEX": 20,
+          "VIT": 16,
+          "attack": 20.0,
+          "critPct": 6.0,
+          "maxHealth": 148,
+          "offenceIndex": 91.1,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All VIT",
+          "STR": 18,
+          "DEX": 12,
+          "VIT": 24,
+          "attack": 20.0,
+          "critPct": 5.2,
+          "maxHealth": 172,
+          "offenceIndex": 90.7,
+          "survivalIndex": 116.2
+        },
+        {
+          "build": "STR + VIT",
+          "STR": 22,
+          "DEX": 12,
+          "VIT": 20,
+          "attack": 22.0,
+          "critPct": 5.2,
+          "maxHealth": 160,
+          "offenceIndex": 99.8,
+          "survivalIndex": 108.1
+        }
+      ],
+      "L5 D-B V-A": [
+        {
+          "build": "Reference (1 STR + 1 DEX)",
+          "STR": 22,
+          "DEX": 16,
+          "VIT": 16,
+          "attack": 22.0,
+          "critPct": 6.2,
+          "maxHealth": 148,
+          "offenceIndex": 100.0,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All STR",
+          "STR": 26,
+          "DEX": 12,
+          "VIT": 16,
+          "attack": 24.0,
+          "critPct": 5.4,
+          "maxHealth": 148,
+          "offenceIndex": 108.7,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All DEX",
+          "STR": 18,
+          "DEX": 20,
+          "VIT": 16,
+          "attack": 20.0,
+          "critPct": 7.0,
+          "maxHealth": 148,
+          "offenceIndex": 91.3,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All VIT",
+          "STR": 18,
+          "DEX": 12,
+          "VIT": 24,
+          "attack": 20.0,
+          "critPct": 5.4,
+          "maxHealth": 180,
+          "offenceIndex": 90.6,
+          "survivalIndex": 121.6
+        },
+        {
+          "build": "STR + VIT",
+          "STR": 22,
+          "DEX": 12,
+          "VIT": 20,
+          "attack": 22.0,
+          "critPct": 5.4,
+          "maxHealth": 164,
+          "offenceIndex": 99.6,
+          "survivalIndex": 110.8
+        }
+      ],
+      "L5 D-B V-B": [
+        {
+          "build": "Reference (1 STR + 1 DEX)",
+          "STR": 22,
+          "DEX": 16,
+          "VIT": 16,
+          "attack": 22.0,
+          "critPct": 6.2,
+          "maxHealth": 148,
+          "offenceIndex": 100.0,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All STR",
+          "STR": 26,
+          "DEX": 12,
+          "VIT": 16,
+          "attack": 24.0,
+          "critPct": 5.4,
+          "maxHealth": 148,
+          "offenceIndex": 108.7,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All DEX",
+          "STR": 18,
+          "DEX": 20,
+          "VIT": 16,
+          "attack": 20.0,
+          "critPct": 7.0,
+          "maxHealth": 148,
+          "offenceIndex": 91.3,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All VIT",
+          "STR": 18,
+          "DEX": 12,
+          "VIT": 24,
+          "attack": 20.0,
+          "critPct": 5.4,
+          "maxHealth": 172,
+          "offenceIndex": 90.6,
+          "survivalIndex": 116.2
+        },
+        {
+          "build": "STR + VIT",
+          "STR": 22,
+          "DEX": 12,
+          "VIT": 20,
+          "attack": 22.0,
+          "critPct": 5.4,
+          "maxHealth": 160,
+          "offenceIndex": 99.6,
+          "survivalIndex": 108.1
+        }
+      ],
+      "L15 D-A V-A": [
+        {
+          "build": "Reference (1 STR + 1 DEX)",
+          "STR": 42,
+          "DEX": 31,
+          "VIT": 26,
+          "attack": 42.0,
+          "critPct": 7.1,
+          "maxHealth": 268,
+          "offenceIndex": 100.0,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All STR",
+          "STR": 56,
+          "DEX": 17,
+          "VIT": 26,
+          "attack": 49.0,
+          "critPct": 5.7,
+          "maxHealth": 268,
+          "offenceIndex": 115.9,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All DEX",
+          "STR": 28,
+          "DEX": 45,
+          "VIT": 26,
+          "attack": 35.0,
+          "critPct": 8.5,
+          "maxHealth": 268,
+          "offenceIndex": 83.9,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All VIT",
+          "STR": 28,
+          "DEX": 17,
+          "VIT": 54,
+          "attack": 35.0,
+          "critPct": 5.7,
+          "maxHealth": 380,
+          "offenceIndex": 82.8,
+          "survivalIndex": 141.8
+        },
+        {
+          "build": "STR + VIT",
+          "STR": 42,
+          "DEX": 17,
+          "VIT": 40,
+          "attack": 42.0,
+          "critPct": 5.7,
+          "maxHealth": 324,
+          "offenceIndex": 99.3,
+          "survivalIndex": 120.9
+        }
+      ],
+      "L15 D-A V-B": [
+        {
+          "build": "Reference (1 STR + 1 DEX)",
+          "STR": 42,
+          "DEX": 31,
+          "VIT": 26,
+          "attack": 42.0,
+          "critPct": 7.1,
+          "maxHealth": 268,
+          "offenceIndex": 100.0,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All STR",
+          "STR": 56,
+          "DEX": 17,
+          "VIT": 26,
+          "attack": 49.0,
+          "critPct": 5.7,
+          "maxHealth": 268,
+          "offenceIndex": 115.9,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All DEX",
+          "STR": 28,
+          "DEX": 45,
+          "VIT": 26,
+          "attack": 35.0,
+          "critPct": 8.5,
+          "maxHealth": 268,
+          "offenceIndex": 83.9,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All VIT",
+          "STR": 28,
+          "DEX": 17,
+          "VIT": 54,
+          "attack": 35.0,
+          "critPct": 5.7,
+          "maxHealth": 352,
+          "offenceIndex": 82.8,
+          "survivalIndex": 131.3
+        },
+        {
+          "build": "STR + VIT",
+          "STR": 42,
+          "DEX": 17,
+          "VIT": 40,
+          "attack": 42.0,
+          "critPct": 5.7,
+          "maxHealth": 310,
+          "offenceIndex": 99.3,
+          "survivalIndex": 115.7
+        }
+      ],
+      "L15 D-B V-A": [
+        {
+          "build": "Reference (1 STR + 1 DEX)",
+          "STR": 42,
+          "DEX": 31,
+          "VIT": 26,
+          "attack": 42.0,
+          "critPct": 9.2,
+          "maxHealth": 268,
+          "offenceIndex": 100.0,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All STR",
+          "STR": 56,
+          "DEX": 17,
+          "VIT": 26,
+          "attack": 49.0,
+          "critPct": 6.4,
+          "maxHealth": 268,
+          "offenceIndex": 115.1,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All DEX",
+          "STR": 28,
+          "DEX": 45,
+          "VIT": 26,
+          "attack": 35.0,
+          "critPct": 12.0,
+          "maxHealth": 268,
+          "offenceIndex": 84.4,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All VIT",
+          "STR": 28,
+          "DEX": 17,
+          "VIT": 54,
+          "attack": 35.0,
+          "critPct": 6.4,
+          "maxHealth": 380,
+          "offenceIndex": 82.2,
+          "survivalIndex": 141.8
+        },
+        {
+          "build": "STR + VIT",
+          "STR": 42,
+          "DEX": 17,
+          "VIT": 40,
+          "attack": 42.0,
+          "critPct": 6.4,
+          "maxHealth": 324,
+          "offenceIndex": 98.7,
+          "survivalIndex": 120.9
+        }
+      ],
+      "L15 D-B V-B": [
+        {
+          "build": "Reference (1 STR + 1 DEX)",
+          "STR": 42,
+          "DEX": 31,
+          "VIT": 26,
+          "attack": 42.0,
+          "critPct": 9.2,
+          "maxHealth": 268,
+          "offenceIndex": 100.0,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All STR",
+          "STR": 56,
+          "DEX": 17,
+          "VIT": 26,
+          "attack": 49.0,
+          "critPct": 6.4,
+          "maxHealth": 268,
+          "offenceIndex": 115.1,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All DEX",
+          "STR": 28,
+          "DEX": 45,
+          "VIT": 26,
+          "attack": 35.0,
+          "critPct": 12.0,
+          "maxHealth": 268,
+          "offenceIndex": 84.4,
+          "survivalIndex": 100.0
+        },
+        {
+          "build": "All VIT",
+          "STR": 28,
+          "DEX": 17,
+          "VIT": 54,
+          "attack": 35.0,
+          "critPct": 6.4,
+          "maxHealth": 352,
+          "offenceIndex": 82.2,
+          "survivalIndex": 131.3
+        },
+        {
+          "build": "STR + VIT",
+          "STR": 42,
+          "DEX": 17,
+          "VIT": 40,
+          "attack": 42.0,
+          "critPct": 6.4,
+          "maxHealth": 310,
+          "offenceIndex": 98.7,
+          "survivalIndex": 115.7
+        }
+      ]
+    },
+    "allocation": {
+      "remote": "AllocateAttributes { requestId, add = { ATTR = int >= 0 } }",
+      "rules": [
+        "integers only, sum <= unspent free points, every key one of the six attributes",
+        "additive only; points come back only through a respec",
+        "applied in one ledger transaction alloc:<characterId>:<requestId>; duplicate id = no-op",
+        "refused in combat (CGA-03 combat state), while dead, during a respec or a character switch",
+        "rate limit 4 requests / s per player",
+        "derived stats recomputed server-side after commit; MaxHealth rise keeps the current health fraction"
+      ]
+    }
+  },
+  "skills": {
+    "skillPoints": {
+      "from": 10,
+      "perLevel": 1,
+      "atDevCap": 6,
+      "atMaxLevel": 21,
+      "privateAlpha": 0
+    },
+    "ranks": {
+      "multipliers": {
+        "1": 1.0,
+        "2": 1.1,
+        "3": 1.2
+      },
+      "mode": "replacement (each rank's multiplier applies to the base coefficient; not compounded)",
+      "costs": {
+        "2": 1,
+        "3": 2
+      },
+      "minLevel": {
+        "2": 10,
+        "3": 13
+      },
+      "unchanged": "cooldowns, MP costs, timing, hitboxes, movement",
+      "rankable": {
+        "PiercingFang": true,
+        "CrescentEdge": true,
+        "BladeRush": true,
+        "SwordmastersFocus": false,
+        "AstralSeverance": false
+      },
+      "learnLevels": {
+        "PiercingFang": 3,
+        "CrescentEdge": 5,
+        "BladeRush": 8,
+        "SwordmastersFocus": 12,
+        "AstralSeverance": 15
+      },
+      "focusRule": "Swordmaster's Focus (self-buff, no damage coefficient) cannot be ranked until a rank effect is designed and approved",
+      "ultimate": "no ultimate ranks in the private Alpha or this proposal",
+      "passives": "not purchasable while passive effects are deferred (EVN-SWD-ABL-001)"
+    },
+    "respec": {
+      "freeBelowLevel": 10,
+      "freeTokenAtLevel": 10,
+      "goldCostFormula": "50 * level",
+      "privateAlpha": "always free (cap 5 < 10)",
+      "resets": "free attribute points and skill ranks together; class growth and abilities learned by level are kept",
+      "samples": {
+        "10": 500,
+        "12": 600,
+        "15": 750
+      }
+    }
+  },
+  "migration": {
+    "storedToday": "Character.Progression { Level, XP } where XP is the remainder inside the current level (ProfileOps.AddXP); XP set to 0 at MaxLevel",
+    "target": "Progression { Level, XP (remainder, kept for compatibility), TotalXP (lifetime), CurveVersion = 'PRG-r2', Attributes, SkillRanks, RespecTokens, Respecs }",
+    "rules": [
+      "runs once per character when CurveVersion is missing; pure and deterministic, so a failed save simply re-runs it with the same result",
+      "lifetimeOld = sum(oldXPToNext(1..Level-1)) + XP",
+      "new level and remainder from lifetimeOld on the new curve",
+      "level floor: never lower; if the new curve gives a lower level, the character keeps its level and the same fraction of its current level bar (remainder = floor(oldXP / oldXPToNext(L) * newXPToNext(L))); TotalXP = XPToReach(L) + remainder",
+      "active cap: a character above the active cap keeps its level and gains no XP until the cap rises",
+      "retroactive points: 2 * (Level - 1) free attribute points and max(0, Level - 9) skill points, all unallocated",
+      "each character migrates independently on selection; unselected characters stay unmigrated until loaded",
+      "development reset (F8) writes a fresh migrated record (CurveVersion set)"
+    ],
+    "examples": [
+      {
+        "old": "L3 + 100 XP (old curve)",
+        "lifetimeOld": 414,
+        "newTotalXP": 414,
+        "newLevel": 3,
+        "newRemainder": 4,
+        "floorApplied": false,
+        "freePoints": 4,
+        "skillPoints": 0,
+        "aboveActiveCap": false,
+        "activeCap": 15,
+        "xpGainAllowed": true
+      },
+      {
+        "old": "L5 + 0 XP (old curve)",
+        "lifetimeOld": 1438,
+        "newTotalXP": 2020,
+        "newLevel": 5,
+        "newRemainder": 0,
+        "floorApplied": true,
+        "freePoints": 8,
+        "skillPoints": 0,
+        "aboveActiveCap": false,
+        "activeCap": 15,
+        "xpGainAllowed": true
+      },
+      {
+        "old": "L10 + 0 XP (old curve)",
+        "lifetimeOld": 9743,
+        "newTotalXP": 17595,
+        "newLevel": 10,
+        "newRemainder": 0,
+        "floorApplied": true,
+        "freePoints": 18,
+        "skillPoints": 1,
+        "aboveActiveCap": false,
+        "activeCap": 15,
+        "xpGainAllowed": true
+      },
+      {
+        "old": "L10 + 1500 XP (old curve)",
+        "lifetimeOld": 11243,
+        "newTotalXP": 20795,
+        "newLevel": 10,
+        "newRemainder": 3200,
+        "floorApplied": true,
+        "freePoints": 18,
+        "skillPoints": 1,
+        "aboveActiveCap": false,
+        "activeCap": 15,
+        "xpGainAllowed": true
+      },
+      {
+        "old": "L15 + 0 XP (old curve)",
+        "lifetimeOld": 28679,
+        "newTotalXP": 61670,
+        "newLevel": 15,
+        "newRemainder": 0,
+        "floorApplied": true,
+        "freePoints": 28,
+        "skillPoints": 6,
+        "aboveActiveCap": false,
+        "activeCap": 15,
+        "xpGainAllowed": true
+      },
+      {
+        "old": "L10 + 0 XP (old curve)",
+        "lifetimeOld": 9743,
+        "newTotalXP": 17595,
+        "newLevel": 10,
+        "newRemainder": 0,
+        "floorApplied": true,
+        "freePoints": 18,
+        "skillPoints": 1,
+        "aboveActiveCap": true,
+        "activeCap": 5,
+        "xpGainAllowed": false
+      },
+      {
+        "old": "L4 + 600 XP (old curve)",
+        "lifetimeOld": 1353,
+        "newTotalXP": 1353,
+        "newLevel": 4,
+        "newRemainder": 348,
+        "floorApplied": false,
+        "freePoints": 6,
+        "skillPoints": 0,
+        "aboveActiveCap": false,
+        "activeCap": 5,
+        "xpGainAllowed": true
+      }
+    ],
+    "scope": "development and test profiles only; the private Alpha starts on fresh data; no live persistence is authorized"
+  },
+  "rewardAtomicity": {
+    "kill": "XP moves into LootService's per-player plan (plan.XP) and is applied by InventoryService.ApplyTransaction with id kill:<enemyUid>:<userId>; EnemyService.onDeath stops calling PlayerDataService.AddXP",
+    "enemyUid": "server-unique GUID prefix + sequence (EnemyService KILL_PREFIX), so ids never repeat across servers",
+    "quest": "GrantQuestReward keeps its Rewarded flag and additionally records quest:<characterId>:<questId> in the ledger",
+    "failure": "a failed transaction rolls back gold, items and XP together; kill rewards are not retried (no duplicates)",
+    "tests": [
+      "KX-01 replay of the same kill id grants nothing",
+      "KX-02 failure injected after gold before XP: nothing applied",
+      "KX-03 player leaves before death: no reward; rejoin cannot claim",
+      "KX-04 two players, one below 10 %: only eligible player rewarded",
+      "KX-05 simultaneous kills in one frame: each once",
+      "KX-06 kill during character switch: reward goes to the character active at death or none",
+      "KX-07 level-up inside the transaction recomputes stats once",
+      "KX-08 active-cap bank limit holds under repeated kills",
+      "QX-01 quest turn-in twice / after reconnect: one reward",
+      "QX-02 quest reward failure rolls back state, gold and XP",
+      "AL-01 duplicate allocation request id is a no-op",
+      "AL-02 allocation above unspent refused",
+      "RS-01 respec with insufficient gold refused, nothing reset",
+      "MG-01 migration twice gives identical results",
+      "MG-02 crash mid-migration then reload gives the same result"
+    ]
+  },
+  "levels": [
+    {
+      "level": 1,
+      "xpToNext": 115,
+      "xpToReach": 0,
+      "scope": "Private Alpha",
+      "classAttrs": "14/10/12/6/10/8",
+      "freePoints": 0,
+      "skillPoints": 0,
+      "attack": 12.0,
+      "maxHealth": 100,
+      "critPct": 5.0,
+      "unlock": ""
+    },
+    {
+      "level": 2,
+      "xpToNext": 295,
+      "xpToReach": 115,
+      "scope": "Private Alpha",
+      "classAttrs": "15/10/13/6/10/8",
+      "freePoints": 2,
+      "skillPoints": 0,
+      "attack": 13.5,
+      "maxHealth": 112,
+      "critPct": 5.1,
+      "unlock": ""
+    },
+    {
+      "level": 3,
+      "xpToNext": 595,
+      "xpToReach": 410,
+      "scope": "Private Alpha",
+      "classAttrs": "16/11/14/6/11/8",
+      "freePoints": 4,
+      "skillPoints": 0,
+      "attack": 15.0,
+      "maxHealth": 124,
+      "critPct": 5.3,
+      "unlock": "PiercingFang"
+    },
+    {
+      "level": 4,
+      "xpToNext": 1015,
+      "xpToReach": 1005,
+      "scope": "Private Alpha",
+      "classAttrs": "17/11/15/6/11/8",
+      "freePoints": 6,
+      "skillPoints": 0,
+      "attack": 16.5,
+      "maxHealth": 136,
+      "critPct": 5.4,
+      "unlock": ""
+    },
+    {
+      "level": 5,
+      "xpToNext": 1555,
+      "xpToReach": 2020,
+      "scope": "Private Alpha",
+      "classAttrs": "18/12/16/6/12/8",
+      "freePoints": 8,
+      "skillPoints": 0,
+      "attack": 18.0,
+      "maxHealth": 148,
+      "critPct": 5.6,
+      "unlock": "CrescentEdge"
+    },
+    {
+      "level": 6,
+      "xpToNext": 2215,
+      "xpToReach": 3575,
+      "scope": "Development / F8 only",
+      "classAttrs": "19/12/17/6/12/8",
+      "freePoints": 10,
+      "skillPoints": 0,
+      "attack": 19.5,
+      "maxHealth": 160,
+      "critPct": 5.7,
+      "unlock": ""
+    },
+    {
+      "level": 7,
+      "xpToNext": 2995,
+      "xpToReach": 5790,
+      "scope": "Development / F8 only",
+      "classAttrs": "20/13/18/6/13/8",
+      "freePoints": 12,
+      "skillPoints": 0,
+      "attack": 21.0,
+      "maxHealth": 172,
+      "critPct": 5.9,
+      "unlock": ""
+    },
+    {
+      "level": 8,
+      "xpToNext": 3895,
+      "xpToReach": 8785,
+      "scope": "Development / F8 only",
+      "classAttrs": "21/13/19/6/13/8",
+      "freePoints": 14,
+      "skillPoints": 0,
+      "attack": 22.5,
+      "maxHealth": 184,
+      "critPct": 6.0,
+      "unlock": "BladeRush"
+    },
+    {
+      "level": 9,
+      "xpToNext": 4915,
+      "xpToReach": 12680,
+      "scope": "Development / F8 only",
+      "classAttrs": "22/14/20/6/14/8",
+      "freePoints": 16,
+      "skillPoints": 0,
+      "attack": 24.0,
+      "maxHealth": 196,
+      "critPct": 6.2,
+      "unlock": ""
+    },
+    {
+      "level": 10,
+      "xpToNext": 6055,
+      "xpToReach": 17595,
+      "scope": "Development / F8 only",
+      "classAttrs": "23/14/21/6/14/8",
+      "freePoints": 18,
+      "skillPoints": 1,
+      "attack": 25.5,
+      "maxHealth": 208,
+      "critPct": 6.3,
+      "unlock": " + skill tree"
+    },
+    {
+      "level": 11,
+      "xpToNext": 7315,
+      "xpToReach": 23650,
+      "scope": "Development / F8 only",
+      "classAttrs": "24/15/22/6/15/8",
+      "freePoints": 20,
+      "skillPoints": 2,
+      "attack": 27.0,
+      "maxHealth": 220,
+      "critPct": 6.5,
+      "unlock": ""
+    },
+    {
+      "level": 12,
+      "xpToNext": 8695,
+      "xpToReach": 30965,
+      "scope": "Development / F8 only",
+      "classAttrs": "25/15/23/6/15/8",
+      "freePoints": 22,
+      "skillPoints": 3,
+      "attack": 28.5,
+      "maxHealth": 232,
+      "critPct": 6.6,
+      "unlock": "SwordmastersFocus"
+    },
+    {
+      "level": 13,
+      "xpToNext": 10195,
+      "xpToReach": 39660,
+      "scope": "Development / F8 only",
+      "classAttrs": "26/16/24/6/16/8",
+      "freePoints": 24,
+      "skillPoints": 4,
+      "attack": 30.0,
+      "maxHealth": 244,
+      "critPct": 6.8,
+      "unlock": ""
+    },
+    {
+      "level": 14,
+      "xpToNext": 11815,
+      "xpToReach": 49855,
+      "scope": "Development / F8 only",
+      "classAttrs": "27/16/25/6/16/8",
+      "freePoints": 26,
+      "skillPoints": 5,
+      "attack": 31.5,
+      "maxHealth": 256,
+      "critPct": 6.9,
+      "unlock": ""
+    },
+    {
+      "level": 15,
+      "xpToNext": null,
+      "xpToReach": 61670,
+      "scope": "Development / F8 only",
+      "classAttrs": "28/17/26/6/17/8",
+      "freePoints": 28,
+      "skillPoints": 6,
+      "attack": 33.0,
+      "maxHealth": 268,
+      "critPct": 7.1,
+      "unlock": "AstralSeverance"
+    }
+  ]
+}

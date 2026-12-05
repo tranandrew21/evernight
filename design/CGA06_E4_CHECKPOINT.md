@@ -1,6 +1,6 @@
 # CGA-06 E4: chests, bad-luck protection, Swordsman equipment and inventory expansion (checkpoint record)
 
-**Status:** **E4 checkpoint submitted for director review.** Implementer-reported; not independently verified. Not merged, published or uploaded. No live persistence.
+**Status:** **E4 checkpoint APPROVED by the director (2026-12-04) after the director's functional economy playtest. CGA-06 implementation complete.** Outstanding: final balancing (CGA-11), production item assets (names, models, icons), multiplayer security and persistence validation (CGA-10). Decisions E3-D1 and E4-D1..D3 remain open. Implementer-reported; not independently verified. Not merged, published or uploaded. No live persistence.
 **Date:** 2026-12-04. **Author:** Main Development.
 **Authority:** EVN-ECO-001 r1, approved as proposed (D1–D11, director 2026-12-04). See `design/CGA06_LOOT_ECONOMY_CRAFTING_PROPOSAL.md` §4, §5, §6 and §10 stage E4, and decisions D4 and D7.
 **Previous checkpoint:** the director approved the E3 checkpoint on 2026-12-04 (`design/CGA06_E3_CHECKPOINT.md`). Decision E3-D1 (alchemy bench placement) stays open.

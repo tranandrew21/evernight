@@ -130,10 +130,10 @@
   "rarityNote": "Illustrative same-level damage multipliers; not final item budgets. Six tiers (Transcendent replaces Mythic, director decision 2026-12-02).",
   "pendingDatasets": {
     "Armor Balancing": "Equipment stat budget approved (EVN-ECO-001, directorAuthorizedDevelopmentBaselines.economy.statBudget); armour attributes, resistances and class armour types pending",
-    "Class Attributes": "Design pending - no numeric values approved",
+    "Class Attributes": "Design pending - no numeric values approved. Proposed values for review: proposals/EVN-PRG-001-r2.json (CGA-07; r1 kept for history)",
     "Skill Balancing": "Design pending - no numeric values approved",
     "Enemy & Boss Stats": "Design pending - no numeric values approved",
-    "Level Progression": "Design pending - no numeric values approved"
+    "Level Progression": "Design pending - no numeric values approved. Proposed values for review: proposals/EVN-PRG-001-r2.json (CGA-07; r1 kept for history)"
   },
   "history": [
     {
