@@ -103,6 +103,19 @@ Rev 1.4 stays locked as the blocky-head checkpoint. Export, the UV clean-up pass
     - The revised handoff adds the two replaced MeshParts, the Rev 1.6 texture maps, and the Chest-owned lower-torso belt band, which Development must implement for the 360° belt in game.
     - Import, upload and registration are not authorized.
 ## Director decision — UI development hold (2026-12-03)
+- **ARM-001 Rev 2.0 Valorbound set: Stage C (materials) and Stage D (export) for the Helmet, Chestplate and Greaves, 2026-12-04. Awaiting Director review.** Authorized by the Director ("continue all stages now for all gear"). The work ran in a new Rev 2.0 working file, a copy of the approved Rev 1.9 file, so the Rev 1.7–1.9 files stay frozen and the geometry is unchanged.
+  - **Stage C (implementer-reported):**
+    - one shared 1024 SurfaceAppearance atlas at 85 px/stud, baked from a procedural Valorbound material;
+    - uniform texel density, no overlapping texels, bake margin under half the island gap;
+    - palette within ΔE 0.9 of the approved colours; roughness and metalness in range for at least 99 % of texels.
+  - **Body appearance:** delivered as a per-body-part specification in the package manifest, for Development to implement. It covers the navy under-layer, the inner-arc completions of straps, bracers and greaves, the torso side completions, and the concept's hip panels (navy with a gold border on the outer thigh).
+  - **Stage D (implementer-reported):** a three-slot package (Helmet / Chest / Legs):
+    - 15 MeshParts, 5,136 triangles (limit 6,000; largest 1,036);
+    - FBX with mount empties under the unchanged attachment convention, the 1024 maps, three icons, a manifest and hashes;
+    - the reimport of every FBX is identical; the package file check passes;
+    - every protected and approved set is unchanged, including the current Rev 1.6 package.
+  - **Open:** the full QA pose sweep was not run, per Director instruction (D-R18-04 / D-R19-02); one marginal knee angle remains (D-R19-01).
+  - The Rev 1.6 package stays current until the Director approves Rev 2.0. No Studio, import, upload, registration or integration.
 - **ARM-001 Rev 1.9 Valorbound Greaves: Stage B (geometry) Director-approved 2026-12-04 ("Approve both"; decisions G1–G8 stand as applied); Stage C not authorized.** A Director-directed Legs redesign from a concept sheet, built from scratch (the concept is kept locally). The Director authorized Stage B directly after Stage A.
   - **Build (implementer-reported):** one Legs item that includes the boots; 6 MeshParts, 1,400 triangles (target at most 1,800). Per leg: a thigh guard (outer plate and 360° strap), a greave (with knee strap, pointed knee cop, calf strap and buckle) and a boot.
   - **Rules:** no inner-thigh armour or hanging cloth. The inner arcs are Legs-owned appearance, and the concept's hip panels are planned as Stage C appearance.

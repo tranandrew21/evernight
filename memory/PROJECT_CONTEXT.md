@@ -817,6 +817,30 @@ Director directive (2026-12-04): begin production of the Valorbound Greaves (an 
 
 **Director decision (2026-12-04):** "Approve both": the Greaves Stage B geometry and the chest side plates are approved. G1–G8 stand as applied, including the amended G8. Stage C (materials, UVs, appearance maps) needs explicit authorization.
 
+## ARM-001 Rev 2.0 Valorbound set — Stage C and Stage D for all three items (2026-12-04)
+
+Director directive (2026-12-04): "continue all stages now for all gear", authorizing Stage C (materials, UVs, appearance) and Stage D (export) for the Valorbound Helmet, Chestplate and Greaves.
+
+**How the work was done:**
+- A new Rev 2.0 working file copies the approved Rev 1.9 file, so the Rev 1.7–1.9 files stay frozen. The geometry is unchanged (vertex deviation 0).
+
+**Stage C (implementer-reported):**
+- One shared atlas at 85 px/stud (1024) and 170 px/stud (2048 master). The right-side pieces share the left-side texels.
+- A procedural Valorbound material keyed on the Stage B region attribute, baked to BaseColor, Normal, Roughness and Metalness.
+- QA: texel density 0.84–1.04 of the set; 0 overlapping texels; palette ΔE ≤ 0.9; PBR ranges ≥ 99 %.
+- Body appearance (inner arcs, navy under-layer, torso side completions) and the concept's hip panels delivered as a manifest specification. D-R19-03 and D-R19-04 are closed as "spec delivered".
+
+**Stage D (implementer-reported):**
+- A three-slot package: 15 MeshParts, 5,136 triangles; three FBX with mounts, three icons, a manifest and hashes.
+- The reimport is identical, and the file check passes.
+- Every protected and approved set is unchanged.
+
+**Open:**
+- The full QA pose sweep was not run, per Director instruction (D-R18-04 / D-R19-02); D-R19-01 remains.
+- The Rev 1.6 package stays current until approval.
+
+**Stopped for Director review.** No Studio, import, upload, registration or integration.
+
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.
 
