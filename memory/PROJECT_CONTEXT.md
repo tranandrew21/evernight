@@ -587,6 +587,18 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
   - 8,522 triangles; no new unprotected drop; 0 true coplanar overlaps.
   - No step-free route to any district remains. The Portal stair-side question is resolved, and its ramp-head fix is moot.
   - The pre-existing CLS/GLD platform-base ground slit is reported for a separate pass (open).
+- **NEX-C05 The Ascendant Sanctum (Awakening Hall) r1b (section 15): submitted 2026-12-04, not accepted.**
+  - **Brief:** the director asked to replace the former Class Sanctuary with the Awakening Hall from the NEX-C05 concept (`docs/concept-art/NEX-C05_Ascendant_Sanctum.webp`).
+  - **Director answers:** placement "take up the space needed for it"; the Orrery "Hide it"; the entry "Flush floor".
+  - **Correction before submission:** "not proportionate to the concept ... remove the walkways ... remove the placeholder buildings for now enlarge it and put it in the middle".
+  - **r1b result:**
+    - The hall is centred in the Class district and enlarged (plan ×1.5, height ×1.25).
+    - The avenue, cross street, placeholder buildings, avenue lamps, shrines and Orrery are hidden; every one can be restored.
+    - The district entry arch, parapets, stairs and bridges are kept.
+  - **Building:** octagonal Gothic hall with towers, portal and double doors, halo, one apex crystal, a 16-rib vault, and the gold Awakening monument on a 3-tier platform.
+  - **Locked interaction:** placeholder only, with no unlock values and no class selection.
+  - **Checks:** clean; flush step-free entry. About 17.8k triangles.
+  - **Decisions requested:** accept or correct; the later Class district layout; keep or hide the entry arch.
   - **r1 returned, r2 submitted (section 12.8):** director: "it does not match the concept". r2 follows the NEX-C04 views: steep gabled frontispiece (three receding orders, 24-clear door, diamond crystal), slender banner towers, crossing spire to h 82 with crystal finial to h 96.5 and a halo ring r 35, oval arrival court with deep curved colonnades and straight wings with end towers, NEX-G01 as the court gate; terraces L2/R2 hidden (decision requested); 21,248 triangles. Not accepted.
   - **Status:** submitted on PR #108; not accepted. See `design/NEXUS_NEX-001.md` section 9.11.
 

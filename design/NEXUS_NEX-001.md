@@ -1654,3 +1654,80 @@ No Stage C, export or Studio work is authorised.
 **Still open:** whether the CLS/GLD ground slit gets a separate Stage A pass.
 
 No Stage C, export or Studio work is authorised.
+
+
+## 15. NEX-C05 The Ascendant Sanctum (Awakening Hall) r1b (submitted for director review, 2026-12-04; not accepted)
+
+**Director instruction (2026-12-04):** replace the former Class Sanctuary with the Awakening Hall from the revised concept, `docs/concept-art/NEX-C05_Ascendant_Sanctum.webp`.
+- **Required:**
+  - octagonal Gothic hall with roof, gold halo and functional double doors;
+  - a golden Awakening monument on a ceremonial platform in place of the interior crystal;
+  - single level, proper ribbed vaults and accessible circulation;
+  - Awakening interactions locked until future unlock requirements are met.
+- **Excluded:** class selection, additional crystals, filler buildings and excessive lanterns.
+- **Deferred:** final materials, lighting, VFX and gameplay.
+
+**Director answers:**
+- **Placement:** "take up the space needed for it"; the left and right routes are not a concern.
+- **Orrery:** "Hide it".
+- **Entry:** "Flush floor".
+
+**Correction (same day, before submission):** "that is not proportionate to the concept. Remove the walkways in that plaza remove the placeholder buildings for now enlarge it and put it in the middle". The r1 build was never submitted. **r1b** is the submission.
+
+### 15.1 Layout (r1b)
+- **Centred:** the hall centre is at u 260 on the Class axis (45°), midway between the front stair head (u ~182) and the rear stair head (u ~338). Footprint: u 212–308, ±48 across.
+- **Plaza cleared.** These Stage A objects are hidden and tagged superseded, so the change can be undone:
+  - the plaza walkways: the avenue and the cross street;
+  - the three placeholder buildings, their turrets, and the terrace block;
+  - the avenue lamps;
+  - the three class shrines and the Orrery.
+- **Kept:** the district entry arch at the front stair head, the parapets, the stairs and the bridges.
+- **Floor:** F = 24.2, on the bare platform at 24.0. The rise onto the kerb and floor is 0.2, so the entry is flush and step-free.
+
+### 15.2 Hall
+- **Size and proportion:** the hall was built at the r1 size, then enlarged ×1.5 in plan and ×1.25 in height, so it is wider and lower, as in the concept. Height to width (including the corner towers) is 0.65 to the crystal tip and 0.53 to the roof apex.
+- **Exterior:**
+  - Octagon with a flat front facing the plaza: 87 across the flats, 95 including the 8 corner towers; eave at F + 25.
+  - Octagonal roof to F + 50, with gold hip ribs and a banded spire.
+  - One violet apex crystal, the only crystal, to F + 62.
+  - Floating gold halo, 65 in diameter, at F + 40. It is unsupported, like the Axis rings.
+- **Portal:**
+  - Gabled frontispiece with gold coping and archivolts, and the facade emblem (figure, ring, wings).
+  - Functional double doors: two hinged leaves, 15 wide, apex F + 20; modelled closed.
+- **Faces 1–7:** one large pointed window with mullion and frame, two blind lancets, and a tower banner per face. Corner towers have pinnacles and gold finials; the front pair is taller.
+- **Interior:**
+  - Single level.
+  - 8 wall shafts with capitals and corbels.
+  - 16-rib octagonal vault (8 groin + 8 face ribs) with a gold boss, crown F + 34.
+  - 8 banners.
+- **Monument:** a gold Awakening figure with a ring and spread wings, on a 3-tier circular ceremonial platform (risers 0.8) with gold floor inlay rings and spokes.
+- **Locked Awakening interaction:**
+  - A marker in front of the platform, tagged `locked`, with an unlock requirement of "future (unset)".
+  - It has no behaviour and no class selection.
+  - No unlock values were invented. The Game Design Bible and the Balance Studio dataset must define them.
+- **Budget:** 28 objects, about 17.8k triangles.
+
+### 15.3 Validation
+- **Geometry:** every object is a closed solid; 0 non-manifold edges.
+- **Clipping:** no unexpected intersection with the Nexus. The base and the wall feet are embedded in the district platform on purpose.
+- **Coplanar (exact test):**
+  - 0 visible z-fighting surfaces.
+  - The remaining shared planes are buried: face-to-face contacts, or faces inside a solid.
+  - Two shared arch intrados were fixed during the pass: the window frames and the door archivolts.
+- **Structure:** every element connects to the ground through contact, except the halo, which floats by design. The vault clears the roof shell (at least 1.96 above the eave).
+- **R15 circulation** (doors opened for the test only):
+  - **Step-free:** the forecourt, both sides, the rear court, the rear stair head, the threshold, the locked marker and the whole hall floor.
+  - **Steps only:** the platform tiers.
+- **First-pass finding (fixed):** in the first placement at the rear of the district, the hall sealed off the rear stair head. Centring it in r1b fixed this.
+- **Kept locally:** the renders (exterior, interior, aerial, plan, and before views), the scripts, the validation data and the checkpoint.
+
+### 15.4 Effect on earlier sections
+- Section 4's Class Sanctuary row (three shrines and the Orrery terrace) and the Orrery landmark are superseded if r1b is accepted.
+- The Class district's walkways and placeholder buildings are hidden "for now". Section 14 is unchanged: the Class district stair flights, cheeks and piers stay.
+
+### 15.5 Decisions requested
+1. Accept r1b, or list corrections. Scale, placement and proportion are the main points to confirm.
+2. Should the cleared Class district get a later layout pass, or stay an open plaza around the hall?
+3. Keep the district entry arch, or hide it too?
+
+No Stage C, export, Studio or gameplay work is authorised.

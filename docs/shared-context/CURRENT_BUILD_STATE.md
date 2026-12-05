@@ -326,7 +326,17 @@ Implementer-reported summary:
   - Result: 8,522 new triangles; no new unprotected drop; 0 true coplanar overlaps.
   - **No step-free route to any district remains.**
   - The pre-existing CLS/GLD platform-base ground slit is reported for a separate Stage A pass (open).
-- **Next:** director review of B01 Revision 3 the Portal District finalization (Arrival District finalization r2c accepted; Nexus-wide staircase finalization r1 accepted; NEX-C04 r3b, G01 r3c and the Arrival ramp-head fix accepted; no Stage C, export or Studio authorised). The Class sanctuary is not authorized. No Stage C, export or Studio work.
+- **NEX-C05 The Ascendant Sanctum (Awakening Hall) r1b submitted 2026-12-04 (section 15; not accepted):** on the director's instruction, built from the NEX-C05 concept to replace the former Class Sanctuary.
+  - **Layout:** on the director's correction ("enlarge it and put it in the middle") the hall is centred in the Class district, and the plaza walkways, placeholder buildings and avenue lamps are hidden for now, with the shrines and the Orrery. Every hidden object can be restored.
+  - **Building:** octagonal Gothic hall, 87 across the flats, with corner towers, a gabled portal and functional double doors; octagonal roof, one apex crystal and a floating gold halo.
+  - **Interior:** single level with a 16-rib vault, and the golden Awakening monument on a 3-tier ceremonial platform.
+  - **Locked interaction:** the Awakening interaction is a locked marker only; no unlock values are invented and there is no class selection.
+  - **Checks:** clean; 0 visible z-fighting. The floor is flush (0.2 rise), and the hall, the rear stair head and every side are step-free; the platform tiers are reached by steps.
+  - **Budget:** about 17.8k triangles.
+- **Next:**
+  - Director review of NEX-C05 r1b, B01 Revision 3 and the Portal District finalization.
+  - Already accepted: Arrival District finalization r2c; Nexus-wide staircase finalization r1; NEX-C04 r3b, G01 r3c and the Arrival ramp-head fix.
+  - No Stage C, export, Studio or gameplay work is authorised.
 
 ## Current development phase
 

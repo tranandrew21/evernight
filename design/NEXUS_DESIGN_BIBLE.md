@@ -125,6 +125,8 @@ Director approved Revision 4 as final greybox baseline. Camera validation (44 pe
 
 The original NEX-C01 source could not be recovered. The director approved a replacement concept, stored at [`docs/concept-art/NEX-C01_Aetherian_Axis.png`](../docs/concept-art/NEX-C01_Aetherian_Axis.png). The Stage A r4 dimensions above are approved and override the artwork.
 
+NEX-C05 (2026-12-04): the director supplied the Ascendant Sanctum concept, [`docs/concept-art/NEX-C05_Ascendant_Sanctum.webp`](../docs/concept-art/NEX-C05_Ascendant_Sanctum.webp), an Awakening Hall to replace the former Class Sanctuary (shrines and Orrery). Class selection is excluded and the Awakening interaction stays locked until future unlock requirements exist. The build is in `NEXUS_NEX-001.md` section 15 (r1b submitted, not accepted). Until it is accepted, the Class Sanctuary entries below remain the record.
+
 **Director-confirmed placements (Stage A Rev 2):**
 - the Founders' Statues at the Arrival road mouth;
 - the Orrery in the Class Sanctuary;
