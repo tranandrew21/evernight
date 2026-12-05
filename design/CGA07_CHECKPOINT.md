@@ -47,6 +47,6 @@ Note: Studio's place version jumped from 369 to 375 during a Studio restart in t
 
 ## Assumptions and gaps
 
-- **A-01:** characters without a class use the Swordsman attribute profile. Swordsman is the only implemented class; the architecture keeps six class profiles.
-- When a kill reward is paid later from the pending queue, its extension updates (`SetExt`) are dropped, so the bad-luck counters don't advance for that reward.
+- ~~A-01: characters without a class use the Swordsman attribute profile.~~ **Superseded in c10** (PR #138 review): unclassed characters use a neutral profile and bank free points until the server grants a class. See `design/CGA09_CHECKPOINT.md` §c10.
+- ~~Pending kill rewards drop `SetExt`.~~ **Fixed in c10:** a pending reward carries a bad-luck counter delta, applied atomically and exactly once at delivery. See `design/CGA09_CHECKPOINT.md` §c10.
 - Party XP sharing is deferred to CGA-10. Final balancing is deferred to CGA-11.
