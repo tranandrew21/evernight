@@ -511,3 +511,29 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 - The full regression passes.
 
 **Package (local):** r2 design sheet, data, and family and test-scene renders. **Accepted** by the director 2026-12-05 as submitted; accepted checkpoint saved locally.
+
+## 22. Whisperwood forest placement WF-02: Lower Whisperwood (W-A) r1 submitted (2026-12-05; accepted, world spec §2ao)
+
+**Direction (director; world spec §2an):** place the forest region by region, starting with W-A.
+
+**Method:**
+- A scripted, idempotent region placer. It instances the WF-01 r2 library (collection instances only) into a per-region forest collection.
+- The region's placeholder canopy is the density mask, and is then hidden in place.
+- Footprint-based clearances keep items off routes, out of encounter discs and the combat clearing, and away from markers and water, with a slope limit for large items.
+- Colliding assets get collision-box instances for later Studio delivery.
+
+**Result:** about 5,640 instances (about 480 trees), about 394k LOD0 triangles if nothing used LOD. The full regression passes.
+
+**Package (local):** placement sheet, data, and player-height and aerial renders. Submitted for visual approval.
+
+## 23. Whisperwood forest placement WF-02: W-B to W-F r1 submitted (2026-12-05)
+
+**Direction (director; world spec §2ao):** W-A accepted; place the rest of the forest.
+
+**Method:**
+- The same region placer, now also keeping footprints clear of each region's ruins and bridges (2-stud margin) and landmarks (6-stud glade).
+- Each region's placeholder canopy is hidden in place.
+
+**Result:** with W-A, about 16,000 instances and about 1,300 trees, about 1.08M LOD0 triangles if nothing used LOD. The ravine and the V-G strip are not placed.
+
+**Package (local):** placement sheet, per-region data, and player-height and aerial renders. Submitted for visual approval.

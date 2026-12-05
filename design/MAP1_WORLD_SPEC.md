@@ -754,7 +754,62 @@ Preserve Lumen's Rest and the Whisperwood greybox, don't replace the forest or i
 
 **Still open:** tree variety beyond the three Lumen's Rest meshes, the fern and debris atlases, a deadwood and rock remodel, collision, the placement approach, LOD distances and Studio delivery.
 
-**Next:** large-scale forest placement awaits director direction. Studio and 4C remain paused.
+**Next:** forest placement started 2026-12-05 (§2an). Studio and 4C remain paused.
+
+## 2an. Whisperwood forest placement WF-02: Lower Whisperwood (W-A) r1 submitted (2026-12-05; accepted, §2ao)
+
+**Director, 2026-12-05:** start forest placement, region by region, beginning with Lower Whisperwood.
+
+**r1:**
+- **Placement:** W-A is dressed in the master with instances of the accepted WF-01 r2 library. There is no new geometry or material. Assets with collision get a matching collision-box instance.
+- **Placeholder:** the W-A placeholder canopy is hidden in place, not deleted. It also serves as the density mask: dense forest where it stood, sparse trees and meadow cover in the open.
+- **Rules:**
+  - every item's full footprint, tree crowns included, stays off the route surfaces and out of the encounter discs;
+  - no trees, deadwood or rocks inside the E1 clearing;
+  - marker clearances kept, no placement in water, and a slope limit for large items.
+- **Result:**
+  - about 5,640 instances, including about 480 trees (oak, pine, young, snag);
+  - understorey, deadwood, rocks and ground cover;
+  - about 394k triangles if all drew at LOD0, from 32 unique meshes.
+  - The densities are proposals.
+- **Unchanged:** routes, terrain, encounter volumes and reservations, markers, hooks, Lumen's Rest and the other regions' placeholders.
+- **Validation:** the full regression passes on the placed master. The master is checkpointed locally before and after placement.
+
+**Open:**
+- W-A density and the open/canopy balance;
+- softening the canopy edges;
+- the order of the next regions (proposed: W-B, W-F, W-E, W-D; the Great Oak landmark separately);
+- per-region Roblox budgets, which need Studio validation.
+
+**Status:** accepted 2026-12-05 (§2ao).
+
+## 2ao. Whisperwood forest placement WF-02: W-A accepted; W-B to W-F r1 submitted (2026-12-05)
+
+**Director, 2026-12-05:** W-A r1 approved as submitted; continue with the rest of the forest.
+
+**r1 (W-B to W-F):**
+- **Placement:** the same placer, library and rules as W-A, region by region:
+  - W-B Mossling Grove;
+  - W-C Great Oak, keeping a glade around the landmark;
+  - W-D Collapsed Lookout, keeping clear of the ruin and the rope bridge;
+  - W-E Hidden Stream;
+  - W-F Upper Whisperwood, keeping clear of the Forgotten Watchpost.
+- **Placeholders:** each region's placeholder canopy is hidden in place, not deleted.
+- **Result:** with W-A, the whole forest has about 16,000 instances, including about 1,300 trees. That is about 1.08M triangles if everything drew at LOD0, from 32 unique meshes and 9 materials. The densities are proposals.
+- **Not placed:**
+  - the W-R ravine, which has no canopy placeholder;
+  - the V-G Old Ward Gate strip, part of the village approach, whose placeholder is unchanged.
+- **Unchanged:** routes, terrain, encounter volumes and reservations, combat clearings, markers, hooks, ruins, crossings, the Great Oak placeholder and Lumen's Rest.
+- **Checkpoints:** the W-A accepted and whole-forest submitted masters are checkpointed locally.
+
+**Open:**
+- whole-forest density;
+- canopy edges;
+- the Great Oak landmark build;
+- ravine and V-G dressing;
+- Roblox budgets, LOD and streaming, which need Studio.
+
+**Status:** submitted for director visual approval. Studio and 4C remain paused.
 
 ## 3. World structure
 
