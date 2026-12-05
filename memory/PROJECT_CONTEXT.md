@@ -607,7 +607,7 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
     - All 46 maps pass.
     - UV texel density 99.8 % within 2 %.
     - Geometry hash unchanged.
-  - **Proposed:** facade gable roofing (18.3); spinning vortex portal (18.4b).
+  - **Proposed:** facade gable roofing (18.3); spinning vortex portal (18.4b) **ACCEPTED 2026-12-04 ("Accept vortex")**.
   - **Rule:** one wall parapet per corner (18.4).
   - **Open:** acceptance; 2048 vs 1024; trim sheets and the curved-surface UV approach.
 - **Circular side walkways r1 (section 17): submitted 2026-12-04, not accepted.**

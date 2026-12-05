@@ -352,7 +352,7 @@ Implementer-reported summary:
     - Texel density 99.8 % within 2 %; stretch at most 1.12; 0 flipped UVs.
     - 7 multi-material meshes need splitting at export.
   - Facade gable roofing proposed (section 18.3).
-  - Portal changed to a spinning vortex (`NEXL_PortalVortex`, two counter-rotating layers at 8 s and 14.5 s per turn, shader-driven; section 18.4b).
+  - Portal changed to a spinning vortex (`NEXL_PortalVortex`, two counter-rotating layers at 8 s and 14.5 s per turn, shader-driven; section 18.4b). **ACCEPTED by the director 2026-12-04 ("Accept vortex").** The rest of NEXL r1 is still awaiting review.
   - Director rule: one wall parapet per corner from now on (section 18.4).
   - No Stage C production.
 - **Next:**
