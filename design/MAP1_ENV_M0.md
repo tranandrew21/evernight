@@ -526,7 +526,7 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 
 **Package (local):** placement sheet, data, and player-height and aerial renders. Submitted for visual approval.
 
-## 23. Whisperwood forest placement WF-02: W-B to W-F r1 submitted (2026-12-05)
+## 23. Whisperwood forest placement WF-02: W-B to W-F r1 submitted (2026-12-05; accepted, world spec §2ap)
 
 **Direction (director; world spec §2ao):** W-A accepted; place the rest of the forest.
 
@@ -536,4 +536,4 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 
 **Result:** with W-A, about 16,000 instances and about 1,300 trees, about 1.08M LOD0 triangles if nothing used LOD. The ravine and the V-G strip are not placed.
 
-**Package (local):** placement sheet, per-region data, and player-height and aerial renders. Submitted for visual approval.
+**Package (local):** placement sheet, per-region data, and player-height and aerial renders. **Accepted** by the director 2026-12-05 as submitted; accepted checkpoint saved locally.

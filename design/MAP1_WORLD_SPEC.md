@@ -783,7 +783,7 @@ Preserve Lumen's Rest and the Whisperwood greybox, don't replace the forest or i
 
 **Status:** accepted 2026-12-05 (§2ao).
 
-## 2ao. Whisperwood forest placement WF-02: W-A accepted; W-B to W-F r1 submitted (2026-12-05)
+## 2ao. Whisperwood forest placement WF-02: W-A accepted; W-B to W-F r1 submitted (2026-12-05; accepted, §2ap)
 
 **Director, 2026-12-05:** W-A r1 approved as submitted; continue with the rest of the forest.
 
@@ -809,7 +809,20 @@ Preserve Lumen's Rest and the Whisperwood greybox, don't replace the forest or i
 - ravine and V-G dressing;
 - Roblox budgets, LOD and streaming, which need Studio.
 
-**Status:** submitted for director visual approval. Studio and 4C remain paused.
+**Status:** accepted 2026-12-05 (§2ap).
+
+## 2ap. Whisperwood forest placement accepted (2026-12-05)
+
+**Director:** W-B to W-F r1 approved as submitted. With W-A (§2an), the whole Whisperwood forest placement is accepted as the Blender forest baseline. The accepted master is checkpointed locally and is identical to the submission.
+
+**Still open:**
+- whole-forest density;
+- softening the canopy edges;
+- the Great Oak landmark build (W-C still has the placeholder trunk and crown);
+- dressing for the ravine and the V-G strip;
+- Roblox budgets, LOD and streaming, which need Studio.
+
+**Next:** awaits director direction. Studio and 4C remain paused.
 
 ## 3. World structure
 

@@ -603,6 +603,9 @@ The director accepted ENV-M0 and approved the standards: cottage budget 30k tris
 - **Director:** inn r1 accepted as submitted; the refinement pass is cancelled. Architecture, furnishings, seven guest rooms, four dormers, signage, overhangs, concept adaptations and clearances accepted. 45k-tri inn budget approved. HD02 left unresolved. Accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2o).
 - **Next:** the Hunter Association (Association outpost, MQ03). Construction waits for its concept art. 4C paused; no Studio.
 
+## Whisperwood forest placement accepted (2026-12-05)
+- **Director:** W-B to W-F r1 approved (`design/MAP1_WORLD_SPEC.md` §2ap). With W-A, the whole forest placement is accepted; accepted master checkpointed locally. Open: density, canopy edges, Great Oak landmark, ravine and V-G dressing, Roblox budgets. Next awaits director direction; Studio and 4C paused.
+
 ## Whisperwood forest placement: W-A accepted, W-B to W-F r1 submitted (2026-12-05)
 - **Director:** W-A r1 approved; continue with the rest of the forest (`design/MAP1_WORLD_SPEC.md` §2ao).
 - **r1:** W-B to W-F placed with the same rules, keeping clear of ruins, bridges and the Great Oak glade. The whole forest has about 16,000 instances and 1,300 trees. Ravine and V-G strip not placed. Awaiting visual approval; Studio and 4C paused.
