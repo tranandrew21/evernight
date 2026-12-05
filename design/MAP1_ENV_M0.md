@@ -446,3 +446,5 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 **Open:** D1–D7 (world spec §2ag).
 
 **Package (local):** design sheet, measurements, audits and 23 review renders (aerial, plaza, streets, building surroundings, practice range). Submitted for visual approval.
+
+**Acceptance (director, 2026-12-04; world spec §2ah):** Lumen's Rest environment dressing r1 accepted as submitted; accepted master checkpointed locally.

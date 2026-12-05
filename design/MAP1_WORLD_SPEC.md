@@ -625,6 +625,14 @@ Studio and 4C remain paused.
 - **Open (D1–D7):** foliage colour, surfacing delivery in Studio (terrain paint or flush meshes), density, gathering-tree form, the elevated 40 target sitting above its seat pad, greybox station pads left undressed, extra props (well, signpost, awnings).
 - **Status:** submitted for director review; checkpointed locally. Whisperwood Forest waits for approval. Studio and 4C remain paused.
 
+## 2ah. Lumen's Rest environment dressing acceptance (2026-12-04)
+
+**Director, 2026-12-04:** Lumen's Rest environment dressing r1 accepted as submitted (§2ag).
+- **Accepted with the build:** ground surfacing (plaza flagstones, cobbled road, dirt lanes and yards), street lanterns, benches, fences and low walls, working props, vegetation, the gathering tree in its placeholder envelope, and the practice-range dressing for the three trials; about 35.3k triangles, all repeated items instanced.
+- **Validation:** full regression passes; the accepted master is checkpointed locally.
+- **Still open (D1–D7):** foliage colour, surfacing delivery in Studio, density, gathering-tree form, the elevated 40 target, greybox station pads, extra props.
+- **Next:** Whisperwood Forest awaits director direction. Studio and 4C remain paused.
+
 ## 3. World structure
 
 | Region | Name | Role |

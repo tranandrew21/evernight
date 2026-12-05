@@ -603,6 +603,9 @@ The director accepted ENV-M0 and approved the standards: cottage budget 30k tris
 - **Director:** inn r1 accepted as submitted; the refinement pass is cancelled. Architecture, furnishings, seven guest rooms, four dormers, signage, overhangs, concept adaptations and clearances accepted. 45k-tri inn budget approved. HD02 left unresolved. Accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2o).
 - **Next:** the Hunter Association (Association outpost, MQ03). Construction waits for its concept art. 4C paused; no Studio.
 
+## Lumen's Rest environment dressing accepted (2026-12-04)
+- **Director:** r1 accepted as submitted (`design/MAP1_WORLD_SPEC.md` §2ah): ground surfacing, street furniture, props, vegetation, gathering tree and practice-range dressing; about 35.3k triangles, instanced. Accepted master checkpointed locally. Open D1–D7. Whisperwood Forest awaits director direction; Studio and 4C paused.
+
 ## Lumen's Rest environment dressing r1 submitted (2026-12-04)
 - **Director brief:** final dressing pass in the master: paths, lanes, plaza paving, fences, walls, lanterns, benches, props, vegetation and practice-range equipment; reuse and instance; preserve buildings, markers, NPCs, plots and routes (`design/MAP1_WORLD_SPEC.md` §2ag).
 - **r1:** about 35.3k triangles, all repeated items instanced, gathering tree built in its placeholder envelope, range dressed for the three trials; regression passes; all clearances measured clear. Open D1–D7. Awaiting director approval before Whisperwood Forest; Studio and 4C paused.
