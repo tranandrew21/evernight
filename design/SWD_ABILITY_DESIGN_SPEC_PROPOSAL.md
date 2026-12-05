@@ -111,7 +111,7 @@ Only VFX-D01 Option C is referenced. If the director supplies the original recor
 |---|---|
 | Damage model | 200 % physical ATK, single target |
 | Range and hit geometry | Forward box 10 studs × 3 studs, melee height band; first valid target along the line only |
-| Windup / active / recovery | 0.00–0.22 / 0.22–0.30 / 0.30–0.60 s |
+| Windup / active / recovery | **0.00–0.27 / 0.27–0.35 / 0.35–0.65 s [DD, director 2026-12-04]**. Windup lengthened from 0.22 s at the Piercing Fang animation review; active (0.08 s) and recovery (0.30 s) durations unchanged. r2 baseline: 0.00–0.22 / 0.22–0.30 / 0.30–0.60 s (§13.1) |
 | Cooldown | 8 s |
 | Resolve | Costs 0. **+1** if this strike causes a posture break (§7) |
 | Posture | +25 |
@@ -509,3 +509,10 @@ Nothing below is authorized. Each item lists what must exist before that part ca
 | 10 | Blade Rush "stops 1.2 studs short (shared spherecast rule)" | That rule is withdrawn as unsafe (§4.1). **§4 dedicated design [P]** against **[DD]** requirements; #86 is dependency D-1 |
 | 11 | VFX-R1 "supply the source" | **Archival gap AG-VFX-01**; approved direction preserved [DD]; no record manufactured |
 | 12 | All new values [P] | Reclassified as above |
+
+### 13.1 Director decisions after r2
+
+| Date | Field | Decision | Source |
+|---|---|---|---|
+| 2026-12-04 | §3.1 Piercing Fang windup / active / recovery | **0.00–0.27 / 0.27–0.35 / 0.35–0.65 s [DD]** (was 0.00–0.22 / 0.22–0.30 / 0.30–0.60). Only the windup changes (+0.05 s); the active window and recovery keep their lengths, so the action is 0.05 s longer. Cooldown, damage, posture and the PvE estimate (about 25 % ATK/s at its 8 s cooldown) are unaffected | Director at the CPI-003 Piercing Fang animation and VFX review: "make the wind up a little longer and approve. Update the bible with the updated values". The +0.05 s size of "a little longer" was set by the production session and is open to adjustment |
+| 2026-12-04 | §3.1 presentation | The Piercing Fang animation (a level two-handed thrust; the blade keeps its height from the start of the drive through the follow-through) and its VFX (narrow white-cyan energy at the blade point; curved airflow streaks that start at the point and sweep back around the blade; a focused burst on a confirmed hit, with no ring) are **director-approved at CPI-003 Gate B, offline only**. Not integrated, not uploaded; runtime acceptance is Gate C | Director, CPI-003 review (2026-12-04) |
