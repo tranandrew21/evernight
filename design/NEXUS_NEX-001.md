@@ -1819,8 +1819,18 @@ No Stage C, export or Studio work is authorised.
 - **Reversible:** the district-side vertex edits store their original coordinates.
 - **Checks:** 0 non-manifold edges; nothing above any deck except the newels; coplanar faces at baseline; walk results unchanged.
 
+### 17.2d r1d geometric L corners (2026-12-04)
+- Director: "make sure that all bridge connections have a geometric l intersection".
+- Every bridge/district parapet junction is now a true L (15 corners; the Arrival end of Arrival–Forge stays open by design):
+  - The bridge parapets butt the district parapet's outer faces, where they used to run 0.28° into it. The buried coping end pieces are removed.
+  - Both copings meet at the same height, H + 3.90.
+  - The district runs finish flush with the bridge walkway faces, so the inside faces of the L run straight on.
+  - The one pier at each inner corner is refitted to the corner square. It no longer projects 1.04 into the walkway.
+- Checks: 0 visible coplanar overlaps; coping heights equal.
+- The change is reversible (backup meshes) and is applied in the working file.
+
 ### 17.3 Decisions requested
-1. Accept the circular side walkways r1c, or list corrections.
+1. Accept the circular side walkways r1d (L corners), or list corrections.
 2. The district cross streets (inside each district) are still straight, so the ring alternates between arcs and straight segments. Should they also be made circular, as one continuous ring?
 
 No Stage C, export or Studio work is authorised.
@@ -1902,6 +1912,24 @@ Director: "Develop the shared Nexus PBR material library using the approved D06 
 - **Roblox:** UVs cannot animate there, so in game this would be two stacked disc MeshParts rotated on the client (scripted later).
 - **Status:** **accepted** as the Portal Sanctuary portal look and spin (A 8 s, B 14.5 s reversed). It lives in the test file. It goes into the working file together with the library integration; the library itself (18.1) is not yet accepted. Evidence (a still and an 8-second spin video) is kept locally.
 
+### 18.4c r2: gates and all permanent structures textured (2026-12-04)
+- Director: "continue the texturing to the gate and all permanent structures not placeholders or anything of the sort".
+- **Scope:** 428 more objects (364k triangles); 574 meshes and 424k triangles with the Sanctuary.
+  - The gates (G01 and the six rolled-out copies), the Central Plaza and axis, all stair flights.
+  - The Arrival Sanctuary and district, the Ascendant Sanctum, the curved bridges.
+  - District platforms and parapets, ring avenues, rim parapets, the foundation.
+- **Untouched:** placeholders (district buildings, towers, stalls, terraces, statues, expansion gateways), Stage A lamps, helpers and VFX.
+- **Flat emissive accents** (inscriptions, energy strips, lantern glow) stay untextured as Roblox Neon parts.
+- **UVs:**
+  - 64 px/stud world-scale. Linked gate duplicates and the animated axis rings are projected in object space.
+  - The geometry hash is unchanged.
+- **Validation:**
+  - Texel density: 99.5 % of the area within 2 %, excluding the Stage A platform undersides. Their non-planar faces reach 81 %; Stage C should rebuild them.
+  - Roblox: 2 meshes over 20k triangles (PLZ_AxisOrnament, PLZ_Floor) and 168 multi-material meshes need splitting at export. 9 texture sets, about 75 MB uncompressed.
+- **Evidence:** renders R01–R10, kept locally.
+- **Open:** the foundation underside reads as block masonry; a rock material is not in the D06 library.
+- This is still the texture test file, not the working file.
+
 ### 18.5 Known limitations
 - Curved surfaces: on vault webs, arches and spires, the per-face projection breaks the texture between faces. Stage C needs trim sheets or strip/cylindrical unwraps.
 - Trim sheets are not made yet.
@@ -1914,5 +1942,6 @@ Director: "Develop the shared Nexus PBR material library using the approved D06 
 3. Trim sheets and the curved-surface UV approach for Stage C.
 4. Accept the facade gable roofing (18.3) for the working file.
 5. ~~Accept the vortex portal and its spin speeds (18.4b).~~ Accepted 2026-12-04.
+6. Accept the r2 texturing of the gates and permanent structures (18.4c). Add a rock material for the foundation underside?
 
 No Stage C production, export or Studio work is authorised.

@@ -342,6 +342,7 @@ Implementer-reported summary:
   - Cross-section, slope and end landings are kept; the straight originals are hidden, so the change can be undone.
   - The checks match the originals: the same end embeds and the same walk results.
   - r1b (same day): the Arrival–Forge arc corrected; all eight arcs are now exactly concentric with the Central Axis.
+  - r1d (same day): every bridge junction made a true geometric L. The parapets butt instead of overlapping, the copings sit at equal height, the runs are flush, and the inner-corner pier is refitted (section 17.2d).
   - r1c (same day): bridge-to-district junctions fitted: avenue overhangs trimmed, bridge ends stop inside the district parapets, copings capped by 0.05, and the Arrival pier tucked in.
   - Decision requested: whether the district cross streets should also become circular.
 - **Shared Nexus PBR material library (NEXL) r1 submitted 2026-12-04 (section 18; not accepted):**
@@ -354,6 +355,7 @@ Implementer-reported summary:
   - Facade gable roofing proposed (section 18.3).
   - Portal changed to a spinning vortex (`NEXL_PortalVortex`, two counter-rotating layers at 8 s and 14.5 s per turn, shader-driven; section 18.4b). **ACCEPTED by the director 2026-12-04 ("Accept vortex").** The rest of NEXL r1 is still awaiting review.
   - Director rule: one wall parapet per corner from now on (section 18.4).
+  - **r2 (section 18.4c):** the gates and all permanent structures are textured: 574 meshes, 424k triangles. Placeholders are untouched. Density 99.5 % within 2 % (excluding the platform undersides). 2 meshes over 20k triangles and 168 multi-material meshes need splitting at export.
   - No Stage C production.
 - **Next:**
   - Director review of the NEXL material library r1 (section 18), the circular side walkways r1, B01 Revision 3 and the Portal District finalization. NEX-C05 r1c and the gate rollout r1 are accepted. Still open: the later Class district layout, the gate size on the diagonal flights, and whether the placeholders hidden for the gates stay hidden.

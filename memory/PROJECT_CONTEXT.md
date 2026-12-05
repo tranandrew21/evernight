@@ -609,6 +609,7 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
     - Geometry hash unchanged.
   - **Proposed:** facade gable roofing (18.3); spinning vortex portal (18.4b) **ACCEPTED 2026-12-04 ("Accept vortex")**.
   - **Rule:** one wall parapet per corner (18.4).
+  - **r2 (18.4c):** gates and all permanent structures textured; placeholders untouched (director: "continue the texturing to the gate and all permanent structures").
   - **Open:** acceptance; 2048 vs 1024; trim sheets and the curved-surface UV approach.
 - **Circular side walkways r1 (section 17): submitted 2026-12-04, not accepted.**
   - **Director:** "the side walkways should be circular to match the circular center axis".
@@ -616,6 +617,7 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
   - **Checks:** same as the originals.
   - **r1b:** the Arrival–Forge arc corrected; all eight arcs are exactly concentric with the Central Axis.
   - **r1c:** junctions fitted to the district platforms and parapets (section 17.2c).
+  - **r1d:** all bridge junctions made true geometric L corners (section 17.2d; director: "make sure that all bridge connections have a geometric l intersection").
   - **Open:** whether the district cross streets should also become circular.
 - **District entrance gate rollout r1 (section 16): ACCEPTED by the director 2026-12-04 ("Accept both").** Open questions remain: gate size on the diagonal flights; whether the hidden placeholders stay hidden.
   - **Director:** "i need those entrance gates from the other two districts on all districts".
