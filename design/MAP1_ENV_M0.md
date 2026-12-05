@@ -471,3 +471,25 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 **r1.1 (2026-12-04):** infirmary z-fighting corrected. The 24 C1 plaster-infill faces flush with timber faces (end walls and upper window reveals) are recessed 0.08 studs. The re-audit is clear for that pair and the regression passes. Checkpointed locally (world spec §2ai.1).
 
 **Accepted:** r1.1 accepted by the director 2026-12-04 (world spec §2aj); accepted master checkpointed locally. D1–D7 remain open.
+
+## 20. Whisperwood Forest WF-01: vegetation and natural-asset library r1 submitted (2026-12-04)
+
+**Brief (director; world spec §2ak):** a reusable Whisperwood vegetation and natural-asset library in the master, before any large-scale forest placement.
+
+**Method:**
+- Original procedural geometry, scripted and reproducible. There are no geometry nodes and no external or DOM/ARC assets.
+- Trunks are generalized cylinders with taper, bark lumps and root flare.
+- Broadleaf crowns use bent leaf-cluster cards with crown-shaped normals. Conifers use tiered crossed sprig cards.
+- Rocks are noise-deformed and plane-cut, with moss on the upward faces.
+- One collection per asset is the instancing unit. Trees have LOD1 cards and LOD2 trunk-and-hull versions; rocks and bushes have LOD1.
+
+**Materials:** three atlases (leaf cards with alpha, banded bark, banded rock), one material per mesh, mapping to one Roblox SurfaceAppearance per MeshPart.
+
+**Result:**
+- 37 assets, about 35.7k LOD0 triangles; the largest is about 4.4k.
+- A separate test scene of about 1,265 instances, placed by rules that avoid routes, encounter discs, markers and water.
+- The full regression passes on the master.
+
+**Open:** D1–D7 (world spec §2ak). Vegetation budgets are proposals.
+
+**Package (local):** design sheet with the material and performance report, texture sheet, data, orthographic and close-up family sheets, LOD comparisons, and player-height and aerial test-scene renders. Submitted for visual approval.

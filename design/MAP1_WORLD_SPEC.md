@@ -684,6 +684,41 @@ Studio and 4C remain paused.
   - Studio delivery and baking.
 - **Next:** Whisperwood Forest awaits director direction. Studio and 4C remain paused.
 
+## 2ak. Whisperwood Forest WF-01 r1: vegetation and natural-asset library submitted (2026-12-04)
+
+**Director brief, 2026-12-04:** begin the Whisperwood vegetation and natural-asset library in the accepted master. It should cover:
+- reusable trees with organic trunks, branching silhouettes, bark and layered foliage;
+- variants, logs, roots, rocks, bushes, ferns, ground plants and debris;
+- instancing, leaf cards, shared materials, atlases and LODs;
+- R15 navigation, combat visibility and Roblox performance in mind.
+
+Preserve Lumen's Rest and the Whisperwood greybox, don't replace the forest or implement encounters, and submit r1 before large-scale placement.
+
+**r1:**
+- **Library:** 37 original procedural assets, in a library collection staged off-map and excluded from world renders:
+  - six broadleaf trees (oak, beech, sapling) and three conifers, with LOD1 and LOD2;
+  - a snag, logs (including a hollow log), stumps and roots;
+  - boulders, an outcrop, a slab and a stone scatter;
+  - bushes, ferns, grass, flowers, clover and rosettes;
+  - litter, twigs, a branch pile and mushrooms.
+- **Triangles:** about 35.7k in total at LOD0; the largest asset is about 4.4k.
+- **Materials:** three new Roblox-ready 1024² materials, each with Color, Normal (OpenGL) and Roughness maps. They are an alpha leaf-card atlas, a banded bark atlas (bark, mossy bark, end-grain and fungus cells) and a banded rock atlas. The TX foliage materials are reused for the LOD2 crown hulls.
+- **Collision:** boxes on trunks, logs, stumps and rocks only. Foliage and ground cover don't collide. Broadleaf crowns start above armoured R15 height.
+- **Test scene:** a separate copy of the master. A Lower Whisperwood patch along the main route is dressed with about 1,265 instances, keeping clear of routes, encounter discs, markers and water. The master's greybox, routes, terrain, encounter volumes, markers and reservations are unchanged.
+- **Validation:** the full regression passes. The master and test scene are checkpointed locally.
+- **Budgets:** the vegetation budgets are proposals.
+
+**Open (D1–D7):**
+- palette and density;
+- budgets and LOD distances;
+- species mix and landmark trees;
+- collision policy;
+- the full-forest placement approach;
+- leaf cards versus hulls at distance;
+- Studio delivery.
+
+**Status:** submitted for director visual approval before large-scale forest placement. Studio and 4C remain paused.
+
 ## 3. World structure
 
 | Region | Name | Role |
