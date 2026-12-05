@@ -763,7 +763,57 @@ Director directive (2026-12-04): begin production of the Valorbound Chestplate (
   - the remaining arc is completed by Chest-owned body appearance in the component's own material, colour and height band;
   - a per-face coverage audit and six-view renders gate export.
 - **C4–C9:** approved as recommended.
-- **Stage B (geometry):** not yet authorized.
+- **Stage B (geometry):** Director-approved 2026-12-04 ("we can approve"); see the next entry.
+
+## ARM-001 Rev 1.8 Valorbound Chestplate — Stage B Director-approved, side plates added (2026-12-04)
+
+**Stage B (implementer-reported):**
+- **Build:** 8 MeshParts built from scratch: breastplate, backplate, collar, two pauldrons, two bracers, belt. 2,596 triangles at approval, over the 2,200 target (Director decision pending, D-R18-03).
+- **Director feedback, two rounds:**
+  - a more pronounced emblem, top straps and more plate definition;
+  - plates curving in towards the neck, and a top strap continuing the 360° wrap (leather shoulder straps across the torso top).
+- **Static validation:** geometry clean, seating 0.0016–0.004, no uncovered face.
+- **Approval:** the Director approved Stage B on 2026-12-04 ("we can approve").
+
+**After approval (Director-directed):**
+- **Clean-up:** the older armour was removed from the chest working file, keeping the Valorbound Helmet. Every approved revision keeps its own files.
+- **Side plates:** "the chest plate side of the bodies still doesnt have anything". The Director chose real side plates and asked to "make them connect on all sides".
+  - Steel side plates with gold trims sit on the torso sides, joined to the breastplate and backplate. The bracer and mounting-band ends moved out to clear them.
+  - Chest item 2,700 triangles.
+  - At rest they pass up to 0.031 studs into the arms, which rest flush on the torso. The Director accepted this (D-R18-05). The side plates await Director review.
+- **Pose validation:** the full sweep was not re-run, per Director instruction (D-R18-04).
+
+## ARM-001 Rev 1.9 Valorbound Greaves — Stage A and B, stopped for Director review (2026-12-04)
+
+Director directive (2026-12-04): begin production of the Valorbound Greaves (an ARM-001 redesign) from the Director's concept sheet.
+- Official R15 rig in strict T-pose; match the Valorbound helmet and chestplate.
+- Thigh guards, knee guards, greaves and boots, all under the Legs slot.
+- Continuous 360° strap coverage; independent meshes with knee and ankle clearance.
+- No inner-thigh armour or hanging cloth; at most 1,800 triangles; preserve approved assets.
+- "When you get to plan a for grieves go to plan b too": Stage B was authorized straight after Stage A.
+
+**Stage A decisions (G1–G8, applied as recommended, open to Director change):**
+- **G1:** a separate revision, Rev 1.9.
+- **G2:** one Legs item that includes the boots, following the three-slot structure.
+- **G3:** the knee guard belongs to the LowerLeg.
+- **G4:** no geometry on the inner-leg contact faces. The inner arcs are Legs-owned appearance in each component's own material.
+- **G5:** trousers and hip panels as appearance.
+- **G6:** the Valorbound palette.
+- **G7:** "Valorbound Greaves".
+- **G8:** the boot belongs to the Foot. Amended in Stage B: no shaft cuff; the greave's lower edge sits over the boot.
+
+**Stage B (implementer-reported):**
+- **Build:** 6 MeshParts, 1,400 triangles. Per leg:
+  - an outer thigh plate with a 360° strap (136);
+  - a greave with a 360° knee strap, a pointed knee cop with gold star ridges, a calf strap and a buckle (476);
+  - a boot with a square toe and raised sole (88).
+- **Validation:** geometry clean; nothing inside any body at rest.
+  - Knee (0–150°), ankle (±45°) and hip (−110° to +30°) rigid flexion are body-level.
+  - The exception is the greave vs thigh at 75° knee flexion, 0.002 over the margin (D-R19-01).
+  - The full pose sweep was not run (D-R19-02).
+- **Open by design:** inner-arc appearance (D-R19-03) and hip panels (D-R19-04), both for Stage C.
+- **Integrity:** every protected and approved baseline is unchanged. The chest baseline was re-taken after the Director-directed side plates.
+- **Stopped for Director review.** Stage C and D are not authorized. No Studio, upload or integration.
 
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.
