@@ -1656,7 +1656,7 @@ No Stage C, export or Studio work is authorised.
 No Stage C, export or Studio work is authorised.
 
 
-## 15. NEX-C05 The Ascendant Sanctum (Awakening Hall) r1b, r1c (r1c submitted for director review, 2026-12-04; not accepted)
+## 15. NEX-C05 The Ascendant Sanctum (Awakening Hall) r1b, r1c (r1c ACCEPTED by the director, 2026-12-04)
 
 **Director instruction (2026-12-04):** replace the former Class Sanctuary with the Awakening Hall from the revised concept, `docs/concept-art/NEX-C05_Ascendant_Sanctum.webp`.
 - **Required:**
@@ -1738,11 +1738,12 @@ No Stage C, export or Studio work is authorised.
   - no unexpected clipping; 0 visible z-fighting;
   - flush step-free entry (0.2 rise);
   - the front forecourt (from the new district gate), both sides, the rear court and the rear stair head are step-free; the rear walkway is about 17 studs wide.
-- **Decisions requested:** accept r1c, or list corrections; the later Class district layout (15.5, item 2).
+- **Director decision (2026-12-04, "Accept both"): ACCEPTED.** r1c is the NEX-C05 architecture baseline as built: an Awakening Hall replaces the former Class Sanctuary. The section 4 Class Sanctuary row, the shrines and the Orrery are superseded.
+- **Still open:** the later Class district layout (15.5, item 2). Final materials, lighting, VFX and the Awakening gameplay and unlock rules stay deferred.
 
 No Stage C, export, Studio or gameplay work is authorised.
 
-## 16. District entrance gate rollout r1 (submitted for director review, 2026-12-04; not accepted)
+## 16. District entrance gate rollout r1 (ACCEPTED by the director, 2026-12-04)
 
 **Director instruction (2026-12-04):** "a map wide change is i need those entrance gates from the other two districts on all districts".
 
@@ -1774,5 +1775,7 @@ No Stage C, export, Studio or gameplay work is authorised.
 ### 16.3 Decisions requested
 1. Accept the gate rollout, or list corrections. For example: one size everywhere, or scaled to the narrower diagonal flights?
 2. Should the placeholder buildings hidden for the gates stay hidden until each district's own finalization?
+
+**Director decision (2026-12-04, "Accept both"): ACCEPTED.** Every district entrance now carries the NEX-G01 gate, one shared design. Questions 1 and 2 above remain open.
 
 No Stage C, export or Studio work is authorised.
