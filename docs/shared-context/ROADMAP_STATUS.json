@@ -273,10 +273,10 @@
       "team": "Main Development",
       "id": "CGA-07",
       "title": "Attributes, leveling and skill trees",
-      "status": "design",
-      "detail": "DESIGN PHASE started by the director (2026-12-04). r1 (EVN-PRG-001 r1) received a design review on PR #135 (COMMENT: revisions recommended; items 1-6). EVN-PRG-001 r2 (PROPOSED; addresses the PR #135 design review): private Alpha level cap 5, development cap 15, data cap 30; 60·L²+55 curve kept as provisional baseline for future content; Chapter 1 validated with canonical quest XP (1,100 main; level 3 at MQ07 in every kill scenario, main path level 4, completionist level 5); DEX / VIT comparison (recommended D-A 0.1 pp crit per DEX + V-B 3 HP per VIT, Swordsman parity kept); XP migration, allocation, ranks (Focus / Astral not rankable), respec and kill-transaction XP specified; decisions P1–P14 with recommendations. Six-class data, Swordsman the only class authorized for implementation (CGA-05 deferred). Design only: no Studio changes; build stays at E4 v369. Security gates unchanged: CGA-10 incl. 400 ms, BR-09, #86, CGA-06 multiplayer security and persistence validation.",
-      "evidence": "design/CGA07_PROGRESSION_DESIGN_PROPOSAL.md (r2); docs/game-balance-studio/proposals/EVN-PRG-001-r2.json (r1 JSON kept); automation/check-progression-dataset.js; PR #135 review; design/CHAPTER1_DEPENDENCY_INVENTORY.md; design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Director review of EVN-PRG-001 r2 and decisions P1–P14. Implementation (stages P1–P4, Swordsman only) needs separate director authorization.",
+      "status": "active",
+      "detail": "EVN-PRG-001 r2 APPROVED by the director (P1-P14 as recommended, including the PR #135 implementation safeguards; EVN-CYCLE-02, 2026-12-04). Progression values moved to evernight-balance.json v0.3.0 directorAuthorizedDevelopmentBaselines.progression (other draft datasets stay pending). Implemented in Studio checkpoint EVN-CYCLE02-b01 c07 / v377 / bf792bc0 (183 scripts): ProgressionConfig / ProgressionOps (60L^2+55, caps 5 Alpha / 15 dev / 30 data, live always 5), kill XP inside the kill transaction with durable pending rewards, quest ledger, ProgressionService (allocate / rank / respec, idempotent, rate-limited, combat / death gates), Studio-only dev controls and migration (disabled on live records), normalized TotalXP, F8 Progress tab; Cga07ProgressionTests 54/54 (implementer-reported). Provisional values, not final balance.",
+      "evidence": "design/CGA07_PROGRESSION_DESIGN_PROPOSAL.md; docs/game-balance-studio/proposals/EVN-PRG-001-r2.json; docs/game-balance-studio/evernight-balance.json (directorAuthorizedDevelopmentBaselines.progression); automation/check-progression-dataset.js; design/CGA07_CHECKPOINT.md",
+      "next": "Director review at the EVN-CYCLE-02 consolidated acceptance gate (with CGA-08 and CGA-09); balance follow-up under CGA-11; party XP under CGA-10.",
       "targetDue": "2026-12-18"
     },
     {
