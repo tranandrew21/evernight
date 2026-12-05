@@ -283,10 +283,10 @@
       "team": "Main Development",
       "id": "CGA-08",
       "title": "Enemy AI and bosses",
-      "status": "planned",
-      "detail": "Future roadmap batch.",
-      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate director authorization required.",
+      "status": "active",
+      "detail": "Authorized in EVN-CYCLE-02 (director, 2026-12-04) as framework only. Studio checkpoint EVN-CYCLE02-b01 c08 / v382 / 9da9a4a0 (187 scripts): Shared.EnemyFramework (Normal / Heavy / Elite / Boss tiers with the approved r2 XP percentages; level scaling PENDING = identity; DEV_FIXTURE archetypes and encounters only), Lib.EnemyOps (attack selection, boss phases, CC resistance, Circle / Cone / Lunge / Line telegraphs, encounter state machine), EnemyService telegraphed attacks + group aggro + posture multiplier, EncounterService (groups, waves, one-time clear reward transaction, wipe, reset), F8 Enemies tab; Cga08EnemyTests 26/26 (implementer-reported). No enemy stat dataset (EVN-ENM-001) exists; no encounter compositions or placements invented.",
+      "evidence": "design/CGA08_CHECKPOINT.md; design/CORE_GAMEPLAY_ALPHA.md",
+      "next": "Director review at the EVN-CYCLE-02 gate; EVN-ENM-001 enemy and boss stat dataset needed; encounter compositions and placements need director decisions; multiplayer aggro and sharing under CGA-10.",
       "targetDue": "2026-12-18"
     },
     {
