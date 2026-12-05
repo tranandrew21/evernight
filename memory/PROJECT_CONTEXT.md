@@ -717,7 +717,7 @@ Director directive (2026-12-04): begin production of the Valorbound Helmet (an A
 - Stage C (UVs, materials, atlas) is not yet authorized.
 - The Rev 1.6 helmet stays the approved, shipping-ready helmet until a Rev 1.7 package is approved.
 
-## ARM-001 Rev 1.7 Valorbound Chestplate — Stage A plan submitted for Director approval (2026-12-04)
+## ARM-001 Rev 1.8 Valorbound Chestplate — Stage A Director-approved (2026-12-04)
 
 Director directive (2026-12-04): begin production of the Valorbound Chestplate (an ARM-001 redesign) from the Director's concept sheet.
 - Official R15 rig in strict T-pose; match the approved Valorbound style.
@@ -754,6 +754,16 @@ Director directive (2026-12-04): begin production of the Valorbound Chestplate (
   - **C8:** "Valorbound Chestplate" (the id stays ARM-001_CHEST).
   - **C9:** pauldrons inside the T-pose envelope, at least 0.02 from the helmet.
 - **Stopped for Director approval** before modelling. No Studio, upload or integration.
+
+**Director decision (2026-12-04):** "keep the 360 degree standard, all plates will follow the 360 degree standard; do not keep the chest in 1.7; approve the rest."
+- **C1:** a separate revision, Rev 1.8. The chest work was moved out of Rev 1.7, which holds only the approved helmet.
+- **C2 / C3:** every plate (belt, breastplate, backplate, pauldron mounting bands, bracers) follows the encircling-component 360° standard:
+  - geometry wraps every face it can occupy, at constant thickness, to the corners;
+  - it stops just short of the faces the arms rest on, with flat end caps;
+  - the remaining arc is completed by Chest-owned body appearance in the component's own material, colour and height band;
+  - a per-face coverage audit and six-view renders gate export.
+- **C4–C9:** approved as recommended.
+- **Stage B (geometry):** not yet authorized.
 
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.

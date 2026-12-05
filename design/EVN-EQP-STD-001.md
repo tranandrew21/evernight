@@ -33,9 +33,9 @@ ARM-001–006 concept stage; final fit blocked. Proposed rigid modular 3D geomet
 - **Rev 1.7 Valorbound Helmet (Stage A Director-approved 2026-12-04; Stage B geometry Director-approved as is 2026-12-04; materials not yet authorized):** a helmet redesign from the Director's concept, in a separate revision; Rev 1.6 stays current.
   - **Approved decisions:** hybrid fit (front, sides and back hug the head; only the crown is lifted); rim at 4.50 with a rear flare of at most 0.06; gold trim on the helmet; display name "Valorbound Helmet" (the id stays ARM-001_HELMET); material regions in one atlas; the concept's steel tone; about 1,000 triangles.
   - **Stage B:** 1,036 triangles. The cheek guards are part of the shell; the trim solids are seated on the shell's facet planes, with no visible gap.
-- **Rev 1.7 Valorbound Chestplate (Stage A submitted for Director approval 2026-12-04):** a Chest redesign from the Director's concept, built from scratch (no existing chest meshes, UVs or maps reused); the current Chest item stays approved.
+- **Rev 1.8 Valorbound Chestplate (Stage A Director-approved 2026-12-04; separate revision Rev 1.8):** a Chest redesign from the Director's concept, built from scratch (no existing chest meshes, UVs or maps reused); the current Chest item stays approved.
   - **Scope:** breastplate, backplate, pauldrons, bracers, belt, plus glove and undersuit appearance. Hanging waist cloth and tabards are excluded. Target 2,200 triangles.
-  - **Finding:** at rest the arms hang flush against the torso sides, so the belt's and plates' sides are completed through Chest-owned body appearance (the zero-clearance rule).
+  - **Director decision: every plate follows the encircling-component 360° standard below.** This covers the belt, breastplate, backplate, pauldron mounting bands and bracers. At rest the arms hang flush against the torso sides, so the geometry wraps to the corners and the remaining arc is completed by Chest-owned body appearance in each component's own material.
 
 **Rules for all armour sets, established from ARM-001:**
 - **Coverage hierarchy.** Use steel on suitable segment surfaces, leather where plates would restrict movement, and quilted underarmour at articulation zones.

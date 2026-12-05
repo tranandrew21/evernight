@@ -103,12 +103,16 @@ Rev 1.4 stays locked as the blocky-head checkpoint. Export, the UV clean-up pass
     - The revised handoff adds the two replaced MeshParts, the Rev 1.6 texture maps, and the Chest-owned lower-torso belt band, which Development must implement for the 360° belt in game.
     - Import, upload and registration are not authorized.
 ## Director decision — UI development hold (2026-12-03)
-- **ARM-001 Rev 1.7 Valorbound Chestplate (2026-12-04; implementer-reported): Stage A plan submitted for Director approval.** A Director-directed Chest redesign from a concept sheet, built from scratch (the concept is kept locally).
+- **ARM-001 Rev 1.8 Valorbound Chestplate: Stage A Director-approved 2026-12-04; Stage B not yet authorized.** A Director-directed Chest redesign from a concept sheet, built from scratch (the concept is kept locally).
+  - **Director decisions:**
+    - a separate revision, Rev 1.8 (not Rev 1.7);
+    - **every plate follows the 360° encircling standard**: geometry wraps to the corners; the remaining arc is completed in the component's own material; a per-face coverage audit gates export;
+    - everything else as recommended: collar at or below 4.47, upper-arm bands as pauldron mounts, new glove and sleeve appearance, the helmet palette plus navy and slate with gold extended, "Valorbound Chestplate", pauldrons at least 0.02 from the helmet in T-pose.
   - **In scope:** breastplate, backplate, pauldrons, bracers, belt; glove and undersuit appearance.
   - **Excluded:** waist cloth and tabards (the sheet's tassets are excluded by the directive).
   - **Planned:** about 2,000 triangles (target 2,200).
   - **Preservation:** the approved helmet Stage B is hash-baselined; the current Chest item stays approved and current.
-  - **Decisions requested (C1–C9):**
+  - **Decisions that were requested (C1–C9), now decided as above:**
     - revision placement;
     - the 360° belt as geometry plus a Chest-owned side band, because the arms rest flush against the torso;
     - plate sides as body appearance;
