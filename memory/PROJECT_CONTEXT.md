@@ -484,6 +484,150 @@ Canonical schedule: `docs/shared-context/ROADMAP_STATUS.json` → `releaseSchedu
 
 Dates are planning targets; no release gate waived. Update schedule and linked milestone deadlines together on director-approved changes. No new Studio assignment or publication authorized.
 
+## Nexus environment-first production — NEX-001 (2026-12-03)
+The director assigned NEX-001: the complete Nexus environment ("The Last Crossroads, Void Edition") built in Blender, with an 800 × 800-stud footprint that supersedes the earlier 1,200-stud concept figure.
+
+- **Environment-first production approved:**
+  - one cohesive environment with stage-level approval gates;
+  - procedural and shared geometry allowed;
+  - never a single combined mesh.
+- **ARC production hold:**
+  - individual ARC asset production is not resumed;
+  - ARC reuse is not required;
+  - existing ARC assets are preserved (registry ENV-09).
+- **Design gates:** NEX-D01–D05 approved, with narrative subject to lore reconciliation. D06 is under review and D07–D10 are pending.
+- **Scope:** a scoped exception to GOV-04 for Nexus Stage A in Blender only. It excludes Roblox export, Studio edits, gameplay, final texturing and Stage B.
+- **Stage A master greybox:** submitted for director review, pending (`design/NEXUS_NEX-001.md`). No approval is implied.
+- **Stage A Revision 2 director review (2026-12-03):**
+  - **Confirmed:** 324-stud structural height accepted; the Founders' Statues, the Orrery and the Lower Seal kept in place; the Convergence Gate kept as the Portal terminus.
+  - **Requested:**
+    - an improved gate forecourt with visible bypass lanes;
+    - ramps beside important stairs;
+    - an Arrival rear connection to the promenade;
+    - composition and silhouette revision only.
+  - **Evidence:** renders and the `.blend` stay local.
+  - **Status:** Rev 2 resubmitted, pending. Gates register: `design/NEXUS_DESIGN_GATES.md`.
+- **Stage A Revision 3 design review (2026-12-04):**
+  - **Accepted:** Rev 2 conditionally accepted as the architectural and navigation foundation; final Stage A approval withheld.
+  - **Rev 3 scope:**
+    - Axis foundation per NEX-C01 working targets (base about 70 × 12, platform about 100), with the crystal suspended and no pole;
+    - Arrival–Forge bridge to 22° or less;
+    - minimize camera obstructions;
+    - document step-free routes without implying every rear entrance is accessible.
+  - **Status:** Rev 3 submitted, pending.
+- **Stage A Revision 4 director feedback (2026-12-04):**
+  - **Feedback:** the Rev 3 pedestal was undersized. The intended requirement was no physical support pole, not removal of the visible energy beam.
+  - **Rev 4 (Axis only):** proposed platform about 110, pedestal about 85 × 20 with monumental tiers, stairs and an energy well; visual-only beam restored as a separate VFX element.
+  - **Unchanged:** Axis 180, crystal 60, rings 200.
+  - **Status:** proportions proposed, not final; Rev 4 submitted, pending.
+- **Stage A acceptance and Stage B01 (2026-12-04):**
+  - **Decisions:** Stage A r4 approved as the final greybox baseline (49 camera samples deferred to Roblox integration); NEX-D06–D10 approved; NEX-C02 Central Plaza approved; B01-only GOV-04 exception granted; the original NEX-C01 was unrecoverable and the director approved a replacement (`docs/concept-art/NEX-C01_Aetherian_Axis.png`).
+  - **B01:** Central Plaza and Aetherian Axis architecture built in Blender on a separate working file; locked dimensions kept; submitted for review (`design/NEXUS_NEX-001.md` section 8).
+  - **Status:** B01 pending director acceptance; B02–B04 not started.
+- **Stage B01 Revision 2 (2026-12-03):**
+  - **Director review:** B01 revision required (R2-01 to R2-11); composition, dimensions, floor patterns, circulation and arcades preserved.
+  - **R2:** pavilions replaced by integrated Gothic buttresses; 8 upper lanterns at the stair heads; well braziers removed; continuous tier facades, parapets and cheek walls; seamless stairs (landing slab, foot apron); blind arcades replace windows; profiled gold; well as a recessed ring mechanism; profiled rings; elongated crystal at 60 studs.
+  - **Audit:** new Blender continuity audit, 0 floating parts, 0 z-fighting, 0 stair holes or deviations, 0 wall gaps; locked dimensions unchanged.
+  - **Status:** B01 R2 submitted on PR #108.
+- **Stage B01 Revision 2 accepted (2026-12-03):** the director accepted R2 as submitted (8 stair-head lanterns, lantern-free foot newels) as the B01 architecture baseline. PR #108 not merged; B02–B04 not authorized; no Stage C, export or Studio work.
+- **Stage B01 critical geometry distortion correction (2026-12-03, within Revision 3):**
+  - **Director report:** widespread z-fighting on paving, inlays, tier mouldings, nosings and the perimeter.
+  - **Root cause:** layers built as stacked closed solids left hidden faces 0.02–0.3 behind visible faces, present since r1 and in the accepted R2. The default 0.01 viewport near clip amplified it. The earlier audit (0.012 tolerance) could not detect it.
+  - **Fix:** exact boolean integration per group; touching panels embedded; inlay stopped at lantern plinths. No offsets, lighting, material or camera workaround. Dimensions and names unchanged.
+  - **Result:** buried-surface scan B01 hits about 193,000 → 0; audit clean.
+  - **Open:** triangles about 265,000 against the provisional 180,000 (director decision).
+  - **Status:** submitted on PR #108; not accepted; Portal Sanctuary not started.
+- **Stage B01 Revision 3 submitted (2026-12-03, Workstream A):**
+  - **R3-01 to R3-06:** radial placement; merged inlays; layered arcades; unified obelisks; staircase classification (Stage A placeholders); craftsmanship audit clean.
+  - **Triangles:** 264,609 → 248,937 by chord reductions only; the remaining overage of about 69,000 is a director decision.
+  - **Radial alignment correction (added):** a plaza-wide audit from the plaza centre corrected systematic entrance markings at all eight entrances (centreline-parallel frame lines, octagram strips clipped at the runners, overlapping stars removed). 248,621 triangles.
+  - **Status:** submitted on PR #108; not accepted. See `design/NEXUS_NEX-001.md` section 8.9.
+- **Stage B02 Portal Sanctuary r1 submitted (2026-12-03, Workstream B):**
+  - **Scope:** the parallel production directive extended GOV-04 to the Portal Sanctuary architecture only. NEX-C03 registered at `docs/concept-art/NEX-C03_Portal_Sanctuary.png`.
+  - **Layout:** director decision "forecourt sanctuary": Gate kept at r 318 in the rear chamber; rear door onto the Stage A rear stairs; Stage A pathways preserved.
+  - **Validation:** buried-surface scan B02 = 0; 22 / 22 route targets; 37,572 triangles.
+  - **Status:** **rejected by the director (2026-12-04)**: insufficient resemblance to NEX-C03. Preserved as a rejected checkpoint.
+- **Stage B02 Revision 2 simplified massing submitted (2026-12-04):**
+  - **Authority:** NEX-C03 governs the architecture; Stage A governs placement and circulation.
+  - **Result:** concept front proportions matched within 2 %.
+  - **Proposals:** Gate ring 24 (Stage A about 57); dormant portals moved into the wing halls.
+  - **Validation:** 26 / 26 route targets.
+  - **Open:** depth decision, Gate size, portal position, plinth height and silhouette approval before detailing.
+  - **Status:** submitted on PR #108; not accepted; followed the same day by the full-footprint revision directive. See `design/NEXUS_NEX-001.md` sections 9.7 and 9.8.
+- **Stage B02 Revision 2 full-footprint revision submitted (2026-12-04):**
+  - **Direction:** the sanctuary uses the available district depth (facade y 226, depth 110.4, depth/width 0.80 like NEX-C03); wings are enclosed pedestrian walkways only, carrying a step-free GLD–CLS route through the narthex; the nave is dedicated to the Gate (ring 24 at y 313, 22.5 bypass).
+  - **Portals:** dormant portals kept at their Stage A positions in side portal courts.
+  - **Rear:** director chat authorisation (2026-12-04) to remove the stairs behind the building; closed rear gable; parapet closes the opening. Dependency to confirm: the outer-promenade link from this district is lost.
+  - **Validation:** 36 / 36 step-free route targets; 7,274 triangles.
+  - **Open:** profile (low body ridge 64 vs 82), narthex cross route, terrace L1/R1 removal, Gate, fast-travel node, width 137.2 (92 % of concept), silhouette approval before detailing.
+  - **Status:** submitted on PR #108; not accepted. See `design/NEXUS_NEX-001.md` section 9.9.
+- **Stage B02 Revision 2 conditional massing approval and g1 refinement (2026-12-04):**
+  - **Director:** conditional massing approval D1–D9 (body ridge 64 kept, GLD–CLS route, portals at (±54, 288), ring 24 at y 313, width 137.2; rear-stair removal accepted in principle only, pending audit; fast travel (0, 214) preferred). Interior corrections directive: rebuild the ceiling as a Gothic ribbed vault and redesign the Gate monuments.
+  - **g1:** quadripartite ribbed vault; Gate aedicule with clasped monuments and mounting screen; coped rear gable for the roof transition.
+  - **D6:** no connection lost; detour +836 studs to the promenade behind the Portal; options D6-A / D6-B. Gate open.
+  - **Status:** submitted on PR #108; not accepted. See `design/NEXUS_NEX-001.md` section 9.10.
+- **Stage B02 g1 accepted with corrections; g2 submitted (2026-12-04):**
+  - **Director:** accepted g1; asked for wing clearance to the wall, wing roofs combined with the main roof, and a symmetrical rear wall.
+  - **g2:** wings shortened 2.0 per side (width 133.2); cross-gable wing roofs fused with the nave roof; symmetrical rear parapet; L-junction eaves and cornice at the aisle/wing corner.
+  - **D6:** director confirmed D6-B (rear kept closed, detour accepted); D6 gate closed. Width 133.2 confirmed (D8 revised).
+  - **Accepted (2026-12-04):** g2 is the massing baseline; D9 detailing authorised.
+- **Stage B02 detail pass d1 submitted (2026-12-04; `design/NEXUS_NEX-001.md` section 9.12):** NEX-C03 architectural detail set (gold rims and archivolts, lancet tower windows, string courses, rear-window tracery, buttresses, plinth, ridge caps, interior glow strips, floor lines, nosings). Wing turrets now stand 1.0 proud, with the roof stopping at the turret (director feedback). Visible coplanar overlaps removed. 42/42 targets; 53,338 triangles. Not accepted; no Stage C, export or Studio.
+- **Stage B02 detail revision d1r2 submitted (2026-12-04; section 9.12.1):** director feedback applied. The facade and rear gables are now parapets 0.45 above the roof. The roof and facade gold is one connected network: ridge caps into the copings, wing-gable ridges and barges, pier caps and tower bands. 42/42 targets; 53,868 triangles. **Accepted for now by the director (2026-12-04)** as the provisional detail baseline; gable pitch and opening-rim bands left open; nothing further authorised.
+- **NEX-G01 Portal District Gate r3 submitted (2026-12-04; `design/NEXUS_NEX-001.md` section 10):** built from the director-approved concept (`docs/concept-art/NEX-G01_Portal_District_Gate.webp`). The director rejected the r1 crown dip ("upside-down" bulge). r3 uses a convex two-centred pointed arch. Clear width 60 (the Stage A maximum) keeps the step-free ramp landing open; axis y 189.5; 2,710 triangles; all checks clean. Open decisions: width vs concept proportion, springing 27 vs the Stage A placeholder 30–34, axis move, retiring the stand-in. Not accepted.
+- **B02 banner stars and gold spire tips (section 9.12.2):** added at the director's request to the sanctuary's exterior and interior banners and to every spire tip. 42/42 targets; 54,420 triangles. Not accepted.
+- **NEX-G01 r3b (section 10.1):** after the director's feedback "the gold should continue down", the arch gold rolls run down the jambs to the ground; 2,802 triangles. Not accepted.
+- **B02 detail batch d2 (section 9.12.3):** submitted on the director's chat instruction. It adds corbelled buttress pinnacles (clear of the aisle eave), rear corner piers with gold collars, blind lancet arcading on the rear gable and the aisle end walls, and turret crown bands. Portal-ring studs and the broad front stair are left out (Stage C decals; accepted circulation). 42/42 targets; 57,094 triangles. Revision d2b (director feedback): interior glow strips on every nave shaft, connected from base to capital; 57,214 triangles. Revision d2c (director: "i want the portal to match the concept image"): Portal ring rebuilt to the NEX-C03 portal-ring detail, D5 dimensions kept, static vortex surface (animation left to Roblox VFX); 62,098 triangles. Director ACCEPTED the Portal ring, d2, d2b and NEX-G01 r3b as submitted (2026-12-04). The B02 detail baseline is d2c; the G01 baseline is r3b (width 60, springing 27, axis y 189.5; stand-in hidden, not deleted).
+- **Portal District finalization (section 11, submitted 2026-12-04):** on the director's instruction the dormant regional portals, Stage A placeholder buildings, superseded stand-ins and district placeholder lamps were deleted; the sanctuary (d2c), NEX-G01 r3b and all routes are preserved; six empty Stage C landscaping reserves are outlined (front gardens, side courts, rear corners); the approach ramp head was made flush to the platform; perimeter and accessibility audit clean (rear corners reachable by a 1-stud step, decision requested); 67,226 district triangles. Not accepted yet; Stage C not started.
+- **NEX-C04 Arrival Sanctuary r1 (section 12, submitted 2026-12-04):** built in Blender from the NEX-C04 concept on the director's instruction: hall on the Stage A footprint (40-clear pointed portal, 36-clear rear, side archways), front towers, central spire with gold halo, suspended crystal over the arrival dais, curved open colonnades around an arrival plaza with gold rolls on both faces (director feedback), NEX-G01 r3b reused as the gate to the Central Axis (director feedback); Stage A hall, dais, pylons, entry arch and lamps 071-080 hidden; ramp-head gap fixed in a proposal copy. All destinations reachable; 17,028 triangles. Not accepted.
+  - **r2 superseded; r3 submitted from concept v2 (section 12.9, 2026-12-04):** the director supplied a replacement concept (`docs/concept-art/NEX-C04_Arrival_Sanctuary_v2.webp`). r3: open pavilion on the Stage A footprint, A-frame portal (24 clear), crossing spire with crystal finial h 68.3 and halo r 29, curved two-arch wings wrapping an oval court on the cross street, low front balustrade, NEX-G01 r3c reused (banners on both faces, section 10.2). Single level; 19,120 triangles. Decisions: raised platform, entrance, rear arches, height, terraces, G01 r3c.
+  - **r3b ACCEPTED by the director 2026-12-04 (section 12.10)** as the architecture baseline, as built; G01 r3c (banners on both faces) and the Arrival ramp-head fix were also ACCEPTED 2026-12-04 ("Accept both"). **r3b:** the director asked to remove the front pillar and walls and to angle the rear pillar to align with the wall. The front balustrade, the north gateway towers and the north rails are removed, and the wing end towers are squared to the last arch bay. 17,024 triangles.
+- **Arrival District finalization (section 13, submitted 2026-12-04):** on the director's instruction, the superseded Stage A placeholders (hall, dais, pylons, entry arch, terraces L2/R2, lamps 071-082) are deleted. NEX-C04 r3b, the NEX-G01 r3c reuse, the routes and both bridges are preserved. Four empty Stage C reserves are outlined (front gardens 885, side courts 1,409 sq studs each). Stair cheek walls and a ramp-head corner pier close the open stair sides (0 unprotected drops, falls onto lower floors now included). All 21 destinations are reachable, step-free except the gate stairs. 19,888 district triangles. Not accepted; Stage C not started. Open question: apply the same stair-side fix to the Portal District. **r2 (13.9):** on the director's instruction the ramps beside the stairs are removed and the parapet openings closed; no step-free link to the commons or the promenade remains (stairs only); 19,980 triangles; stairs-only links CONFIRMED by the director 2026-12-04 ("Yes, stairs only"). **r2b ACCEPTED by the director 2026-12-04 (section 13.10):** the grey Stage A stair rail blocks that poked through the gold-coped stair cheek walls were removed, and the cheek walls kept; 19,892 triangles. **r2c ACCEPTED by the director 2026-12-04 (13.11):** stair-head newel piers at the four cheek and parapet junctions.
+- **Nexus-wide staircase finalization r1 (section 14): ACCEPTED by the director 2026-12-04 ("Accept r1").** the director said "okay make the staircase changes with every staircase" and "Remove ramps too".
+  - The Arrival treatment is applied to MER, CLS, POR, GLD, PTY, TRN and FRG (13 flights): ramps removed, grey rail blocks stripped, gold-coped cheek walls added, ramp-head parapet openings closed, newel piers at every stair head.
+  - 8,522 triangles; no new unprotected drop; 0 true coplanar overlaps.
+  - No step-free route to any district remains. The Portal stair-side question is resolved, and its ramp-head fix is moot.
+  - The pre-existing CLS/GLD platform-base ground slit is reported for a separate pass (open).
+- **NEX-C05 The Ascendant Sanctum (Awakening Hall) r1b (section 15): submitted 2026-12-04, not accepted.**
+  - **Brief:** the director asked to replace the former Class Sanctuary with the Awakening Hall from the NEX-C05 concept (`docs/concept-art/NEX-C05_Ascendant_Sanctum.webp`).
+  - **Director answers:** placement "take up the space needed for it"; the Orrery "Hide it"; the entry "Flush floor".
+  - **Correction before submission:** "not proportionate to the concept ... remove the walkways ... remove the placeholder buildings for now enlarge it and put it in the middle".
+  - **r1b result:**
+    - The hall is centred in the Class district and enlarged (plan ×1.5, height ×1.25).
+    - The avenue, cross street, placeholder buildings, avenue lamps, shrines and Orrery are hidden; every one can be restored.
+    - The district entry arch, parapets, stairs and bridges are kept.
+  - **Building:** octagonal Gothic hall with towers, portal and double doors, halo, one apex crystal, a 16-rib vault, and the gold Awakening monument on a 3-tier platform.
+  - **Locked interaction:** placeholder only, with no unlock values and no class selection.
+  - **Checks:** clean; flush step-free entry. About 17.8k triangles.
+  - **Decisions requested:** accept or correct; the later Class district layout. The entry-arch question is answered by section 16.
+  - **r1c (15.6):** director: "push it back towards the back a little bit". Centre u 260 → 272; checks pass again. **ACCEPTED by the director 2026-12-04 ("Accept both")** as the NEX-C05 architecture baseline.
+- **Shared Nexus PBR material library NEXL r1 (section 18): submitted 2026-12-04, not accepted.**
+  - **Director:** develop the shared PBR library from the D06 palette and test it on the Portal Sanctuary only. Validate UVs, density, tiling and Roblox compatibility. Preserve existing geometry. No full Stage C.
+  - **Result:**
+    - 11 materials, as 1024² tiles at 64 px/stud.
+    - All 46 maps pass.
+    - UV texel density 99.8 % within 2 %.
+    - Geometry hash unchanged.
+  - **Proposed:** facade gable roofing (18.3); spinning vortex portal (18.4b) **ACCEPTED 2026-12-04 ("Accept vortex")**.
+  - **Rule:** one wall parapet per corner (18.4).
+  - **r2 (18.4c):** gates and all permanent structures textured; placeholders untouched (director: "continue the texturing to the gate and all permanent structures").
+  - **r2b (18.4d), ACCEPTED by the director 2026-12-04 ("Accept r2b"):** shape-following UVs (director: "the side textures are not straight ... the circle the textures should go in one direction but they should go in a circle"). Rings, arcs, bridges and round parts follow their shape; bridge side courses run parallel to the deck. Revision 2 (director on the inner ring and plaza render: "the textures in this one are not set properly"): sloped copings and wide level arcs now follow the circle, inlays follow their strips, no face is mirrored or folded; density 99.5 % within 5 %. Revision 3 (submitted after acceptance; director: "theres texture issues here and the walkway doesnt connect, make it connect"): one radius per paving ring, continuous radial walkways, darker plaza cells use a tinted Polished Stone (proposal). Then (director: "there is substandtial z clipping going on" / "also make every single pointed facade golden like the one shown"): hidden foundation slab dropped under the plaza, avenue layers re-spaced; gold spikes and collar bands on every stone pointed cap. Then: all stone caps turned gold ("i want the point stone caps to be gold") and reverted ("actually i don want all caps gold"); pointed-cap texture audit ("make sure that their textures properly lineup throuhghout the entire object"): 83 caps remapped from their own outline, course step 0; bridge landings raised over the avenue crossings ("fix this as well"); district cross streets rebuilt as arcs ending flush with the walkways ("the walkway should be connected using a clean l intersection not going passed the intersection").
+  - **Open:** acceptance; 2048 vs 1024; trim sheets and the curved-surface UV approach.
+- **Circular side walkways r1 (section 17): submitted 2026-12-04, not accepted.**
+  - **Director:** "the side walkways should be circular to match the circular center axis".
+  - **Change:** the eight district-to-district bridges are bent onto circular arcs concentric with the Central Axis (r 252–272); cross-section, slope and landings are kept; the straight originals are hidden (reversible).
+  - **Checks:** same as the originals.
+  - **r1b:** the Arrival–Forge arc corrected; all eight arcs are exactly concentric with the Central Axis.
+  - **r1c:** junctions fitted to the district platforms and parapets (section 17.2c).
+  - **r1d:** all bridge junctions made true geometric L corners (section 17.2d; director: "make sure that all bridge connections have a geometric l intersection").
+  - **Open:** whether the district cross streets should also become circular.
+- **District entrance gate rollout r1 (section 16): ACCEPTED by the director 2026-12-04 ("Accept both").** Open questions remain: gate size on the diagonal flights; whether the hidden placeholders stay hidden.
+  - **Director:** "i need those entrance gates from the other two districts on all districts".
+  - **Change:** the accepted NEX-G01 gate (Portal, Arrival) is placed, as linked duplicates, at the MER, CLS, GLD, PTY, TRN and FRG entrances (r 189.5, at platform level). The Stage A entry arches and the clashing placeholder buildings are hidden; this can be undone.
+  - **Checks:** clean; the walk-through passes, clear width 59.
+  - **Decisions requested:** accept; gate size on the diagonal flights; whether the hidden placeholders stay hidden.
+  - **r1 returned, r2 submitted (section 12.8):** director: "it does not match the concept". r2 follows the NEX-C04 views: steep gabled frontispiece (three receding orders, 24-clear door, diamond crystal), slender banner towers, crossing spire to h 82 with crystal finial to h 96.5 and a halo ring r 35, oval arrival court with deep curved colonnades and straight wings with end towers, NEX-G01 as the court gate; terraces L2/R2 hidden (decision requested); 21,248 triangles. Not accepted.
+  - **Status:** submitted on PR #108; not accepted. See `design/NEXUS_NEX-001.md` section 9.11.
+
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.
 
