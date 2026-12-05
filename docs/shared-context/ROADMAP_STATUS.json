@@ -293,10 +293,10 @@
       "team": "Main Development",
       "id": "CGA-09",
       "title": "Quests and dungeons",
-      "status": "planned",
-      "detail": "Future roadmap batch.",
-      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate director authorization required.",
+      "status": "active",
+      "detail": "Authorized in EVN-CYCLE-02 (director, 2026-12-04) as infrastructure plus the integrated loop. Studio checkpoint EVN-CYCLE02-b01 c09 / v387 / 7d951328 (193 scripts): Shared.QuestRegistry + Lib.QuestOps (EVN-QUEST-FW-r1: Main / Side / Hidden; Kill / Collect / Interact / Travel / Discover / Defend; stages, choices, prerequisites, flags, hidden and auto-complete quests, NPC states; Chapter 1 ids reserved, no content), QuestService rewrite (ledger turn-in, FirstSteps kept), WorldService (gather / interact / travel / discover / encounter markers), DungeonService (instanced runs, time limit, abandon, rejoin recovery, reset), F8 Quests tools; DEV_FIXTURE quests only. Cga09QuestTests 32/32, IntegrationLoopTests 11/11, consolidated regression 970/972 (E4-32/38 order-dependent only); implementer-reported.",
+      "evidence": "design/CGA09_CHECKPOINT.md; design/EVN_CYCLE02_PLAYTEST_CHECKLIST.md; design/CORE_GAMEPLAY_ALPHA.md",
+      "next": "STOP: EVN-CYCLE-02 consolidated director acceptance gate (CGA-07 + CGA-08 + CGA-09 + integrated loop; playtest design/EVN_CYCLE02_PLAYTEST_CHECKLIST.md). CGA-10 not started. Chapter 1 quest content needs separate authorization.",
       "targetDue": "2026-12-18"
     },
     {
@@ -306,7 +306,7 @@
       "status": "planned",
       "detail": "Future roadmap batch.",
       "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate director authorization required.",
+      "next": "Separate director authorization required; not started (EVN-CYCLE-02 stops at its consolidated acceptance gate). Carries the BR-09, #86, network-authority and 400 ms gates, two-client tests, live persistence and party rules.",
       "targetDue": "2026-12-21"
     },
     {
@@ -501,9 +501,9 @@
   "currentMilestone": {
     "phase": "2",
     "title": "Christmas Gameplay Alpha",
-    "assignmentId": "CGA-07",
-    "nextId": "CGA-08",
-    "summary": "CGA-06 E4 v369 / 4deb09c8 APPROVED after the director's functional economy playtest (PR #134 comment); CGA-06 implementation complete with final balancing, production item assets, multiplayer security and persistence validation outstanding. CGA-07 progression design phase: EVN-PRG-001 r2 (private Alpha cap 5; PR #135 review addressed) submitted for director review (design only, Swordsman the only implementation class). Swordsman r8 conditionally approved; CGA-05 deferred. Main holds Studio; no merges, publication or live persistence. D10 private Swordsman-only Dec 23–24 and January three-class public Alpha recorded in PR #130.",
+    "assignmentId": "CGA-09",
+    "nextId": "CGA-10",
+    "summary": "EVN-CYCLE-02 Core Gameplay Expansion at the consolidated director acceptance gate: EVN-PRG-001 r2 approved (P1-P14 + PR #135 safeguards; values v0.3.0); CGA-07 progression c07 v377 / bf792bc0, CGA-08 enemy and boss framework c08 v382 / 9da9a4a0 (structure only; EVN-ENM-001 missing), CGA-09 quest and dungeon infrastructure + integrated loop c09 v387 / 7d951328 (regression 970/972, two order-dependent; implementer-reported). CGA-10 not started (BR-09, #86, network-authority and 400 ms gates open). Swordsman the only class; CGA-05 deferred. Main holds Studio; no merges, publication or live persistence.",
     "target": "2026-12-24"
   }
 }
