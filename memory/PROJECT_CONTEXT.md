@@ -594,3 +594,50 @@ Main Development submitted **EVN-CGA04-b01 r3 / v312 / `8fe2b460`** (156 scripts
 - **Tests:** SwordsmanTests 30 / 30; regression 552 / 553 (C2-07b, #86 open).
 - **Records:** `design/CGA04_SWORDSMAN_REFERENCE_CLASS.md` (decisions SWD-D1–D10, placeholder registry, handoffs) and `design/CHAPTER1_DEPENDENCY_INVENTORY.md` (planning only).
 - **Pending; implementer-reported.** No uploads, merges or publishing. Ranger and Mage not started.
+
+## CGA-04 r3 director decision and Swordsman design reconciliation (2026-12-04)
+Director decision: r3 **EVN-CGA04-b01 r3 / v312 / `8fe2b460` is conditionally accepted as the working Swordsman ability-system development checkpoint**. It is not class completion, ability approval, production readiness or merge authorization. r2 v308 / `05f17ea0` stays the recovery checkpoint.
+
+Assignment: design reconciliation only (no Studio edits, uploads, merges, publishing or Chapter 1 implementation).
+- Main Development submitted **EVN-SWD-ABL-001 r1, the proposed Swordsman Ability Design Specification** (`design/SWD_ABILITY_DESIGN_SPEC_PROPOSAL.md`) for director review. Every value in it is tagged approved [A], development assumption [DA], proposal [P] or unresolved [U]; **no proposal is approved**.
+- Covers SWD-D1–D10: the five abilities, passive pool, branches and tree, Resolve generation, learn order, cooldown persistence, Awakening deferral, and starter equipment against MQ03 / MQ04.
+- Sequencing conflicts flagged, no item grants changed (C1–C7; notably C3, level 3 versus the MQ05 training, and C4, ultimate at level 15).
+- VFX: the itemized decisions D01–D09 were not located; the located VFX records are applied and the director is asked for the source (VFX-R1). This is not a claim that the VFX design was never completed.
+
+## EVN-SWD-ABL-001 Director Review r1 and r2 (2026-12-04)
+Director reviewed PR #122 (r1). **The design direction is accepted for refinement. The specification is not authorized for implementation.** Twelve amendments:
+1. Four signatures retained as initial PvE tuning baselines.
+2. Astral Severance:
+   - identity, damage and geometry retained;
+   - 75 s and full 5 Resolve preserved;
+   - camera brief, optional and accessible; never globally freeze gameplay.
+3. Six passives post-Alpha. Riposte Instinct becomes a damage modifier; the shared riposte window is unchanged.
+4. Character level = class level for the Alpha; unlock gates preserved.
+5. Learn order, branches and tree structure retained. Point economy, advanced nodes and respec deferred.
+6. Resolve:
+   - sources: completed-chain finishers, heavy-branch finishers, ripostes, Piercing Fang posture breaks;
+   - +1 cap per qualifying strike;
+   - nothing for misses, invulnerable targets or duplicate contacts;
+   - decay removed;
+   - safe reset and persistence rules to be defined.
+7. Per-character cooldowns with no reset via respawn, reconnect or loadout change. No Swordsman mana.
+8. Awakening and specialization deferred.
+9. Chapter 1:
+   - MQ03 class only; MQ04 complete starter package; MQ05 basic combat;
+   - first ability at level 3 without bypassing the gate;
+   - Astral at 15, with a Studio-only showcase;
+   - generic starter weapon preserved;
+   - idempotent per-character grants.
+10. Blade Rush collision must address #86.
+11. VFX D01–D09 is an archival gap; no approval records manufactured.
+12. Reclassify all changed values. The amendments are design direction, not implementation authority.
+
+Main Development submitted **r2** (`design/SWD_ABILITY_DESIGN_SPEC_PROPOSAL.md`) for director review. It contains:
+- [DD] tags for director direction;
+- a Blade Rush server-planned dash design with acceptance tests;
+- the Resolve reset table and the cooldown persistence model;
+- the optional "Ultimate camera" setting;
+- Chapter 1 conflicts C1–C5 resolved;
+- the decision matrix, Alpha scope and dependency report D-0–D-13.
+
+New open items: SWD-U6 (camera default), SWD-U7 (Chapter 1 XP to level 3), D-1 (#86 fix or waiver before Blade Rush). No Studio edits.

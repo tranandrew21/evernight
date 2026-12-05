@@ -43,9 +43,9 @@
       "id": "CGA-04",
       "title": "Swordsman reference class",
       "status": "review",
-      "detail": "r3 v312 / 8fe2b460: Swordsman reference class on the shared engine (AbilityDefs + AbilityService + CombatService \"Ability\" intent, HUD provider, placeholder VFX/SFX); Bible-only values (kit ids, unlocks 3/5/8/12/15, Astral Severance 75 s + full Resolve); signature effects unspecified and refused; SwordsmanTests 30/30; 552/553. r1 v304 conditionally accepted baseline; r2 v308 audio framework.",
-      "evidence": "PR #114 (r1); PR #117 (r2); CGA-04 r3 PR; design/CGA04_SWORDSMAN_REFERENCE_CLASS.md; local CGA-04 reports",
-      "next": "Director review of r3. Swordsman ability specifications (SWD-D1..D10); AN-SWD combat/ability animations; VFX Bible; production audio; animation uploads after the revised marker exports (PR #116). Chapter 1 planning in design/CHAPTER1_DEPENDENCY_INVENTORY.md (no implementation).",
+      "detail": "r3 v312 / 8fe2b460 conditionally accepted (2026-12-04) as the working Swordsman ability-system checkpoint; recovery v308 / 05f17ea0. EVN-SWD-ABL-001: r1 design direction accepted for refinement (Director Review r1), not authorized for implementation; r2 submitted for director review (Studio not edited). r1 v304 conditionally accepted baseline; r2 v308 audio framework.",
+      "evidence": "PR #114 (r1); PR #117 (r2); PR #119 (r3); design/CGA04_SWORDSMAN_REFERENCE_CLASS.md; design/SWD_ABILITY_DESIGN_SPEC_PROPOSAL.md; local CGA-04 reports",
+      "next": "Director review of EVN-SWD-ABL-001 r2 (decision matrix §12: SWD-D2 camera, D7 Resolve resets, D8 cooldown persistence, D10 Chapter 1 proposals, D11 Blade Rush collision; SWD-U1/U6/U7). Implementation needs separate authorization; Blade Rush also needs the #86 residual fixed or waived (D-1). AN-SWD animations; production audio; animation uploads after the revised marker exports.",
       "targetDue": "2026-12-10"
     },
     {

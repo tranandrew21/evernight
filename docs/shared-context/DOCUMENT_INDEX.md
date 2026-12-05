@@ -39,7 +39,8 @@ The canonical list of Evernight documents. Paths are repository-relative on bran
 | Command Center Design Bible tab | `index.html` → `section#docs` | R15 character standard article | Approved standard (mirrored in the Bible §2) |
 | Core Gameplay Alpha roadmap | `design/CORE_GAMEPLAY_ALPHA.md` | CGA batch plan | **Approved** |
 | Core Gameplay Systems (2.4.1) | `design/CORE_GAMEPLAY_SYSTEMS.md` | Items, inventory, equipment, loot, economy, merchants, quests | **Approved** milestone (not implementation authority) |
-| CGA-04 r3 Swordsman reference class | `design/CGA04_SWORDSMAN_REFERENCE_CLASS.md` | Ability system, spec audit, placeholder registry, department handoffs, open decisions SWD-D1–D10 | **Submitted for director review** (2026-12-04) |
+| CGA-04 r3 Swordsman reference class | `design/CGA04_SWORDSMAN_REFERENCE_CLASS.md` | Ability system, spec audit, placeholder registry, department handoffs, open decisions SWD-D1–D10 | **Conditionally director-accepted** (2026-12-04) as the working ability-system checkpoint; not ability approval |
+| Swordsman Ability Design Specification (EVN-SWD-ABL-001 r2) | `design/SWD_ABILITY_DESIGN_SPEC_PROPOSAL.md` | Abilities (initial PvE tuning baselines), Blade Rush collision design (#86), passives, branches, Resolve and cooldown rules, Chapter 1 sequencing, Alpha scope, dependency report, decision matrix | **r1 direction accepted for refinement (Director Review r1, 2026-12-04); r2 submitted for director review; not authorized for implementation** |
 | Chapter 1 dependency inventory | `design/CHAPTER1_DEPENDENCY_INVENTORY.md` | Planning only: Chapter 1 quests vs reusable systems, stable-id coordination with Map 1, blocking decisions | **Submitted for director review** (planning; no implementation) |
 | Character design direction | `memory/CHARACTER_DESIGN.md` | Six classes; phase plan for awakenings | **Approved** direction |
 
