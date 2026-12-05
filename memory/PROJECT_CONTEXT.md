@@ -600,6 +600,16 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
   - **Checks:** clean; flush step-free entry. About 17.8k triangles.
   - **Decisions requested:** accept or correct; the later Class district layout. The entry-arch question is answered by section 16.
   - **r1c (15.6):** director: "push it back towards the back a little bit". Centre u 260 → 272; checks pass again. **ACCEPTED by the director 2026-12-04 ("Accept both")** as the NEX-C05 architecture baseline.
+- **Shared Nexus PBR material library NEXL r1 (section 18): submitted 2026-12-04, not accepted.**
+  - **Director:** develop the shared PBR library from the D06 palette and test it on the Portal Sanctuary only. Validate UVs, density, tiling and Roblox compatibility. Preserve existing geometry. No full Stage C.
+  - **Result:**
+    - 11 materials, as 1024² tiles at 64 px/stud.
+    - All 46 maps pass.
+    - UV texel density 99.8 % within 2 %.
+    - Geometry hash unchanged.
+  - **Proposed:** facade gable roofing (18.3).
+  - **Rule:** one wall parapet per corner (18.4).
+  - **Open:** acceptance; 2048 vs 1024; trim sheets and the curved-surface UV approach.
 - **Circular side walkways r1 (section 17): submitted 2026-12-04, not accepted.**
   - **Director:** "the side walkways should be circular to match the circular center axis".
   - **Change:** the eight district-to-district bridges are bent onto circular arcs concentric with the Central Axis (r 252–272); cross-section, slope and landings are kept; the straight originals are hidden (reversible).

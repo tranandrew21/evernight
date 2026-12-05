@@ -344,8 +344,18 @@ Implementer-reported summary:
   - r1b (same day): the Arrival–Forge arc corrected; all eight arcs are now exactly concentric with the Central Axis.
   - r1c (same day): bridge-to-district junctions fitted: avenue overhangs trimmed, bridge ends stop inside the district parapets, copings capped by 0.05, and the Arrival pier tucked in.
   - Decision requested: whether the district cross streets should also become circular.
+- **Shared Nexus PBR material library (NEXL) r1 submitted 2026-12-04 (section 18; not accepted):**
+  - 11 materials from the D06 palette: 1024² seamless tiles at 64 px/stud, with Color, Normal (OpenGL), Roughness, Metalness and Emissive maps.
+  - Tested on the Portal Sanctuary only, in a separate test file. Geometry hash unchanged.
+  - Checks:
+    - 46 maps, 0 failures; seam ratio at most 1.16.
+    - Texel density 99.8 % within 2 %; stretch at most 1.12; 0 flipped UVs.
+    - 7 multi-material meshes need splitting at export.
+  - Facade gable roofing proposed (section 18.3).
+  - Director rule: one wall parapet per corner from now on (section 18.4).
+  - No Stage C production.
 - **Next:**
-  - Director review of the circular side walkways r1, B01 Revision 3 and the Portal District finalization. NEX-C05 r1c and the gate rollout r1 are accepted. Still open: the later Class district layout, the gate size on the diagonal flights, and whether the placeholders hidden for the gates stay hidden.
+  - Director review of the NEXL material library r1 (section 18), the circular side walkways r1, B01 Revision 3 and the Portal District finalization. NEX-C05 r1c and the gate rollout r1 are accepted. Still open: the later Class district layout, the gate size on the diagonal flights, and whether the placeholders hidden for the gates stay hidden.
   - Already accepted: Arrival District finalization r2c; Nexus-wide staircase finalization r1; NEX-C04 r3b, G01 r3c and the Arrival ramp-head fix.
   - No Stage C, export, Studio or gameplay work is authorised.
 

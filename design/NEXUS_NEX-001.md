@@ -1824,3 +1824,82 @@ No Stage C, export or Studio work is authorised.
 2. The district cross streets (inside each district) are still straight, so the ring alternates between arcs and straight segments. Should they also be made circular, as one continuous ring?
 
 No Stage C, export or Studio work is authorised.
+
+## 18. Shared Nexus PBR material library (NEXL) r1, Portal Sanctuary test (submitted for director review, 2026-12-04; not accepted)
+Director: "Develop the shared Nexus PBR material library using the approved D06 palette. Test materials on the Portal Sanctuary only. Validate UVs, texture density, tiling and Roblox compatibility. Submit material swatches and textured Blender renders for approval. Preserve existing geometry. Do not begin full Stage C production."
+
+### 18.1 Library
+- 11 materials, using only the D06 palette:
+
+  | Group | Materials |
+  |---|---|
+  | Stone | Aetherian Stone, Aetherian Stone Shingle (roofs), Carved Slate (walls), Polished Stone (floors), Cathedral Ivory |
+  | Metal | Gilded Metal, Forged Metal |
+  | Emissive | Arcane Crystal, Stained Glass |
+  | Other | Banner Cloth, Aged Wood |
+
+- Texture size and density: 1024 × 1024 seamless tiles, with one tile = 16 studs (**64 px per stud**).
+- Maps:
+  - Color: sRGB, RGB 8-bit.
+  - Normal: OpenGL tangent space, Y+.
+  - Roughness, Metalness and Emissive mask: 8-bit grey.
+- Roblox mapping:
+  - SurfaceAppearance: ColorMap, NormalMap, RoughnessMap, MetalnessMap, EmissiveMaskContent, EmissiveStrength, EmissiveTint.
+  - MaterialVariant base materials: Slate, Marble, Limestone, Metal, Glass, Fabric, WoodPlanks; StudsPerTile 16.
+- Generated procedurally, so the textures are reproducible. No external assets are used.
+- The test runs in a separate Blender file. The working file and the accepted checkpoints are unchanged.
+
+### 18.2 Portal Sanctuary test and validation
+- Scope: 145 meshes, 63,010 triangles. UVs are world-scale per-face planar projections, so wall courses stay level and continuous.
+- Preview materials mapped to the library:
+
+  | Preview surface | Library material |
+  |---|---|
+  | Walls | Carved Slate |
+  | Dark walls | Aetherian Stone |
+  | Roofs | Aetherian Stone Shingle |
+  | Floors | Polished Stone |
+  | Trim | Gilded Metal |
+  | Windows | Stained Glass |
+  | Gate energy | Arcane Crystal |
+  | Banners | Banner Cloth |
+
+- The geometry hash is identical before and after the test.
+- Texture checks: 46 maps, 0 failures. The checks cover size, power of two up to 1024, same size as the colour map, channel type and normal convention. The worst seam ratio is 1.16 (threshold 1.5).
+- UV checks:
+  - Texel density: median 64.0 px/stud, with 99.8 % of the area within 2 %.
+  - Stretch: max 1.12.
+  - 0 flipped UVs, 0 meshes missing UVs.
+- Roblox checks:
+  - No mesh is over 20k triangles (max 19,306).
+  - 8 texture sets, about 66 MB uncompressed.
+  - 7 meshes carry several materials and must be split by material at export, because Roblox allows one material per MeshPart.
+- Evidence (kept locally, not in this public repository): 11 swatches plus a contact sheet, and textured renders T01–T11.
+
+### 18.3 Facade gable roofing (PROPOSED, director note during the test)
+- Director: "this should have roofing too" / "right here".
+- The sloped top of the front facade gable, between its two gold copings, was bare carved-slate wall top.
+- Change: a roof skin, added as a new object.
+  - Copied from the gable's top faces and lifted 0.05; 0.25 thick.
+  - Material: Aetherian Stone Shingle, the same as the front-block roof.
+  - 20 triangles.
+- The gable mesh itself is unchanged. The change exists in the test file only and is reversible.
+
+### 18.4 Director rule (2026-12-04)
+- "for the parapets on the walls I only want one per corner going forward"
+- From now on: only one wall parapet per corner.
+- Audit of the existing bridge corners: each of the 16 bridge/district corners carries at most one pier.
+
+### 18.5 Known limitations
+- Curved surfaces: on vault webs, arches and spires, the per-face projection breaks the texture between faces. Stage C needs trim sheets or strip/cylindrical unwraps.
+- Trim sheets are not made yet.
+- Texture size: D07 sets 2048, but the SurfaceAppearance docs state a Roblox map limit of 1024. Re-verify at Stage E, together with MeshPart UV wrap beyond 0–1.
+- Emissive strengths are starting values and have not been tuned.
+
+### 18.6 Decisions requested
+1. Accept the NEXL r1 library and the 64 px/stud standard, or list corrections.
+2. D07 2048 versus the Roblox 1024 limit (proposal: 1024).
+3. Trim sheets and the curved-surface UV approach for Stage C.
+4. Accept the facade gable roofing (18.3) for the working file.
+
+No Stage C production, export or Studio work is authorised.
