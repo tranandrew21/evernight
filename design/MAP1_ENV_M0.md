@@ -448,3 +448,22 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 **Package (local):** design sheet, measurements, audits and 23 review renders (aerial, plaza, streets, building surroundings, practice range). Submitted for visual approval.
 
 **Acceptance (director, 2026-12-04; world spec §2ah):** Lumen's Rest environment dressing r1 accepted as submitted; accepted master checkpointed locally.
+
+## 19. Lumen's Rest complete texturing pass: r1 submitted (2026-12-04)
+
+**Brief (director; world spec §2ai):** complete the texturing of Lumen's Rest in the master, reusing the approved materials and creating new textures only where none were approved.
+
+**Method:**
+- The approved procedural instances stay on buildings and interiors.
+- A new 19-set environment texture library (1024², Color/Normal/Roughness, OpenGL normals) is generated reproducibly.
+- One shared terrain blend shader is driven by per-vertex weights from the painted terrain faces, plus noise. Face assignments are unchanged.
+- Soft edge fades on the lane and road surfacing.
+- Per-mesh remapping of the concept placeholders.
+- Approved stone and boards on the visible range and display greybox.
+- Identical duplicate material copies merged.
+
+**Result:** visible materials 72 to 45; no placeholder left in the village; full regression passes; geometry unchanged.
+
+**Open:** D1–D7 (world spec §2ai).
+
+**Package (local):** design sheet, texture library and contact sheet, measurements, and 27 review renders with a before set and an infirmary before/after check. Submitted for visual approval.

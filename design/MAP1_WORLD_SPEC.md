@@ -633,6 +633,25 @@ Studio and 4C remain paused.
 - **Still open (D1–D7):** foliage colour, surfacing delivery in Studio, density, gathering-tree form, the elevated 40 target, greybox station pads, extra props.
 - **Next:** Whisperwood Forest awaits director direction. Studio and 4C remain paused.
 
+## 2ai. Lumen's Rest complete texturing pass r1 submitted (2026-12-04)
+
+**Director brief, 2026-12-04:** complete the texturing of Lumen's Rest in the Blender master.
+- Apply the approved Evernight materials everywhere, reusing the library without recreating approved textures, and correct UVs.
+- Create new seamless, Roblox-compatible textures (with normal and roughness maps) for terrain and natural surfaces, with natural transitions.
+- Leave no visible placeholder; preserve geometry, terrain, markers and routes; optimize reuse.
+- **Built (ENV-M1 TX r1):**
+  - Buildings and interiors keep the approved procedural material instances.
+  - A new Map 1 environment texture library (19 tileable sets, Color/Normal/Roughness): grass, meadow, dirt, soil, rock, slate, sand, snow, cobblestone, bark, foliage, pine needles, grass blades, produce, straw, sackcloth, banner cloth, petals, water.
+  - The terrain materials keep their names and painted faces (the Studio terrain-paint reference) but share one blend shader, so painted surfaces meet in ragged, natural transitions instead of block edges.
+  - Lanes and the road fade softly into the terrain.
+  - Concept placeholders on foliage, herbs, straw, textiles, banners and flowers are replaced; tree trunks use bark.
+  - The practice-range pads, ring, firing line, target boards and class displays use approved stone and boards, with geometry and names unchanged.
+  - Identical duplicate approved material copies are merged: visible materials 72 to 45.
+- **Validation:** full regression passes; no visible placeholder material remains in the village; geometry unchanged.
+- **Visual review:** colour and edge corrections applied. Director viewport concern about the infirmary checked: unchanged from the accepted build (viewport display only).
+- **Open (D1–D7):** palette and tile sizes, foliage cards, sign paint, display racks, the coplanar instructor pad (pre-existing), Whisperwood placeholders (out of scope), Studio delivery and baking.
+- **Status:** submitted for director visual approval; checkpointed locally. Studio and 4C remain paused.
+
 ## 3. World structure
 
 | Region | Name | Role |
