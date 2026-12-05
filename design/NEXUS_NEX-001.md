@@ -1940,6 +1940,11 @@ Director: "Develop the shared Nexus PBR material library using the approved D06 
 - **Validation:**
   - Texel density: 99.7 % of the area within 5 % of 64 px/stud and 100 % within 12 %, excluding the Stage A platform undersides.
   - Only 0.3 % of the area stretches past 1.2 (the steep bridge ramps). Flips: 4 zero-area slivers, as in r2.
+- **Revision 2 (S04 fix, same day).** Director, on the inner ring and plaza render: "the textures in this one are not set properly".
+  - The sloped arcade copings and the big n-gons mixed planar and circular mapping face by face, which gave diagonal stripes. Every face of a curved part that is tangent to the circle now uses one circular mapping, whatever its slope.
+  - Wide level arcs were falling back to a world-aligned mapping, so the plaza bands ran at a skew. They now follow the circle. Straight inlays and runners are aligned with their own strip.
+  - Every face is checked against the triangulation, so none is mirrored or folded. The flat sides of towers and spires keep exact density.
+  - Validation: 99.5 % of the area within 5 % of 64 px/stud, 100 % within 12 %; 0.4 % past a stretch of 1.2. The only flips are zero-area slivers. The geometry hash is unchanged.
 - **Evidence:** before/after bridge renders plus ring, plaza and Axis-ring renders, kept locally.
 
 ### 18.5 Known limitations

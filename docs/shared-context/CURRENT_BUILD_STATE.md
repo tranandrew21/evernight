@@ -356,7 +356,7 @@ Implementer-reported summary:
   - Portal changed to a spinning vortex (`NEXL_PortalVortex`, two counter-rotating layers at 8 s and 14.5 s per turn, shader-driven; section 18.4b). **ACCEPTED by the director 2026-12-04 ("Accept vortex").** The rest of NEXL r1 is still awaiting review.
   - Director rule: one wall parapet per corner from now on (section 18.4).
   - **r2 (section 18.4c):** the gates and all permanent structures are textured: 574 meshes, 424k triangles. Placeholders are untouched. Density 99.5 % within 2 % (excluding the platform undersides). 2 meshes over 20k triangles and 168 multi-material meshes need splitting at export.
-  - **r2b (section 18.4d):** textures now follow each object's shape. Courses and paving run round rings and arcs, and round parts wrap about their own axis. Bridge side courses run parallel to the deck and copings. Density 99.7 % within 5 %; geometry unchanged.
+  - **r2b (section 18.4d):** textures now follow each object's shape. Courses and paving run round rings and arcs, and round parts wrap about their own axis. Bridge side courses run parallel to the deck and copings. Revision 2 fixes the inner ring and plaza view: the arcade copings and plaza bands now follow the circle, and the inlays follow their strips. Density 99.5 % within 5 %, 100 % within 12 %; geometry unchanged.
   - No Stage C production.
 - **Next:**
   - Director review of the NEXL material library r1 (section 18), the circular side walkways r1, B01 Revision 3 and the Portal District finalization. NEX-C05 r1c and the gate rollout r1 are accepted. Still open: the later Class district layout, the gate size on the diagonal flights, and whether the placeholders hidden for the gates stay hidden.
