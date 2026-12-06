@@ -603,6 +603,9 @@ The director accepted ENV-M0 and approved the standards: cottage budget 30k tris
 - **Director:** inn r1 accepted as submitted; the refinement pass is cancelled. Architecture, furnishings, seven guest rooms, four dormers, signage, overhangs, concept adaptations and clearances accepted. 45k-tri inn budget approved. HD02 left unresolved. Accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2o).
 - **Next:** the Hunter Association (Association outpost, MQ03). Construction waits for its concept art. 4C paused; no Studio.
 
+## Whisperwood WF-04 environmental dressing r1.2 accepted (2026-12-05)
+- **Director:** r1.2 approved as submitted (`design/MAP1_WORLD_SPEC.md` §2at). Accepted master checkpointed locally. Open: edge-band density, gate meadow and glade, ravine rock, MQ08 clearing detail, ring rock angle, Roblox budgets. Next awaits director direction; no ruins, Studio or 4C.
+
 ## Whisperwood WF-04 environmental dressing r1.2 submitted (2026-12-05)
 - **r1.2:** director asked for the stone path to follow and cover the Lumen's Rest dirt trail. The cobble road now covers the dirt band beside it from the square to the gate threshold; regression passes.
 - **r1.1:** director asked to connect the log bridge to the terrain and put the gate on the base ground. Rim-to-rim logs replace the flat placeholder (hidden in place); the gate's slate terrain pad now takes the surrounding ground. Regression passes.

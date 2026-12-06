@@ -911,7 +911,21 @@ Reuse approved assets, keep everything accepted, keep combat and navigation clea
 - West lane junctions stay dirt, and the gate keeps the base ground.
 - The full regression passes, and the master is checkpointed locally.
 
-**Status:** r1.2 submitted for director visual approval. Studio and 4C remain paused.
+**Status:** accepted 2026-12-05 (§2at).
+
+## 2at. Whisperwood WF-04 r1.2 accepted (2026-12-05)
+
+**Director:** r1.2 approved as submitted. The WF-04 dressing is the accepted Blender baseline: the Great Oak clearing, the ravine and its crossings, the Old Ward Gate transition, the softened canopy edges and the ring and log-bridge textures, with the log bridge connected, the gate on the base ground and the stone road covering the Lumen's Rest dirt trail. The accepted master is checkpointed locally and is identical to the submission.
+
+**Still open:**
+- edge-band density;
+- gate meadow depth and glade size;
+- the amount of ravine rock;
+- MQ08 clearing detail;
+- the ring's rock blend angle;
+- Roblox budgets, LOD and streaming, which need Studio.
+
+**Next:** awaits director direction. No ruin construction, Studio or 4C.
 
 ## 3. World structure
 
