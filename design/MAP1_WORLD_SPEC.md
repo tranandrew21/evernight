@@ -901,7 +901,12 @@ Reuse approved assets, keep everything accepted, keep combat and navigation clea
 - the ring's rock blend angle;
 - Roblox budgets.
 
-**Status:** r1 submitted for director visual approval. Studio and 4C remain paused.
+**r1.1 (director, 2026-12-05: connect the log bridge to the terrain; put the gate on the base ground):**
+- **Log bridge:** the flat placeholder is hidden in place. Three faceted logs in the approved bark now run rim to rim along the main route at a 15° grade, with their tops flush with the ground at both heads and their ends buried in the rims.
+- **Gate:** the slate pad painted under the Old Ward Gate in the terrain-paint reference now takes the surrounding ground. Gate geometry and elevations are unchanged.
+- The full regression passes, and the master is checkpointed locally.
+
+**Status:** r1.1 submitted for director visual approval. Studio and 4C remain paused.
 
 ## 3. World structure
 

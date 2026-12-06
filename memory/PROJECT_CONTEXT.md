@@ -603,7 +603,8 @@ The director accepted ENV-M0 and approved the standards: cottage budget 30k tris
 - **Director:** inn r1 accepted as submitted; the refinement pass is cancelled. Architecture, furnishings, seven guest rooms, four dormers, signage, overhangs, concept adaptations and clearances accepted. 45k-tri inn budget approved. HD02 left unresolved. Accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2o).
 - **Next:** the Hunter Association (Association outpost, MQ03). Construction waits for its concept art. 4C paused; no Studio.
 
-## Whisperwood WF-04 environmental dressing r1 submitted (2026-12-05)
+## Whisperwood WF-04 environmental dressing r1.1 submitted (2026-12-05)
+- **r1.1:** director asked to connect the log bridge to the terrain and put the gate on the base ground. Rim-to-rim logs replace the flat placeholder (hidden in place); the gate's slate terrain pad now takes the surrounding ground. Regression passes.
 - **Director brief:** dress the Great Oak clearing, ravine and crossings, Old Ward Gate transition and canopy edges, and texture unfinished natural surfaces (`design/MAP1_WORLD_SPEC.md` §2as).
 - **r1:** about 4,100 instances of the accepted library, no new geometry or materials; MQ08 space kept open; V-G placeholder hidden in place; ring slopes get approved rock, log bridge approved bark. About 0.28M LOD0 triangles added. Regression passes. Awaiting visual approval; no ruins, Studio or 4C.
 
