@@ -628,6 +628,377 @@ The director assigned NEX-001: the complete Nexus environment ("The Last Crossro
   - **r1 returned, r2 submitted (section 12.8):** director: "it does not match the concept". r2 follows the NEX-C04 views: steep gabled frontispiece (three receding orders, 24-clear door, diamond crystal), slender banner towers, crossing spire to h 82 with crystal finial to h 96.5 and a halo ring r 35, oval arrival court with deep curved colonnades and straight wings with end towers, NEX-G01 as the court gate; terraces L2/R2 hidden (decision requested); 21,248 triangles. Not accepted.
   - **Status:** submitted on PR #108; not accepted. See `design/NEXUS_NEX-001.md` section 9.11.
 
+## ARM-001 Rev 1.5 rounded-head helmet — submitted for Director review (2026-12-03)
+
+Helmet-only revalidation of ARM-001 on the EVN-RIG-R15-r2 rounded head, made on a non-destructive copy (Rev 1.4 preserved and hash-verified).
+
+**Director direction during the revision:**
+- Helmet face openings must give ample room for the face.
+- They must not obstruct the eyes or mouth.
+- This applies to all future headwear.
+
+**Rev 1.5 helmet:**
+- Liner refitted (clearance ≥ 0.020 to r2 and the live head.mesh) with a jaw taper.
+- Face opening raised by 0.38; eyes and mouth 100% visible from five views. Rev 1.4 covered the eyes completely on the rounded head.
+- 1,174 tris; set 5,502 / 6,000. Mount and metadata unchanged.
+- `EVN_HairMode = Hide` remains mandatory.
+- Rounded head only.
+
+**Deferred and open items:**
+- Head nod and turn contacts are up to 0.024 deeper; deferred to production animation.
+- UV clean-up is required before export.
+- Live rig `EVN_RigVersion` still r1 (Development).
+
+**Three-slot manifest (proposed):**
+- Helmet / Chest (chest, pauldrons, bracers, glove-look texture) / Legs (legs, boots).
+- Independent meshes.
+- Three icon previews.
+- Stage D five-item package archived as a locked checkpoint.
+- Hands / Gloves retention (#52) reconciliation is open for the Director and Development.
+
+**Not authorized:** export, upload, Studio edits, gameplay integration, ARM-002 / Guardian work, Void Reaver work.
+
+## ARM-001 Rev 1.5 and three-slot grouping — director approved (2026-12-03)
+
+**Approved:**
+- ARM-001 Rev 1.5: the rounded-head helmet, including the raised face opening and the silhouette change.
+- The three-slot equipment grouping, Helmet / Chest / Legs.
+
+**Superseded:** the Hands / Gloves retention amendment (2026-12-02, #52).
+- Bracers belong to Chest.
+- Boots belong to Legs.
+- The glove look stays an equipment-controlled body texture.
+- No separate Gloves or Hands equipment slot.
+
+**Development:** reconcile the schema, item catalogue, icons and persistence mapping under #52 before registration.
+
+**Still not authorized:** export, the UV clean-up pass, final icons, upload, Studio edits, gameplay integration.
+
+Rev 1.4 is preserved and locked as the blocky-head checkpoint.
+
+## ARM-001 Rev 1.5 UV clean-up and three-slot export — completed for Director review (2026-12-03)
+
+Director authorized the helmet UV clean-up pass and the three-slot export. Both were completed (implementer-reported).
+
+**UV clean-up:**
+- Helmet re-unwrapped with the Stage C recipe at the set density into atlas texels no other mesh uses.
+- Only its texels were rebaked from the unchanged procedural author material, into a Rev 1.5 copy of the shared atlas. The pipeline was first proven by rebaking the approved Rev 1.4 helmet against the locked texels.
+- Density outliers fell from 226 triangles to 1. Palette and PBR are in range.
+
+**Three-slot export (new Stage D revision package):**
+- Helmet 1 / Chest 18 / Legs 14 meshes, 5,502 tris, Mount empties, 1024 maps, Stage D FBX convention.
+- Reimport is exact. The 32 unchanged meshes are identical to the locked Stage D export.
+- The five-item Stage D package remains the locked archived checkpoint; WPN-001 is unchanged there.
+
+**Integrity:** all locked sources unchanged.
+
+**Still not authorized:** final icons, upload, Studio import, registration, integration. Development still owns the schema / catalogue / persistence mapping under #52.
+
+## ARM-001 Rev 1.5 final three-slot icons — completed for Director review (2026-12-03)
+
+Director authorized the final three-slot icons. Completed (implementer-reported).
+- Helmet / Chest / Legs, one icon per approved inventory item, to EVN-ICON-r1 with no settings changed.
+- Rendered from the approved meshes on the Rev 1.5 atlas through object-linked material slots; no mesh, UV or material edited. Mannequin-supported presentation; the helmet is shown on the EVN-RIG-R15-r2 rounded head.
+- The Chest icon now carries the bracers and the Legs icon the boots, following the approved grouping.
+- Highlight clipping is measured with the same metric as the approved five icons (which it reproduces) and is within the range the Director accepted for them; the light rig was not tuned.
+- Locked files and the approved Rev 1.5 sources were hashed before and after: unchanged.
+- Added to the three-slot Stage D Rev 1.5 package for Director review.
+
+**Still not authorized:** icon upload, registration, Studio import, integration. Development still owns the schema / catalogue / icon / persistence mapping under #52.
+
+**Director approval (2026-12-03):** the three final icons are approved as delivered, including their highlight clipping. Upload and registration still need authorization.
+
+## ARM-001 Stage D Rev 1.5 final verification and CGA-04 handoff — submitted for Director approval (2026-12-03)
+
+Director assignment: verify the complete three-slot package and prepare the Development handoff; verification only.
+- **Result: PASS with findings** (implementer-reported).
+- **Package, checked from the delivered files:** FBX reimport identical to the approved sources; 33 meshes and 5,502 tris; mounts on their body-part centres and matching the manifest; sizes, 1024 maps, the three approved icons and all package hashes consistent; all locked files unchanged. WPN-001 stays in its approved package, unchanged and compatible.
+- **Rounded head:** minimum clearance met; eyes and mouth fully visible; hair hidden by metadata; core poses unchanged; the delivered helmet behaves identically to the approved source in every pose case.
+- **Findings:**
+  - Extreme overhead arm raises (150–170°) press the lower-arm pieces into the taller cheek guards more than the submission evidence showed. Recorded as a new deferred animation item alongside the head-nod / turn contacts. No geometry change.
+  - The live rig still reports r1; Development must reconcile it.
+- **Manifest:** the approved three-slot manifest's outdated icon statement is superseded by a status addendum; the manifest itself is unchanged.
+- **Handoff:** one consolidated Development handoff covers paths, files, icons, ownership, mounts, the rounded-head dependency, hair, the three-slot architecture, WPN-001, underarmour ownership under three slots, defects, #52 dependencies and an import / runtime validation sequence.
+- **Readiness:** asset-ready only. Upload, Studio import, registration and integration are not authorized; registration stays blocked on #52.
+
+**Director approval (2026-12-03):** the complete Stage D Rev 1.5 package and the CGA-04 Development handoff are approved. The package is asset-ready for Development. Upload, Studio import, registration and integration still need separate authorization; registration stays blocked on #52, and the live rig version must move to r2 during integration.
+
+## ARM-001 Rev 1.6 belt coverage correction — submitted for Director review (2026-12-03)
+
+Director directive: the CGA-04 runtime armour coverage defect (belt visible only at the front and back) originates in the Blender model. Correct it in a separate Rev 1.6 working copy, audit the whole set, and set a permanent standard.
+- **Defect (implementer-reported):** the belt was a front band and a back band, each ending flat just short of the lower-torso corners. It had no corner wrap, unlike every other band, and the lower-torso body appearance had no belt band. The sides therefore read as gambeson.
+- **Correction:**
+  - geometry corner-wrapped to just short of the torso contact planes, with no new triangles; buckle, thickness, material, colour and UVs unchanged;
+  - a Chest-owned leather band in the lower-torso body appearance over the belt's height.
+  Together they give continuous 360° coverage. Physical side straps are ruled out because the arms rest on the torso sides.
+- **Validation:**
+  - rest clearance kept, with no vertices inside the arms or hands;
+  - strict T-pose, neutral, idle and combat stance unchanged;
+  - triangle budgets and three-slot architecture unchanged.
+  - Existing hand contacts in torso-twist and extreme test animations deepen by at most the wrap distance. Deferred to production animation, like the earlier lower-torso-corner items.
+- **Audit:** no other encircling component (arm bands, bracers, straps, sleeves, boot shafts, trousers) has an uncovered face. Two minor corner gaps already completed by body textures (boot inner face, tunic corners) are reported, not modified.
+- **Preserved:** Rev 1.5 sources, the approved Stage D Rev 1.5 package and all locked files are unchanged. The helmet is untouched; its fit issue stays open. WPN-001 untouched.
+- **Standard (permanent, all future sets):** every component encircling a body segment gives continuous 360° coverage. Geometry wraps to the corners, and equipment-controlled body textures complete the contact faces. A per-face coverage audit is required before export.
+- **Stopped for Director review** before final export, icon updates and Studio integration. In game, the side band depends on Development's body-appearance implementation.
+
+**Director approval (2026-12-03):** the Rev 1.6 belt correction is approved: geometry, lower-torso leather band, deferral of the deepened hand contacts, and the two minor corner gaps as reported only. Export, icon updates and Studio integration still need authorization. The Director then directed a Rev 1.6 helmet refit: the helmet is still too large and does not hug the rounded head, with noticeable gaps, especially at the front.
+## ARM-001 Rev 1.6 rounded helmet — submitted for Director review (2026-12-03)
+
+Director direction (2026-12-03): the helmet is still too big and does not hug the head, with noticeable gaps, especially at the front. Make it rounded to follow the head; if the proper fix is to rebuild the rounded shell, do so. Then: bring the visor down a bit; the bottom does not have to hug the head.
+
+- **Cause:** Rev 1.5 moved only the liner onto the rounded head. The outer shell, brow band and cheek guards kept their cube-head size: gaps up to about 0.34 (corners) and 0.29 (front), crown about 0.45 above the head.
+- **Method:** a warp of the existing helmet was tried and rejected. The helmet is rebuilt as a rounded shell on the rounded head profile (24 segments, 0.03 off the head, 0.06 thick), with the same open-face design: brow band with centre notch, cheek guards, crest and rim trim. Same transform and mount as Rev 1.5.
+- **Result (implementer-reported):**
+  - gaps about 0.033 all round; clearance 0.030 / 0.029 (Blender / live head);
+  - visor lowered (eye-top margin 0.106); straight skirt;
+  - 1,096 triangles (set 5,424 / 6,000); eyes and mouth 100 % visible; manifold, no self-intersections.
+- **Texture:** the approved Rev 1.5 pipeline, into Rev 1.6 atlas copies; every other island unchanged.
+- **Movement:** rest and core poses clean. Small head-tilt / look-up contacts with the chest plates and the existing overhead-arm extremes are deferred to production animation. Hair hiding stays mandatory.
+- Rev 1.5 sources, the approved package and locked files unchanged.
+- **Stopped for Director review** before final export, the Helmet icon re-render, package revision and Studio integration.
+
+**Director approval (2026-12-03):** the Rev 1.6 rounded helmet is approved: rounded shell, visor height, straight skirt, and deferral of the small head-motion contacts to production animation. Final export, the Helmet icon re-render, package revision and Studio integration still need authorization.
+
+## ARM-001 Stage D Rev 1.6 package — exported for Director review (2026-12-03)
+
+After approving the Rev 1.6 helmet, the Director authorized the Helmet icon re-render and the Rev 1.6 export.
+- **Icon:** Helmet re-rendered to the unchanged icon standard; the setup reproduces the approved Rev 1.5 icon. Chest and Legs icons kept (the belt change alters 0.07 % of the Chest icon).
+- **Package (implementer-reported):** three FBX files, 33 MeshParts, 5,424 / 6,000 triangles; Rev 1.6 texture maps; manifest with the two replaced MeshParts and the Chest-owned lower-torso belt band.
+- **Checks:** reimport exact. Legs identical to Rev 1.5; Chest identical except the belt; mount positions unchanged. Texture changes confined to the new helmet's atlas area.
+- Rev 1.5 package, Rev 1.5 sources and locked files unchanged. The Rev 1.5 package stays current until this one is approved.
+- **Stopped for Director review.** Final verification, CGA-04 handoff revision, import, upload and registration not authorized.
+
+**Director approval (2026-12-03):** the Rev 1.6 Helmet icon and the Stage D Rev 1.6 package are approved. The Rev 1.6 package is now the current ARM-001 package; Rev 1.5 is kept as an archived checkpoint. Final verification, the CGA-04 handoff revision, import, upload and registration still need authorization.
+
+## ARM-001 Stage D Rev 1.6 final verification and CGA-04 handoff revision — submitted for Director review (2026-12-03)
+
+Director authorization (2026-12-03): run the final package verification and write the updated Development handoff.
+- **Result (implementer-reported): PASS with findings.**
+  - Delivered FBX match the manifest and approved sources exactly (33 MeshParts, 5,424 triangles; vertices, mounts and sizes).
+  - Helmet clearance and full eye / mouth visibility on the rounded and live heads; hair-hide metadata present.
+  - Pose suite on the delivered helmet identical to the source; core poses have no helmet contact; weapon-to-helmet contact in the Swordsman diagonal improves.
+- **Findings, deferred:** overhead arm extremes and small head-motion contacts (D-R16-06); live rig version still r1.
+- **Handoff revision:** supersedes the Rev 1.5 handoff. It adds the replaced helmet and belt MeshParts, the Rev 1.6 texture maps, the straight skirt, mandatory hair hiding, and the Chest-owned lower-torso belt band, which is required for the 360° belt in game.
+- Protected files, Rev 1.5 sources and the archived Rev 1.5 package unchanged.
+- **Stopped for Director review.** Import, upload, registration and integration not authorized.
+
+**Director approval (2026-12-03):** the final verification and the revised CGA-04 handoff are approved. ARM-001 Rev 1.6 (Stage D Rev 1.6 package) is asset-ready and not integrated; import, upload, registration and integration each still need authorization.
+
+## ARM-001 Rev 1.7 Valorbound Helmet — Stage A plan submitted for Director approval (2026-12-04)
+
+Director directive (2026-12-04): begin production of the Valorbound Helmet (an ARM-001 helmet redesign) from the Director's concept sheet.
+- Official rounded-head R15 rig.
+- Match the concept's geometry, curvature, proportions and materials.
+- Complete side, rear and interior coverage, with no floating geometry or excessive gaps.
+- Preserve facial visibility and neck articulation.
+- At most 1,200 triangles.
+- Preserve approved assets in a separate revision.
+- Helmet only. Stage A planning, then stop before modelling.
+
+**Stage A (implementer-reported):**
+- **Revision:** Rev 1.7 folder created. The concept is kept locally (public repository: not copied). Rev 1.6 sources and the Rev 1.6 package are hash-baselined and unchanged. Stage A measurements used a read-only background Blender process; another workstream's open Blender file was not touched.
+- **Concept components:**
+  - dome with a broad crest ridge;
+  - raised brow band with gold trim;
+  - gold V crest whose point descends between the eyes and whose arms become forward temple fins;
+  - rectangular cheek guards to about chin level;
+  - continuous side and rear wall;
+  - flared rear neck guard;
+  - leather interior.
+  The sheet's cloth neck interface is the existing Chest scarf.
+- **Decisions requested:**
+  - **D1:** the r2 head leaves only about 0.26 studs from the eye top to the head top, where the concept's band + dome need about 0.6. Recommended hybrid: front, sides and back hug at 0.03; only the crown is lifted about 0.12.
+  - **D2:** the chest pieces reach z 4.45–4.49 around the neck, so the rear neck guard stays at or above 4.50 with a limited flare. True below-head neck coverage would collide at rest.
+  - **D3:** gold trim (concept) vs the approved silver set trim on a Common starter item (EQP-09 restraint awaiting confirmation).
+  - **D4:** the "Valorbound" name is not in the canonical documents; the item id stays ARM-001_HELMET.
+  - **D5:** material IDs as separate face regions in one atlas, under one SurfaceAppearance.
+  - **D6:** keep the approved set steel tone or use the concept's darker steel.
+  - **D7:** about 1,000 triangles planned (the concept notes 600–900; cap 1,200).
+- **Construction rule:** every plate seated on the shell, with no offset gap (EVN-EQP-STD-002).
+- **Gates:** clearance ≥ 0.020 (target 0.030), 0 inside; eyes and mouth 100 % visible; manifold; core poses with no helmet contact; head motion no worse than Rev 1.6, or reported; concept-view and T-pose renders.
+- **Stopped for Director approval** before modelling. No Studio, upload or integration.
+
+**Director decision (2026-12-04):** Stage A approved and Stage B authorized, with every recommendation:
+- D1 hybrid;
+- D2 as stated;
+- D3 gold;
+- D4 display name "Valorbound Helmet", with any set rename decided separately;
+- D5 regions in one atlas;
+- D6 the concept's steel;
+- D7 about 1,000 triangles.
+
+**Stage B (implementer-reported, submitted for Director review 2026-12-04):**
+- **Construction:** surface of revolution on the r2 head.
+  - The wall is 0.03 off the head and 0.06 thick.
+  - The brow band is a 0.03 step in the profile, z 5.49–5.65.
+  - Elliptical dome: outer apex 5.87; the crown is lifted 0.14.
+  - The face opening is ±40°.
+  - The cheek guards are extruded from the shell itself.
+  - The rear flare is 0.055.
+  - The crest ridge, V crest, temple fins and rear arrowhead are seated 0.003 above the shell's facet planes.
+  - Face regions: steel, dark steel, gold, leather.
+- **Results:**
+  - 1,036 triangles; manifold; 0 self-intersections;
+  - clearance 0.031 / 0.029; eyes and mouth 100 % visible in five views on both heads;
+  - core poses with no helmet contact;
+  - head motion vs Rev 1.6: nod against the plates 0.044 → 0.009, tilt 0.051 → 0.014, look-up 0.026 → 0.031;
+  - hair hide stays mandatory;
+  - set total 5,364.
+- **Proposed deferrals:**
+  - D-R17-01: overhead-arm extremes reach the fins and band; same family as D-R15-11 / D-R16-06.
+  - D-R17-02: look-up +0.005; strap contacts of about 0.004.
+- **Concept differences noted for review:**
+  - lower dome (the approved hybrid);
+  - a straight wall;
+  - the V kept within the band;
+  - flat fins.
+- Stages C and D need authorization.
+
+**Director decision (2026-12-04): "Approve as is."**
+- The Stage B geometry is approved.
+- The concept differences are kept.
+- D-R17-01 and D-R17-02 are deferred to production animation.
+- Stage C (UVs, materials, atlas) is not yet authorized.
+- The Rev 1.6 helmet stays the approved, shipping-ready helmet until a Rev 1.7 package is approved.
+
+## ARM-001 Rev 1.8 Valorbound Chestplate — Stage A Director-approved (2026-12-04)
+
+Director directive (2026-12-04): begin production of the Valorbound Chestplate (an ARM-001 redesign) from the Director's concept sheet.
+- Official R15 rig in strict T-pose; match the approved Valorbound style.
+- The Chest slot includes the chestplate, backplate, pauldrons, bracers, glove appearance and belt.
+- Continuous 360° belt; fitted shoulder armour; independent meshes; clean joint clearance.
+- No hanging waist cloth or tabards. Target 2,200 triangles.
+- Preserve approved assets. Start from scratch (no existing chest assets reused).
+- Stage A, then stop.
+
+**Stage A (implementer-reported):**
+- **Preservation:** the concept is kept locally (public repository: not copied). The approved helmet Stage B is hash-baselined (14 files) and its working file frozen; the chest gets its own working file.
+- **Measurement:** the R15 rig at rest and in strict T-pose, measured read-only in a separate Blender instance.
+  - At rest, the arms hang flush against the torso sides, down to the hands beside the LowerTorso.
+  - In T-pose, the upper arms' inner ends come to |x| 0.80 beside the head.
+- **Concept components:**
+  - breastplate with a raised gold emblem;
+  - backplate with leather Y-straps;
+  - navy collar;
+  - three-lame gold-edged pauldrons;
+  - upper-arm bands;
+  - bracers;
+  - leather belt with a steel buckle;
+  - navy undersuit.
+  The tassets and lower tunic are excluded by the directive, although the sheet lists tassets.
+- **Plan:** 9 MeshParts, about 2,000 triangles; set about 4,470–4,670.
+- **Decisions requested (C1–C9):**
+  - **C1:** revision placement.
+  - **C2:** belt geometry front, back and corners, plus a Chest-owned leather side band in the body appearance (zero-clearance rule).
+  - **C3:** the plates end at the torso corners; the sides are appearance.
+  - **C4:** a low collar at or below about 4.47.
+  - **C5:** upper-arm bands as pauldron mounts (EVN-EQP-STD-002).
+  - **C6:** new leather glove and navy sleeve appearance.
+  - **C7:** the helmet palette plus navy and slate cloth, with gold extended to the chest.
+  - **C8:** "Valorbound Chestplate" (the id stays ARM-001_CHEST).
+  - **C9:** pauldrons inside the T-pose envelope, at least 0.02 from the helmet.
+- **Stopped for Director approval** before modelling. No Studio, upload or integration.
+
+**Director decision (2026-12-04):** "keep the 360 degree standard, all plates will follow the 360 degree standard; do not keep the chest in 1.7; approve the rest."
+- **C1:** a separate revision, Rev 1.8. The chest work was moved out of Rev 1.7, which holds only the approved helmet.
+- **C2 / C3:** every plate (belt, breastplate, backplate, pauldron mounting bands, bracers) follows the encircling-component 360° standard:
+  - geometry wraps every face it can occupy, at constant thickness, to the corners;
+  - it stops just short of the faces the arms rest on, with flat end caps;
+  - the remaining arc is completed by Chest-owned body appearance in the component's own material, colour and height band;
+  - a per-face coverage audit and six-view renders gate export.
+- **C4–C9:** approved as recommended.
+- **Stage B (geometry):** Director-approved 2026-12-04 ("we can approve"); see the next entry.
+
+## ARM-001 Rev 1.8 Valorbound Chestplate — Stage B Director-approved, side plates added (2026-12-04)
+
+**Stage B (implementer-reported):**
+- **Build:** 8 MeshParts built from scratch: breastplate, backplate, collar, two pauldrons, two bracers, belt. 2,596 triangles at approval, over the 2,200 target (Director decision pending, D-R18-03).
+- **Director feedback, two rounds:**
+  - a more pronounced emblem, top straps and more plate definition;
+  - plates curving in towards the neck, and a top strap continuing the 360° wrap (leather shoulder straps across the torso top).
+- **Static validation:** geometry clean, seating 0.0016–0.004, no uncovered face.
+- **Approval:** the Director approved Stage B on 2026-12-04 ("we can approve").
+
+**After approval (Director-directed):**
+- **Clean-up:** the older armour was removed from the chest working file, keeping the Valorbound Helmet. Every approved revision keeps its own files.
+- **Side plates:** "the chest plate side of the bodies still doesnt have anything". The Director chose real side plates and asked to "make them connect on all sides".
+  - Steel side plates with gold trims sit on the torso sides, joined to the breastplate and backplate. The bracer and mounting-band ends moved out to clear them.
+  - Chest item 2,700 triangles.
+  - At rest they pass up to 0.031 studs into the arms, which rest flush on the torso. The Director accepted this (D-R18-05). **The side plates were Director-approved on 2026-12-04 ("Approve both").**
+- **Pose validation:** the full sweep was not re-run, per Director instruction (D-R18-04).
+
+## ARM-001 Rev 1.9 Valorbound Greaves — Stage A and B, Stage B Director-approved (2026-12-04)
+
+Director directive (2026-12-04): begin production of the Valorbound Greaves (an ARM-001 redesign) from the Director's concept sheet.
+- Official R15 rig in strict T-pose; match the Valorbound helmet and chestplate.
+- Thigh guards, knee guards, greaves and boots, all under the Legs slot.
+- Continuous 360° strap coverage; independent meshes with knee and ankle clearance.
+- No inner-thigh armour or hanging cloth; at most 1,800 triangles; preserve approved assets.
+- "When you get to plan a for grieves go to plan b too": Stage B was authorized straight after Stage A.
+
+**Stage A decisions (G1–G8, applied as recommended, open to Director change):**
+- **G1:** a separate revision, Rev 1.9.
+- **G2:** one Legs item that includes the boots, following the three-slot structure.
+- **G3:** the knee guard belongs to the LowerLeg.
+- **G4:** no geometry on the inner-leg contact faces. The inner arcs are Legs-owned appearance in each component's own material.
+- **G5:** trousers and hip panels as appearance.
+- **G6:** the Valorbound palette.
+- **G7:** "Valorbound Greaves".
+- **G8:** the boot belongs to the Foot. Amended in Stage B: no shaft cuff; the greave's lower edge sits over the boot.
+
+**Stage B (implementer-reported):**
+- **Build:** 6 MeshParts, 1,400 triangles. Per leg:
+  - an outer thigh plate with a 360° strap (136);
+  - a greave with a 360° knee strap, a pointed knee cop with gold star ridges, a calf strap and a buckle (476);
+  - a boot with a square toe and raised sole (88).
+- **Validation:** geometry clean; nothing inside any body at rest.
+  - Knee (0–150°), ankle (±45°) and hip (−110° to +30°) rigid flexion are body-level.
+  - The exception is the greave vs thigh at 75° knee flexion, 0.002 over the margin (D-R19-01).
+  - The full pose sweep was not run (D-R19-02).
+- **Open by design:** inner-arc appearance (D-R19-03) and hip panels (D-R19-04), both for Stage C.
+- **Integrity:** every protected and approved baseline is unchanged. The chest baseline was re-taken after the Director-directed side plates.
+- **Stopped for Director review.** Stage C and D are not authorized. No Studio, upload or integration.
+
+**Director decision (2026-12-04):** "Approve both": the Greaves Stage B geometry and the chest side plates are approved. G1–G8 stand as applied, including the amended G8. Stage C (materials, UVs, appearance maps) needs explicit authorization.
+
+## ARM-001 Rev 2.0 Valorbound set — Stage C and Stage D for all three items (2026-12-04)
+
+Director directive (2026-12-04): "continue all stages now for all gear", authorizing Stage C (materials, UVs, appearance) and Stage D (export) for the Valorbound Helmet, Chestplate and Greaves.
+
+**How the work was done:**
+- A new Rev 2.0 working file copies the approved Rev 1.9 file, so the Rev 1.7–1.9 files stay frozen. The geometry is unchanged (vertex deviation 0).
+
+**Stage C (implementer-reported):**
+- One shared atlas at 85 px/stud (1024) and 170 px/stud (2048 master). The right-side pieces share the left-side texels.
+- A procedural Valorbound material keyed on the Stage B region attribute, baked to BaseColor, Normal, Roughness and Metalness.
+- QA: texel density 0.84–1.04 of the set; 0 overlapping texels; palette ΔE ≤ 0.9; PBR ranges ≥ 99 %.
+- Body appearance (inner arcs, navy under-layer, torso side completions) and the concept's hip panels delivered as a manifest specification. D-R19-03 and D-R19-04 are closed as "spec delivered".
+
+**Stage D (implementer-reported):**
+- A three-slot package: 15 MeshParts, 5,136 triangles; three FBX with mounts, three icons, a manifest and hashes.
+- The reimport is identical, and the file check passes.
+- Every protected and approved set is unchanged.
+
+**Open:**
+- The full QA pose sweep was not run, per Director instruction (D-R18-04 / D-R19-02); D-R19-01 remains.
+- The Rev 1.6 package stays current until approval.
+
+**Director decision (2026-12-04):** "Approve Rev 2.0": the textures, icons, hip-panel appearance and the package are approved. The Rev 2.0 package is now the current ARM-001 package and supersedes Rev 1.6, which is kept as an archived checkpoint. The pose sweep finding stays open. A CGA-04 handoff revision is next. No Studio, import, upload, registration or integration.
+
+## ARM-001 Rev 2.1 Valorbound starting-armour package (2026-12-04)
+
+Director requests after the Rev 2.0 approval: a real 360° belt ("Real 360° belt", accepting about 0.03 overlap with the resting arms); the blue under-armour delivered as body textures ("Body texture maps"); and all checks plus a handoff so ARM-001 can replace the old starting armour.
+
+**Implementer-reported:**
+- A copy of the approved Rev 2.0 file; Rev 2.0 stays frozen.
+- The belt is one closed loop (set 5,216 triangles); the other 14 meshes are unchanged.
+- Shirt / Pants templates carry the under-armour, inner arcs and hip panels.
+- The atlas was re-baked at the same density; all texture checks pass.
+- The full QA pose sweep ran, closing D-R18-04 / D-R19-02; the large-motion findings go to production animation.
+- Package with body templates and a CGA-04 handoff for replacing the starting armour; reimport identical; protected sets unchanged.
+
+**Director decision (2026-12-04):** "Approve Rev 2.1": the package and the CGA-04 handoff are approved. The Rev 2.1 package is now the current ARM-001 package and the approved replacement for the starting armour; Rev 2.0 is kept as an archived checkpoint. No Studio, import, upload, registration or integration.
+
 ## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
 UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.
 

@@ -1,5 +1,5 @@
 {
-  "revision": "2026-12-03",
+  "revision": "2026-12-05",
   "note": "Scoped approvals, authored assets and runtime integration are distinct. Current status is last recorded, not live telemetry. Historical Phase 2 work is retained alongside the active Alpha plan.",
   "items": [
     {
@@ -25,9 +25,9 @@
       "id": "CGA-03",
       "title": "Shared combat engine",
       "status": "conditional",
-      "detail": "v239 / 7d0a1c70; CP1/CP2 accepted for development only.",
-      "evidence": "PR #84, #92",
-      "next": "#69, #73, #86, #88, #89 remain open; independent QA."
+      "detail": "CP1/CP2 development baseline v239 / 7d0a1c70; #86 root cause corrected in r6 and regression passes in r7, conditionally accepted; issue remains open.",
+      "evidence": "PR #84, #92, #127, #128",
+      "next": "#69, #73, #86, #88, #89 require reconciliation/QA; BR-09 and independent multiplayer validation outstanding."
     },
     {
       "team": "Main Development",
@@ -42,10 +42,10 @@
       "team": "Main Development",
       "id": "CGA-04",
       "title": "Swordsman reference class",
-      "status": "blocked",
-      "detail": "Next gameplay assignment; production weapon, armor, animations and class mechanics.",
-      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Studio released to Main Development 2026-12-03 (UI hold); still needs rig fit, asset/animation integration authorization and provisional values.",
+      "status": "conditional",
+      "detail": "r8 v350 / c5f76440 CONDITIONALLY APPROVED by the director (2026-12-04) as the Swordsman functional development baseline (playtest-ready development checkpoint only; not final completion, production readiness or merge approval; Swordsman not complete until the director's real-input playtest findings are reconciled) (163 scripts; push-out server guard, Blade Rush DevOnly, F8 Playtest tab; regression 700/700). Still outstanding: production animation / VFX / SFX, balancing (CGA-11), CGA-10 network-authority security gate (>300/400 ms RTT, jitter/loss, two clients; 400 ms BR-11 issue tracked, not waived), BR-09 hard release gate, independent QA; #86 open. r7 v343 / f7c3ffd0 CONDITIONALLY ACCEPTED (director 2026-12-04) as the current Swordsman development baseline; always-on enemy separation, server-validated horizontal push-out and the provisional 0.3 s RTT cap accepted; Blade Rush = conditional development activation, multiplayer BR-09 pending; #86 open pending multiplayer and independent QA. r8 playtest build v350 / c5f76440 (163 scripts): push-out server check, development-only Blade Rush gate, F8 Playtest tab; PushGuardTests 12/12; regression 700 / 700; ready for the director's real-input playtest. Earlier checkpoints conditionally accepted as recovery baselines: r6 v340 / 88fcf068, r5 v328 / 8ee8abe0, original r4 v319 / 90549568 (Resolve; not to return to gameplay). r7 history: v343 / f7c3ffd0 (162 scripts); Blade Rush BASELINE for normal gameplay (r2 3.3: level 8, 20 MP, 14 s, 3 x 70 %, 10-stud dash through the r6 path plan); regression 688/688; latency pass 18/18; BR-09 not run (second client)",
+      "evidence": "PR #114 (r1); PR #117 (r2); PR #119 (r3); PR #122 (EVN-SWD-ABL-001 r2); Batch 1 review PR; design/CGA04_BATCH1_SWORDSMAN_ABILITIES.md; design/SWD_ABILITY_DESIGN_SPEC_PROPOSAL.md; design/UNIVERSAL_MANA_SYSTEM_SPEC_PROPOSAL.md; local CGA-04 reports; PR #125 (EVN-MP-001 decisions); MP implementation review PR; design/EVN_MP_001_IMPLEMENTATION.md; #86 movement-safety review PR; design/CGA04_86_MOVEMENT_SAFETY_IMPLEMENTATION.md; Blade Rush activation review PR; design/CGA04_BLADE_RUSH_ACTIVATION.md; r8 playtest review PR; design/CGA04_R8_SWORDSMAN_PLAYTEST.md; PR #129 (r8)",
+      "next": "Director personal real-input playtest reconciliation (design/CGA04_R8_SWORDSMAN_PLAYTEST.md). Outstanding: AN-SWD animations, production VFX / audio, balancing (CGA-11), CGA-10 network-authority gate (400 ms issue) and BR-09 hard release gate, independent QA, #86 closure. Uploads, merges, publishing and live persistence not authorized.",
       "targetDue": "2026-12-10"
     },
     {
@@ -82,9 +82,9 @@
       "id": "WPN-001 + ARM-001",
       "title": "Swordsman collection",
       "status": "accepted",
-      "detail": "Stage D local export approved; 1024 delivery maps; five legacy armor icons.",
-      "evidence": "PR #71/#72; project context",
-      "next": "Not imported; rounded head fit and three-slot grouping migration."
+      "detail": "Stage D export accepted; ARM-001 Rev 1.5 rounded-head helmet and three-slot icons approved; reported imported, registered and integrated in CGA-04 r1 (17 free uploads), conditionally accepted development baseline. ARM-001 Valorbound Rev 2.1 (5,216 tris, continuous belt, Shirt/Pants under-armour maps) Stage C/D package and handoff director-approved Dec 4, superseding Rev 2.0; replacement not uploaded, registered or integrated. Full pose sweep and reimport reported passed; large-motion contacts deferred.",
+      "evidence": "PR #71/#72/#109/#114/#117",
+      "next": "Coordinate authorized Rev 2.1 replacement, body texture placement, runtime fit, catalogue/icon mapping and independent QA; older Rev 1.5 remains recorded runtime baseline. Historical asset milestones: Rev 1.6 belt and helmet refinements approved; Rev 1.7 helmet, Rev 1.8 Chest, Rev 1.9 Legs Stage B accepted; Rev 2.0 Stage C/D approved, superseded by Rev 2.1. Rev 2.1 with continuous 360° belt and Shirt/Pants maps is asset-ready and handoff-approved, not yet uploaded or integrated."
     },
     {
       "team": "Weapons & Armor",
@@ -117,10 +117,10 @@
       "team": "Weapons & Armor",
       "id": "EQP-3S",
       "title": "Three armor slots",
-      "status": "design",
-      "detail": "Helmet, Chest, Legs approved logical grouping; independent segment meshes retained.",
-      "evidence": "PR #75 director comment",
-      "next": "Migration plan, icons, stats, loot and UI reconciliation; no locked-source changes."
+      "status": "conditional",
+      "detail": "Helmet/Chest/Legs implemented in CGA-04 r1: schema, retired slots/items, migration and icons; r1 conditionally accepted.",
+      "evidence": "PR #75/#109/#114/#117",
+      "next": "Stats, loot, live migration and independent QA pending."
     },
     {
       "team": "Weapons & Armor",
@@ -128,8 +128,8 @@
       "title": "Rounded head reference",
       "status": "accepted",
       "detail": "Director-approved reference rig and fidelity standard; r1 preserved.",
-      "evidence": "PR #97",
-      "next": "Documentation branch unmerged; helmet revalidation and runtime fit pending."
+      "evidence": "PR #97/#109/#114",
+      "next": "Runtime rig r2 reported integrated in CGA-04; live head mesh parity and fit validation pending (FID-001)."
     },
     {
       "team": "Animation",
@@ -145,27 +145,27 @@
       "id": "AN-LOC-001",
       "title": "Unarmed idle and walk",
       "status": "accepted",
-      "detail": "Authored loops approved for development.",
-      "evidence": "PR #91 director comments",
-      "next": "Runtime cadence and body appearance validation."
+      "detail": "Idle/walk authored and approved; local FBX/KeyframeSequence exports accepted and registered in CGA-04 development.",
+      "evidence": "PR #91/#112/#114/#116",
+      "next": "Runtime cadence, marker and body appearance validation; uploads held."
     },
     {
       "team": "Animation",
       "id": "AN-LOC-002",
       "title": "Unarmed jog",
-      "status": "accepted",
-      "detail": "14 studs/s authored baseline approved.",
-      "evidence": "PR #95 director comments",
-      "next": "LOC2-01/02 deferred; no export."
+      "status": "review",
+      "detail": "Historical 14 studs/s jog authored/exported and locally registered; director requested distinct replacement run; old jog approval superseded.",
+      "evidence": "PR #95/#112/#114/#116; director animation discussion Dec 3",
+      "next": "Replacement run package revision, export and in-engine validation; no upload."
     },
     {
       "team": "Animation",
       "id": "AN-LOC-003",
       "title": "Unarmed sprint",
       "status": "accepted",
-      "detail": "24 studs/s authored baseline approved; core unarmed authoring complete.",
-      "evidence": "PR #103 director comments; #105",
-      "next": "LOC3-01/02, rear-camera distinction, runtime transitions; no new animation authorized."
+      "detail": "24 studs/s sprint authored and approved; local export accepted and registered in CGA-04 development.",
+      "evidence": "PR #103/#112/#114/#116",
+      "next": "Runtime transitions, rear-camera distinction and marker validation; uploads held."
     },
     {
       "team": "Environment & Assets",
@@ -205,27 +205,27 @@
       "id": "COMBAT-001",
       "title": "Combat Design Bible Rev 2.1",
       "status": "design",
-      "detail": "Six classes, 13 approved decisions; offensive stamina zero.",
-      "evidence": "PR #76; project context",
-      "next": "Numbers provisional; class acquisition quest missing."
+      "detail": "Six classes, 13 approved decisions; offensive stamina zero. Universal MP supersedes class spend resources; Swordsman baseline implemented r5–r7.",
+      "evidence": "PR #76/#122/#125/#126/#128",
+      "next": "Ranger/Mage specifications and MP values, remaining class design and final balancing."
     },
     {
       "team": "Design & VFX",
       "id": "VFX",
       "title": "Combat VFX direction",
       "status": "design",
-      "detail": "Progressive cinematic direction approved in project discussions; production status unverified.",
-      "evidence": "Director decisions; Combat Bible",
+      "detail": "Progressive cinematic direction approved in project discussions; production status unverified. Dec 5 director direction for Crescent Edge: growing lightning cloud during windup, releasing accumulated lightning on slash impact; design feedback only, implementation and acceptance unverified.",
+      "evidence": "Director decisions; Combat Bible; VFX/SFX team chat Dec 5",
       "next": "Verify detailed VFX decision record before implementation."
     },
     {
       "team": "Design & VFX",
       "id": "BALANCE",
       "title": "Game Balance Studio",
-      "status": "planned",
-      "detail": "Draft dataset, no approved numerical values.",
-      "evidence": "docs/game-balance-studio/README.md",
-      "next": "Director tuning decisions."
+      "status": "design",
+      "detail": "Authorized development baselines in dataset 0.1.1 on MP branch: Swordsman MaxMP 100, costs 10/15/20/25/50, regen 3%/8%; not final tuning. Economy v0.2.0 reported used in E1–E3, unmerged; final tuning pending. Progression v0.3.0 recorded as director-approved development values on PR #136, unmerged; EVN-ENM-001 enemy/boss stats missing.",
+      "evidence": "PR #125/#126/#128; PR #136–138",
+      "next": "Director playtest and Ranger/Mage values; canonical dataset merge pending."
     },
     {
       "team": "Design & VFX",
@@ -260,50 +260,49 @@
       "team": "Main Development",
       "id": "CGA-05",
       "title": "Ranger and Mage starter class integration",
-      "status": "planned",
-      "detail": "Director-approved three-class initial release scope: Swordsman, Ranger, Mage. Guardian, Assassin and Cleric deferred post-launch; preserve designs and assets.",
-      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate implementation authorization; class quest acquisition unchanged.",
-      "targetDue": "2026-12-14"
+      "status": "deferred",
+      "detail": "DEFERRED by the director (2026-12-04): Ranger and Mage remain planned for the three-class design but are NOT authorized for implementation; the Swordsman is the only class authorized. Director-approved three-class initial release scope: Swordsman, Ranger, Mage. Guardian, Assassin and Cleric deferred post-launch; preserve designs and assets.",
+      "evidence": "design/CORE_GAMEPLAY_ALPHA.md; design/CGA05_ASSIGNMENT_PROPOSAL.md; design/CGA05_ASSIGNMENT_PROPOSAL.md",
+      "next": "Separate director authorization required; reference plan design/CGA05_ASSIGNMENT_PROPOSAL.md (deferred). Removed from the dated Christmas schedule (see CGA-06 reassessment)."
     },
     {
       "team": "Main Development",
       "id": "CGA-06",
       "title": "Loot, economy and crafting",
-      "status": "planned",
-      "detail": "Future roadmap batch.",
-      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate director authorization required.",
-      "targetDue": "2026-12-18"
+      "status": "accepted",
+      "detail": "PRIORITIZED by the director (2026-12-04) ahead of CGA-05. Design EVN-ECO-001 r1 APPROVED as proposed (D1-D11, 2026-12-04): loot tables, rarity weights, gold, merchants, crafting and salvage, equipment progression, security and reusable architecture. Approved values in evernight-balance.json v0.2.0. Implementation authorized in stages E1-E4, each ending in a checkpoint and review PR. E1 checkpoint EVN-CGA06-b01 e1 / v355 / de864070 (170 scripts): composite transactions, LootService (F1 fix), Reclaim pouch, potions and materials; EconomyTests 36/36, EconomyLiveTests 18/18, regression 754/754 (implementer-reported); APPROVED by the director (2026-12-04). E2 checkpoint EVN-CGA06-b01 e2 / v359 / f95eafc8 (173 scripts): MerchantService (server-opened sessions, reach and line of sight, server prices, Buy / Sell / Buyback as single transactions, request ids, Rare sell confirmation, buyback 10), merchant panel, Merchant and Blacksmith dialogue; MerchantTests 26/26, regression 780/780 (implementer-reported); APPROVED by the director (2026-12-04). E3 checkpoint EVN-CGA06-b01 e3 / v362 / 4c918638 (176 scripts): CraftingService (server-opened station sessions, Craft and Salvage as single transactions, Rare salvage confirmation), recipes from the dataset (equipment outputs wait for E4), functional Crafting page; CraftingTests 30/30, regression 810/810 (implementer-reported); APPROVED by the director (2026-12-04); decision E3-D1 (alchemy bench world placement) open. E4 checkpoint EVN-CGA06-b01 e4 / v369 / 4deb09c8 (179 scripts): 60 Swordsman B1-B3 items from the dataset tables (placeholder names, models and icons), bad-luck protection (Rare+ after 25, Epic+ after 20 elite / boss), ChestService (standard daily, hidden once per character; development chests only, Chapter 1 chests inactive), inventory expansion 40-80, Blacksmith band stock, equipment recipe outputs, Reclaim page, F8 economy tools; Cga06E4Tests 39/39, regression 849/849 (implementer-reported); APPROVED by the director (2026-12-04) after functional economy playtest; decisions E4-D1 (item names / art), E4-D2 (Chapter 1 chests), E4-D3 (bad-luck reading) open. E4 completes the EVN-ECO-001 implementation stages. Approval records: PR #130 D1-D11, #131 E1, #132 E2, #133 E3; E4 PR #134 open/unmerged, director functional approval recorded 2026-12-04; implementation complete, not production ready. Earlier hub dodge timing anomaly retained for regression watch. All test counts implementer-reported.",
+      "evidence": "design/CGA06_LOOT_ECONOMY_CRAFTING_PROPOSAL.md; docs/game-balance-studio/evernight-balance.json (directorAuthorizedDevelopmentBaselines.economy); automation/check-economy-dataset.js; design/CGA06_E1_CHECKPOINT.md; design/CGA06_E2_CHECKPOINT.md; design/CGA06_E3_CHECKPOINT.md; design/CGA06_E4_CHECKPOINT.md; design/CGA06_PLAYTEST_CHECKLIST.md; PR #130–134; #133 approval comment 7428497139; PR #134 approval comment 7429353497; PR #135 approval record",
+      "next": "Resolve E3-D1 and E4-D1..D3; production item assets, CGA-10 multiplayer/security/persistence and CGA-11 balance/independent QA outstanding. Hub dodge anomaly remains on regression watch.",
+      "targetDue": "2026-12-14"
     },
     {
       "team": "Main Development",
       "id": "CGA-07",
       "title": "Attributes, leveling and skill trees",
-      "status": "planned",
-      "detail": "Future roadmap batch.",
-      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate director authorization required.",
+      "status": "review",
+      "detail": "EVN-PRG-001 r2 reported director-approved (P1-P14 as recommended, including the PR #135 implementation safeguards; EVN-CYCLE-02, 2026-12-04). Progression values moved to evernight-balance.json v0.3.0 directorAuthorizedDevelopmentBaselines.progression (other draft datasets stay pending). Implemented in Studio checkpoint EVN-CYCLE02-b01 c07 / v377 / bf792bc0 (183 scripts): ProgressionConfig / ProgressionOps (60L^2+55, caps 5 Alpha / 15 dev / 30 data, live always 5), kill XP inside the kill transaction with durable pending rewards, quest ledger, ProgressionService (allocate / rank / respec, idempotent, rate-limited, combat / death gates), Studio-only dev controls and migration (disabled on live records), normalized TotalXP, F8 Progress tab; Cga07ProgressionTests 54/54 (implementer-reported). Provisional values, not final balance. Dec 5 c10 v392 / 03487d50: neutral classless profile, banked points, server class grant; pending kill rewards preserve atomic exactly-once counter deltas and rolled items (implementer-reported).",
+      "evidence": "design/CGA07_PROGRESSION_DESIGN_PROPOSAL.md; docs/game-balance-studio/proposals/EVN-PRG-001-r2.json; docs/game-balance-studio/evernight-balance.json (directorAuthorizedDevelopmentBaselines.progression); automation/check-progression-dataset.js; design/CGA07_CHECKPOINT.md; PR #136; PR #138 comment 7435083463",
+      "next": "Director review at the EVN-CYCLE-02 consolidated acceptance gate (with CGA-08 and CGA-09); balance follow-up under CGA-11; party XP under CGA-10.",
       "targetDue": "2026-12-18"
     },
     {
       "team": "Main Development",
       "id": "CGA-08",
       "title": "Enemy AI and bosses",
-      "status": "planned",
-      "detail": "Future roadmap batch.",
-      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate director authorization required.",
+      "status": "review",
+      "detail": "Reported authorized in EVN-CYCLE-02 (2026-12-04) as framework only. Studio checkpoint EVN-CYCLE02-b01 c08 / v382 / 9da9a4a0 (187 scripts): Shared.EnemyFramework (Normal / Heavy / Elite / Boss tiers with the approved r2 XP percentages; level scaling PENDING = identity; DEV_FIXTURE archetypes and encounters only), Lib.EnemyOps (attack selection, boss phases, CC resistance, Circle / Cone / Lunge / Line telegraphs, encounter state machine), EnemyService telegraphed attacks + group aggro + posture multiplier, EncounterService (groups, waves, one-time clear reward transaction, wipe, reset), F8 Enemies tab; Cga08EnemyTests 26/26 (implementer-reported). No enemy stat dataset (EVN-ENM-001) exists; no encounter compositions or placements invented.",
+      "evidence": "design/CGA08_CHECKPOINT.md; design/CORE_GAMEPLAY_ALPHA.md; PR #137",
+      "next": "Director review at the EVN-CYCLE-02 gate; EVN-ENM-001 enemy and boss stat dataset needed; encounter compositions and placements need director decisions; multiplayer aggro and sharing under CGA-10.",
       "targetDue": "2026-12-18"
     },
     {
       "team": "Main Development",
       "id": "CGA-09",
       "title": "Quests and dungeons",
-      "status": "planned",
-      "detail": "Future roadmap batch.",
-      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate director authorization required.",
+      "status": "review",
+      "detail": "Reported authorized in EVN-CYCLE-02 (2026-12-04) as infrastructure plus the integrated loop. Studio checkpoint EVN-CYCLE02-b01 c09 / v387 / 7d951328 (193 scripts): Shared.QuestRegistry + Lib.QuestOps (EVN-QUEST-FW-r1: Main / Side / Hidden; Kill / Collect / Interact / Travel / Discover / Defend; stages, choices, prerequisites, flags, hidden and auto-complete quests, NPC states; Chapter 1 ids reserved, no content), QuestService rewrite (ledger turn-in, FirstSteps kept), WorldService (gather / interact / travel / discover / encounter markers), DungeonService (instanced runs, time limit, abandon, rejoin recovery, reset), F8 Quests tools; DEV_FIXTURE quests only. Cga09QuestTests 32/32, IntegrationLoopTests 11/11, consolidated regression 970/972 (E4-32/38 order-dependent only); implementer-reported. Dec 5 corrected acceptance candidate c10 / v392 / 03487d50 (195 scripts; c09 retained): test isolation, 115 XP checklist, neutral classless progression, base/explicit variant matching, delayed reward pity corrections. Reported 972/972 original regression plus 23/23 correction tests = 995/995 in one session. Not independently verified.",
+      "evidence": "design/CGA09_CHECKPOINT.md; design/EVN_CYCLE02_PLAYTEST_CHECKLIST.md; design/CORE_GAMEPLAY_ALPHA.md; PR #138; PR #138 review 6201508807; PR #138 comment 7435083463, commit 7a6a64d",
+      "next": "STOP: c10 consolidated director real-input playtest and acceptance pending; CGA-10 not started. Chapter 1 content and EVN-ENM-001 require separate authorization; no merge, publication, uploads or live persistence.",
       "targetDue": "2026-12-18"
     },
     {
@@ -312,8 +311,8 @@
       "title": "Multiplayer and persistence",
       "status": "planned",
       "detail": "Future roadmap batch.",
-      "evidence": "design/CORE_GAMEPLAY_ALPHA.md",
-      "next": "Separate director authorization required.",
+      "evidence": "design/CORE_GAMEPLAY_ALPHA.md; PR #138",
+      "next": "Separate director authorization required; not started (EVN-CYCLE-02 stops at its consolidated acceptance gate). Carries the BR-09, #86, network-authority and 400 ms gates, two-client tests, live persistence and party rules.",
       "targetDue": "2026-12-21"
     },
     {
@@ -349,22 +348,103 @@
       "id": "ALPHA-XMAS",
       "title": "Christmas PC Alpha release gate",
       "status": "planned",
-      "detail": "Director authorizes PC-first three-class Alpha planning, targeting December 23–24, 2026 conditionally. Mobile and controller support and physical validation are deferred until their supported-platform release; desktop responsiveness, live multiplayer/persistence, security, performance, regression and final director approval remain mandatory. Swordsman, Ranger and Mage only at initial release; quest-based class acquisition unchanged. No publication, spending, live persistence activation or Studio ownership transfer authorized. Main Development waits for UI handoff. Dates are targets, not commitments.",
+      "detail": "Director authorizes PC-first three-class Alpha planning, targeting December 23–24, 2026 conditionally. Mobile and controller support and physical validation are deferred until their supported-platform release; desktop responsiveness, live multiplayer/persistence, security, performance, regression and final director approval remain mandatory. Swordsman, Ranger and Mage only at initial release; quest-based class acquisition unchanged. No publication, spending, live persistence activation or Studio ownership transfer authorized. UI handoff completed; UI development on hold; Main Development owns Studio. Dates are targets, not commitments. Dec 4: CGA-05 deferred by director. D10 private Swordsman-only Christmas / January three-class public scope recorded in PR #130 director decision comment 7426691259, exact director approval not independently recovered; scope reconciliation pending.",
       "evidence": "Director continuation decision 2026-12-03",
-      "next": "Confirm release content and balance contracts; complete UI handoff, three classes, playable content and production QA.",
+      "next": "Cycle 02 c10 director playtest and acceptance, enemy dataset, Chapter 1 content, CGA-10 and QA. Private Alpha cap 5; three-class public January conditional; CGA-05 remains deferred.",
       "targetDue": "2026-12-24"
+    },
+    {
+      "team": "Environment & Assets",
+      "id": "GBX-01",
+      "title": "Map 1 documentation and spatial audit",
+      "status": "accepted",
+      "detail": "Director accepted 2026-12-03 as a completed documentation audit (audited main 8305e906); not independent technical validation of the existing Studio world.",
+      "evidence": "design/MAP1_GBX01_AUDIT.md; PR #111; brief PR #110 (unmerged); full technical report local",
+      "next": ""
+    },
+    {
+      "team": "Environment & Assets",
+      "id": "GBX-02",
+      "title": "Map 1 layout decisions",
+      "status": "accepted",
+      "detail": "Director approved 2026-12-03: LD-1 A, LD-2 C (hybrid: Blender layout authority, Roblox native runtime terrain), LD-3 A, LD-4 A, LD-5 A, LD-6 A, LD-7 A, LD-8 A; U-01 B (Aether assessment then player-selected class), U-03 A, U-04 A for spatial planning and greybox only.",
+      "evidence": "design/MAP1_WORLD_SPEC.md; design/MAP1_GBX02_DECISION_PACKAGE.md; PR #111",
+      "next": "Technical preflight complete (read-only extraction, no live-world change). Detailed MQ03, MQ12 and Nexus transfer gameplay contracts pending."
+    },
+    {
+      "team": "Environment & Assets",
+      "id": "GBX-03",
+      "title": "Map 1 master world greybox",
+      "status": "conditional",
+      "detail": "Stage A r2 accepted 2026-12-03 as the functional Blender greybox baseline, subject to downstream technical validation gates (GBX3-A1-A7): north Ranger lane approved; widened cottage doors for greybox clearance only, DOM-009 revision registered; lighting inheritance and pre-departure side-content availability approved; vegetation appearance, canopy transitions, Great Oak silhouette and square vegetation deferred to environment production; remaining defects retained for runtime validation; 55 marker IDs and checkpoints preserved; Nexus arrival provisional. Not a Roblox runtime pass.",
+      "evidence": "design/MAP1_GBX03_STAGE_A.md; design/MAP1_WORLD_SPEC.md; PR #113 (stacked on #111, #110); full report, renders and Blender project local",
+      "next": "GBX-04 gameplay-marker integration (planning authorized). Runtime collision, streaming, camera, lighting and performance at GBX-05. PRs #110, #111, #113 unmerged."
+    },
+    {
+      "team": "Environment & Assets",
+      "id": "GBX-04",
+      "title": "Map 1 gameplay-marker integration",
+      "status": "deferred",
+      "detail": "Stage 4A accepted 2026-12-03 (r3). Stage 4B r1 accepted 2026-12-04 (MAP1-EXPORT-1.0, data contract only). Stage 4C (D01-D04 approved, D05 conditional staging copy) PAUSED 2026-12-04 by the director's Blender-first priority change; import, snapshot, rollback and evaluation tooling, data, checkpoints and evidence preserved. No Studio instance was accessed.",
+      "evidence": "design/MAP1_WORLD_SPEC.md §2f-2h; design/MAP1_GBX04_STAGE_4C_PREFLIGHT.md; design/MAP1_GBX04_STAGE_4B.md; PR #118 (stacked on #113); tooling and data local",
+      "next": "Paused. Resume only with fresh director authorization and a re-check against the then-current build and Studio lock."
+    },
+    {
+      "team": "Animation",
+      "id": "AN-LOC-CGA04",
+      "title": "Unarmed locomotion export and CGA-04 handoff",
+      "status": "accepted",
+      "detail": "Idle, walk, jog (14) and sprint (24) exported as FBX and KeyframeSequence; validated on EVN-RIG-R15-r2 with ARM-001 Rev 1.5 (0 envelope flags, round trip within 4e-6 studs). Approved motion unchanged; not uploaded or imported. Historical package: old jog superseded by replacement run request; local registration reported in #114.",
+      "evidence": "PR #112 director acceptance 2026-12-03",
+      "next": "Replacement run and runtime validation; uploads held."
+    },
+    {
+      "team": "Animation",
+      "id": "AN-LOC-EVT",
+      "title": "Locomotion footstep markers and event convention",
+      "status": "review",
+      "detail": "Export r2: Footstep_L / Footstep_R KeyframeMarkers on the measured contact frames of walk, jog and sprint; poses byte-identical to the accepted r1; no audio IDs. EVN-ANIM-EVT-001 Rev 0.1 naming convention drafted with Main Development.",
+      "evidence": "PR #116",
+      "next": "Review marker convention and replacement run markers; runtime validation and upload hold."
+    },
+    {
+      "team": "Main Development",
+      "id": "CGA-04-AUDIO",
+      "title": "Reusable combat and footstep audio framework",
+      "status": "review",
+      "detail": "r2 v308 / 05f17ea0 implemented; reported audio tests 14/14; placeholder bindings, surface/equipment footsteps and confirmed combat events.",
+      "evidence": "PR #117",
+      "next": "Production clips, marker validation, independent QA and uploads require separate authorization."
+    },
+    {
+      "team": "Environment & Assets",
+      "id": "NEX-001",
+      "title": "Nexus master greybox and district production",
+      "status": "active",
+      "detail": "Stage A r4 approved; D01–D10 design gates approved with documented qualifications. Scoped Stage B Blender production underway: B02 Portal Sanctuary d2c and NEX-G01 r3b accepted Dec 4. Portal District finalization and Arrival Sanctuary r1 submitted for review; not exported or integrated. NEXL r2b rev3 walkway junction revisions submitted Dec 5 (8626835, cbe6505): cross streets terminate at walkway ends; Arrival–Forge ramp shortened, reported slope 0.36 to 0.42; visual review pending, no runtime validation. Dec 5 rev3 corner gap closed (b56ea49), paving and wall courses aligned at junctions (ffe63f1), eight walkways switched to Carved Slate; awaiting visual review.",
+      "evidence": "PR #108 comments 7399605990, 7399819847, 7423314040, 7423331595, 7423777618, 7424255573; PR #108 comments 7431837998, 7434589910; PR #108 comment 7434812383",
+      "next": "B01 r3 review, Portal District finalization (reserve outlines/rear step), Arrival Sanctuary r1 §12.7 review; preserve GOV-04, camera/profiling gates, no Stage C/export/Studio/merge. Review revised L junctions and ramp clearance/traversal before acceptance."
+    },
+    {
+      "team": "Environment & Assets",
+      "id": "ENV-MAP1-PROD",
+      "title": "Map 1 environment production",
+      "status": "active",
+      "detail": "Blender-first environment production active; PR #124 records plan r2 and M0 accepted; C1 infirmary r2.2 accepted and integrated into Blender master; Bellwyn Inn, Hunter Association, Garrick Blacksmith, Merchant Stall, Watchtower, COT-001 r1.1, Old Ward Gate r1 and Unfading Flame r2 accepted. Finn house uses COT-001 on C3. All Blender checks implementer-reported; no Studio integration or export verified. Watchtower position provisional. Custom Map 1 geometry; approved material reuse permitted. Lumen's Rest dressing and texturing r1.1 director-accepted Dec 4; 19 texture sets, infirmary z-fighting corrected. Whisperwood WF-01 r1 library submitted for review (37 assets, LOD1/2, three atlases, isolated ~1,265-instance test scene); master greybox unchanged. PR #124 open/unmerged. WF-01 r2 submitted: reuses Lumen's Rest kit, 18 r1 entries superseded, isolated test scene ~72k vs ~259k triangles; director accepted Dec 5 (§2am), regression implementer-reported. WF-02 W-A through W-F r1 director-accepted Dec 5 as Blender placement baseline (§2an–2ap), about 16,000 instances / 1,300 trees / 1.08M LOD0 triangles before LOD reduction; checkpoint WF02_ALL_r1_ACCEPTED_2026-12-05 reported local. WF-03 Great Oak r1.1 director acceptance recorded in PR #124 (§2ar), connected limbs, ~56 studs, LOD0/1/2 ~7.5k/3.0k/0.5k triangles, MQ08 clearance and regression implementer-reported. No Roblox runtime acceptance.",
+      "evidence": "PR #124; design/MAP1_WORLD_SPEC.md §2h–2af; design/MAP1_ENV_M0.md §9–17; Map 1 team chat; PR #124 head 3d9b64b; world spec §2ag–2ak; ENV_M0 §18–20; PR #124 WF-01 r2, §2al / ENV_M0 §21; PR #124 current description; commit 844a28b06fa6b8c7beca23f95574f07e9029047b; world spec §2am–2ar; Map 1 team chat Dec 5 (Great Oak deferrals and WF-04 next assignment)",
+      "next": "WF-04 Whisperwood Environmental Dressing is the next team assignment recorded Dec 5; root-ring/trunk-band polish, LOD switch distance, MQ08 dressing and Studio delivery explicitly deferred. Forest density, canopy edge softening, ravine/V-G dressing, Roblox budgets/streaming and D1–D7 remain open. Studio delivery/baking and GBX-04 4C paused pending fresh authorization. Healer NPC/station, HD02 prop, class trial state and marker assignments remain outstanding."
     }
   ],
   "releaseSchedule": {
     "title": "Christmas PC Alpha",
     "targetStart": "2026-12-23",
     "targetEnd": "2026-12-24",
-    "note": "Director-approved planning deadlines, not guaranteed completion or publication authorization. Release requires all supported-platform production gates. Studio work remains sequential.",
+    "note": "Director-approved planning deadlines, not guaranteed completion or publication authorization. Release requires all supported-platform production gates. Studio work remains sequential. Dec 4: economy prioritized, Ranger/Mage deferred; D10 revised release scope recorded in PR #130 director decision comment: private Swordsman-only Dec 23–24, three-class public Alpha in January 2027; original chat approval not independently recovered.",
     "milestones": [
       {
         "start": "2026-12-03",
         "due": "2026-12-06",
-        "title": "UI completion and Studio handoff",
+        "title": "UI baseline and Studio handoff (handoff complete; remaining UI deferred)",
         "ids": [
           "UI-D Rev 2.0",
           "UI-I CP1"
@@ -381,9 +461,9 @@
       {
         "start": "2026-12-10",
         "due": "2026-12-14",
-        "title": "Ranger and Mage integration",
+        "title": "Loot, economy and crafting (CGA-05 Ranger and Mage deferred 2026-12-04)",
         "ids": [
-          "CGA-05"
+          "CGA-06"
         ]
       },
       {
@@ -391,7 +471,6 @@
         "due": "2026-12-18",
         "title": "Playable world and Chapter 1",
         "ids": [
-          "CGA-06",
           "CGA-07",
           "CGA-08",
           "CGA-09",
@@ -418,7 +497,7 @@
       {
         "start": "2026-12-23",
         "due": "2026-12-24",
-        "title": "Conditional public Alpha",
+        "title": "Conditional private Swordsman-only Christmas Alpha (D10 recorded in PR #130)",
         "ids": [
           "ALPHA-XMAS"
         ]
@@ -428,9 +507,9 @@
   "currentMilestone": {
     "phase": "2",
     "title": "Christmas Gameplay Alpha",
-    "assignmentId": "CGA-04",
-    "nextId": "CGA-05",
-    "summary": "UI development on hold (UI-D Rev 2.0 r3 accepted as working baseline); Main Development owns Studio and resumes core gameplay, CGA-04 Swordsman next subject to its gates.",
+    "assignmentId": "CGA-09",
+    "nextId": "CGA-10",
+    "summary": "EVN-CYCLE-02 Core Gameplay Expansion at the consolidated director acceptance gate: EVN-PRG-001 r2 approval recorded in PR #136 (P1-P14 + PR #135 safeguards; values v0.3.0); CGA-07 progression c07 v377 / bf792bc0, CGA-08 enemy and boss framework c08 v382 / 9da9a4a0 (structure only; EVN-ENM-001 missing), CGA-09 quest and dungeon infrastructure + integrated loop c09 v387 / 7d951328 (regression 970/972, two order-dependent; implementer-reported). CGA-10 not started (BR-09, #86, network-authority and 400 ms gates open). Swordsman the only class; CGA-05 deferred. Main holds Studio; no merges, publication or live persistence. PRs #135–138 open/unmerged; direct authorization chat not independently recovered. Dec 5: five acceptance corrections requested in PR #138 review 6201508807; c10 not verified.",
     "target": "2026-12-24"
   }
 }
