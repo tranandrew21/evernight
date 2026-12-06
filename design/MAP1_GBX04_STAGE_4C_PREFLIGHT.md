@@ -1,6 +1,8 @@
 # Map 1 GBX-04 Stage 4C — preflight and integration plan (summary)
 
-**Status:**
+**Status: PAUSED (2026-12-04).** The director paused Stage 4C, including the conditional staging-import authorization, for the Blender-first environment priority (`MAP1_WORLD_SPEC.md` §2h). All tooling, data, checkpoints and validation evidence are preserved for later use; resumption needs fresh authorization and a re-check against the then-current build.
+
+**Earlier status:**
 - Preflight reviewed on 2026-12-04. Decisions 4C-D01 to D04 are **approved**, and D05 is **conditionally approved** for an isolated staging copy only (`MAP1_WORLD_SPEC.md` §2g).
 - **Execution is waiting for the coordination gate:** Main Development's CGA-04 Batch 1 checkpoint, its version and fingerprint, and a documented integration window.
 - The tooling is prepared and self-tested offline.

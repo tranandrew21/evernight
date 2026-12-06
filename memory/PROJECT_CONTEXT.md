@@ -544,3 +544,248 @@ The director approved 4C-D01–D04 and conditionally approved D05 for an isolate
 - **Prepared offline:** a payload of 138 inert records (55 markers, 9 NPCs, 1 noticeboard, 4 encounters, 12 encounter volumes, 2 safe respawns, 55 hooks); read-only snapshot, guarded idempotent import and namespace-only rollback scripts; an evaluator self-tested with fault injection.
 - **Next:** read-only preflight, then staging import, verification, idempotency and rollback rehearsal; Stage 4C r1 report.
 - **Excluded:** live place, Team Create, publishing, quests, GBX-05, merges and Nexus.
+
+## Map 1 priority change: Blender-first environment; GBX-04 4C paused (2026-12-04)
+The director changed the Map 1 priority: build the complete Chapter 1 environment in Blender, continuing from the accepted Stage 4A r3 master, before full Roblox Studio integration (`design/MAP1_WORLD_SPEC.md` §2h).
+- **Paused:** GBX-04 Stage 4C, including the conditional staging-import authorization. Tooling, data, checkpoints and validation evidence are preserved. The Studio lock is not awaited.
+- **Preserved:** boundaries, quest routes, encounter reservations, story markers, construction reservations, coordinate conventions; no enlargement. Terrain and water are visual in Blender; hybrid runtime (LD-2 C) stands.
+- **Audit:** ARC-001–009 and DOM Village Batch 001 are reusable; no environment, vegetation, prop, furnishing or story-unique library exists; the Gothic sites are merged greybox proxies of 184 ARC placements.
+- **Plan r1 submitted** (`design/MAP1_ENVIRONMENT_PRODUCTION_PLAN.md`): regions E01–E13, asset inventory and revisions (DOM-009-REV, ARC ruin family, ARC and DOM backlog items), dependency matrix, milestones M0–M9 (M1 = Gothic ruins re-assembled from linked ARC instances). Each region needs director visual approval.
+- **Not authorized:** mass asset production before review, Studio access, imports, publishing, Nexus changes, merges.
+
+## Map 1 environment plan r2: custom Blender-built world (2026-12-04)
+The director decided that no previously developed DOM or ARC assets are used to assemble Map 1 (`design/MAP1_WORLD_SPEC.md` §2i). Every building, ruin, landmark and environmental structure is authored for Chapter 1 in Blender; original local components are allowed. DOM Village Batch 001 and ARC-001–009 are preserved unchanged. DOM-009-REV, ARC backlog variants and U-09 are no longer Map 1 dependencies.
+- **Preserved:** 4A r3 checkpoint start, layout, plot allocations, routes, markers, NPC reservations, encounters, coordinates, checkpoint history; footprint, clearance or route changes need documented review.
+- **Plan r2 submitted** (`design/MAP1_ENVIRONMENT_PRODUCTION_PLAN.md`): revised standards (design to plot, binding armoured-R15 scale, budgets calibrated at M0, new Map 1 material set, collision, neutral and atmospheric renders), original building and Gothic strategies (extracted ruin layouts kept as spatial constraints only), E01–E13, ownership, regression incl. a no-DOM/ARC check. M0 custom-world foundations; M1 original-building proof of quality, recommended Cottage C1 (infirmary), alternative Bellwyn Inn.
+- **Gate:** no mass production until r2 and the first-building direction are approved. 4C stays paused; no Studio, publishing, Nexus or merges.
+
+## Map 1 ENV-M0 authorization and submission (2026-12-04)
+The director accepted plan r2, authorized M0, and selected Cottage C1 (infirmary) as the M1 proof-of-quality building. The C1 direction is approved as a concept brief only. A design sheet and floor-plan review are required before M1 construction (`design/MAP1_WORLD_SPEC.md` §2j).
+- **Ownership:** Map 1 Design owns the world, architecture, composition, materials, assembly and regression. Asset Production may build Map-1-specific vegetation, rocks, cliffs, furnishings, props and bridges under Map 1 specifications. Gothic layouts are spatial constraints only; all Gothic geometry is new.
+- **M0 submitted** (`design/MAP1_ENV_M0.md`):
+  - original component library and collection hierarchy;
+  - 8-material Map 1 PBR set at 54 px/stud;
+  - calibrated budgets (cottage 30k, 12k per mesh);
+  - clearance tests;
+  - regression kit, all passing, with fault injection caught;
+  - R-LIB audit;
+  - review rig;
+  - C1 design sheet with six review items (P-EAVE, P-PORCH, H-RIDGE, D-LEAF, W-ROOM, I-PLINTH).
+- **Disclosure:** a 4C preflight file was restored to its preserved bytes, and the paused note was moved to a separate file.
+- **Gate:** stopped before M1 geometry. 4C stays paused; no Studio, publishing, Nexus or merges.
+
+## Map 1 ENV-M0 acceptance and C1 design r2 (2026-12-04)
+The director accepted ENV-M0 and approved the standards: cottage budget 30k tris, 12k per mesh, interior doorway ≥ 5 × 9, swept armoured R15 clearance mandatory, Map-1-only library and R-LIB checks preserved (`design/MAP1_WORLD_SPEC.md` §2k).
+- **C1 decisions:** P-EAVE and P-PORCH conditionally approved (clearances to verify); H-RIDGE approved subject to sightline and camera checks; paired doors with both leaves opening fully; workroom to be revised; interior plinth plastered.
+- **C1 r2 submitted** (`design/MAP1_ENV_M0.md` §6): two leaves folding 180° to the front wall; workroom 47.2 stud² with an armoured turning circle; no overlaps with plots, routes, markers or encounters; no sightline newly blocked; camera occlusion unchanged; budget about 29k of 30k; regression all pass.
+- **Gate:** M1 construction on hold until r2 is reviewed. 4C stays paused; no Studio, publishing, Nexus or merges.
+
+## C1 r2.1: visual corrections and material direction (2026-12-04)
+- **Director:** targeted C1 visual corrections; textures and materials from approved Evernight sets may be reused through Map 1 instances (the no-reuse rule covers geometry only); R-LIB to separate the two (`design/MAP1_WORLD_SPEC.md` §2l). At inspection: fix porch z-fighting, roof to wrap around, remove rear window W4, fix the chimney texture.
+- **r2.1 submitted** (`design/MAP1_ENV_M0.md` §7): full hip roof (60° ends, ridge height unchanged); closed wall heads (no light leak); porch valley, flashings and barge; finished partitions; per-member texture frames; quoined plinth; supported workroom rack; W4 removed; all surfaces on approved-material instances; R-LIB v2 with self-test; about 16.2k tris; regression all pass.
+- **Gate:** M1 construction on hold until r2.1 is reviewed.
+
+## C1 r2.2: scope reduction, accepted (2026-12-04)
+- **Director:** C1 non-enterable with an exterior healing NPC station under the porch; exterior and approved textures preserved; closed decorative doors; interior archived, not deleted; footprint and layout unchanged. Standard: accessible interiors only for buildings with a meaningful gameplay or narrative purpose (`design/MAP1_WORLD_SPEC.md` §2m). Accepted on completion.
+- **r2.2** (`design/MAP1_ENV_M0.md` §8): closed doors, curtains, porch flagstones, healer counter with remedies, hanging herbs, medicine shelf, crates, emblem on the signboard, bench, planters, barrel; about 14.3k tris; regression all pass. No accepted marker or quest needs the interior; MQ06, "defend the infirmary" and "deliver medicine" flagged. Healer NPC undefined (gap); station marker proposed only.
+- **Next:** placing C1 in the master and adding the healer NPC need director decisions.
+
+## Bellwyn Inn M1 construction r1, submitted (2026-12-04)
+- **Director:** build the Bellwyn Inn directly in the Map 1 master from the inn concept sheet. Geometry is new, materials are approved, and footprint, markers and player start are preserved. Two accessible floors; armoured R15 clearance (`design/MAP1_WORLD_SPEC.md` §2n).
+- **r1** (`design/MAP1_ENV_M0.md` §9):
+  - half-timbered two-storey inn: recessed gable entrance at the lane end, slate roof with four dormers, chimney;
+  - common room with a reception and bar counter, hearth and stair to a gallery;
+  - wing hall and player bedroom at the accepted markers; seven guest rooms upstairs.
+  - About 43.8k tris; regression all pass; greybox hidden in place.
+- **Next:** director visual review and decisions: large-building budget class, room and dormer counts, sign, allowances, concept adaptations. The HD02 prop is a gap.
+
+## Bellwyn Inn M1 r1 accepted; Hunter Association next (2026-12-04)
+- **Director:** inn r1 accepted as submitted; the refinement pass is cancelled. Architecture, furnishings, seven guest rooms, four dormers, signage, overhangs, concept adaptations and clearances accepted. 45k-tri inn budget approved. HD02 left unresolved. Accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2o).
+- **Next:** the Hunter Association (Association outpost, MQ03). Construction waits for its concept art. 4C paused; no Studio.
+
+## Whisperwood WF-05 Collapsed Lookout r1 submitted (2026-12-05)
+- **Director brief:** build the Collapsed Lookout in W-D on the accepted WF-04 baseline; keep the layout, quest markers and reservations; access only where the quest needs it; no Forgotten Watchpost or Sanctuary yet (`design/MAP1_WORLD_SPEC.md` §2au).
+- **r1:** extracted ruin plan kept; tower shell (not climbable), collapsed lookout and roof, arch wall, leaning gallery, terrace with stair stump, HD04 court open; approved materials, original geometry; about 52k LOD0 triangles with dressing, LOD1/LOD2 and simplified collision; checks and regression pass. Submitted for visual approval; no Studio or 4C.
+
+## Whisperwood WF-04 environmental dressing r1.2 accepted (2026-12-05)
+- **Director:** r1.2 approved as submitted (`design/MAP1_WORLD_SPEC.md` §2at). Accepted master checkpointed locally. Open: edge-band density, gate meadow and glade, ravine rock, MQ08 clearing detail, ring rock angle, Roblox budgets. Next awaits director direction; no ruins, Studio or 4C.
+
+## Whisperwood WF-04 environmental dressing r1.2 submitted (2026-12-05)
+- **r1.2:** director asked for the stone path to follow and cover the Lumen's Rest dirt trail. The cobble road now covers the dirt band beside it from the square to the gate threshold; regression passes.
+- **r1.1:** director asked to connect the log bridge to the terrain and put the gate on the base ground. Rim-to-rim logs replace the flat placeholder (hidden in place); the gate's slate terrain pad now takes the surrounding ground. Regression passes.
+- **Director brief:** dress the Great Oak clearing, ravine and crossings, Old Ward Gate transition and canopy edges, and texture unfinished natural surfaces (`design/MAP1_WORLD_SPEC.md` §2as).
+- **r1:** about 4,100 instances of the accepted library, no new geometry or materials; MQ08 space kept open; V-G placeholder hidden in place; ring slopes get approved rock, log bridge approved bark. About 0.28M LOD0 triangles added. Regression passes. Awaiting visual approval; no ruins, Studio or 4C.
+
+## Whisperwood WF-03 Great Oak r1.1 accepted (2026-12-05)
+- **Director:** r1.1 approved as submitted (`design/MAP1_WORLD_SPEC.md` §2ar). The Great Oak is the accepted W-C landmark; accepted master checkpointed locally. Open: LOD distances and Studio delivery, MQ08 clearing dressing. Next awaits director direction; Studio and 4C paused.
+
+## Whisperwood WF-03 Great Oak r1.1 submitted (2026-12-05)
+- **r1.1:** director asked to connect the branches to the trunk. Limb bases are now buried at the trunk axis with branch collars, and the trunk top tapers into the limbs. Regression passes.
+- **Director brief:** Great Oak landmark in W-C, replacing only the placeholder trunk and crown (`design/MAP1_WORLD_SPEC.md` §2aq).
+- **r1:** Lumen's Rest tree style at landmark scale, about 56 studs tall. Shared root, limb and crown meshes; about 7.5k / 3.0k / 0.5k triangles; simplified collision. MQ08 clearances and regression pass. Awaiting visual approval; Studio and 4C paused.
+
+## Whisperwood forest placement accepted (2026-12-05)
+- **Director:** W-B to W-F r1 approved (`design/MAP1_WORLD_SPEC.md` §2ap). With W-A, the whole forest placement is accepted; accepted master checkpointed locally. Open: density, canopy edges, Great Oak landmark, ravine and V-G dressing, Roblox budgets. Next awaits director direction; Studio and 4C paused.
+
+## Whisperwood forest placement: W-A accepted, W-B to W-F r1 submitted (2026-12-05)
+- **Director:** W-A r1 approved; continue with the rest of the forest (`design/MAP1_WORLD_SPEC.md` §2ao).
+- **r1:** W-B to W-F placed with the same rules, keeping clear of ruins, bridges and the Great Oak glade. The whole forest has about 16,000 instances and 1,300 trees. Ravine and V-G strip not placed. Awaiting visual approval; Studio and 4C paused.
+
+## Whisperwood forest placement W-A r1 submitted (2026-12-05)
+- **Director:** start placement region by region (`design/MAP1_WORLD_SPEC.md` §2an).
+- **r1:** Lower Whisperwood dressed in the master with instances of the WF-01 r2 library, about 5,640 instances including about 480 trees. The placeholder canopy is hidden in place. Footprints are clear of routes, encounter discs, the E1 clearing and markers. Regression passes. Awaiting visual approval before the next region; Studio and 4C paused.
+
+## Whisperwood WF-01 r2 accepted (2026-12-05)
+- **Director:** r2 approved as submitted (`design/MAP1_WORLD_SPEC.md` §2am). Accepted master and test scene checkpointed locally. Large-scale forest placement awaits director direction; Studio and 4C paused.
+
+## Whisperwood WF-01 r2 submitted: Lumen's Rest assets reused (2026-12-04)
+- **Director:** reuse the Lumen's Rest assets (`design/MAP1_WORLD_SPEC.md` §2al).
+- **r2:** the Lumen's Rest kit meshes are linked for trees, bushes, shrubs, grass and flowers. The 18 r1 entries they replace are hidden as superseded. r1 deadwood and rocks use Lumen's Rest materials; ferns and debris keep the WF-01 atlases. Test scene about 72k triangles; regression passes. Awaiting visual approval; Studio and 4C paused.
+
+## Whisperwood WF-01 vegetation library r1 submitted (2026-12-04)
+- **Director brief:** reusable Whisperwood vegetation and natural-asset library in the master before large-scale placement; preserve Lumen's Rest and the greybox; no encounters (`design/MAP1_WORLD_SPEC.md` §2ak).
+- **r1:** 37 original procedural assets with LODs; three atlas materials; collision on trunks, logs, stumps and rocks only; separate rule-placed test scene; regression passes. Open D1–D7. Awaiting visual approval; Studio and 4C paused.
+
+## Lumen's Rest texturing pass accepted (2026-12-04)
+- **Director:** r1.1 accepted (`design/MAP1_WORLD_SPEC.md` §2aj). This is r1 plus the infirmary plaster/timber z-fighting correction (§2ai.1). Accepted master checkpointed locally. Open D1–D7. Whisperwood Forest awaits director direction; Studio and 4C paused.
+
+## Lumen's Rest texturing pass r1 submitted (2026-12-04)
+- **Director brief:** complete texturing of Lumen's Rest in the master; reuse approved materials; new seamless Roblox-ready textures for terrain and nature; no placeholders (`design/MAP1_WORLD_SPEC.md` §2ai).
+- **r1:** 19 new environment texture sets; shared terrain blend shader with natural transitions; placeholders replaced; range greybox in approved stone and boards; materials 72 to 45; regression passes. Open D1–D7. Awaiting visual approval; Studio and 4C paused.
+
+## Lumen's Rest environment dressing accepted (2026-12-04)
+- **Director:** r1 accepted as submitted (`design/MAP1_WORLD_SPEC.md` §2ah): ground surfacing, street furniture, props, vegetation, gathering tree and practice-range dressing; about 35.3k triangles, instanced. Accepted master checkpointed locally. Open D1–D7. Whisperwood Forest awaits director direction; Studio and 4C paused.
+
+## Lumen's Rest environment dressing r1 submitted (2026-12-04)
+- **Director brief:** final dressing pass in the master: paths, lanes, plaza paving, fences, walls, lanterns, benches, props, vegetation and practice-range equipment; reuse and instance; preserve buildings, markers, NPCs, plots and routes (`design/MAP1_WORLD_SPEC.md` §2ag).
+- **r1:** about 35.3k triangles, all repeated items instanced, gathering tree built in its placeholder envelope, range dressed for the three trials; regression passes; all clearances measured clear. Open D1–D7. Awaiting director approval before Whisperwood Forest; Studio and 4C paused.
+
+## Unfading Flame monument accepted (2026-12-04)
+- **Director:** r2 (four stairs, eight newel lanterns) accepted as submitted (`design/MAP1_WORLD_SPEC.md` §2af): about 8.5k triangles, iron finish, flame attachment for later Studio VFX. Accepted master checkpointed locally. Open: budget use, dimensions, bronze/gold, emblem, planter style, plaza tiles, ornamentation, plaque text, stair width, banner count. Next asset awaits director direction; Studio and 4C paused.
+
+## Unfading Flame monument r2: four stairs (2026-12-04)
+- **Director:** r1 approved, then revised: steps on all four sides with two lanterns each (`design/MAP1_WORLD_SPEC.md` §2ae). r2: four stairs cut into a lowered, notched platform (west stays clear of MQ02a); eight newel lanterns and banners; about 8.5k triangles; regression passes. Awaiting visual approval.
+
+## Unfading Flame monument r1 submitted (2026-12-04)
+- **Director brief:** the monument from the concept sheet in the square reservation: octagonal platform, pedestal, curved supports, brazier; 6k–10k triangles; separate lantern, banner and planter props; flame attachment only (VFX later in Studio); keep MQ02 and routes (`design/MAP1_WORLD_SPEC.md` §2ad).
+- **r1:** about 6.4k triangles (structure 2.8k), iron metal (bronze/gold not approved), five lantern pillars, planters on the diagonals; no clashes; regression passes. Awaiting visual approval.
+
+## C1 infirmary integrated in the master (2026-12-04)
+- **Director:** integrate the healer's house as accepted. C1 r2.2 appended unchanged from the accepted study under one pivot on plot C1 (geometry identical), about 14.3k triangles; greybox hidden; no clashes; all regression checks pass; checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2ac). Healer NPC and marker still need a director decision.
+
+## Finn's house = COT-001 on C3 (2026-12-04)
+- **Director:** Finn's house uses the accepted COT-001 cottage: the C3 placement (Finn's garden house). Tagged in the master; no new geometry; Finn's reservation and SQ04 approach clear; regression passes (`design/MAP1_WORLD_SPEC.md` §2ab).
+
+## Old Ward Gate accepted (2026-12-04)
+- **Director:** r1 accepted as submitted (`design/MAP1_WORLD_SPEC.md` §2aa): about 14.7k triangles, leaves open at 115°, walls to the plot edge, tower-roof allowance. Accepted master checkpointed locally. Open: budget headroom, strap face, wall extent and ruin, dressing and signage. Next asset awaits director direction; Studio and 4C paused.
+
+## Old Ward Gate M2 r1 submitted (2026-12-04)
+- **Director brief:** the Old Ward Gate from the concept sheet: twin stone-and-timber towers, arch, connecting slate roof, open gates, deteriorated walls; 75/25 condition; exterior-only; 18k–25k proposed (`design/MAP1_WORLD_SPEC.md` §2z).
+- **Built:** gatehouse arch (13.4 clear), gallery bridge, two jettied towers (tower B and wall B instance tower A and wall A; lanterns reuse COT-001), ruined shored walls, gate leaves on hinge pivots open at 115°. About 14.7k triangles, below range. Passage clear; all validation and regression checks pass (`design/MAP1_ENV_M0.md` §15).
+- **Next:** director visual approval and decisions (budget, dimensions, gate angle and strap face, ruin extent, dressing, placement). Studio and 4C paused.
+
+## COT-001 Hearthwood Cottage accepted (2026-12-04)
+- **Director:** r1.1 accepted (`design/MAP1_WORLD_SPEC.md` §2y) as the reusable residential building on C2–C7. Accepted master checkpointed locally. Open: window emissive style, awning and vines variants, required props, final budget. Next building awaits director direction; Studio and 4C paused.
+
+## COT-001 Hearthwood Cottage M1 r1 submitted (2026-12-04)
+- **Director brief:** reusable residential cottage for Lumen's Rest from the concept sheet (`design/MAP1_WORLD_SPEC.md` §2x).
+- **Built:** one master cottage (about 5.5k triangles) instanced on residential plots C2–C7 (C1 is the infirmary), 6.0k–6.9k placed with removable props; variation by orientation, shutter finish and prop sets; existing materials only. All validation and regression checks pass (`design/MAP1_ENV_M0.md` §14).
+- **r1.1:** director reported z-fighting on the roofing and the front; all coplanar visible overlaps separated (barge boards, porch truss, windows, frame, planting); checks pass; resubmitted.
+- **Awaiting:** director visual approval; window emissive style, awning and vines variants, required props and final budget are open. Studio and 4C paused.
+
+## Merchant Stall and Watchtower accepted (2026-12-04)
+- **Director:** both r1 buildings accepted as submitted (`design/MAP1_WORLD_SPEC.md` §2w). Accepted master checkpointed locally. Watchtower position stays provisional. Next building awaits director direction; Studio and 4C paused.
+
+## Merchant Stall and Watchtower M1 r1 submitted (2026-12-04)
+- **Director:** build both directly into the Map 1 master from the supplied concept sheets. Merchant: compact open-air timber stall with canopy, counter, shelving and displays; Tavin and the quest interactions preserved; customer approach clear; minimal triangles. Watchtower: octagonal stone base, timber-framed section, covered lookout, railings, slate roof, banners, side awning; inaccessible interior, no stairs or concealed geometry; placement and paths preserved.
+- **r1** (`design/MAP1_WORLD_SPEC.md` §2v): merchant wagon with an open canopied stall, about 6.2k triangles, Tavin/SQ02c/MQ02b/MQ02c2 volumes clear with armoured reach; watchtower at the provisional Lantern Tower position, about 7.0k triangles; existing material instances only; full regression passes; reviewed from all sides with five fixes before submission. Awaiting visual approval. Studio and 4C paused.
+
+## Garrick's Blacksmith accepted (2026-12-04)
+- **Director:** r1 accepted with two corrections, both applied: platform foundation edges use the fieldstone wall material; the chimney no longer clips the forge roof (roof, trim and tie beam cut around the stack). About 10.3k triangles; regression passes; accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2u). Next building awaits director direction.
+
+## Garrick's Blacksmith M1 r1 submitted (2026-12-04)
+- **Director:** build the blacksmith from the supplied concept sheet: compact, single storey, exterior-only main building, accessible covered outdoor forge holding Garrick and MQ04; reuse approved materials; 9–12k triangles; fire and smoke as VFX placeholders.
+- **r1** (`design/MAP1_WORLD_SPEC.md` §2t): built in the master; about 10.2k triangles; hooks and NPC volume clear; swept armoured reach to MQ04, SQ03a/b and SQ02b; existing material instances only; full regression passes. Awaiting visual approval; the next building is not started. Studio and 4C paused.
+
+## Hunter Association accepted; Garrick's Blacksmith next (2026-12-04)
+- **Director:** Association r1 accepted as submitted; visual revisions cancelled. 35k-tri budget approved; hood and sign overhangs approved; west doorway and interior kept; clearances accepted; Lantern Tower greybox keeps its provisional relocated position. Accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2r).
+- **Next:** Garrick's Blacksmith (plot SMITH). Concept-art brief r1 prepared (§2s): plot, markers, MQ04/SQ02/SQ03 needs, accessible working hall, distinct low-and-broad silhouette with a massive hearth. No construction until concept art is supplied and approved. Studio and 4C paused.
+
+## Chapter 1 class trial revision; Hunter Association M1 r1 submitted (2026-12-04)
+- **Director:** the Aether Assessment becomes a practical class trial at the existing practice range under Aldren. Register with Seren, try Swordsman, Ranger and Mage, select a class; Garrick then issues the permanent starter equipment. No assessment chamber or machinery; map not expanded; marker IDs preserved (assignments proposed, pending director); quest mechanics not implemented (`design/MAP1_WORLD_SPEC.md` §2p).
+- **Main Development facts:** the class grant is permanent, so the trial needs a new session-only trial-class state (not built, needs authorization); only the Swordsman exists (Ranger and Mage, CGA-05, not started).
+- **Hunter Association M1 r1** submitted for review (§2q): built in the master from the concept sheet; ground floor accessible (registration counter, noticeboard, benches); upper floor decorative; west doorway to the practice-range lane; about 32k tris; regression all pass. Lantern Tower greybox moved clear at the director's request. Decisions: budget class, allowances, west doorway, tower move; gap: blue banner fabric.
+
+## UI-D Rev 2.0 initial visual review submitted (2026-12-03)
+UI Development submitted the UI-D Rev 2.0 Arcane Manifestation initial visual review (shared System Menu framework + Character page; #100) as EVN-UID2-b01 r1 / Studio v273 / fingerprint 3cc51772 (147 scripts). Recovery: v267 / 43aead40 (CGA-03B r3). No uploads; switches off; not published.
+
+**Shell and navigation:**
+- Centred shell at 72 % × 76 % of the viewport; SYSTEM crest centred within 0.00 px.
+- Six diamond sigils with sub-pages; all UI-D v1 pages relocated.
+
+**Character page:**
+- Information panel, live projection effects, and nine equipment slots with Ring I / Ring II labels.
+- D9 slot positions provisional; Detailed Stats sub-page.
+- BUG-UI-002 fixed.
+
+**Implementer-reported tests:**
+- Audit 168/168 plus a 53-size sweep.
+- Real-key input and isolation; reduced motion; leak test.
+- 60 FPS in Studio.
+- Regression 480/481 (known #86 residual).
+
+**Open items:**
+- UIA PNG assets were not received, so all decorative art is native stand-ins.
+- Inventory, Map, Quests, Social and Settings content awaits framework approval.
+- D1–D15 await the director.
+
+This is a visual review milestone, not Checkpoint 1. UI Development holds Studio and has stopped pending review.
+
+## UI-D Rev 2.0 consolidated visual correction submitted (2026-12-03)
+UI Development submitted the consolidated visual correction and the navigation & summoning circle refinement for UI-D Rev 2.0 (#100) as EVN-UID2-b01 r2 / Studio v285 / fingerprint a5018bb0 (147 scripts). It supersedes the r1 initial visual review (v273 / 3cc51772, the recovery point).
+
+**What changed:**
+- Director artwork imported under the controlled-import authorization, validated, palette-corrected where needed, and registered in UI.Theme.Assets.SystemMenu. Asset IDs are kept in the local manifest only.
+- Navigation bar container: five-piece, undistorted, 825 × 142, larger sigils, labels at full size.
+- Thin divider with 17.5 px clearance at 1920 × 1080.
+- Transparent section frames.
+- Static summoning circle anchored at the feet, with separate animated aura layers.
+- Preview scaling fixed: constant camera through equipment changes.
+- Animated outer border overlays.
+- Reduced motion now resumes live.
+
+**Implementer-reported tests:**
+- Audit 168/168 (24 sub-pages × 7 resolutions) and a 41-step resize sweep.
+- Leak test, 60 FPS.
+- Regression 479/480 (one order-dependent failure that passes 47/47 alone).
+
+This is a visual review milestone, not Checkpoint 1. UI Development holds Studio and has stopped pending director review. Remaining pages are not redesigned until the framework is approved.
+
+## UI-D Rev 2.0 r3 submitted (2026-12-03)
+UI Development submitted r3 of UI-D Rev 2.0 (#100) as EVN-UID2-b01 r3 / Studio v296 / fingerprint 9d5eba38 (147 scripts). It combines the arcane visual refinement and the proportion & arcane effect refinement directives, and supersedes r2 (v285 / a5018bb0, the recovery point).
+
+**What changed:**
+- Shell 66 × 80 % (was 72 × 76 %); Character Overview columns 29 / 40 / 31 %.
+- Outer frame from the nine-sliced section-frame artwork, with an orbiting border highlight (10 s per orbit) that fades out before the crest and the close button.
+- Procedural summoning system: the rear rune ring and a perspective floor circle come from one rune specification, with synchronised spin and illumination, plus soft spiralling sparks and motes.
+- The director's floor-circle and aura artwork are removed from the interface but kept registered. No new uploads.
+- Preview about 10 % smaller; close button +25 %.
+- Detailed Stats clipping and a sub-tab resize overflow fixed.
+
+**Implementer-reported tests:**
+- Audit 168/168 in two orders, 41-step resize sweep and full orbit laps.
+- Reduced motion live; leak test; 60 FPS.
+- Regression 478/480 (two known failures: ItemSystemLiveTests P3, order-dependent; C2-07b, #86 residual).
+
+This is a visual review milestone, not Checkpoint 1. UI Development holds Studio and has stopped pending director review.
+
+## Director decision: UI development hold (2026-12-03)
+The director accepted EVN-UID2-b01 r3 / Studio v296 / fingerprint 9d5eba38 (147 scripts) as the working System Menu development baseline and paused further UI development to prioritize core gameplay.
+- Not UI-D Rev 2.0 Checkpoint 1 and not Production Ready.
+- All implemented UI functionality, artwork, animations, source files and recovery checkpoints are preserved (r2 v285 / a5018bb0, r1 v273 / 3cc51772, CGA-03B r3 v267 / 43aead40). The asset manifest UID-R2-ASSETS-r3 stays local.
+- Deferred: the remaining page redesigns (Inventory, Map, Quests, Social, Settings), aesthetic refinements and mobile development. Outstanding defects and validation requirements are preserved in the CURRENT_BUILD_STATE backlog and spec §12 (issue #100).
+- Studio ownership was released by UI Development to Main Development to resume core gameplay; the handoff is recorded in ACTIVE_DEVELOPMENT_LOCK. No new UI assignment, gameplay change or publication was authorized by this decision.
+- PR #104 (UI-D Rev 2.0 review records) merged as the documentation checkpoint.
+
+## Combat Bible Rev 2.1 — director reconciliation (2026-12-03)
+Director approved COM-D01-A (Z/C consumables, no dedicated target switching), COM-D05-B (six-class design roster, Mage staff/cloth magical DPS, Cleric scepter), and Rev 2.1 design across 15 chapters. Ranged attack and ability distances authorized as provisional development baselines; balancing deferred. Canonical full text: `docs/game-design-bible/COMBAT_DESIGN_BIBLE.md`; master index updated. Evidence: `05f49b0`, `8613b7d`, `d337e37`, `f2a2b8e`. Initial Alpha remains Swordsman/Ranger/Mage only; other three deferred. No new Studio assignment or publication authorized. Game Balance Studio final dataset reconciliation and local Obsidian verification pending.
