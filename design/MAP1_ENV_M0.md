@@ -553,3 +553,21 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 **Package (local):** design sheet, data, and elevation, aerial, player-height and close-up renders. Submitted for visual approval.
 
 **r1.1:** the limbs are connected to the trunk geometrically. Each base is buried at the trunk axis and flares into a branch collar, and the trunk top tapers into the limbs. Every LOD0/LOD1 limb base ring lies inside the trunk. Regression passes; limb-joint close-ups added. **Accepted** by the director 2026-12-05 as submitted (world spec §2ar); accepted checkpoint saved locally.
+
+## 25. Whisperwood WF-04 r1: environmental dressing submitted (2026-12-05)
+
+**Brief (director; world spec §2as):** dress the Great Oak clearing, the ravine and its crossing approaches, the Old Ward Gate transition and the canopy edges, and texture the remaining unfinished natural surfaces, reusing approved assets.
+
+**Method:**
+- One scripted, idempotent pass that uses the WF-02 placement rules and keeps spacing against the accepted forest.
+- Area samplers:
+  - an annulus round the oak with the MQ08 exclusions;
+  - ravine rim, slope and floor classes, plus the crossing ends;
+  - a gate-to-forest density gradient with a gate glade;
+  - a noise-width band outside the canopy edges, from a distance field.
+- Terrain-paint repaint at the oak's foot, with the weights recomputed by the TX r1 formula.
+- A slope-based rock blend on the scenery ring, and approved bark on the placeholder log bridge.
+
+**Result:** about 4,100 instances and about 0.28M LOD0 triangles; no new geometry or materials. The full regression passes.
+
+**Package (local):** design sheet, data, and player-height, aerial and before/after renders of each area. Submitted for visual approval.

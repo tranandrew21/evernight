@@ -873,6 +873,36 @@ Replace only the placeholder trunk and crown. No effects, mechanics or other str
 
 **Next:** awaits director direction. Studio and 4C remain paused.
 
+## 2as. Whisperwood WF-04 r1: environmental dressing submitted (2026-12-05)
+
+**Director brief, 2026-12-05:**
+- dress the Great Oak clearing and keep the MQ08 space;
+- dress the ravine and the crossing approaches;
+- make a natural transition from the Old Ward Gate into Lower Whisperwood;
+- soften the straight canopy edges;
+- texture the remaining unfinished natural surfaces.
+
+Reuse approved assets, keep everything accepted, keep combat and navigation clear, and avoid new assets and over-decoration. No ruin construction.
+
+**r1:** about 4,100 new instances of the accepted WF-01 r2 library, with no new geometry and no new material.
+- **Great Oak clearing:** roots, rocks, deadwood, ferns, grass, flowers and litter around the oak, with bushes only at the clearing edge. The trunk foot is repainted to bare soil in the terrain-paint reference (elevations unchanged). The MQ08c camera reservation, the MQ08 approach volumes, the validation walk and the area round both MQ08 markers stay open.
+- **Ravine:** rim trees and bushes, rocks seated into the slopes, boulders and logs on the floor out of the water, ferns and grass, and extra dressing at both ends of each crossing.
+- **Gate transition:** the V-G placeholder canopy is hidden in place. A meadow at the gate becomes forest where Lower Whisperwood begins, with a tree-free glade around the gate opening.
+- **Canopy edges:** additive only, so the accepted forest is unchanged. An irregular band 3–18 studs wide of young trees, oaks, pines, bushes and ground cover breaks up the straight placeholder edges.
+- **Textures:** the scenery ring's slopes get the approved rock texture by slope, and the placeholder log bridge gets the approved bark. Playable terrain was already textured.
+- **Load:** about 0.28M LOD0 triangles and about 500 collision instances added. Whisperwood is about 1.37M LOD0 triangles if nothing used LOD; Roblox budgets need Studio.
+- **Validation:** placement rules and a dedicated MQ08 check pass, and the full regression passes. The master is checkpointed locally before and after.
+
+**Open:**
+- edge-band density;
+- gate meadow depth and glade size;
+- the amount of ravine rock;
+- MQ08 clearing detail;
+- the ring's rock blend angle;
+- Roblox budgets.
+
+**Status:** r1 submitted for director visual approval. Studio and 4C remain paused.
+
 ## 3. World structure
 
 | Region | Name | Role |
