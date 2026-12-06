@@ -575,3 +575,25 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 **r1.1:** the placeholder log bridge is replaced by three rim-to-rim procedural logs in approved bark, tagged as the crossing that carries the main route. The gate's slate terrain pad is repainted to the surrounding ground by neighbour majority, and the weights are recomputed. Regression passes.
 
 **r1.2:** the Lumen's Rest cobble road takes over the adjoining dirt-lane faces on the trail side (within 4.5 studs of the main road, square to gate threshold). Vertices are welded, planar UVs kept, single-cell gaps filled and TX edge-fade attributes recomputed. Regression passes. **Accepted** by the director 2026-12-05 as submitted (world spec §2at); accepted checkpoint saved locally.
+
+## 26. Whisperwood WF-05 r1: Collapsed Lookout submitted (2026-12-05)
+
+**Brief (director; world spec §2au):** build the Collapsed Lookout in W-D as a partly collapsed, forest-reclaimed stone-and-timber lookout. Keep the extracted ruin layout and the HD04 quest space, and give player access only where the quest needs it.
+
+**Method:**
+- One scripted, idempotent builder of original procedural geometry:
+  - wall slabs with shallow niches and jagged broken tops;
+  - quoins, voussoirs, a plank deck with a diagonal collapse line, and a hip roof with half-fallen facets and exposed rafters;
+  - a timber gallery, rubble piles from hand-placed specs, and ivy and moss cards.
+- Approved, shared materials only.
+- LOD0, LOD1 and LOD2 are built from the same specification. Simplified box collision.
+- WF-01 library dressing uses the WF-02 rules plus HD04, approach, arch and pile exclusions.
+- Terrain-paint repaint under the ruin, with the TX r1 weights recomputed.
+
+**Result:**
+- **Triangles:** about 15.5k for the ruin plus about 36k for library dressing at LOD0; about 2.1k at LOD1 and 0.6k at LOD2.
+- **Collision:** 26 boxes.
+- **Validation:** HD04, approach, route, encounter and forest checks pass, and the full regression passes.
+
+**Package (local):** design sheet, data, and front, rear, side, aerial, player-height and close-up renders. Submitted for visual approval.
+

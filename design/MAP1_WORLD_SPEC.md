@@ -927,6 +927,52 @@ Reuse approved assets, keep everything accepted, keep combat and navigation clea
 
 **Next:** awaits director direction. No ruin construction, Studio or 4C.
 
+## 2au. Whisperwood WF-05 r1: Collapsed Lookout submitted (2026-12-05)
+
+**Brief (director, 2026-12-05):** build the Collapsed Lookout in W-D on the accepted WF-04 baseline: an abandoned stone-and-timber lookout, partly collapsed, reclaimed by the forest and still recognisable. Keep terrain, vegetation, routes, encounters, ruin footprints, quest markers and reservations. Give player access only where the approved quest design needs it. Use modular, efficient geometry with simplified collision and LODs, and no inaccessible interiors. Do not build the Forgotten Watchpost or the Sanctuary.
+
+**Layout:** the extracted C1-ARCH-B05A ruin plan is kept module for module.
+- **Tower:** a square tower shell on the south-west pad; the south-west pier becomes its buttress.
+- **West wall:** the ruin wall with the 11-wide arch (spring height as extracted) between the piers.
+- **North and east walls:** a low north wall with a collapsed gap, and a broken east wall.
+- **Lower platform:** the south-east low block becomes a stone terrace with a broken parapet and steps up from the court. A climbable stair stump against the tower ends at a broken landing (production plan: "a fallen tower with a climbable stair stump").
+- **HD04:** the north-east pad stays open for HD04, reached from the end of the optional route through the east gap.
+- **Tower access:** none. It is a closed shell whose doorway and windows are shallow niches; the doorway is blocked by collapse, and the lookout is out of reach.
+
+**Components (concept A–F):**
+- **Roof:** collapsed slate pyramid roof, intact on two sides, with exposed and snapped rafters on the fallen half.
+- **Platform and tower:**
+  - a cantilevered plank lookout platform with railing and brackets, its north-east third fallen;
+  - an upper tower with arched openings under a string course;
+  - a mid tower with slit windows, quoins and a plinth.
+- **Gallery:** a leaning timber gallery on the tower's north face, collapsing toward the breach.
+- **Base:** the arch wall with voussoirs, rubble piles placed by hand, fallen timber and slates, and paving remnants.
+- **Ground:** the terrain paint under the ruin becomes an old cobbled floor with soil and grass (elevations unchanged).
+- **Overgrowth:** ivy, moss and WF-01 library vegetation, including two young trees in the court.
+- **Banner:** a tattered banner in a faded-red hue variant of the approved banner cloth.
+
+**Materials:** approved materials only (M1MI_ stone, timber and slate instances, the M1E moss cell and foliage, the banner-cloth variant). The geometry is original and there are no new textures.
+
+**Load (proposal):**
+- **Triangles:** about 15.5k for the ruin plus about 36k for 402 library instances, so about 52k at LOD0, inside the concept's estimate. LOD1 is about 2.1k and LOD2 about 0.6k.
+- **Collision:** 26 simplified boxes for walls, the terrace and the steps.
+- **LOD distances:** 0–60, 60–150 and 150–300 studs. The billboard and Roblox budgets need Studio.
+
+**Validation:**
+- The HD04 marker and approach volume, the walk from the route to HD04, routes, encounter discs and the accepted forest are all clear.
+- The ARC proxy is hidden in place, not deleted.
+- The full regression passes, and the master is checkpointed locally before and after.
+
+**Open:**
+- the concept's metric scale against the extracted layout;
+- the stair stump and terrace as the only raised access (confirm against the HD04 quest design);
+- the banner hue variant and the missing emblem;
+- ivy built as foliage cards;
+- the amount of damage;
+- Roblox budgets.
+
+**Status:** submitted for director visual approval.
+
 ## 3. World structure
 
 | Region | Name | Role |

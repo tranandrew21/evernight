@@ -603,6 +603,10 @@ The director accepted ENV-M0 and approved the standards: cottage budget 30k tris
 - **Director:** inn r1 accepted as submitted; the refinement pass is cancelled. Architecture, furnishings, seven guest rooms, four dormers, signage, overhangs, concept adaptations and clearances accepted. 45k-tri inn budget approved. HD02 left unresolved. Accepted master checkpointed locally (`design/MAP1_WORLD_SPEC.md` §2o).
 - **Next:** the Hunter Association (Association outpost, MQ03). Construction waits for its concept art. 4C paused; no Studio.
 
+## Whisperwood WF-05 Collapsed Lookout r1 submitted (2026-12-05)
+- **Director brief:** build the Collapsed Lookout in W-D on the accepted WF-04 baseline; keep the layout, quest markers and reservations; access only where the quest needs it; no Forgotten Watchpost or Sanctuary yet (`design/MAP1_WORLD_SPEC.md` §2au).
+- **r1:** extracted ruin plan kept; tower shell (not climbable), collapsed lookout and roof, arch wall, leaning gallery, terrace with stair stump, HD04 court open; approved materials, original geometry; about 52k LOD0 triangles with dressing, LOD1/LOD2 and simplified collision; checks and regression pass. Submitted for visual approval; no Studio or 4C.
+
 ## Whisperwood WF-04 environmental dressing r1.2 accepted (2026-12-05)
 - **Director:** r1.2 approved as submitted (`design/MAP1_WORLD_SPEC.md` §2at). Accepted master checkpointed locally. Open: edge-band density, gate meadow and glade, ravine rock, MQ08 clearing detail, ring rock angle, Roblox budgets. Next awaits director direction; no ruins, Studio or 4C.
 
