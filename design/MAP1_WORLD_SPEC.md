@@ -906,7 +906,12 @@ Reuse approved assets, keep everything accepted, keep combat and navigation clea
 - **Gate:** the slate pad painted under the Old Ward Gate in the terrain-paint reference now takes the surrounding ground. Gate geometry and elevations are unchanged.
 - The full regression passes, and the master is checkpointed locally.
 
-**Status:** r1.1 submitted for director visual approval. Studio and 4C remain paused.
+**r1.2 (director, 2026-12-05: the stone path should follow and cover the Lumen's Rest dirt trail):**
+- The cobble road is extended over the dirt-trail band beside it, between the road and the east low walls, from the square to the gate threshold. The dirt faces move into the cobble surface, the small gaps are filled and the edge fades are recomputed.
+- West lane junctions stay dirt, and the gate keeps the base ground.
+- The full regression passes, and the master is checkpointed locally.
+
+**Status:** r1.2 submitted for director visual approval. Studio and 4C remain paused.
 
 ## 3. World structure
 

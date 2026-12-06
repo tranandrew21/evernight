@@ -573,3 +573,5 @@ During M0 setup, the 4C preserved-hash check found that the 4C preflight plan ha
 **Package (local):** design sheet, data, and player-height, aerial and before/after renders of each area. Submitted for visual approval.
 
 **r1.1:** the placeholder log bridge is replaced by three rim-to-rim procedural logs in approved bark, tagged as the crossing that carries the main route. The gate's slate terrain pad is repainted to the surrounding ground by neighbour majority, and the weights are recomputed. Regression passes.
+
+**r1.2:** the Lumen's Rest cobble road takes over the adjoining dirt-lane faces on the trail side (within 4.5 studs of the main road, square to gate threshold). Vertices are welded, planar UVs kept, single-cell gaps filled and TX edge-fade attributes recomputed. Regression passes.
